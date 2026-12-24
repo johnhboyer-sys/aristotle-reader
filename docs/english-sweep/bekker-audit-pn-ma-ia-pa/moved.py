@@ -8,7 +8,7 @@ for r in R:
     if T[r['n']].get('late') or r['script_rule'] == 'R4' or r['rule'] == 'R4': pick.append(r)
 out = []
 def block(r):
-    c = C[r['chapter']]; W = c['words']; L = [x[0] for x in c['greek']]; j = L.index(r['n']); q = 110; lo = max(0, r['i'] - g.randint(q, q + 50)); hi = min(len(W), r['i'] + g.randint(q - 30, q + 30)); e, p = '', c['wstart'][lo]
+    c = C[r['chapter']]; W = c['words']; L = [x[0] for x in c['greek']]; j = L.index(r['n']); q = 70; lo = max(0, r['i'] - g.randint(q, q + 50)); hi = min(len(W), r['i'] + g.randint(q - 30, q + 30)); e, p = '', c['wstart'][lo]
     for i in range(lo, hi): e += c['raw'][p:c['wstart'][i]] + (f'‹{i}›' if i % 5 == 0 else ''); p = c['wstart'][i]
     e += c['raw'][p:c['wend'][hi - 1]]; s = c['greek'][j][3]
     return '\n'.join([f"## {r['n']}   ({r['chapter']})", ''] + [('* ' if z == j else '  ') + f'{L[z]}  {c["greek"][z][1]}' for z in range(max(0, j - 4), min(len(L), j + 4))] + ['', f'Sentence count: [s {s[0]}/{s[1]}]', '', ('… ' if lo else '') + e + (' …' if hi < len(W) else ''), ''])

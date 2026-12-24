@@ -902,7 +902,7 @@
 "greek_chapter": "Sens.1.2",
 "i": 660,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "πῦρ δ' ἔξω διαθρῷσκον = While, out through them leaping, the fire",
 "rules_word": 660,
 "readers_better": null,
@@ -911,11 +911,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 660,
-"b": 661
+"b": 661,
+"late words": 660
 },
 "own": {
 "a": 660,
-"b": 661
+"b": 661,
+"late words": 660
 },
 "unsure": [],
 "script": 660,
@@ -1416,7 +1418,7 @@
 "greek_chapter": "Sens.1.2",
 "i": 1587,
 "rule": "R2",
-"how": "two agree",
+"how": "all agree",
 "why": "τῷ σώματι μορίων = the bodily parts",
 "rules_word": 1587,
 "readers_better": null,
@@ -1425,11 +1427,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1585,
-"b": 1587
+"b": 1587,
+"late words": 1587
 },
 "own": {
 "a": 1585,
-"b": 1587
+"b": 1587,
+"late words": 1587
 },
 "unsure": [],
 "script": 1587,
@@ -1503,7 +1507,8 @@
 "third": 1659,
 "extra 1": 1659,
 "extra 2": 1644,
-"extra 3": 1659
+"extra 3": 1659,
+"late words 2": 1659
 },
 "own": {
 "a": 1644,
@@ -1511,7 +1516,8 @@
 "third": 1659,
 "extra 1": 1659,
 "extra 2": 1644,
-"extra 3": 1659
+"extra 3": 1659,
+"late words 2": 1659
 },
 "unsure": [],
 "script": 1655,
@@ -1909,7 +1915,7 @@
 "greek_chapter": "Sens.1.3",
 "i": 728,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "παρ' ἄλληλα τιθέμενα = juxtaposed comes after White and Black; 1/25 of words 726-776",
 "rules_word": 728,
 "readers_better": null,
@@ -1918,11 +1924,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 728,
-"b": 728
+"b": 728,
+"late words": 728
 },
 "own": {
 "a": 728,
-"b": 728
+"b": 728,
+"late words": 728
 },
 "unsure": [],
 "script": 728,
@@ -2209,7 +2217,7 @@
 "greek_chapter": "Sens.1.3",
 "i": 1352,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "κινούμενον ὑπὸ τοῦ ὑποκειμένου comes last; 11/20 of words 1328-1370",
 "rules_word": 1352,
 "readers_better": null,
@@ -2218,11 +2226,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1352,
-"b": 1352
+"b": 1352,
+"late words": 1352
 },
 "own": {
 "a": 1352,
-"b": 1352
+"b": 1352,
+"late words": 1352
 },
 "unsure": [],
 "script": 1351,
@@ -2357,7 +2367,7 @@
 "greek_chapter": "Sens.1.3",
 "i": 1675,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "ὅσα μὴ διαιρεῖται comes after οὐκ ἐνδέχεται; 0/24 is the sentence's first word",
 "rules_word": 1675,
 "readers_better": null,
@@ -2366,11 +2376,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1675,
-"b": 1675
+"b": 1675,
+"late words": 1675
 },
 "own": {
 "a": 1675,
-"b": 1675
+"b": 1675,
+"late words": 1675
 },
 "unsure": [],
 "script": 1675,
@@ -2785,7 +2797,7 @@
 "greek_chapter": "Sens.1.4",
 "i": 577,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "οἱ χυμοί = the sapid juices; sentence opens with δ' = Now",
 "rules_word": 577,
 "readers_better": null,
@@ -2794,11 +2806,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 577,
-"b": 577
+"b": 577,
+"late words": 577
 },
 "own": {
 "a": 577,
-"b": 577
+"b": 577,
+"late words": 577
 },
 "unsure": [],
 "script": 577,
@@ -3582,7 +3596,7 @@
 "greek_chapter": "Sens.1.5",
 "i": 43,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "κατὰ τούτων = of both; clause opens with λέγομεν τὸ διαφανές",
 "rules_word": 43,
 "readers_better": null,
@@ -3591,11 +3605,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 43,
-"b": 43
+"b": 43,
+"late words": 43
 },
 "own": {
 "a": 43,
-"b": 43
+"b": 43,
+"late words": 43
 },
 "unsure": [],
 "script": 43,
@@ -3695,7 +3711,7 @@
 "greek_chapter": "Sens.1.5",
 "i": 211,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "οἷον πῦρ = viz. Fire; only ἄοσμα comes late",
 "rules_word": 211,
 "readers_better": null,
@@ -3704,11 +3720,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 211,
-"b": 211
+"b": 211,
+"late words": 211
 },
 "own": {
 "a": 211,
-"b": 211
+"b": 211,
+"late words": 211
 },
 "unsure": [],
 "script": 211,
@@ -5556,7 +5574,7 @@
 "greek_chapter": "Sens.1.6",
 "i": 1334,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "μεμέρισται δ' ἀμφοτέρων ἡ κίνησις; clause opens with δέ",
 "rules_word": 1334,
 "readers_better": null,
@@ -5565,11 +5583,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1334,
-"b": 1334
+"b": 1334,
+"late words": 1334
 },
 "own": {
 "a": 1334,
-"b": 1334
+"b": 1334,
+"late words": 1334
 },
 "unsure": [],
 "script": 1334,
@@ -6103,7 +6123,7 @@
 "greek_chapter": "Sens.1.7",
 "i": 620,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τοίνυν ἡ αἴσθησις; 'If' is the line before's",
 "rules_word": 620,
 "readers_better": null,
@@ -6112,11 +6132,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 620,
-"b": 620
+"b": 620,
+"late words": 620
 },
 "own": {
 "a": 620,
-"b": 620
+"b": 620,
+"late words": 620
 },
 "unsure": [],
 "script": 620,
@@ -6640,7 +6662,7 @@
 "greek_chapter": "Sens.1.7",
 "i": 1849,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ὃ ὁρᾷ δ' οὐκ",
 "rules_word": 1849,
 "readers_better": null,
@@ -6649,11 +6671,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1849,
-"b": 1849
+"b": 1849,
+"late words": 1849
 },
 "own": {
 "a": 1849,
-"b": 1849
+"b": 1849,
+"late words": 1849
 },
 "unsure": [],
 "script": 1848,
@@ -7265,7 +7289,7 @@
 "greek_chapter": "Mem.1.1",
 "i": 333,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τινὸς ἕξις ἢ πάθος = a state or affection of one of",
 "rules_word": 333,
 "readers_better": null,
@@ -7274,11 +7298,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 333,
-"b": 333
+"b": 333,
+"late words": 333
 },
 "own": {
 "a": 333,
-"b": 333
+"b": 333,
+"late words": 333
 },
 "unsure": [],
 "script": 333,
@@ -7300,7 +7326,7 @@
 "greek_chapter": "Mem.1.1",
 "i": 398,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τούτῳ ᾧ αἰσθάνεται = the organ whereby they perceive",
 "rules_word": 398,
 "readers_better": null,
@@ -7309,11 +7335,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 398,
-"b": 398
+"b": 398,
+"late words": 398
 },
 "own": {
 "a": 398,
-"b": 398
+"b": 398,
+"late words": 398
 },
 "unsure": [],
 "script": 400,
@@ -8945,7 +8973,7 @@
 "greek_chapter": "Mem.1.2",
 "i": 2250,
 "rule": "R6",
-"how": "two agree",
+"how": "three or more",
 "why": "ἐν τοῖς πρότερον εἴρηται = It has been already stated, before 'those who have a good memory'",
 "rules_word": 2250,
 "readers_better": null,
@@ -8954,11 +8982,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 2250,
-"b": 2250
+"b": 2250,
+"late words": 2260,
+"late words 2": 2250
 },
 "own": {
 "a": 2250,
-"b": 2250
+"b": 2250,
+"late words": 2260,
+"late words 2": 2250
 },
 "unsure": [],
 "script": 2250,
@@ -9879,7 +9911,7 @@
 "greek_chapter": "Somn.1.1",
 "i": 1105,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ὥρισται τὸ ζῷον = an animal is defined; only ἔχειν comes late",
 "rules_word": 1105,
 "readers_better": null,
@@ -9888,11 +9920,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1105,
-"b": 1105
+"b": 1105,
+"late words": 1105
 },
 "own": {
 "a": 1105,
-"b": 1105
+"b": 1105,
+"late words": 1105
 },
 "unsure": [],
 "script": 1107,
@@ -10023,7 +10057,7 @@
 "greek_chapter": "Somn.1.2",
 "i": 20,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "αἴσθησιν ἢ ποίας = the sense-perception, or sense-perceptions",
 "rules_word": 20,
 "readers_better": null,
@@ -10032,11 +10066,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 20,
-"b": 20
+"b": 20,
+"late words": 20
 },
 "own": {
 "a": 20,
-"b": 20
+"b": 20,
+"late words": 20
 },
 "unsure": [],
 "script": 22,
@@ -10270,7 +10306,7 @@
 "greek_chapter": "Somn.1.2",
 "i": 563,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τοιοῦτόν τι συμβαίνει = such is what happens; only λειποψυχίαις comes late",
 "rules_word": 563,
 "readers_better": null,
@@ -10279,11 +10315,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 563,
-"b": 563
+"b": 563,
+"late words": 563
 },
 "own": {
 "a": 563,
-"b": 563
+"b": 563,
+"late words": 563
 },
 "unsure": [],
 "script": 564,
@@ -10963,7 +11001,7 @@
 "greek_chapter": "Somn.1.3",
 "i": 445,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "ἀθρόον πολύ comes last in the English; 0/10 = sentence start, and γάρ = for",
 "rules_word": 445,
 "readers_better": null,
@@ -10972,11 +11010,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 445,
-"b": 445
+"b": 445,
+"late words": 445
 },
 "own": {
 "a": 445,
-"b": 445
+"b": 445,
+"late words": 445
 },
 "unsure": [],
 "script": 445,
@@ -11138,7 +11178,7 @@
 "greek_chapter": "Somn.1.3",
 "i": 719,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "συμβαίνει τισὶν ἡ ἀρχή = the beginning takes place with many; \"Accordingly\" is the line before",
 "rules_word": 719,
 "readers_better": null,
@@ -11147,11 +11187,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 719,
-"b": 719
+"b": 719,
+"late words": 719
 },
 "own": {
 "a": 719,
-"b": 719
+"b": 719,
+"late words": 719
 },
 "unsure": [],
 "script": 719,
@@ -11292,7 +11334,7 @@
 "greek_chapter": "Somn.1.3",
 "i": 1038,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "ὥσπερ = as if; clause opens with this line's γάρ and τὰ σώματα",
 "rules_word": 1038,
 "readers_better": null,
@@ -11301,11 +11343,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1038,
-"b": 1038
+"b": 1038,
+"late words": 1038
 },
 "own": {
 "a": 1038,
-"b": 1038
+"b": 1038,
+"late words": 1038
 },
 "unsure": [],
 "script": 1038,
@@ -11738,7 +11782,7 @@
 "greek_chapter": "Somn.1.3",
 "i": 1814,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τὸ διορίζειν = To go into; sentence start",
 "rules_word": 1814,
 "readers_better": null,
@@ -11747,11 +11791,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1814,
-"b": 1814
+"b": 1814,
+"late words": 1814
 },
 "own": {
 "a": 1814,
-"b": 1814
+"b": 1814,
+"late words": 1814
 },
 "unsure": [],
 "script": 1814,
@@ -12275,7 +12321,7 @@
 "greek_chapter": "Insomn.1.1",
 "i": 850,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐνύπνιον λέγομεν comes after the rest of the line; 48/68 of the 105 words 776-880",
 "rules_word": 850,
 "readers_better": null,
@@ -12284,11 +12330,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 850,
-"b": 850
+"b": 850,
+"late words": 850
 },
 "own": {
 "a": 850,
-"b": 850
+"b": 850,
+"late words": 850
 },
 "unsure": [],
 "script": 850,
@@ -12380,7 +12428,7 @@
 "greek_chapter": "Insomn.1.2",
 "i": 100,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "κινήσαντος οὐκέτι θιγγάνοντος = when that which set up the movement is no longer in contact",
 "rules_word": 100,
 "readers_better": null,
@@ -12389,11 +12437,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 100,
-"b": 100
+"b": 100,
+"late words": 100
 },
 "own": {
 "a": 100,
-"b": 100
+"b": 100,
+"late words": 100
 },
 "unsure": [],
 "script": 99,
@@ -14226,7 +14276,7 @@
 "greek_chapter": "DivSomn.1.1",
 "i": 197,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἢ τῶν ἐν Βορυσθένει",
 "rules_word": 197,
 "readers_better": null,
@@ -14235,11 +14285,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 197,
-"b": 197
+"b": 197,
+"late words": 197
 },
 "own": {
 "a": 197,
-"b": 197
+"b": 197,
+"late words": 197
 },
 "unsure": [],
 "script": 197,
@@ -14483,7 +14535,7 @@
 "greek_chapter": "DivSomn.1.1",
 "i": 664,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ταύταις σύνεσμεν = we find ourselves concerned with these; the vivid dream alone comes late",
 "rules_word": 664,
 "readers_better": null,
@@ -14492,11 +14544,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 664,
-"b": 664
+"b": 664,
+"late words": 664
 },
 "own": {
 "a": 664,
-"b": 664
+"b": 664,
+"late words": 664
 },
 "unsure": [],
 "script": 664,
@@ -15135,7 +15189,7 @@
 "greek_chapter": "DivSomn.1.2",
 "i": 911,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "clause opens with ἡ κίνησις αὐτῶν of this line",
 "rules_word": 911,
 "readers_better": null,
@@ -15144,11 +15198,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 911,
-"b": 911
+"b": 911,
+"late words": 911
 },
 "own": {
 "a": 911,
-"b": 911
+"b": 911,
+"late words": 911
 },
 "unsure": [],
 "script": 911,
@@ -15528,7 +15584,7 @@
 "greek_chapter": "Long.1.2",
 "i": 33,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τούτοις συγγενῆ = is akin thereto; 'whatsoever' is τά in the line before",
 "rules_word": 33,
 "readers_better": null,
@@ -15537,11 +15593,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 33,
-"b": 33
+"b": 33,
+"late words": 33
 },
 "own": {
 "a": 33,
-"b": 33
+"b": 33,
+"late words": 33
 },
 "unsure": [],
 "script": 33,
@@ -15857,7 +15915,7 @@
 "greek_chapter": "Long.1.3",
 "i": 335,
 "rule": "R7",
-"how": "two agree",
+"how": "all agree",
 "why": "after 'to wit the smoke' comes ἣν ἐκείνη ἐν πολλῷ χρόνῳ of the line before",
 "rules_word": 335,
 "readers_better": null,
@@ -15866,11 +15924,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 335,
-"b": 335
+"b": 335,
+"late words": 335
 },
 "own": {
 "a": 335,
-"b": 335
+"b": 335,
+"late words": 335
 },
 "unsure": [],
 "script": 336,
@@ -16032,7 +16092,7 @@
 "greek_chapter": "Long.1.4",
 "i": 200,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "καὶ γὰρ τοῖς ἄλλοις",
 "rules_word": 200,
 "readers_better": null,
@@ -16041,11 +16101,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 200,
-"b": 200
+"b": 200,
+"late words": 200
 },
 "own": {
 "a": 200,
-"b": 200
+"b": 200,
+"late words": 200
 },
 "unsure": [],
 "script": 200,
@@ -16172,7 +16234,7 @@
 "greek_chapter": "Long.1.5",
 "i": 201,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τό τε ποσὸν καὶ τὸ ποιόν, in reverse order",
 "rules_word": 201,
 "readers_better": null,
@@ -16181,11 +16243,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 201,
-"b": 201
+"b": 201,
+"late words": 201
 },
 "own": {
 "a": 201,
-"b": 201
+"b": 201,
+"late words": 201
 },
 "unsure": [],
 "script": 201,
@@ -16565,7 +16629,7 @@
 "greek_chapter": "Long.1.6",
 "i": 57,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "clause opens with δέ and δεῖ λαβεῖν of this line",
 "rules_word": 57,
 "readers_better": null,
@@ -16574,11 +16638,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 57,
-"b": 57
+"b": 57,
+"late words": 57
 },
 "own": {
 "a": 57,
-"b": 57
+"b": 57,
+"late words": 57
 },
 "unsure": [],
 "script": 57,
@@ -17306,7 +17372,7 @@
 "greek_chapter": "Juv.1.2",
 "i": 294,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τὰ διαιρούμενα αὐτῶν is the earliest of the opening words; they have sensation follows",
 "rules_word": 294,
 "readers_better": null,
@@ -17315,11 +17381,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 294,
-"b": 295
+"b": 295,
+"late words": 294
 },
 "own": {
 "a": 294,
-"b": 295
+"b": 295,
+"late words": 294
 },
 "unsure": [],
 "script": 294,
@@ -17900,7 +17968,7 @@
 "greek_chapter": "Juv.1.4",
 "i": 189,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "ἀναγκαῖον = must; clause opens with ταύτην, this soul",
 "rules_word": 189,
 "readers_better": null,
@@ -17909,11 +17977,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 189,
-"b": 189
+"b": 189,
+"late words": 189
 },
 "own": {
 "a": 189,
-"b": 189
+"b": 189,
+"late words": 189
 },
 "unsure": [],
 "script": 189,
@@ -18332,7 +18402,7 @@
 "greek_chapter": "Juv.1.6",
 "i": 6,
 "rule": "R1",
-"how": "two agree",
+"how": "three or more",
 "why": "ὥσπερ εἴπομεν is the earliest of the opening words",
 "rules_word": 6,
 "readers_better": null,
@@ -18341,11 +18411,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 6,
-"b": 6
+"b": 6,
+"late words": 13,
+"late words 2": 6
 },
 "own": {
 "a": 6,
-"b": 6
+"b": 6,
+"late words": 13,
+"late words 2": 6
 },
 "unsure": [],
 "script": 6,
@@ -18629,7 +18703,7 @@
 "greek_chapter": "Juv.1.7",
 "i": 152,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ὀλίγαιμον ἔχουσιν = containing little blood, earliest of the opening words; even split under R7",
 "rules_word": 152,
 "readers_better": null,
@@ -18638,11 +18712,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 152,
-"b": 152
+"b": 152,
+"late words": 152
 },
 "own": {
 "a": 152,
-"b": 152
+"b": 152,
+"late words": 152
 },
 "unsure": [],
 "script": 152,
@@ -18948,7 +19024,7 @@
 "greek_chapter": "Juv.1.9",
 "i": 73,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "ἔξω τοῦ ὑγροῦ ὄντα comes after ἐπιδήλως ἂν ἐποίει; 69 + round(3/11 x 15)",
 "rules_word": 73,
 "readers_better": null,
@@ -18957,11 +19033,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 73,
-"b": 73
+"b": 73,
+"late words": 73
 },
 "own": {
 "a": 73,
-"b": 73
+"b": 73,
+"late words": 73
 },
 "unsure": [],
 "script": 73,
@@ -19197,7 +19275,7 @@
 "greek_chapter": "Juv.1.9",
 "i": 496,
 "rule": "R2",
-"how": "three or more",
+"how": "open",
 "why": "τῶν ἐντός = with the internal",
 "rules_word": 496,
 "readers_better": 500,
@@ -19351,7 +19429,7 @@
 "greek_chapter": "Juv.1.10",
 "i": 142,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐνοῦσαν ἐν τοῖς ζῴοις comes after διιέναι ψυχήν; 122 + round(13/33 x 51)",
 "rules_word": 142,
 "readers_better": null,
@@ -19360,11 +19438,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 142,
-"b": 144
+"b": 144,
+"late words": 142
 },
 "own": {
 "a": 142,
-"b": 144
+"b": 144,
+"late words": 142
 },
 "unsure": [],
 "script": 146,
@@ -21175,7 +21255,7 @@
 "greek_chapter": "Juv.1.15",
 "i": 507,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐν τῇ τέφρᾳ χρονισθέντα",
 "rules_word": 507,
 "readers_better": null,
@@ -21184,11 +21264,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 507,
-"b": 507
+"b": 507,
+"late words": 507
 },
 "own": {
 "a": 507,
-"b": 507
+"b": 507,
+"late words": 507
 },
 "unsure": [],
 "script": 509,
@@ -22951,7 +23033,7 @@
 "greek_chapter": "Juv.1.22",
 "i": 187,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "νεύουσι τὰς κεφαλάς comes after ἡ καρδία τὸ ὀξὺ ἔχει; 2/11 of words 184-199",
 "rules_word": 187,
 "readers_better": null,
@@ -22960,11 +23042,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 187,
-"b": 187
+"b": 187,
+"late words": 187
 },
 "own": {
 "a": 187,
-"b": 187
+"b": 187,
+"late words": 187
 },
 "unsure": [],
 "script": 187,
@@ -23936,7 +24020,7 @@
 "greek_chapter": "Juv.1.26",
 "i": 335,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "γίνεται γὰρ, sentence start",
 "rules_word": 335,
 "readers_better": null,
@@ -23945,11 +24029,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 335,
-"b": 335
+"b": 335,
+"late words": 335
 },
 "own": {
 "a": 335,
-"b": 335
+"b": 335,
+"late words": 335
 },
 "unsure": [],
 "script": 335,
@@ -23971,7 +24057,7 @@
 "greek_chapter": "Juv.1.26",
 "i": 399,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τοῦ ὑγροῦ θερμαινομένου πνευμάτωσις",
 "rules_word": 399,
 "readers_better": null,
@@ -23980,11 +24066,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 399,
-"b": 399
+"b": 399,
+"late words": 400
 },
 "own": {
 "a": 399,
-"b": 399
+"b": 399,
+"late words": 400
 },
 "unsure": [],
 "script": 400,
@@ -24076,7 +24164,7 @@
 "greek_chapter": "Juv.1.27",
 "i": 97,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "αἴρεται μὲν οὖν πλεῖον γενόμενον",
 "rules_word": 97,
 "readers_better": null,
@@ -24085,11 +24173,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 97,
-"b": 97
+"b": 97,
+"late words": 97
 },
 "own": {
 "a": 97,
-"b": 97
+"b": 97,
+"late words": 97
 },
 "unsure": [],
 "script": 97,
@@ -24761,7 +24851,7 @@
 "greek_chapter": "MA.1.2",
 "i": 87,
 "rule": "R2",
-"how": "two agree",
+"how": "all agree",
 "why": "κινεῖται τὸ κινούμενον = that which is moved moves",
 "rules_word": 87,
 "readers_better": null,
@@ -24770,11 +24860,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 87,
-"b": 87
+"b": 87,
+"late words": 87
 },
 "own": {
 "a": 87,
-"b": 87
+"b": 87,
+"late words": 87
 },
 "unsure": [],
 "script": 87,
@@ -25795,7 +25887,7 @@
 "greek_chapter": "MA.1.5",
 "i": 56,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "αὕτη αἰτία ἂν εἴη = this would be the cause; earliest of the first three words",
 "rules_word": 56,
 "readers_better": null,
@@ -25804,11 +25896,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 56,
-"b": 56
+"b": 56,
+"late words": 56
 },
 "own": {
 "a": 56,
-"b": 56
+"b": 56,
+"late words": 56
 },
 "unsure": [],
 "script": 56,
@@ -26482,7 +26576,7 @@
 "greek_chapter": "MA.1.7",
 "i": 376,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐσχάτης αἰτίας = the last cause; clause opens with the line's ὀρέξεως οὔσης",
 "rules_word": 376,
 "readers_better": null,
@@ -26491,11 +26585,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 376,
-"b": 376
+"b": 376,
+"late words": 376
 },
 "own": {
 "a": 376,
-"b": 376
+"b": 376,
+"late words": 376
 },
 "unsure": [],
 "script": 378,
@@ -27013,7 +27109,7 @@
 "greek_chapter": "MA.1.8",
 "i": 371,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τὸ μὲν ἠρεμεῖν = one must remain at rest",
 "rules_word": 371,
 "readers_better": null,
@@ -27022,11 +27118,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 371,
-"b": 371
+"b": 371,
+"late words": 371
 },
 "own": {
 "a": 371,
-"b": 371
+"b": 371,
+"late words": 371
 },
 "unsure": [],
 "script": 371,
@@ -27085,7 +27183,7 @@
 "greek_chapter": "MA.1.8",
 "i": 543,
 "rule": "R7",
-"how": "two agree",
+"how": "three or more",
 "why": "ἡ ψυχή = the soul, then \"could not lie\" of the line before; next is ἐν οὐδετέρῳ",
 "rules_word": 543,
 "readers_better": null,
@@ -27094,11 +27192,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 543,
-"b": 543
+"b": 543,
+"late words": 534,
+"late words 2": 543
 },
 "own": {
 "a": 543,
-"b": 543
+"b": 543,
+"late words": 534,
+"late words 2": 543
 },
 "unsure": [],
 "script": 543,
@@ -27892,7 +27994,7 @@
 "greek_chapter": "MA.1.11",
 "i": 75,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "τούτων κυρία ἁπλῶς comes after neither imagination nor; fraction 1/40 of 74-127",
 "rules_word": 75,
 "readers_better": null,
@@ -27901,11 +28003,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 74,
-"b": 75
+"b": 75,
+"late words": 75
 },
 "own": {
 "a": 74,
-"b": 75
+"b": 75,
+"late words": 75
 },
 "unsure": [],
 "script": 75,
@@ -28963,7 +29067,7 @@
 "greek_chapter": "IA.1.4",
 "i": 153,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "πρὸς τὸ ὅλον = relatively to the universe, last in the sentence; fraction 2/13 of 150-170",
 "rules_word": 153,
 "readers_better": null,
@@ -28972,11 +29076,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 153,
-"b": 153
+"b": 153,
+"late words": 153
 },
 "own": {
 "a": 153,
-"b": 153
+"b": 153,
+"late words": 153
 },
 "unsure": [],
 "script": 153,
@@ -29140,7 +29246,7 @@
 "greek_chapter": "IA.1.4",
 "i": 429,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐκ τῶν δεξιῶν = on the right, after ἡ ἀρχὴ τῆς κινήσεως ἐστι; fraction 1/20 of 428-450",
 "rules_word": 429,
 "readers_better": null,
@@ -29149,11 +29255,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 429,
-"b": 429
+"b": 429,
+"late words": 429
 },
 "own": {
 "a": 429,
-"b": 429
+"b": 429,
+"late words": 429
 },
 "unsure": [],
 "script": 429,
@@ -29434,7 +29542,7 @@
 "greek_chapter": "IA.1.5",
 "i": 39,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "πρόσθεν ἔχει καὶ τὸ ἄνω = have the superior and the front; \"Animals which\" is the line before's",
 "rules_word": 39,
 "readers_better": null,
@@ -29443,11 +29551,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 39,
-"b": 39
+"b": 39,
+"late words": 39
 },
 "own": {
 "a": 39,
-"b": 39
+"b": 39,
+"late words": 39
 },
 "unsure": [],
 "script": 39,
@@ -30479,7 +30589,7 @@
 "greek_chapter": "IA.1.8",
 "i": 107,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "ἀναγκαῖον εἶναι comes last; 2/8 of words 105-113",
 "rules_word": 107,
 "readers_better": null,
@@ -30488,11 +30598,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 107,
-"b": 107
+"b": 107,
+"late words": 107
 },
 "own": {
 "a": 107,
-"b": 107
+"b": 107,
+"late words": 107
 },
 "unsure": [],
 "script": 107,
@@ -31462,7 +31574,7 @@
 "greek_chapter": "IA.1.10",
 "i": 330,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τοῖς σκέλεσι = their legs; even split with the earlier line, so it stays",
 "rules_word": 330,
 "readers_better": null,
@@ -31471,11 +31583,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 330,
-"b": 330
+"b": 330,
+"late words": 330
 },
 "own": {
 "a": 330,
-"b": 330
+"b": 330,
+"late words": 330
 },
 "unsure": [],
 "script": 330,
@@ -31497,7 +31611,7 @@
 "greek_chapter": "IA.1.10",
 "i": 381,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "ποιεῖσθαι τὸν πλοῦν comes after \"so the flight they use\"; 8/16 of words 372-389",
 "rules_word": 381,
 "readers_better": null,
@@ -31506,11 +31620,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 381,
-"b": 381
+"b": 381,
+"late words": 381
 },
 "own": {
 "a": 381,
-"b": 381
+"b": 381,
+"late words": 381
 },
 "unsure": [],
 "script": 381,
@@ -31886,7 +32002,7 @@
 "greek_chapter": "IA.1.11",
 "i": 379,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "κινήσεται = it would be moved",
 "rules_word": 379,
 "readers_better": null,
@@ -31895,11 +32011,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 379,
-"b": 380
+"b": 380,
+"late words": 379
 },
 "own": {
 "a": 379,
-"b": 380
+"b": 380,
+"late words": 379
 },
 "unsure": [],
 "script": 379,
@@ -32104,7 +32222,7 @@
 "greek_chapter": "IA.1.12",
 "i": 250,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἡ ἔκτασις = the stretching out; only σώματος comes late",
 "rules_word": 250,
 "readers_better": null,
@@ -32113,11 +32231,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 250,
-"b": 250
+"b": 250,
+"late words": 250
 },
 "own": {
 "a": 250,
-"b": 250
+"b": 250,
+"late words": 250
 },
 "unsure": [],
 "script": 250,
@@ -32655,7 +32775,7 @@
 "greek_chapter": "IA.1.14",
 "i": 67,
 "rule": "R2",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐφελκομένοις τοῖς ὄπισθεν = with the hind parts dragged",
 "rules_word": 67,
 "readers_better": null,
@@ -32664,11 +32784,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 67,
-"b": 67
+"b": 67,
+"late words": 67
 },
 "own": {
 "a": 67,
-"b": 67
+"b": 67,
+"late words": 67
 },
 "unsure": [],
 "script": 67,
@@ -33519,7 +33641,7 @@
 "greek_chapter": "IA.1.17",
 "i": 93,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "τοῖς καράβοις = to the crayfish; the clause opens with this line's χρήσιμον",
 "rules_word": 93,
 "readers_better": null,
@@ -33528,11 +33650,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 93,
-"b": 93
+"b": 93,
+"late words": 93
 },
 "own": {
 "a": 93,
-"b": 93
+"b": 93,
+"late words": 93
 },
 "unsure": [],
 "script": 93,
@@ -33659,7 +33783,7 @@
 "greek_chapter": "IA.1.17",
 "i": 307,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "εἰσὶν οἱ τοιοῦτοι διὰ τό = The reason for their having",
 "rules_word": 307,
 "readers_better": null,
@@ -33668,11 +33792,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 307,
-"b": 307
+"b": 307,
+"late words": 307
 },
 "own": {
 "a": 307,
-"b": 307
+"b": 307,
+"late words": 307
 },
 "unsure": [],
 "script": 307,
@@ -34097,7 +34223,7 @@
 "greek_chapter": "PA.1.1",
 "i": 290,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "πολλοῖς γένεσιν = genera; own and earlier words split evenly, so no R7",
 "rules_word": 290,
 "readers_better": null,
@@ -34106,11 +34232,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 290,
-"b": 290
+"b": 290,
+"late words": 290
 },
 "own": {
 "a": 290,
-"b": 290
+"b": 290,
+"late words": 290
 },
 "unsure": [],
 "script": 290,
@@ -34515,7 +34643,7 @@
 "greek_chapter": "PA.1.1",
 "i": 1006,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τόδ' εἶναι ἢ γενέσθαι = the pre-existence or previous production of this",
 "rules_word": 1006,
 "readers_better": null,
@@ -34524,11 +34652,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1006,
-"b": 1006
+"b": 1006,
+"late words": 1006
 },
 "own": {
 "a": 1006,
-"b": 1006
+"b": 1006,
+"late words": 1006
 },
 "unsure": [],
 "script": 1006,
@@ -34550,7 +34680,7 @@
 "greek_chapter": "PA.1.1",
 "i": 1125,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "sentence opens",
 "rules_word": 1125,
 "readers_better": null,
@@ -34559,11 +34689,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1125,
-"b": 1125
+"b": 1125,
+"end check, other model": 1125
 },
 "own": {
 "a": 1125,
-"b": 1125
+"b": 1125,
+"end check, other model": 1125
 },
 "unsure": [],
 "script": 1125,
@@ -34585,7 +34717,7 @@
 "greek_chapter": "PA.1.1",
 "i": 1213,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "εἶθ' οὕτω = and, when this is done",
 "rules_word": 1213,
 "readers_better": null,
@@ -34594,11 +34726,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1213,
-"b": 1213
+"b": 1213,
+"late words": 1213
 },
 "own": {
 "a": 1213,
-"b": 1213
+"b": 1213,
+"late words": 1213
 },
 "unsure": [],
 "script": 1213,
@@ -34807,7 +34941,7 @@
 "greek_chapter": "PA.1.1",
 "i": 1697,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "φιλοσοφήσαντες = philosophized; 'first' is the line before",
 "rules_word": 1697,
 "readers_better": null,
@@ -34816,11 +34950,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1697,
-"b": 1697
+"b": 1697,
+"late words": 1695
 },
 "own": {
 "a": 1697,
-"b": 1697
+"b": 1697,
+"late words": 1695
 },
 "unsure": [],
 "script": 1695,
@@ -35101,7 +35237,7 @@
 "why": "three closing words, 9 earlier words (I mean; is really an eye or a hand) before the next sentence; 15/18 of the 27 words 2240-2266 = 22.5, taken up",
 "rules_word": 2263,
 "readers_better": 2267,
-"better_votes": 2,
+"better_votes": 3,
 "over_r3": false,
 "sentence_opener": null,
 "readings": {
@@ -35110,7 +35246,8 @@
 "third": 2263,
 "extra 1": 2267,
 "extra 2": 2262,
-"extra 3": 2267
+"extra 3": 2267,
+"late words 2": 2262
 },
 "own": {
 "a": 2267,
@@ -35118,7 +35255,8 @@
 "third": 2263,
 "extra 1": 2267,
 "extra 2": 2262,
-"extra 3": 2267
+"extra 3": 2267,
+"late words 2": 2262
 },
 "unsure": [],
 "script": 2262,
@@ -35395,7 +35533,7 @@
 "greek_chapter": "PA.1.1",
 "i": 2951,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "οὐδὲ τὰ μόρια = nor all its parts; only ἀρχή comes later",
 "rules_word": 2951,
 "readers_better": null,
@@ -35404,11 +35542,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 2951,
-"b": 2951
+"b": 2951,
+"late words": 2951
 },
 "own": {
 "a": 2951,
-"b": 2951
+"b": 2951,
+"late words": 2951
 },
 "unsure": [],
 "script": 2951,
@@ -35619,7 +35759,7 @@
 "greek_chapter": "PA.1.1",
 "i": 3454,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ὃ ἔσται = that will",
 "rules_word": 3454,
 "readers_better": null,
@@ -35628,11 +35768,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 3454,
-"b": 3454
+"b": 3454,
+"end check, other model": 3454
 },
 "own": {
 "a": 3454,
-"b": 3454
+"b": 3454,
+"end check, other model": 3454
 },
 "unsure": [],
 "script": 3454,
@@ -35917,7 +36059,7 @@
 "greek_chapter": "PA.1.1",
 "i": 4091,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "sentence opens",
 "rules_word": 4091,
 "readers_better": null,
@@ -35926,11 +36068,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 4091,
-"b": 4091
+"b": 4091,
+"late words": 4091
 },
 "own": {
 "a": 4091,
-"b": 4091
+"b": 4091,
+"late words": 4091
 },
 "unsure": [],
 "script": 4091,
@@ -35952,7 +36096,7 @@
 "greek_chapter": "PA.1.1",
 "i": 4125,
 "rule": "R3",
-"how": "two agree",
+"how": "all agree",
 "why": "fraction 0; sentence opens",
 "rules_word": 4125,
 "readers_better": null,
@@ -35961,11 +36105,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 4125,
-"b": 4125
+"b": 4125,
+"end check, other model": 4125
 },
 "own": {
 "a": 4125,
-"b": 4125
+"b": 4125,
+"end check, other model": 4125
 },
 "unsure": [],
 "script": 4125,
@@ -36308,7 +36454,7 @@
 "greek_chapter": "PA.1.3",
 "i": 273,
 "rule": "R2",
-"how": "two agree",
+"how": "all agree",
 "why": "τὸ αἷμα θετέον = their blood is part",
 "rules_word": 273,
 "readers_better": null,
@@ -36317,11 +36463,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 273,
-"b": 273
+"b": 273,
+"end check, other model": 273
 },
 "own": {
 "a": 273,
-"b": 273
+"b": 273,
+"end check, other model": 273
 },
 "unsure": [],
 "script": 273,
@@ -36450,7 +36598,7 @@
 "greek_chapter": "PA.1.3",
 "i": 576,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "οὐδὲν ζῴου μόριον = no part of an animal",
 "rules_word": 576,
 "readers_better": null,
@@ -36459,11 +36607,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 576,
-"b": 576
+"b": 576,
+"late words": 577
 },
 "own": {
 "a": 576,
-"b": 576
+"b": 576,
+"late words": 577
 },
 "unsure": [],
 "script": 577,
@@ -36999,12 +37149,14 @@
 "readings": {
 "a": 30,
 "b": 30,
-"recount": 30
+"recount": 30,
+"end check, other model": 30
 },
 "own": {
 "a": 30,
 "b": 30,
-"recount": 30
+"recount": 30,
+"end check, other model": 30
 },
 "unsure": [],
 "script": 31,
@@ -37279,7 +37431,7 @@
 "greek_chapter": "PA.1.4",
 "i": 523,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "καὶ τοῖς τοιούτοις = and other similar",
 "rules_word": 523,
 "readers_better": null,
@@ -37288,11 +37440,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 523,
-"b": 523
+"b": 523,
+"end check, other model": 523
 },
 "own": {
 "a": 523,
-"b": 523
+"b": 523,
+"end check, other model": 523
 },
 "unsure": [],
 "script": 523,
@@ -37421,7 +37575,7 @@
 "greek_chapter": "PA.1.5",
 "i": 74,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "γὰρ = and; 'data may be collected' is this line's",
 "rules_word": 74,
 "readers_better": null,
@@ -37430,11 +37584,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 74,
-"b": 74
+"b": 74,
+"late words": 74
 },
 "own": {
 "a": 74,
-"b": 74
+"b": 74,
+"late words": 74
 },
 "unsure": [],
 "script": 74,
@@ -37738,11 +37894,11 @@
 "work": "PA",
 "chapter": "PA.1.5",
 "greek_chapter": "PA.1.5",
-"i": 569,
-"rule": "R4",
-"how": "three or more",
-"why": "τῆς συνθέσεως ... comes after 'not the material elements'; 5/23 of words 563-591",
-"rules_word": 569,
+"i": 576,
+"rule": "R6",
+"how": "open",
+"why": "συνθέσεως = their composition, 'but' = ἀλλά; no R4: 4 of the line's other words stand before it, 6 (and the totality of the form) after",
+"rules_word": 576,
 "readers_better": 572,
 "better_votes": 1,
 "over_r3": false,
@@ -37752,14 +37908,16 @@
 "b": 569,
 "third": 576,
 "recount": 576,
-"extra 1": 569
+"extra 1": 569,
+"end check, other model": 576
 },
 "own": {
 "a": 569,
 "b": 569,
 "third": 576,
 "recount": 576,
-"extra 1": 569
+"extra 1": 569,
+"end check, other model": 576
 },
 "unsure": [],
 "script": 576,
@@ -37770,11 +37928,11 @@
 "top": false,
 "closing": 0,
 "greek": "τῆς συνθέσεως καὶ τῆς ὅλης οὐσίας, ἀλλὰ μὴ περὶ τούτων",
-"words": "natural philosophy is not the material",
+"words": "but their composition and the totality",
 "sent": [
 "objection"
 ],
-"at": "natural philosophy is not the material elements, but"
+"at": "but their composition, and the totality of the"
 },
 {
 "n": "645b1",
@@ -38196,7 +38354,7 @@
 "greek_chapter": "PA.2.1",
 "i": 107,
 "rule": "R7",
-"how": "two agree",
+"how": "all agree",
 "why": "after λέγειν (\"to say\") the words finish the earlier ἐκ τῶν δυνάμεων; own καὶ τούτων οὐκ follows",
 "rules_word": 107,
 "readers_better": null,
@@ -38205,11 +38363,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 107,
-"b": 107
+"b": 107,
+"end check, other model": 107
 },
 "own": {
 "a": 107,
-"b": 107
+"b": 107,
+"end check, other model": 107
 },
 "unsure": [],
 "script": 107,
@@ -39037,7 +39197,7 @@
 "greek_chapter": "PA.2.1",
 "i": 1428,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "φλεβῶν ἀρχή = the very starting-point of the vessels",
 "rules_word": 1428,
 "readers_better": null,
@@ -39046,11 +39206,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1428,
-"b": 1428
+"b": 1428,
+"late words": 1428
 },
 "own": {
 "a": 1428,
-"b": 1428
+"b": 1428,
+"late words": 1428
 },
 "unsure": [],
 "script": 1428,
@@ -39378,7 +39540,7 @@
 "greek_chapter": "PA.2.2",
 "i": 524,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "γάρ = For, and τὰ τοιαῦτα ἔχει opens the clause",
 "rules_word": 524,
 "readers_better": null,
@@ -39387,11 +39549,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 524,
-"b": 524
+"b": 524,
+"late words": 524
 },
 "own": {
 "a": 524,
-"b": 524
+"b": 524,
+"late words": 524
 },
 "unsure": [],
 "script": 524,
@@ -39423,12 +39587,14 @@
 "readings": {
 "a": 579,
 "b": 579,
-"recount": 579
+"recount": 579,
+"end check, other model": 579
 },
 "own": {
 "a": 579,
 "b": 579,
-"recount": 579
+"recount": 579,
+"end check, other model": 579
 },
 "unsure": [],
 "script": 579,
@@ -40100,7 +40266,7 @@
 "greek_chapter": "PA.2.2",
 "i": 1852,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "Ὅσα μὲν οὖν = Now such things as",
 "rules_word": 1852,
 "readers_better": null,
@@ -40109,11 +40275,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1852,
-"b": 1852
+"b": 1852,
+"end check, other model": 1852
 },
 "own": {
 "a": 1852,
-"b": 1852
+"b": 1852,
+"end check, other model": 1852
 },
 "unsure": [],
 "script": 1852,
@@ -40636,7 +40804,7 @@
 "greek_chapter": "PA.2.3",
 "i": 631,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "τὸ στόμα comes after channel and unconcocted food; 627 + round(3/55 x 80)",
 "rules_word": 631,
 "readers_better": null,
@@ -40645,11 +40813,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 631,
-"b": 631
+"b": 631,
+"late words": 632
 },
 "own": {
 "a": 631,
-"b": 631
+"b": 631,
+"late words": 632
 },
 "unsure": [],
 "script": 631,
@@ -42355,7 +42525,7 @@
 "greek_chapter": "PA.2.7",
 "i": 715,
 "rule": "R3",
-"how": "two agree",
+"how": "all agree",
 "why": "706 + round(7/22 x 27); τὸ περίττωμα = its refuse portion",
 "rules_word": 715,
 "readers_better": null,
@@ -42364,11 +42534,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 715,
-"b": 715
+"b": 715,
+"end check, other model": 715
 },
 "own": {
 "a": 715,
-"b": 715
+"b": 715,
+"end check, other model": 715
 },
 "unsure": [],
 "script": 715,
@@ -43017,12 +43189,14 @@
 "readings": {
 "a": 425,
 "b": 425,
-"third": 425
+"third": 425,
+"end check, other model": 425
 },
 "own": {
 "a": 425,
 "b": 425,
-"third": 425
+"third": 425,
+"end check, other model": 425
 },
 "unsure": [],
 "script": 428,
@@ -43167,12 +43341,14 @@
 "readings": {
 "a": 737,
 "b": 737,
-"recount": 737
+"recount": 737,
+"end check, other model": 737
 },
 "own": {
 "a": 737,
 "b": 737,
-"recount": 737
+"recount": 737,
+"end check, other model": 737
 },
 "unsure": [],
 "script": 737,
@@ -43823,7 +43999,7 @@
 "greek_chapter": "PA.2.9",
 "i": 1077,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "μυξῶδες τὸ στερεόν comes after τὴν σάρκα τὴν περικειμένην: 1055 + round(16/33 x 45)",
 "rules_word": 1077,
 "readers_better": null,
@@ -43832,11 +44008,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1076,
-"b": 1077
+"b": 1077,
+"late words": 1077
 },
 "own": {
 "a": 1076,
-"b": 1077
+"b": 1077,
+"late words": 1077
 },
 "unsure": [],
 "script": 1077,
@@ -44450,12 +44628,14 @@
 "readings": {
 "a": 609,
 "b": 609,
-"third": 609
+"third": 609,
+"end check, other model": 609
 },
 "own": {
 "a": 609,
 "b": 609,
-"third": 609
+"third": 609,
+"end check, other model": 609
 },
 "unsure": [],
 "script": 604,
@@ -44553,7 +44733,7 @@
 "greek_chapter": "PA.2.10",
 "i": 778,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "ἡ τῆς ... θερμότητος κίνησις = the motion of the heat; For = γάρ",
 "rules_word": 778,
 "readers_better": null,
@@ -44562,11 +44742,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 778,
-"b": 778
+"b": 778,
+"late words": 778
 },
 "own": {
 "a": 778,
-"b": 778
+"b": 778,
+"late words": 778
 },
 "unsure": [],
 "script": 778,
@@ -44588,7 +44770,7 @@
 "greek_chapter": "PA.2.10",
 "i": 850,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "δύναται φορτίον ἔχον comes after ἦν δ' ἂν τοιοῦτον, εἰ; 846 + round(3/15 x 20)",
 "rules_word": 850,
 "readers_better": null,
@@ -44597,11 +44779,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 850,
-"b": 850
+"b": 850,
+"late words": 850
 },
 "own": {
 "a": 850,
-"b": 850
+"b": 850,
+"late words": 850
 },
 "unsure": [],
 "script": 850,
@@ -44771,7 +44955,7 @@
 "greek_chapter": "PA.2.10",
 "i": 1236,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τούτου δ' αἴτιον ὅτι = the reason being that",
 "rules_word": 1236,
 "readers_better": null,
@@ -44780,11 +44964,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1236,
-"b": 1236
+"b": 1236,
+"end check, other model": 1236
 },
 "own": {
 "a": 1236,
-"b": 1236
+"b": 1236,
+"end check, other model": 1236
 },
 "unsure": [],
 "script": 1236,
@@ -44960,12 +45146,14 @@
 "readings": {
 "a": 37,
 "b": 37,
-"recount": 37
+"recount": 37,
+"end check, other model": 37
 },
 "own": {
 "a": 37,
 "b": 37,
-"recount": 37
+"recount": 37,
+"end check, other model": 37
 },
 "unsure": [],
 "script": 36,
@@ -45248,12 +45436,14 @@
 "readings": {
 "a": 339,
 "b": 339,
-"third": 339
+"third": 339,
+"end check, other model": 339
 },
 "own": {
 "a": 339,
 "b": 339,
-"third": 339
+"third": 339,
+"end check, other model": 339
 },
 "unsure": [],
 "script": 342,
@@ -45645,7 +45835,7 @@
 "greek_chapter": "PA.2.14",
 "i": 125,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "δεῖται = require; clause opens with τὰ πρόσθια of this line",
 "rules_word": 125,
 "readers_better": null,
@@ -45654,11 +45844,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 125,
-"b": 125
+"b": 125,
+"late words": 125
 },
 "own": {
 "a": 125,
-"b": 125
+"b": 125,
+"late words": 125
 },
 "unsure": [],
 "script": 125,
@@ -45680,7 +45872,7 @@
 "greek_chapter": "PA.2.14",
 "i": 214,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "οὐθὲν οὔτε βλεφαρίδα = there is no lower eyelash",
 "rules_word": 214,
 "readers_better": null,
@@ -45689,11 +45881,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 214,
-"b": 214
+"b": 214,
+"late words": 214
 },
 "own": {
 "a": 214,
-"b": 214
+"b": 214,
+"late words": 214
 },
 "unsure": [],
 "script": 216,
@@ -45863,7 +46057,7 @@
 "greek_chapter": "PA.2.14",
 "i": 535,
 "rule": "R7",
-"how": "two agree",
+"how": "all agree",
 "why": "μάλιστα = the more readily, the rest is b9's; τὸ δ' ἐναντίως = while substances",
 "rules_word": 535,
 "readers_better": null,
@@ -45872,11 +46066,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 535,
-"b": 535
+"b": 535,
+"end check, other model": 535
 },
 "own": {
 "a": 535,
-"b": 535
+"b": 535,
+"end check, other model": 535
 },
 "unsure": [],
 "script": 535,
@@ -46389,12 +46585,14 @@
 "readings": {
 "a": 480,
 "b": 480,
-"third": 480
+"third": 480,
+"end check, other model": 480
 },
 "own": {
 "a": 480,
 "b": 480,
-"third": 480
+"third": 480,
+"end check, other model": 480
 },
 "unsure": [],
 "script": 483,
@@ -46790,7 +46988,7 @@
 "greek_chapter": "PA.2.16",
 "i": 1099,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "οὐκ ἂν φθέγγεσθαι τὰ πλεῖστα = most of these would be impossible to pronounce",
 "rules_word": 1099,
 "readers_better": null,
@@ -46799,11 +46997,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1099,
-"b": 1099
+"b": 1099,
+"late words": 1099
 },
 "own": {
 "a": 1099,
-"b": 1099
+"b": 1099,
+"late words": 1099
 },
 "unsure": [],
 "script": 1099,
@@ -47080,20 +47280,22 @@
 "greek_chapter": "PA.2.17",
 "i": 318,
 "rule": "R3",
-"how": "two agree, over R3",
+"how": "all agree, over R3",
 "why": "falls inside the clause; ὥστ' ἐπ' ἐνίων = so that in some cases",
 "rules_word": 323,
 "readers_better": 318,
-"better_votes": 2,
+"better_votes": 3,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 318,
-"b": 318
+"b": 318,
+"end check, other model": 318
 },
 "own": {
 "a": 323,
-"b": 323
+"b": 323,
+"end check, other model": 323
 },
 "unsure": [],
 "script": 321,
@@ -47415,7 +47617,7 @@
 "greek_chapter": "PA.2.17",
 "i": 913,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "οὐ πάντῃ δ' ὁμοίως = it is not diffused equally",
 "rules_word": 913,
 "readers_better": null,
@@ -47424,11 +47626,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 913,
-"b": 913
+"b": 913,
+"late words": 913
 },
 "own": {
 "a": 913,
-"b": 913
+"b": 913,
+"late words": 913
 },
 "unsure": [],
 "script": 913,
@@ -47450,7 +47654,7 @@
 "greek_chapter": "PA.2.17",
 "i": 1001,
 "rule": "R7",
-"how": "two agree",
+"how": "all agree",
 "why": "τροφῆς = food, then the words of a9; ἀλλὰ τοῖς μέν = but while in some",
 "rules_word": 1001,
 "readers_better": null,
@@ -47459,11 +47663,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1001,
-"b": 1001
+"b": 1001,
+"end check, other model": 1001
 },
 "own": {
 "a": 1001,
-"b": 1001
+"b": 1001,
+"end check, other model": 1001
 },
 "unsure": [],
 "script": 1001,
@@ -47563,7 +47769,7 @@
 "greek_chapter": "PA.2.17",
 "i": 1209,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "καὶ τὰ τῶν ἄλλων ζῴων = even through the skins of other animals",
 "rules_word": 1209,
 "readers_better": null,
@@ -47572,11 +47778,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1209,
-"b": 1209
+"b": 1209,
+"end check, other model": 1209
 },
 "own": {
 "a": 1209,
-"b": 1209
+"b": 1209,
+"end check, other model": 1209
 },
 "unsure": [],
 "script": 1209,
@@ -47859,7 +48067,7 @@
 "greek_chapter": "PA.3.1",
 "i": 313,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἡ ἰσχύς = the strength, earliest of the opening words",
 "rules_word": 313,
 "readers_better": null,
@@ -47868,11 +48076,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 313,
-"b": 313
+"b": 313,
+"late words": 313
 },
 "own": {
 "a": 313,
-"b": 313
+"b": 313,
+"late words": 313
 },
 "unsure": [],
 "script": 313,
@@ -47970,7 +48180,7 @@
 "greek_chapter": "PA.3.1",
 "i": 566,
 "rule": "R7",
-"how": "two agree",
+"how": "all agree",
 "why": "ἔχειν = provided with, then earlier line's necessary to females; οἷον τά = the parts, for instance",
 "rules_word": 566,
 "readers_better": null,
@@ -47979,11 +48189,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 566,
-"b": 566
+"b": 566,
+"late words": 566
 },
 "own": {
 "a": 566,
-"b": 566
+"b": 566,
+"late words": 566
 },
 "unsure": [],
 "script": 566,
@@ -48221,7 +48433,7 @@
 "greek_chapter": "PA.3.1",
 "i": 1037,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "μεῖζον δήξεται comes after ὅσονπερ … ἀνερρώγῃ (the wider it opens); 1030 + round(4/14 × 25)",
 "rules_word": 1037,
 "readers_better": null,
@@ -48230,11 +48442,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1037,
-"b": 1037
+"b": 1037,
+"late words": 1037
 },
 "own": {
 "a": 1037,
-"b": 1037
+"b": 1037,
+"late words": 1037
 },
 "unsure": [],
 "script": 1037,
@@ -48511,7 +48725,7 @@
 "greek_chapter": "PA.3.2",
 "i": 24,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "μεταφορὰν λέγεται = metaphorically spoken of; clause opens with ἑτέρων τινῶν of this line",
 "rules_word": 24,
 "readers_better": null,
@@ -48520,11 +48734,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 24,
-"b": 24
+"b": 24,
+"late words": 24
 },
 "own": {
 "a": 24,
-"b": 24
+"b": 24,
+"late words": 24
 },
 "unsure": [],
 "script": 26,
@@ -48851,7 +49067,7 @@
 "greek_chapter": "PA.3.2",
 "i": 583,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "τοῖς αὐτοῖς comes last; 569 + round(12/22 × 26)",
 "rules_word": 583,
 "readers_better": null,
@@ -48860,11 +49076,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 583,
-"b": 583
+"b": 583,
+"late words": 583
 },
 "own": {
 "a": 583,
-"b": 583
+"b": 583,
+"late words": 583
 },
 "unsure": [],
 "script": 583,
@@ -49113,7 +49331,7 @@
 "greek_chapter": "PA.3.2",
 "i": 1073,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "πλεῖον = the greater, earliest of the opening words; the fraction gives the same word",
 "rules_word": 1073,
 "readers_better": null,
@@ -49122,11 +49340,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1073,
-"b": 1073
+"b": 1073,
+"late words": 1073
 },
 "own": {
 "a": 1073,
-"b": 1073
+"b": 1073,
+"late words": 1073
 },
 "unsure": [],
 "script": 1073,
@@ -49296,7 +49516,7 @@
 "greek_chapter": "PA.3.2",
 "i": 1376,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐπηύξησε τὸ μέγεθος = used to increase the size; clause start",
 "rules_word": 1376,
 "readers_better": null,
@@ -49305,11 +49525,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1376,
-"b": 1376
+"b": 1376,
+"late words": 1376
 },
 "own": {
 "a": 1376,
-"b": 1376
+"b": 1376,
+"late words": 1376
 },
 "unsure": [],
 "script": 1376,
@@ -49442,7 +49664,7 @@
 "greek_chapter": "PA.3.3",
 "i": 147,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "τοῦ στόματος comes last; 141 + round(4/17 × 26)",
 "rules_word": 147,
 "readers_better": null,
@@ -49451,11 +49673,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 147,
-"b": 147
+"b": 147,
+"late words": 147
 },
 "own": {
 "a": 147,
-"b": 147
+"b": 147,
+"late words": 147
 },
 "unsure": [],
 "script": 147,
@@ -49917,7 +50141,7 @@
 "greek_chapter": "PA.3.3",
 "i": 938,
 "rule": "R1",
-"how": "all agree",
+"how": "three or more",
 "why": "τοῦ οἰσοφάγου; \"in front of\" is the line before",
 "rules_word": 938,
 "readers_better": null,
@@ -49927,12 +50151,14 @@
 "readings": {
 "a": 938,
 "b": 938,
-"third": 938
+"third": 938,
+"end check, other model": 933
 },
 "own": {
 "a": 938,
 "b": 938,
-"third": 938
+"third": 938,
+"end check, other model": 933
 },
 "unsure": [
 "b"
@@ -50281,7 +50507,7 @@
 "greek_chapter": "PA.3.4",
 "i": 338,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "βέλτιον = preferable; For (γάρ) opens the clause; only ἐνδέχεται comes late",
 "rules_word": 338,
 "readers_better": null,
@@ -50290,11 +50516,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 338,
-"b": 338
+"b": 338,
+"late words": 338
 },
 "own": {
 "a": 338,
-"b": 338
+"b": 338,
+"late words": 338
 },
 "unsure": [],
 "script": 338,
@@ -50316,7 +50544,7 @@
 "greek_chapter": "PA.3.4",
 "i": 399,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐν τοῖς τιμιωτέροις comes last; fraction 0/14 = the sentence's first word",
 "rules_word": 399,
 "readers_better": null,
@@ -50325,11 +50553,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 399,
-"b": 399
+"b": 399,
+"late words": 399
 },
 "own": {
 "a": 399,
-"b": 399
+"b": 399,
+"late words": 399
 },
 "unsure": [],
 "script": 399,
@@ -50421,7 +50651,7 @@
 "greek_chapter": "PA.3.4",
 "i": 670,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "σῶμα πυκνὸν καὶ κοῖλον",
 "rules_word": 670,
 "readers_better": null,
@@ -50430,11 +50660,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 670,
-"b": 670
+"b": 670,
+"late words": 670
 },
 "own": {
 "a": 670,
-"b": 670
+"b": 670,
+"late words": 670
 },
 "unsure": [],
 "script": 671,
@@ -50456,20 +50688,22 @@
 "greek_chapter": "PA.3.4",
 "i": 681,
 "rule": "R3",
-"how": "two agree, over R3",
+"how": "all agree, over R3",
 "why": "ὡς τῶν φλεβῶν starts here; word 685 splits the clause",
 "rules_word": 685,
 "readers_better": 681,
-"better_votes": 2,
+"better_votes": 3,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 681,
-"b": 681
+"b": 681,
+"end check, other model": 681
 },
 "own": {
 "a": 685,
-"b": 685
+"b": 685,
+"end check, other model": 685
 },
 "unsure": [],
 "script": 685,
@@ -50526,7 +50760,7 @@
 "greek_chapter": "PA.3.4",
 "i": 807,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "εὐθέως ἔναιμος comes after \"first of all the parts to be formed\"; fraction 0/9",
 "rules_word": 807,
 "readers_better": null,
@@ -50535,11 +50769,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 807,
-"b": 807
+"b": 807,
+"late words": 807
 },
 "own": {
 "a": 807,
-"b": 807
+"b": 807,
+"late words": 807
 },
 "unsure": [],
 "script": 807,
@@ -50572,13 +50808,15 @@
 "a": 873,
 "b": 882,
 "third": 882,
-"recount": 882
+"recount": 882,
+"end check, other model": 873
 },
 "own": {
 "a": 873,
 "b": 882,
 "third": 882,
-"recount": 882
+"recount": 882,
+"end check, other model": 873
 },
 "unsure": [],
 "script": 873,
@@ -50894,7 +51132,7 @@
 "greek_chapter": "PA.3.4",
 "i": 1568,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ὀστοῦν ὕπεστι = is provided with a bone",
 "rules_word": 1568,
 "readers_better": null,
@@ -50903,11 +51141,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1568,
-"b": 1568
+"b": 1568,
+"late words": 1568
 },
 "own": {
 "a": 1568,
-"b": 1568
+"b": 1568,
+"late words": 1568
 },
 "unsure": [],
 "script": 1568,
@@ -51114,7 +51354,7 @@
 "greek_chapter": "PA.3.4",
 "i": 1988,
 "rule": "R7",
-"how": "two agree",
+"how": "all agree",
 "why": "ἀναρθρότεραι = less so, then the line before's \"in those … of duller feeling\"; καθάπερ αἱ τῶν ὑῶν",
 "rules_word": 1988,
 "readers_better": null,
@@ -51123,11 +51363,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1988,
-"b": 1988
+"b": 1988,
+"end check, other model": 1988
 },
 "own": {
 "a": 1988,
-"b": 1988
+"b": 1988,
+"end check, other model": 1988
 },
 "unsure": [],
 "script": 1988,
@@ -52194,7 +52436,7 @@
 "greek_chapter": "PA.3.6",
 "i": 36,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "ταύτης δεῖται θύραθεν (cooling agency must be external) comes after τὰ ἔναιμα and θερμότερα; 7/15 of 20-54",
 "rules_word": 36,
 "readers_better": null,
@@ -52203,11 +52445,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 36,
-"b": 36
+"b": 36,
+"late words": 36
 },
 "own": {
 "a": 36,
-"b": 36
+"b": 36,
+"late words": 36
 },
 "unsure": [],
 "script": 36,
@@ -52264,7 +52508,7 @@
 "greek_chapter": "PA.3.6",
 "i": 80,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "ὕδατι ποιεῖται τὴν κατάψυξιν = the agent is water; clause is this line's",
 "rules_word": 80,
 "readers_better": null,
@@ -52273,11 +52517,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 80,
-"b": 80
+"b": 80,
+"late words": 80
 },
 "own": {
 "a": 80,
-"b": 80
+"b": 80,
+"late words": 80
 },
 "unsure": [],
 "script": 80,
@@ -52334,7 +52580,7 @@
 "greek_chapter": "PA.3.6",
 "i": 219,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "εὐρυχωρίαν τῇ εἰσόδῳ comes after διὰ τὴν αὑτοῦ σομφότητα; 18/30 of 198-232",
 "rules_word": 219,
 "readers_better": null,
@@ -52343,11 +52589,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 219,
-"b": 219
+"b": 219,
+"late words": 219
 },
 "own": {
 "a": 219,
-"b": 219
+"b": 219,
+"late words": 219
 },
 "unsure": [],
 "script": 219,
@@ -52439,7 +52687,7 @@
 "greek_chapter": "PA.3.6",
 "i": 412,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "πρὸς τούτοις = and",
 "rules_word": 412,
 "readers_better": null,
@@ -52448,11 +52696,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 412,
-"b": 412
+"b": 412,
+"late words": 412
 },
 "own": {
 "a": 412,
-"b": 412
+"b": 412,
+"late words": 412
 },
 "unsure": [],
 "script": 413,
@@ -52486,14 +52736,16 @@
 "b": 489,
 "third": 481,
 "recount": 481,
-"extra 1": 481
+"extra 1": 481,
+"end check, other model": 481
 },
 "own": {
 "a": 489,
 "b": 489,
 "third": 481,
 "recount": 481,
-"extra 1": 481
+"extra 1": 481,
+"end check, other model": 481
 },
 "unsure": [],
 "script": 481,
@@ -53833,7 +54085,7 @@
 "greek_chapter": "PA.3.9",
 "i": 320,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "τοῦ κοίλου τῶν νεφρῶν comes after πόροι ἄναιμοι φέρουσι; 2/25 of 317-348",
 "rules_word": 320,
 "readers_better": null,
@@ -53842,11 +54094,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 320,
-"b": 320
+"b": 320,
+"late words": 320
 },
 "own": {
 "a": 320,
-"b": 320
+"b": 320,
+"late words": 320
 },
 "unsure": [],
 "script": 320,
@@ -54187,7 +54441,7 @@
 "greek_chapter": "PA.3.9",
 "i": 963,
 "rule": "R2",
-"how": "two agree",
+"how": "all agree",
 "why": "κινητικωτέραν = more suited for motion",
 "rules_word": 963,
 "readers_better": null,
@@ -54196,11 +54450,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 963,
-"b": 963
+"b": 963,
+"end check, other model": 963
 },
 "own": {
 "a": 963,
-"b": 963
+"b": 963,
+"end check, other model": 963
 },
 "unsure": [],
 "script": 963,
@@ -54676,7 +54932,7 @@
 "greek_chapter": "PA.3.10",
 "i": 561,
 "rule": "R2",
-"how": "two agree",
+"how": "all agree",
 "why": "περὶ τὴν μασχάλην = of the armpit",
 "rules_word": 561,
 "readers_better": null,
@@ -54685,11 +54941,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 561,
-"b": 561
+"b": 561,
+"end check, other model": 561
 },
 "own": {
 "a": 561,
-"b": 561
+"b": 561,
+"end check, other model": 561
 },
 "unsure": [],
 "script": 561,
@@ -55030,7 +55288,7 @@
 "greek_chapter": "PA.3.12",
 "i": 44,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "γάρ ... τὰς καρδίας = For the heart; For opens the clause",
 "rules_word": 44,
 "readers_better": null,
@@ -55039,11 +55297,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 44,
-"b": 44
+"b": 44,
+"late words": 44
 },
 "own": {
 "a": 44,
-"b": 44
+"b": 44,
+"late words": 44
 },
 "unsure": [],
 "script": 44,
@@ -55608,7 +55868,7 @@
 "greek_chapter": "PA.3.14",
 "i": 591,
 "rule": "R2",
-"how": "two agree",
+"how": "all agree",
 "why": "καὶ ἤνυστρον = and the reed",
 "rules_word": 591,
 "readers_better": null,
@@ -55617,11 +55877,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 591,
-"b": 591
+"b": 591,
+"end check, other model": 591
 },
 "own": {
 "a": 591,
-"b": 591
+"b": 591,
+"end check, other model": 591
 },
 "unsure": [],
 "script": 591,
@@ -55939,7 +56201,7 @@
 "greek_chapter": "PA.3.14",
 "i": 1232,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "μικρὰν ἔχει κοιλίαν = the stomach is of small size",
 "rules_word": 1232,
 "readers_better": null,
@@ -55948,11 +56210,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1232,
-"b": 1232
+"b": 1232,
+"late words": 1232
 },
 "own": {
 "a": 1232,
-"b": 1232
+"b": 1232,
+"late words": 1232
 },
 "unsure": [],
 "script": 1232,
@@ -56079,7 +56343,7 @@
 "greek_chapter": "PA.3.14",
 "i": 1463,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τὰ κερατοφόρα = animals with horns, before as a rule",
 "rules_word": 1463,
 "readers_better": null,
@@ -56088,11 +56352,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1463,
-"b": 1463
+"b": 1463,
+"late words": 1463
 },
 "own": {
 "a": 1463,
-"b": 1463
+"b": 1463,
+"late words": 1463
 },
 "unsure": [],
 "script": 1464,
@@ -56186,7 +56452,7 @@
 "greek_chapter": "PA.3.14",
 "i": 1679,
 "rule": "R7",
-"how": "two agree",
+"how": "all agree",
 "why": "pass is followed by from the colon ... lower stomach, of the line before; then εἰς στενώτερον",
 "rules_word": 1679,
 "readers_better": null,
@@ -56195,11 +56461,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1679,
-"b": 1679
+"b": 1679,
+"late words": 1679
 },
 "own": {
 "a": 1679,
-"b": 1679
+"b": 1679,
+"late words": 1679
 },
 "unsure": [],
 "script": 1679,
@@ -56221,7 +56489,7 @@
 "greek_chapter": "PA.3.14",
 "i": 1732,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "ἕλικας ἔχει πλείους comes after οὐκ εὐθυέντερά ἐστιν; 22/30 of 1706-1740",
 "rules_word": 1732,
 "readers_better": null,
@@ -56230,11 +56498,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1732,
-"b": 1732
+"b": 1732,
+"late words": 1732
 },
 "own": {
 "a": 1732,
-"b": 1732
+"b": 1732,
+"late words": 1732
 },
 "unsure": [],
 "script": 1732,
@@ -56256,7 +56526,7 @@
 "greek_chapter": "PA.3.14",
 "i": 1801,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τὴν πρώτην εἴσοδον = having just been swallowed",
 "rules_word": 1801,
 "readers_better": null,
@@ -56265,11 +56535,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1801,
-"b": 1801
+"b": 1801,
+"late words": 1801
 },
 "own": {
 "a": 1801,
-"b": 1801
+"b": 1801,
+"late words": 1801
 },
 "unsure": [],
 "script": 1801,
@@ -56544,7 +56816,7 @@
 "greek_chapter": "PA.4.1",
 "i": 35,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "sentence start; τῶν ὄφεων φύσις τούτοις = these two classes",
 "rules_word": 35,
 "readers_better": null,
@@ -56553,11 +56825,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 35,
-"b": 35
+"b": 35,
+"late words": 35
 },
 "own": {
 "a": 35,
-"b": 35
+"b": 35,
+"late words": 35
 },
 "unsure": [],
 "script": 35,
@@ -56649,7 +56923,7 @@
 "greek_chapter": "PA.4.1",
 "i": 195,
 "rule": "R3",
-"how": "two agree",
+"how": "all agree",
 "why": "2/22 of 15 words = 1",
 "rules_word": 195,
 "readers_better": null,
@@ -56658,11 +56932,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 195,
-"b": 195
+"b": 195,
+"end check, other model": 195
 },
 "own": {
 "a": 195,
-"b": 195
+"b": 195,
+"end check, other model": 195
 },
 "unsure": [],
 "script": 195,
@@ -56908,7 +57184,7 @@
 "greek_chapter": "PA.4.2",
 "i": 226,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "αὐτοῖς = of the same; R7 own 3, earlier 1 (genus): stays",
 "rules_word": 226,
 "readers_better": null,
@@ -56917,11 +57193,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 226,
-"b": 226
+"b": 226,
+"end check, other model": 227
 },
 "own": {
 "a": 226,
-"b": 226
+"b": 226,
+"end check, other model": 227
 },
 "unsure": [],
 "script": 228,
@@ -57122,7 +57400,7 @@
 "greek_chapter": "PA.4.2",
 "i": 626,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "αἵματος φύσις γλυκεῖα = with none but sweet blood",
 "rules_word": 626,
 "readers_better": null,
@@ -57131,11 +57409,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 627,
-"b": 626
+"b": 626,
+"late words": 627
 },
 "own": {
 "a": 627,
-"b": 626
+"b": 626,
+"late words": 627
 },
 "unsure": [],
 "script": 626,
@@ -57719,12 +57999,14 @@
 "readings": {
 "a": 138,
 "b": 138,
-"third": 138
+"third": 138,
+"end check, other model": 138
 },
 "own": {
 "a": 138,
 "b": 138,
-"third": 138
+"third": 138,
+"end check, other model": 138
 },
 "unsure": [],
 "script": 138,
@@ -58363,7 +58645,7 @@
 "greek_chapter": "PA.4.5",
 "i": 945,
 "rule": "R1",
-"how": "two agree",
+"how": "three or more",
 "why": "τὸ γεωδέστατον = of the earthiest matter; the excretion is ἀποκρίνεται",
 "rules_word": 945,
 "readers_better": null,
@@ -58372,11 +58654,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 945,
-"b": 945
+"b": 945,
+"late words": 936,
+"late words 2": 945
 },
 "own": {
 "a": 945,
-"b": 945
+"b": 945,
+"late words": 936,
+"late words 2": 945
 },
 "unsure": [],
 "script": 945,
@@ -58616,7 +58902,7 @@
 "greek_chapter": "PA.4.5",
 "i": 1387,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "sentence start",
 "rules_word": 1387,
 "readers_better": null,
@@ -58625,11 +58911,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1387,
-"b": 1387
+"b": 1387,
+"late words": 1387
 },
 "own": {
 "a": 1387,
-"b": 1387
+"b": 1387,
+"late words": 1387
 },
 "unsure": [],
 "script": 1387,
@@ -58661,12 +58949,14 @@
 "readings": {
 "a": 1462,
 "b": 1462,
-"recount": 1462
+"recount": 1462,
+"end check, other model": 1462
 },
 "own": {
 "a": 1462,
 "b": 1462,
-"recount": 1462
+"recount": 1462,
+"end check, other model": 1462
 },
 "unsure": [],
 "script": 1463,
@@ -58762,7 +59052,7 @@
 "greek_chapter": "PA.4.5",
 "i": 1689,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "ἔχει, καθάπερ εἴρηται = agree as stated in possessing, late; 3/30 of 48 words = 5",
 "rules_word": 1689,
 "readers_better": null,
@@ -58771,11 +59061,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1689,
-"b": 1689
+"b": 1689,
+"end check, other model": 1689,
+"late words": 1689
 },
 "own": {
 "a": 1689,
-"b": 1689
+"b": 1689,
+"end check, other model": 1689,
+"late words": 1689
 },
 "unsure": [],
 "script": 1688,
@@ -59017,7 +59311,7 @@
 "greek_chapter": "PA.4.5",
 "i": 2140,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "ἀλέαις πονοῦσι comes after \"no Testacea can abide\"; 6/17 of 22 words = 8",
 "rules_word": 2140,
 "readers_better": null,
@@ -59026,11 +59320,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 2140,
-"b": 2140
+"b": 2140,
+"late words": 2140
 },
 "own": {
 "a": 2140,
-"b": 2140
+"b": 2140,
+"late words": 2140
 },
 "unsure": [],
 "script": 2140,
@@ -59052,7 +59348,7 @@
 "greek_chapter": "PA.4.5",
 "i": 2217,
 "rule": "R2",
-"how": "two agree",
+"how": "all agree",
 "why": "φῶς τῆς σελήνης = the moonlight",
 "rules_word": 2217,
 "readers_better": null,
@@ -59061,11 +59357,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 2217,
-"b": 2217
+"b": 2217,
+"end check, other model": 2217
 },
 "own": {
 "a": 2217,
-"b": 2217
+"b": 2217,
+"end check, other model": 2217
 },
 "unsure": [],
 "script": 2215,
@@ -59157,7 +59455,7 @@
 "greek_chapter": "PA.4.5",
 "i": 2399,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "τῶν ἄλλων ὀστρέων comes after \"a single disk\"; 10/38 of 44 words = 12",
 "rules_word": 2399,
 "readers_better": null,
@@ -59166,11 +59464,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 2399,
-"b": 2400
+"b": 2400,
+"late words": 2399
 },
 "own": {
 "a": 2399,
-"b": 2400
+"b": 2400,
+"late words": 2399
 },
 "unsure": [],
 "script": 2399,
@@ -59496,7 +59796,7 @@
 "greek_chapter": "PA.4.5",
 "i": 3082,
 "rule": "R2",
-"how": "two agree",
+"how": "all agree",
 "why": "τῷ σύνεγγυς = owing to their close proximity",
 "rules_word": 3082,
 "readers_better": null,
@@ -59505,11 +59805,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 3082,
-"b": 3082
+"b": 3082,
+"end check, other model": 3082
 },
 "own": {
 "a": 3082,
-"b": 3082
+"b": 3082,
+"end check, other model": 3082
 },
 "unsure": [],
 "script": 3080,
@@ -59831,12 +60133,14 @@
 "readings": {
 "a": 3716,
 "b": 3716,
-"recount": 3716
+"recount": 3716,
+"end check, other model": 3716
 },
 "own": {
 "a": 3716,
 "b": 3716,
-"recount": 3716
+"recount": 3716,
+"end check, other model": 3716
 },
 "unsure": [],
 "script": 3716,
@@ -59897,7 +60201,7 @@
 "greek_chapter": "PA.4.5",
 "i": 3854,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "for = γάρ opens the clause",
 "rules_word": 3854,
 "readers_better": null,
@@ -59906,11 +60210,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 3854,
-"b": 3854
+"b": 3854,
+"end check, other model": 3854
 },
 "own": {
 "a": 3854,
-"b": 3854
+"b": 3854,
+"end check, other model": 3854
 },
 "unsure": [],
 "script": 3854,
@@ -60109,7 +60415,7 @@
 "greek_chapter": "PA.4.5",
 "i": 4236,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "αὐτὸ μόριον = a single part, late; 2/20 of 32 words = 3",
 "rules_word": 4236,
 "readers_better": null,
@@ -60118,11 +60424,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 4236,
-"b": 4236
+"b": 4236,
+"late words": 4236
 },
 "own": {
 "a": 4236,
-"b": 4236
+"b": 4236,
+"late words": 4236
 },
 "unsure": [],
 "script": 4236,
@@ -60323,7 +60631,7 @@
 "greek_chapter": "PA.4.6",
 "i": 163,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "μέλιτται = bees; \"Such are\" is the line before",
 "rules_word": 163,
 "readers_better": null,
@@ -60332,11 +60640,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 163,
-"b": 163
+"b": 163,
+"late words": 162
 },
 "own": {
 "a": 163,
-"b": 163
+"b": 163,
+"late words": 162
 },
 "unsure": [],
 "script": 163,
@@ -60358,7 +60668,7 @@
 "greek_chapter": "PA.4.6",
 "i": 214,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "καὶ τὰ τοιαῦτα = \"and the like\" comes after ὅπως σῴζῃ; 22/33 of 191-224",
 "rules_word": 214,
 "readers_better": null,
@@ -60367,11 +60677,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 214,
-"b": 214
+"b": 214,
+"late words": 214
 },
 "own": {
 "a": 214,
-"b": 214
+"b": 214,
+"late words": 214
 },
 "unsure": [],
 "script": 214,
@@ -60504,7 +60816,7 @@
 "greek_chapter": "PA.4.6",
 "i": 548,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "τοῖς δ' ὄπισθεν = \"in others behind\" comes after κατὰ τὴν γλῶτταν; 8/23 of 542-558",
 "rules_word": 548,
 "readers_better": null,
@@ -60513,11 +60825,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 548,
-"b": 548
+"b": 548,
+"late words": 548
 },
 "own": {
 "a": 548,
-"b": 548
+"b": 548,
+"late words": 548
 },
 "unsure": [],
 "script": 548,
@@ -61092,12 +61406,14 @@
 "readings": {
 "a": 63,
 "b": 63,
-"recount": 63
+"recount": 63,
+"end check, other model": 63
 },
 "own": {
 "a": 63,
 "b": 63,
-"recount": 63
+"recount": 63,
+"end check, other model": 63
 },
 "unsure": [],
 "script": 63,
@@ -61337,7 +61653,7 @@
 "greek_chapter": "PA.4.8",
 "i": 479,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "τὰ τίκτοντα = oviparous animals comes after εὐρυχωρέστερα; 36/38 of 416-481",
 "rules_word": 479,
 "readers_better": null,
@@ -61346,11 +61662,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 479,
-"b": 479
+"b": 479,
+"late words": 478
 },
 "own": {
 "a": 479,
-"b": 479
+"b": 479,
+"late words": 478
 },
 "unsure": [],
 "script": 479,
@@ -61561,14 +61879,16 @@
 "b": 56,
 "third": 51,
 "extra 2": 56,
-"extra 3": 51
+"extra 3": 51,
+"end check, other model": 51
 },
 "own": {
 "a": 50,
 "b": 56,
 "third": 51,
 "extra 2": 56,
-"extra 3": 51
+"extra 3": 51,
+"end check, other model": 51
 },
 "unsure": [],
 "script": 51,
@@ -61700,7 +62020,7 @@
 "greek_chapter": "PA.4.9",
 "i": 339,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "προσέθηκεν ἡ φύσις comes after οἷον τὰ πρόσθια; 11/22 of 327-349",
 "rules_word": 339,
 "readers_better": null,
@@ -61709,11 +62029,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 339,
-"b": 339
+"b": 339,
+"late words": 339
 },
 "own": {
 "a": 339,
-"b": 339
+"b": 339,
+"late words": 339
 },
 "unsure": [],
 "script": 339,
@@ -61842,7 +62164,7 @@
 "greek_chapter": "PA.4.9",
 "i": 539,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τὸ στόμα = the mouth",
 "rules_word": 539,
 "readers_better": null,
@@ -61851,11 +62173,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 539,
-"b": 539
+"b": 539,
+"late words": 539
 },
 "own": {
 "a": 539,
-"b": 539
+"b": 539,
+"late words": 539
 },
 "unsure": [],
 "script": 539,
@@ -61916,7 +62240,7 @@
 "greek_chapter": "PA.4.9",
 "i": 680,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "φορτίον οὗτοι ἔχουσι; clause opens with γάρ = For",
 "rules_word": 680,
 "readers_better": null,
@@ -61925,11 +62249,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 680,
-"b": 680
+"b": 680,
+"late words": 680
 },
 "own": {
 "a": 680,
-"b": 680
+"b": 680,
+"late words": 680
 },
 "unsure": [],
 "script": 680,
@@ -62212,12 +62538,14 @@
 "readings": {
 "a": 1290,
 "b": 1290,
-"recount": 1290
+"recount": 1290,
+"end check, other model": 1290
 },
 "own": {
 "a": 1290,
 "b": 1290,
-"recount": 1290
+"recount": 1290,
+"end check, other model": 1290
 },
 "unsure": [],
 "script": 1291,
@@ -62344,7 +62672,7 @@
 "greek_chapter": "PA.4.10",
 "i": 73,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "πάντα τὰ ἔναιμα ζῷα = All animals that have blood; sentence start",
 "rules_word": 73,
 "readers_better": null,
@@ -62353,11 +62681,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 73,
-"b": 73
+"b": 73,
+"late words": 73
 },
 "own": {
 "a": 73,
-"b": 73
+"b": 73,
+"late words": 73
 },
 "unsure": [],
 "script": 73,
@@ -62558,7 +62888,7 @@
 "greek_chapter": "PA.4.10",
 "i": 447,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐστί = is, the first of the opening words; own 3, earlier 3: stays",
 "rules_word": 447,
 "readers_better": null,
@@ -62567,11 +62897,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 447,
-"b": 447
+"b": 447,
+"late words": 447
 },
 "own": {
 "a": 447,
-"b": 447
+"b": 447,
+"late words": 447
 },
 "unsure": [],
 "script": 447,
@@ -62630,7 +62962,7 @@
 "greek_chapter": "PA.4.10",
 "i": 570,
 "rule": "R7",
-"how": "two agree",
+"how": "all agree",
 "why": "own 3 (nature, has replaced), earlier 12 or so (in order to give support, the arms and hands by): moves",
 "rules_word": 570,
 "readers_better": null,
@@ -62639,11 +62971,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 569,
-"b": 570
+"b": 570,
+"late words": 570
 },
 "own": {
 "a": 569,
-"b": 570
+"b": 570,
+"late words": 570
 },
 "unsure": [],
 "script": 570,
@@ -62879,7 +63213,7 @@
 "greek_chapter": "PA.4.10",
 "i": 1000,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τοῦ γεώδους πλείονος = a further increase in the earthy matter",
 "rules_word": 1000,
 "readers_better": null,
@@ -62888,11 +63222,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1000,
-"b": 1000
+"b": 1000,
+"end check, other model": 1000
 },
 "own": {
 "a": 1000,
-"b": 1000
+"b": 1000,
+"end check, other model": 1000
 },
 "unsure": [],
 "script": 1000,
@@ -62949,7 +63285,7 @@
 "greek_chapter": "PA.4.10",
 "i": 1088,
 "rule": "R3",
-"how": "two agree",
+"how": "all agree",
 "why": "7/14 of 1078-1096",
 "rules_word": 1088,
 "readers_better": null,
@@ -62958,11 +63294,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1088,
-"b": 1088
+"b": 1088,
+"end check, other model": 1088
 },
 "own": {
 "a": 1088,
-"b": 1088
+"b": 1088,
+"end check, other model": 1088
 },
 "unsure": [],
 "script": 1087,
@@ -63115,7 +63453,8 @@
 "third": 1376,
 "recount": 1381,
 "extra 2": 1381,
-"extra 3": 1376
+"extra 3": 1376,
+"late words 2": 1381
 },
 "own": {
 "a": 1381,
@@ -63123,7 +63462,8 @@
 "third": 1376,
 "recount": 1381,
 "extra 2": 1381,
-"extra 3": 1376
+"extra 3": 1376,
+"late words 2": 1381
 },
 "unsure": [],
 "script": 1377,
@@ -63188,7 +63528,7 @@
 "greek_chapter": "PA.4.10",
 "i": 1519,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "μηδέποτε = never, the first of the opening words",
 "rules_word": 1519,
 "readers_better": null,
@@ -63197,11 +63537,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1519,
-"b": 1519
+"b": 1519,
+"late words": 1519
 },
 "own": {
 "a": 1519,
-"b": 1519
+"b": 1519,
+"late words": 1519
 },
 "unsure": [],
 "script": 1519,
@@ -63223,20 +63565,22 @@
 "greek_chapter": "PA.4.10",
 "i": 1550,
 "rule": "R3",
-"how": "two agree",
+"how": "all agree",
 "why": "6/24 of 1541-1574 (8.5, rounded up)",
 "rules_word": 1550,
-"readers_better": null,
-"better_votes": 0,
+"readers_better": 1544,
+"better_votes": 1,
 "over_r3": false,
 "sentence_opener": null,
 "readings": {
 "a": 1550,
-"b": 1550
+"b": 1550,
+"end check, other model": 1550
 },
 "own": {
 "a": 1550,
-"b": 1550
+"b": 1550,
+"end check, other model": 1550
 },
 "unsure": [],
 "script": 1549,
@@ -63258,7 +63602,7 @@
 "greek_chapter": "PA.4.10",
 "i": 1602,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἔσται ταῦτα = these can it be",
 "rules_word": 1602,
 "readers_better": null,
@@ -63267,11 +63611,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1602,
-"b": 1602
+"b": 1602,
+"end check, other model": 1602
 },
 "own": {
 "a": 1602,
-"b": 1602
+"b": 1602,
+"end check, other model": 1602
 },
 "unsure": [],
 "script": 1602,
@@ -63293,7 +63639,7 @@
 "greek_chapter": "PA.4.10",
 "i": 1691,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τῶν δακτύλων = of the fingers",
 "rules_word": 1691,
 "readers_better": null,
@@ -63302,11 +63648,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1691,
-"b": 1691
+"b": 1691,
+"end check, other model": 1691
 },
 "own": {
 "a": 1691,
-"b": 1691
+"b": 1691,
+"end check, other model": 1691
 },
 "unsure": [],
 "script": 1691,
@@ -63552,7 +63900,7 @@
 "greek_chapter": "PA.4.10",
 "i": 2185,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ῥᾷον ἀνέρπῃ = to creep up with greater facility",
 "rules_word": 2185,
 "readers_better": null,
@@ -63561,11 +63909,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 2185,
-"b": 2185
+"b": 2185,
+"late words": 2185
 },
 "own": {
 "a": 2185,
-"b": 2185
+"b": 2185,
+"late words": 2185
 },
 "unsure": [],
 "script": 2186,
@@ -63669,7 +64019,7 @@
 "greek_chapter": "PA.4.10",
 "i": 2372,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "οἱ μαστοί = The human mammae; sentence start",
 "rules_word": 2372,
 "readers_better": null,
@@ -63678,11 +64028,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 2372,
-"b": 2372
+"b": 2372,
+"late words": 2372
 },
 "own": {
 "a": 2372,
-"b": 2372
+"b": 2372,
+"late words": 2372
 },
 "unsure": [],
 "script": 2372,
@@ -63883,7 +64235,7 @@
 "greek_chapter": "PA.4.10",
 "i": 2775,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "διὰ ταύτην τὴν αἰτίαν = This is the reason",
 "rules_word": 2775,
 "readers_better": null,
@@ -63892,11 +64244,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 2775,
-"b": 2775
+"b": 2775,
+"late words": 2775
 },
 "own": {
 "a": 2775,
-"b": 2775
+"b": 2775,
+"late words": 2775
 },
 "unsure": [],
 "script": 2777,
@@ -63990,7 +64344,7 @@
 "greek_chapter": "PA.4.10",
 "i": 3028,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐντεῦθεν καί = must also be the place whence",
 "rules_word": 3028,
 "readers_better": null,
@@ -63999,11 +64353,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 3028,
-"b": 3028
+"b": 3028,
+"late words": 3028
 },
 "own": {
 "a": 3028,
-"b": 3028
+"b": 3028,
+"late words": 3028
 },
 "unsure": [],
 "script": 3029,
@@ -64025,7 +64381,7 @@
 "greek_chapter": "PA.4.10",
 "i": 3098,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐστί = comes, the first of the opening words",
 "rules_word": 3098,
 "readers_better": null,
@@ -64034,11 +64390,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 3098,
-"b": 3098
+"b": 3098,
+"late words": 3098
 },
 "own": {
 "a": 3098,
-"b": 3098
+"b": 3098,
+"late words": 3098
 },
 "unsure": [],
 "script": 3098,
@@ -64132,24 +64490,26 @@
 "greek_chapter": "PA.4.10",
 "i": 3231,
 "rule": "R1",
-"how": "all agree",
+"how": "three or more",
 "why": "δειχθήσεται = The proof will be given; own 8, earlier 8: stays",
 "rules_word": 3231,
-"readers_better": null,
-"better_votes": 0,
+"readers_better": 3231,
+"better_votes": 1,
 "over_r3": false,
 "sentence_opener": null,
 "readings": {
 "a": 3231,
 "b": 3231,
 "third": 3231,
-"recount": 3231
+"recount": 3231,
+"end check, other model": 3240
 },
 "own": {
 "a": 3231,
 "b": 3231,
 "third": 3231,
-"recount": 3231
+"recount": 3231,
+"end check, other model": 3240
 },
 "unsure": [],
 "script": 3239,
@@ -64173,7 +64533,7 @@
 "greek_chapter": "PA.4.10",
 "i": 3308,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τὰ καταμήνια καὶ ἡ γονή ὑγρά = Both of them being fluid; sentence start",
 "rules_word": 3308,
 "readers_better": null,
@@ -64182,11 +64542,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 3308,
-"b": 3308
+"b": 3308,
+"late words": 3308
 },
 "own": {
 "a": 3308,
-"b": 3308
+"b": 3308,
+"late words": 3308
 },
 "unsure": [],
 "script": 3308,
@@ -64462,7 +64824,7 @@
 "greek_chapter": "PA.4.10",
 "i": 3783,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τὴν τῶν ἰσχίων φύσιν = The character of the buttocks; sentence start",
 "rules_word": 3783,
 "readers_better": null,
@@ -64471,11 +64833,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 3783,
-"b": 3783
+"b": 3783,
+"late words": 3783
 },
 "own": {
 "a": 3783,
-"b": 3783
+"b": 3783,
+"late words": 3783
 },
 "unsure": [],
 "script": 3783,
@@ -64532,7 +64896,7 @@
 "greek_chapter": "PA.4.10",
 "i": 3932,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "καὶ τἆλλα ζῷα = and other animals",
 "rules_word": 3932,
 "readers_better": null,
@@ -64541,11 +64905,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 3932,
-"b": 3932
+"b": 3932,
+"end check, other model": 3932
 },
 "own": {
 "a": 3932,
-"b": 3932
+"b": 3932,
+"end check, other model": 3932
 },
 "unsure": [],
 "script": 3932,
@@ -64688,7 +65054,7 @@
 "greek_chapter": "PA.4.10",
 "i": 4193,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "διὰ τοῦτο = This consumption explains; sentence start",
 "rules_word": 4193,
 "readers_better": null,
@@ -64697,11 +65063,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 4193,
-"b": 4193
+"b": 4193,
+"late words": 4193
 },
 "own": {
 "a": 4193,
-"b": 4193
+"b": 4193,
+"late words": 4193
 },
 "unsure": [],
 "script": 4193,
@@ -64764,7 +65132,7 @@
 "greek_chapter": "PA.4.10",
 "i": 4382,
 "rule": "R5",
-"how": "two agree",
+"how": "all agree",
 "why": "τὴν πληγήν = to the blow, closes the sentence; nine words of the line before follow",
 "rules_word": 4382,
 "readers_better": null,
@@ -64773,11 +65141,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 4382,
-"b": 4382
+"b": 4382,
+"end check, other model": 4382
 },
 "own": {
 "a": 4382,
-"b": 4382
+"b": 4382,
+"end check, other model": 4382
 },
 "unsure": [],
 "script": 4383,
@@ -64834,7 +65204,7 @@
 "greek_chapter": "PA.4.10",
 "i": 4549,
 "rule": "R2",
-"how": "all agree",
+"how": "three or more",
 "why": "ἔχειν = be; own 1, earlier 1 (long): stays",
 "rules_word": 4549,
 "readers_better": null,
@@ -64844,12 +65214,14 @@
 "readings": {
 "a": 4549,
 "b": 4549,
-"recount": 4549
+"recount": 4549,
+"end check, other model": 4552
 },
 "own": {
 "a": 4549,
 "b": 4549,
-"recount": 4549
+"recount": 4549,
+"end check, other model": 4552
 },
 "unsure": [],
 "script": 4549,
@@ -65093,7 +65465,7 @@
 "greek_chapter": "PA.4.11",
 "i": 201,
 "rule": "R7",
-"how": "two agree",
+"how": "all agree",
 "why": "R1 at 193 (in some); own 2, earlier 6 (fishes, as has already been mentioned): moves",
 "rules_word": 201,
 "readers_better": null,
@@ -65102,11 +65474,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 201,
-"b": 201
+"b": 201,
+"end check, other model": 201
 },
 "own": {
 "a": 201,
-"b": 201
+"b": 201,
+"end check, other model": 201
 },
 "unsure": [],
 "script": 201,
@@ -65128,7 +65502,7 @@
 "greek_chapter": "PA.4.11",
 "i": 283,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "τῶν χυμῶν ... αἴσθησιν stands last, after solid edibles; 4/17 of words 277-303",
 "rules_word": 283,
 "readers_better": null,
@@ -65137,11 +65511,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 283,
-"b": 283
+"b": 283,
+"late words": 283
 },
 "own": {
 "a": 283,
-"b": 283
+"b": 283,
+"late words": 283
 },
 "unsure": [],
 "script": 283,
@@ -65492,7 +65868,7 @@
 "greek_chapter": "PA.4.11",
 "i": 898,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "τὸ κατασχεῖν ἢ λαβεῖν stands last; 2/16 of words 895-920",
 "rules_word": 898,
 "readers_better": null,
@@ -65501,11 +65877,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 898,
-"b": 898
+"b": 898,
+"late words": 898
 },
 "own": {
 "a": 898,
-"b": 898
+"b": 898,
+"late words": 898
 },
 "unsure": [],
 "script": 898,
@@ -65751,7 +66129,7 @@
 "greek_chapter": "PA.4.11",
 "i": 1373,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "οὔτ' ἐνταῦθα = neither here; but (δέ) opens the clause, mammae alone is late",
 "rules_word": 1373,
 "readers_better": null,
@@ -65760,11 +66138,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1373,
-"b": 1373
+"b": 1373,
+"late words": 1373
 },
 "own": {
 "a": 1373,
-"b": 1373
+"b": 1373,
+"late words": 1373
 },
 "unsure": [],
 "script": 1373,
@@ -65786,7 +66166,7 @@
 "greek_chapter": "PA.4.11",
 "i": 1442,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐν τῷ ᾠῷ ἐγγίνεται stands last; 15/27 of words 1418-1461",
 "rules_word": 1442,
 "readers_better": null,
@@ -65795,11 +66175,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1442,
-"b": 1442
+"b": 1442,
+"late words": 1442
 },
 "own": {
 "a": 1442,
-"b": 1442
+"b": 1442,
+"late words": 1442
 },
 "unsure": [],
 "script": 1442,
@@ -66045,7 +66427,7 @@
 "greek_chapter": "PA.4.12",
 "i": 136,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τὸ δ' ἔχει καυλόν = the bird's feather has a shaft; only the one word ἄκαυλον is late",
 "rules_word": 136,
 "readers_better": null,
@@ -66054,11 +66436,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 136,
-"b": 136
+"b": 136,
+"late words": 136
 },
 "own": {
 "a": 136,
-"b": 136
+"b": 136,
+"late words": 136
 },
 "unsure": [],
 "script": 136,
@@ -66080,7 +66464,7 @@
 "greek_chapter": "PA.4.12",
 "i": 203,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "εἴρηται πρόσθεν = have already been considered",
 "rules_word": 203,
 "readers_better": null,
@@ -66089,11 +66473,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 203,
-"b": 203
+"b": 203,
+"end check, other model": 203
 },
 "own": {
 "a": 203,
-"b": 203
+"b": 203,
+"end check, other model": 203
 },
 "unsure": [],
 "script": 203,
@@ -66150,7 +66536,7 @@
 "greek_chapter": "PA.4.12",
 "i": 343,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐκ τοῦ κρατεῖν ἐστιν = it is on their superior strength; only βίος is late",
 "rules_word": 343,
 "readers_better": null,
@@ -66159,11 +66545,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 343,
-"b": 345
+"b": 345,
+"late words": 343
 },
 "own": {
 "a": 343,
-"b": 345
+"b": 345,
+"late words": 343
 },
 "unsure": [],
 "script": 346,
@@ -66290,7 +66678,7 @@
 "greek_chapter": "PA.4.12",
 "i": 621,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐπὶ τῶν τετραπόδων = in quadrupeds; R7 count own 2, earlier 2 (is called): stays",
 "rules_word": 621,
 "readers_better": null,
@@ -66299,11 +66687,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 621,
-"b": 621
+"b": 621,
+"late words": 621
 },
 "own": {
 "a": 621,
-"b": 621
+"b": 621,
+"late words": 621
 },
 "unsure": [],
 "script": 621,
@@ -66337,14 +66727,16 @@
 "b": 656,
 "third": 656,
 "extra 2": 656,
-"extra 3": 656
+"extra 3": 656,
+"end check, other model": 652
 },
 "own": {
 "a": 653,
 "b": 653,
 "third": 653,
 "extra 2": 653,
-"extra 3": 653
+"extra 3": 653,
+"end check, other model": 653
 },
 "unsure": [],
 "script": 653,
@@ -66368,7 +66760,7 @@
 "greek_chapter": "PA.4.12",
 "i": 708,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "σκέλη τῶν τετραπόδων = the forelegs of a quadruped",
 "rules_word": 708,
 "readers_better": null,
@@ -66377,11 +66769,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 708,
-"b": 708
+"b": 708,
+"end check, other model": 708
 },
 "own": {
 "a": 708,
-"b": 708
+"b": 708,
+"end check, other model": 708
 },
 "unsure": [],
 "script": 709,
@@ -66444,7 +66838,7 @@
 "greek_chapter": "PA.4.12",
 "i": 884,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "σημείοις κινήσονται stands last, after with the wings; 3/8 of words 879-890",
 "rules_word": 884,
 "readers_better": null,
@@ -66453,11 +66847,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 884,
-"b": 884
+"b": 884,
+"late words": 884
 },
 "own": {
 "a": 884,
-"b": 884
+"b": 884,
+"late words": 884
 },
 "unsure": [],
 "script": 883,
@@ -66621,7 +67017,7 @@
 "greek_chapter": "PA.4.12",
 "i": 1201,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἀναλίσκεσθαι τὴν τροφήν = the nutriment is consumed",
 "rules_word": 1201,
 "readers_better": null,
@@ -66630,11 +67026,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1201,
-"b": 1201
+"b": 1201,
+"late words": 1201
 },
 "own": {
 "a": 1201,
-"b": 1201
+"b": 1201,
+"late words": 1201
 },
 "unsure": [],
 "script": 1200,
@@ -66726,7 +67124,7 @@
 "greek_chapter": "PA.4.12",
 "i": 1405,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐποίησε σκληρότητα = gives hardness",
 "rules_word": 1405,
 "readers_better": null,
@@ -66735,11 +67133,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1405,
-"b": 1405
+"b": 1405,
+"late words": 1405
 },
 "own": {
 "a": 1405,
-"b": 1405
+"b": 1405,
+"late words": 1405
 },
 "unsure": [],
 "script": 1405,
@@ -66796,7 +67196,7 @@
 "greek_chapter": "PA.4.12",
 "i": 1521,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "ἕκαστα τῶν δακτύλων stands last; 21/35 of words 1499-1534",
 "rules_word": 1521,
 "readers_better": null,
@@ -66805,11 +67205,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1521,
-"b": 1521
+"b": 1521,
+"late words": 1521
 },
 "own": {
 "a": 1521,
-"b": 1521
+"b": 1521,
+"late words": 1521
 },
 "unsure": [],
 "script": 1521,
@@ -66831,7 +67233,7 @@
 "greek_chapter": "PA.4.12",
 "i": 1615,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τὰ πτερύγια = the fins",
 "rules_word": 1615,
 "readers_better": null,
@@ -66840,11 +67242,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1615,
-"b": 1615
+"b": 1615,
+"end check, other model": 1615
 },
 "own": {
 "a": 1615,
-"b": 1615
+"b": 1615,
+"end check, other model": 1615
 },
 "unsure": [],
 "script": 1614,
@@ -66977,7 +67381,7 @@
 "greek_chapter": "PA.4.12",
 "i": 1912,
 "rule": "R3",
-"how": "two agree",
+"how": "all agree",
 "why": "0/21, sentence start",
 "rules_word": 1912,
 "readers_better": null,
@@ -66986,11 +67390,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1912,
-"b": 1912
+"b": 1912,
+"end check, other model": 1912
 },
 "own": {
 "a": 1912,
-"b": 1912
+"b": 1912,
+"end check, other model": 1912
 },
 "unsure": [],
 "script": 1912,
@@ -67094,7 +67500,7 @@
 "greek_chapter": "PA.4.12",
 "i": 2130,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἡ αὐτὴ αἰτία = for the reasons are the same",
 "rules_word": 2130,
 "readers_better": null,
@@ -67103,11 +67509,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 2130,
-"b": 2131
+"b": 2131,
+"late words": 2130
 },
 "own": {
 "a": 2130,
-"b": 2131
+"b": 2131,
+"late words": 2130
 },
 "unsure": [],
 "script": 2130,
@@ -67709,7 +68117,7 @@
 "greek_chapter": "PA.4.13",
 "i": 978,
 "rule": "R3",
-"how": "two agree",
+"how": "all agree",
 "why": "9/16 of words 968-984; also the R1 word",
 "rules_word": 978,
 "readers_better": null,
@@ -67718,11 +68126,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 978,
-"b": 978
+"b": 978,
+"end check, other model": 978
 },
 "own": {
 "a": 978,
-"b": 978
+"b": 978,
+"end check, other model": 978
 },
 "unsure": [],
 "script": 978,
@@ -67907,7 +68317,7 @@
 "greek_chapter": "PA.4.13",
 "i": 1301,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἔχει τὸ στόμα = this is placed",
 "rules_word": 1301,
 "readers_better": null,
@@ -67916,11 +68326,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1301,
-"b": 1301
+"b": 1301,
+"late words": 1301
 },
 "own": {
 "a": 1301,
-"b": 1301
+"b": 1301,
+"late words": 1301
 },
 "unsure": [],
 "script": 1302,
@@ -68012,7 +68424,7 @@
 "greek_chapter": "PA.4.13",
 "i": 1545,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "λαμπρότητα καὶ λεπτότητα = is a thin and shiny film",
 "rules_word": 1545,
 "readers_better": null,
@@ -68021,11 +68433,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 1545,
-"b": 1545
+"b": 1545,
+"end check, other model": 1546
 },
 "own": {
 "a": 1545,
-"b": 1545
+"b": 1545,
+"end check, other model": 1546
 },
 "unsure": [],
 "script": 1545,
@@ -68368,7 +68782,7 @@
 "greek_chapter": "PA.4.14",
 "i": 11,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "τὰ μὲν ὄρνιθος = some of the characters of a bird; For (γάρ) opens the clause",
 "rules_word": 11,
 "readers_better": null,
@@ -68377,11 +68791,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 11,
-"b": 11
+"b": 11,
+"end check, other model": 11
 },
 "own": {
 "a": 11,
-"b": 11
+"b": 11,
+"end check, other model": 11
 },
 "unsure": [],
 "script": 11,
@@ -68438,7 +68854,7 @@
 "greek_chapter": "PA.4.14",
 "i": 165,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "πολὺν ὄγκον = heavy bulk; For (γάρ) opens the clause",
 "rules_word": 165,
 "readers_better": null,
@@ -68447,11 +68863,13 @@
 "sentence_opener": null,
 "readings": {
 "a": 165,
-"b": 165
+"b": 165,
+"late words": 165
 },
 "own": {
 "a": 165,
-"b": 165
+"b": 165,
+"late words": 165
 },
 "unsure": [],
 "script": 165,

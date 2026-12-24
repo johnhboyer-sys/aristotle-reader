@@ -1,0 +1,566 @@
+[
+ {
+  "n": "640a10",
+  "i": 1125,
+  "w": "Another matter which must",
+  "rule": "R1",
+  "why": "Δεῖ δὲ = 'Another matter which must', sentence opens",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "641b35",
+  "i": 3454,
+  "w": "that will eventually arise",
+  "rule": "R1",
+  "why": "ὃ ἔσται = that will eventually arise; 'of the organism' belongs to τούτου above",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "642b1",
+  "i": 4125,
+  "w": "But the alternation of",
+  "rule": "R3",
+  "why": "s 0/13, so the sentence's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "643a5",
+  "i": 273,
+  "w": "their blood is part",
+  "rule": "R1",
+  "why": "τὸ αἷμα θετέον; R5 lacks 8 words; R7 count own 4, earlier 3 (of their essence): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "644a15",
+  "i": 30,
+  "w": "For even these have",
+  "rule": "R6",
+  "why": "'certain attributes' = ἔνια πάθη; clause opens with γὰρ and καὶ τούτοις of this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "644b15",
+  "i": 523,
+  "w": "and other similar oppositions",
+  "rule": "R1",
+  "why": "καὶ τοῖς τοιούτοις = and other similar oppositions",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "645a35",
+  "i": 576,
+  "w": "but their composition, and",
+  "rule": "R6",
+  "why": "τῆς συνθέσεως = their composition; clause opens with 'but' = ἀλλὰ of this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "646a15",
+  "i": 107,
+  "w": "nor indeed out of",
+  "rule": "R7",
+  "why": "own 2 (to say), earlier 5 (out of the elementary forces): moves past 'forces'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "648a15",
+  "i": 579,
+  "w": "such variations as occur",
+  "rule": "R1",
+  "why": "ἔχειν τὴν διαφοράν; own 4, earlier 3 (must be held): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649a30",
+  "i": 1852,
+  "w": "Now such things as",
+  "rule": "R6",
+  "why": "Ὅσα = such things as; 'Now' = οὖν taken in as clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "653a1",
+  "i": 715,
+  "w": "its refuse portion is",
+  "rule": "R3",
+  "why": "s 7/22 of words 706-732",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "654a5",
+  "i": 425,
+  "w": "them from injury, is",
+  "rule": "R5",
+  "why": "four closing words and over 8 words of the earlier line follow, so fraction 12/16 of 403-431",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "654a25",
+  "i": 737,
+  "w": "just as she has",
+  "rule": "R7",
+  "why": "own 4 (nature, their hard support), earlier about 12 (assign, so as to ensure...): moves past 'inflexibility'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "656a30",
+  "i": 609,
+  "w": "are manifestly in immediate",
+  "rule": "R1",
+  "why": "φανερῶς ἠρτημέναι εἰσίν = are manifestly in immediate connexion",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "656b35",
+  "i": 1236,
+  "w": "the reason being that",
+  "rule": "R1",
+  "why": "τούτου δ' αἴτιον ὅτι = the reason being that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "657a15",
+  "i": 37,
+  "w": "the animal does not",
+  "rule": "R1",
+  "why": "εἶναι τὰ ζῷα; own 4 (the animal does stand), earlier 2 (not erect): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "657b10",
+  "i": 339,
+  "w": "close the eye with",
+  "rule": "R1",
+  "why": "τῷ κάτω βλεφάρῳ μύουσι = close the eye with the lower lid",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "658b10",
+  "i": 535,
+  "w": "while substances of an",
+  "rule": "R7",
+  "why": "own 3 (the more readily), earlier 5 (get heated or chilled): moves past 'chilled'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "659a30",
+  "i": 480,
+  "w": "A nostril, then, is",
+  "rule": "R1",
+  "why": "μυκτῆρα ἔχει = a nostril is given",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "660b1",
+  "i": 323,
+  "w": "it even seems as",
+  "rule": "R3",
+  "why": "s 15/24 of words 297-338",
+  "free": false,
+  "objection": {
+   "i": 318,
+   "w": "so that in some",
+   "why": "ὥστ' ἐπ' ἐνίων opens the line; R3's word falls after its first phrase"
+  }
+ },
+ {
+  "n": "661a10",
+  "i": 1001,
+  "w": "but while in some",
+  "rule": "R7",
+  "why": "own 1 (food), earlier many (produces the sensation ... all of them): moves past 'them'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "661a25",
+  "i": 1209,
+  "w": "even through the skins",
+  "rule": "R1",
+  "why": "καὶ τὰ τῶν ἄλλων ζῴων δέρματα = even through the skins of other animals",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "665a10",
+  "i": 933,
+  "w": "the windpipe in front",
+  "rule": "R1",
+  "why": "ἡ φάρυγξ = the windpipe; own 2, earlier 2 (in front): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "666a1",
+  "i": 685,
+  "w": "took thence their origin",
+  "rule": "R3",
+  "why": "s 15/36 of words 664-714",
+  "free": false,
+  "objection": {
+   "i": 681,
+   "w": "as though the vessels",
+   "why": "ὡς τῶν φλεβῶν opens the line; R3's word splits the clause"
+  }
+ },
+ {
+  "n": "666a15",
+  "i": 873,
+  "w": "of all places, the",
+  "rule": "R1",
+  "why": "τῶν τόπων; after 'source' only two own words (the centre) with 'is' supplied, so R7 does not move",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "667a10",
+  "i": 1988,
+  "w": "in swine for instance",
+  "rule": "R7",
+  "why": "own 2 (less so), earlier 7 (in those that are of duller feeling): moves past 'feeling'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "669a35",
+  "i": 481,
+  "w": "to remain for a",
+  "rule": "R1",
+  "why": "ἀνέχεσθαι χρόνον; own 5, earlier 3 (considerable, under water): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "672a25",
+  "i": 963,
+  "w": "more suited for motion",
+  "rule": "R1",
+  "why": "κινητικωτέραν = more suited for motion",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "673a10",
+  "i": 561,
+  "w": "of the armpit. It",
+  "rule": "R1",
+  "why": "περὶ τὴν μασχάλην = of the armpit; 'region' renders μορίου above",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "674b15",
+  "i": 591,
+  "w": "and the reed. How",
+  "rule": "R1",
+  "why": "καὶ ἤνυστρον = and the reed",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "676b1",
+  "i": 195,
+  "w": "the Serpents, the same",
+  "rule": "R3",
+  "why": "s 2/22 of words 194-208",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "676b30",
+  "i": 227,
+  "w": "the same genus, some",
+  "rule": "R1",
+  "why": "αὐτοῖς = the same; own 2 (the same), earlier 1 (genus): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "678a10",
+  "i": 138,
+  "w": "channels through which the",
+  "rule": "R4",
+  "why": "'from the stomach into the blood-vessels' comes after the line's other English; 39/51 of 81-155",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "679b20",
+  "i": 1462,
+  "w": "with Whelks, with the",
+  "rule": "R1",
+  "why": "κήρυκες = Whelks, with its preposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "679b35",
+  "i": 1689,
+  "w": "that have not been",
+  "rule": "R4",
+  "why": "'agree as stated in possessing' comes after most of the line's English; 3/30 of 1684-1731",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "680a35",
+  "i": 2217,
+  "w": "the moonlight. For these",
+  "rule": "R1",
+  "why": "φῶς τῆς σελήνης = the moonlight; 'owing to' is διὰ above",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "681a15",
+  "i": 3082,
+  "w": "owing to their close",
+  "rule": "R1",
+  "why": "τῷ σύνεγγυς ἀλλήλοις = owing to their close proximity",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "681b20",
+  "i": 3716,
+  "w": "by some is called",
+  "rule": "R1",
+  "why": "ὑπό τινων = by some; own 2, earlier 2 (is called): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "681b30",
+  "i": 3854,
+  "w": "for it occupies the",
+  "rule": "R1",
+  "why": "οὗτος γάρ ἐστιν ὁ αὐτός = for it occupies the self-same place",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "683b30",
+  "i": 63,
+  "w": "For, while in some",
+  "rule": "R7",
+  "why": "own 2 (very considerably), earlier 3 (as regards size): moves past 'size'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "684b10",
+  "i": 51,
+  "w": "between these and the",
+  "rule": "R5",
+  "why": "four closing words and 8 words of the earlier line follow, so fraction 24/28 of 18-55",
+  "free": false,
+  "objection": {
+   "i": 44,
+   "w": "the mouth and teeth",
+   "why": "στόμα καὶ τοὺς ὀδόντας; the fraction lands in the earlier line's English"
+  }
+ },
+ {
+  "n": "685b20",
+  "i": 1290,
+  "w": "in the Sepias and",
+  "rule": "R1",
+  "why": "αἱ σηπίαι; own 6, earlier 5 (where it is very narrow): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "686b30",
+  "i": 1000,
+  "w": "a further increase in",
+  "rule": "R1",
+  "why": "τοῦ γεώδους πλείονος = a further increase in the earthy matter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "687a1",
+  "i": 1088,
+  "w": "and head, while the",
+  "rule": "R3",
+  "why": "s 7/14 of words 1078-1096",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "687b1",
+  "i": 1550,
+  "w": "and these, moreover, he",
+  "rule": "R3",
+  "why": "s 6/24 of words 1541-1574",
+  "free": false,
+  "objection": {
+   "i": 1544,
+   "w": "numerous modes of defence",
+   "why": "πολλὰς ἔχειν opens the line; R3's word skips it"
+  }
+ },
+ {
+  "n": "687b5",
+  "i": 1602,
+  "w": "these can it be",
+  "rule": "R1",
+  "why": "ἔσται ταῦτα; 'for all' is πάντα γὰρ above",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "687b10",
+  "i": 1691,
+  "w": "of the fingers are",
+  "rule": "R1",
+  "why": "τῶν δακτύλων = of the fingers",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "689a10",
+  "i": 3240,
+  "w": "for the present let",
+  "rule": "R5",
+  "why": "four closing words and 9 words of the earlier line follow, so fraction 5/10 of 3231-3247",
+  "free": false,
+  "objection": {
+   "i": 3231,
+   "w": "The proof of this",
+   "why": "ὕστερον δὲ δειχθήσεται; the fraction lands in the earlier line's English"
+  }
+ },
+ {
+  "n": "689b25",
+  "i": 3932,
+  "w": "and other animals the",
+  "rule": "R1",
+  "why": "καὶ τἆλλα ζῷα = and other animals",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "690a20",
+  "i": 4382,
+  "w": "and these animals all",
+  "rule": "R5",
+  "why": "two closing words and 9 words of the earlier line follow, so next clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "690a30",
+  "i": 4552,
+  "w": "and broad. Equally intelligible",
+  "rule": "R1",
+  "why": "ἔχειν καὶ πλάτος = and broad; 'long' is μῆκος above",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "690b25",
+  "i": 201,
+  "w": "there is no appearance",
+  "rule": "R7",
+  "why": "own 2 (in some), earlier 6 (fishes, as has already been mentioned): moves past 'mentioned'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "692b20",
+  "i": 203,
+  "w": "have already been considered",
+  "rule": "R1",
+  "why": "εἴρηται πρόσθεν = have already been considered",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "693b1",
+  "i": 653,
+  "w": "of these animals; and",
+  "rule": "R3",
+  "why": "s 14/16 of words 633-655",
+  "free": false,
+  "objection": {
+   "i": 652,
+   "w": "peculiarity of these animals",
+   "why": "τι μόριον = peculiarity; R3's word falls inside the phrase"
+  }
+ },
+ {
+  "n": "693b5",
+  "i": 708,
+  "w": "the forelegs of a",
+  "rule": "R1",
+  "why": "σκέλη τῶν τετραπόδων = the forelegs of a quadruped",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "694b10",
+  "i": 1615,
+  "w": "the fins of a",
+  "rule": "R1",
+  "why": "τὰ πτερύγια τοῖς ἰχθύσιν = the fins of a fish",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "695a1",
+  "i": 1912,
+  "w": "In all birds there",
+  "rule": "R3",
+  "why": "s 0/21, so the sentence's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "696b1",
+  "i": 978,
+  "w": "sanguineous animals, namely, the",
+  "rule": "R3",
+  "why": "s 9/16 of words 968-984",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "697a5",
+  "i": 1546,
+  "w": "a thin and shiny",
+  "rule": "R1",
+  "why": "διὰ λαμπρότητα καὶ λεπτότητα = a thin and shiny film",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "697b15",
+  "i": 11,
+  "w": "For it has some",
+  "rule": "R6",
+  "why": "ὄρνιθος ἔχει; 'For' = γὰρ of this line",
+  "free": false,
+  "objection": null
+ }
+]
