@@ -1,12 +1,12 @@
 """Every Bekker number of the Ethics in one translation: its word on the live site, and the script's word by R1-R7 (rule code
 read from docs/level-columns on claude/level-space, not copied), counted both ways of ending a Greek sentence.
 
-python3 -I prep.py --dist DIST --prod PRODUCTION --rules LEVEL_COLUMNS_DIR --slot third|ross|peters --out OUT
+python3 -I prep.py --dist DIST --prod PRODUCTION --rules LEVEL_COLUMNS_DIR --slot third|ross|peters|english --out OUT
 Writes OUT/ticks.json, OUT/chapters.json, OUT/taps.json (John's taps in the same word count; keep it from the readers)."""
 import argparse, bisect, collections, glob, json, os, re, subprocess, sys, unicodedata
 ap = argparse.ArgumentParser()
 for x in ('dist', 'prod', 'rules', 'slot', 'out'): ap.add_argument('--' + x, required=True)
-a = ap.parse_args(); LC, PROD, OST = a.rules, a.prod, a.slot == 'third'; TR = {'third': 'ostwald'}.get(a.slot, a.slot); os.makedirs(a.out, exist_ok=True); WH = os.path.dirname(PROD.rstrip('/'))
+a = ap.parse_args(); LC, PROD, OST = a.rules, a.prod, a.slot == 'third'; TR = {'third': 'ostwald', 'english': 'rackham'}.get(a.slot, a.slot); RAC = a.slot == "english"; os.makedirs(a.out, exist_ok=True); WH = os.path.dirname(PROD.rstrip('/'))
 def part(src, s, e=None):
     i = src.index(s); return src[i:src.index(e, i) if e else len(src)]
 rd = lambda p: open(p, encoding='utf-8').read(); L = lambda p: json.load(open(p, encoding='utf-8')); lineof = lambda g: g.rsplit('.', 1)[0]
@@ -20,14 +20,26 @@ exec(part(r3, '_lt = {}', 'def run_rule')); exec(part(r3, 'def frac_rule', 'def 
 END0, END1 = END, re.compile("[\\s)\\]\"'\u201d\u2019\u00bb\u203a>]*[.\u00b7\u0387;\u037e:]")      # as the code runs (full stop only, for this corpus); every stop
 PUNCT = re.compile(r"[.;:,?!—–\n(\"“‘]"); STRONG = re.compile(r"[.;:?!—–\n]")
 class O: pass
-cases, rows, chapters = {}, [], {}; dots = collections.Counter()
+cases, rows, chapters, STRAY = {}, [], {}, {}; dots = collections.Counter()
 def stems():
     for b in range(1, 11):
+        if RAC:
+            cs = sorted({int(os.path.basename(f).split('-')[2]) for f in glob.glob(f'{PROD}/fable/out/EN-{b:02d}-*-english-p1-opus.json')}); assert cs == list(range(1, len(cs) + 1))
+            for c in [[1, 2]] * (b == 6) + [[c] for c in cs if b != 6 or c > 2]: yield b, [str(x) for x in c]      # VI.1-2 together, as for the others
+            continue
         fs = glob.glob(f'{PROD}/out/en-{b}-*-p1-claude-opus-5-5.json' if OST else f'{PROD}/ethics/out/EN{b}-*-{TR}-p1-opus.json')
         cs = [re.search(r'en-\d+-([\d-]+)-p1' if OST else rf'EN\d+-([\d-]+)-{TR}', f).group(1).split('-') for f in fs]
         if OST and b == 1: cs += [['3'], ['4'], ['5']]
         for c in sorted([str(int(x)) for x in c] for c in cs) and sorted(([str(int(x)) for x in c] for c in cs), key=lambda c: int(c[0])): yield b, c
 def units_of(b, chs, n):
+    if RAC:
+        out, base = [], 0
+        for c in chs:
+            f = f'{a.out}/_one.json'; subprocess.run([sys.executable, '-I', f'{PROD}/cut.py', f'{DIST}EN/book-{b:02d}.json', f, '--chapters', c, '--slot', 'english', '--translator', 'x'], check=True, capture_output=True); one = L(f); os.remove(f)
+            for k in range(1, len(one['parts']) + 1):
+                for u in L(f'{PROD}/fable/out/EN-{b:02d}-{int(c):02d}-english-p{k}-opus.json')['units']: out.append(dict(u, **{x: [w + base for w in u[x]] for x in ('lit', 'loose', 'sup')}))
+            base += len(one['words'])
+        return out
     if OST and b == 1 and chs[0] in '345':                      # I.3-5 were linked before the production run; ids carry the column's letter only
         pg = {'3': ('1095a', '1094b'), '4': ('1095a', '1095b'), '5': ('1096a', '1095b')}[chs[0]]; f = f'{WH}/test-i{chs[0]}/out6-i{chs[0]}-claude-opus-5-5.json'
         return [dict(u, g=[pg[g[0] == 'b'] + g[1:] for g in u['g']]) for u in L(f)['units']]
@@ -61,7 +73,8 @@ for b, chs in stems():
     for l in lines: dots.update(ch for ch in r['lines'][l] if ch in '.\u00b7\u0387;\u037e:')
     phrase = lambda i: None if i is None else ' '.join(raw[r['wstart'][i]:r['wend'][min(i + 5, len(W) - 1)]].split())
     have = {f'{pg}{n}' for _, _, _, pg, n in r['ticks']}; tk = [(l, off, real) for l, off, real in ((f'{pg}{n}', off, real) for _, off, real, pg, n in r['ticks'])]
-    tk += [(l, None, False) for l in lines if re.fullmatch(r'\d+[ab](1|\d*[05])', l) and first[l] == 0 and l not in have]      # a line the live site has no number for
+    STRAY.update({l: [name, min(bisect.bisect_left(r['wstart'], off), len(W) - 1), real] for l, off, real in tk if l not in lines}); tk = [t for t in tk if t[0] in lines]      # Rackham: a spaced-out number can fall in the next chapter's English
+    tk += [(l, None, False) for l in lines if (re.fullmatch(r'\d+[ab](1|\d*[05])', l) or RAC and l in ('1142b34', '1165a36')) and first[l] == 0 and l not in have]      # a line the live site has no number for
     for ln, off, real in sorted(tk, key=lambda t: lines.index(t[0])):
         n = int(re.sub(r'^\d+[ab]', '', ln)); row = dict(bekker=ln, chapter=name, book=b, live=None if off is None else min(bisect.bisect_left(r['wstart'], off), len(W) - 1), real=real, rules=None, by=None, rules2=None, by2=None, links=None, first=n == 1, start=first.get(ln))
         if ln in toks:
@@ -85,10 +98,13 @@ for b, chs in stems():
     END = END0
     chapters[name] = dict(book=b, links={w: sorted(v, key=lines.index) for w, v in sorted(wline.items())}, words=W, raw=raw, wstart=r['wstart'], wend=r['wend'], greek=[[l, r['lines'][l], first[l], both[0][l], both[1][l]] for l in lines])
 os.remove(f'{a.out}/_cut.json')
+for t in rows:
+    if t['live'] is None and t['bekker'] in STRAY: t['live_elsewhere'] = STRAY[t['bekker']]
+if STRAY: print('live numbers standing in another chapter than their line:', STRAY)
 # a line shared by two chapters has its number in the chapter that opens in it, as the site builds it (five lines)
 live = {t['bekker'] for t in rows if t['live'] is not None}; rows = [t for t in rows if t['live'] is not None or t['bekker'] not in live]
 # ---- John's taps on this translation, latest answer first (apply/taps.py): the R7 page, the critique (`final`), then the earlier cards
-A = f'{LC}/apply/'; P = f'{LC}/rules-pilot/'; lab = 'NE/' + TR.title(); pre = {'ostwald': 'ENostwald-', 'ross': 'ENross-', 'peters': 'EN-'}[TR]; J, faults = {}, []; strip = lambda w: w.strip("‘’'\"“”(),.;:—-")
+A = f'{LC}/apply/'; P = f'{LC}/rules-pilot/'; lab = 'NE/' + TR.title(); pre = {'ostwald': 'ENostwald-', 'ross': 'ENross-', 'peters': 'EN-', 'rackham': 'ENrackham-'}[TR]; J, faults = {}, []; strip = lambda w: w.strip("‘’'\"“”(),.;:—-")
 for x in L(f'{LC}/audit/rules3/rows.json'):
     if x['id'].startswith(pre):
         c = cases[x['id'][len(pre):]]; j = c['old'] - x['plain']; J[c['bekker']] = [j]
