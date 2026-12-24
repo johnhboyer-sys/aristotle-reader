@@ -1,0 +1,51 @@
+[
+ {
+  "n": "115b5",
+  "i": 60,
+  "w": "will neither be said to",
+  "rule": "R6",
+  "why": "R1 is 'less' (ἧττον); the clause after the comma opens with ῥηθήσεται of this line, so back to 'will'; own 5 (will, be said to be), earlier 3 (neither, more or): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "119a1",
+  "i": 60,
+  "w": "We must make then",
+  "rule": "R4",
+  "why": "the opening words (πρὸς ἄλληλα συγκρίσεις, 'comparisons of things with each other') come after all the line's other English ('then, as we have said'); fraction 0/9 gives the sentence's and chapter's first word",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "137a35",
+  "i": 63,
+  "w": "is the property of man",
+  "rule": "R1",
+  "why": "opening words ἀνθρώπου ἐστὶν ἴδιον, of which 'is' comes first; the clause opens on 'since' (ἐπεί, the line before), so R6 does not apply; no earlier words follow: stays",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "to be mortal is the",
+   "why": "passes over 'to be mortal', which is this line's τὸ εἶναι βροτόν; everything after 'since' is this line's"
+  }
+ },
+ {
+  "n": "145a1",
+  "i": 60,
+  "w": "will be terrestrial and not",
+  "rule": "R6",
+  "why": "R1 is 'and not aquatic'; the clause after the comma opens with 'will be' (ἔσται of this line), so back to it; own 2 (will be), earlier 1 (terrestrial): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "155b5",
+  "i": 30,
+  "w": "whence he may argue",
+  "rule": "R7",
+  "why": "the line opens on 'discover' (εὑρεῖν); 'should' renders δεῖ of the line before, so R1 does not step back over it; own 1 (discover), earlier 2 (a place): moves",
+  "settled": true,
+  "better": null
+ }
+]
