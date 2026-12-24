@@ -44,6 +44,12 @@ english:
     # (docs/gloss-aligner-recipe.md): {bekker, at: verbatim Jowett phrase},
     # resolved per column → dense gutter, replacing the interpolated estimate.
     anchors: pol-jowett/anchors.yaml
+    # Lines Jowett prints out of order (see manifests/Meta-public.yaml): the
+    # courts for homicide come after the rarity of such cases, 1300b30; and "if
+    # men think that a ruler is religious" (1315a1) comes before 1314b40.
+    moved_lines:
+      - { column: "1300b", from: 25, to: 25, before: 31 }
+      - { column: "1315a", from: 1, to: 1, into: "1314b", before: 40 }
   # Second translation: William Ellis (1776/1912), public domain, from
   # Gutenberg #6762. Chapter counts per book (13/12/18/16/12/8/17/7) match the
   # canonical grc-TEI division exactly, so this is a clean Tier 0 secondary: no

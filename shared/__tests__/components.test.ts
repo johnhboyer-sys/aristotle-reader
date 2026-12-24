@@ -1007,6 +1007,31 @@ describe('Reader.svelte', () => {
     expect(ticks.filter(t => t === '1b:16')).toHaveLength(1);
   });
 
+  it("adds no tick to a chapter the translator opens in the next column", async () => {
+    window.history.replaceState(null, '', '/EN/book/1?trans=rackham');
+    const book = openingBook('1a', [14, 15, 16, 17], 16, [[14, 0], [16, 11]]);
+    book.segments[0].chapterStarts![1].engOffset = book.segments[0].english!.text.length;
+    book.segments[0].chapterStarts![1].later = true;
+    book.segments.push({
+      id: 'seg2', column: '1b', greek: [1, 2].map(n => ({ n, text: 'λόγος', tokens: [{ t: 'λόγος', o: 0, k: 'logos' }] })),
+      english: { text: 'Delta four. Epsilon five.', notes: [], markers: [], bekker: [{ n: 1, offset: 0, real: true }] },
+    });
+    const { container } = render(Reader, { props: { work: 'EN', bookNum: 1, bookData: book, b: true } });
+    await screen.findByText(/Alpha/);
+    const ticks = [...container.querySelectorAll('.english-col .bk-num')]
+      .map(t => `${t.getAttribute('data-bekker-column')}:${t.getAttribute('data-bekker-line')}`);
+    expect(ticks).toEqual(['1a:14', '1a:16', '1b:1']);
+  });
+
+  it("keeps the opening reference with its own words when moved lines open the chapter", async () => {
+    window.history.replaceState(null, '', '/EN/book/1?trans=rackham');
+    const book = openingBook('1a', [14, 15, 16, 17, 20], 16, [[14, 0], [20, 11], [16, 17]]);
+    book.segments[0].english!.moved = [{ from: 20, to: 20, before: 16 }];
+    const { container } = render(Reader, { props: { work: 'EN', bookNum: 1, bookData: book, b: true } });
+    await screen.findByText(/Alpha/);
+    expect([...container.querySelectorAll('.english-col .bk-num')].map(t => t.textContent)).toEqual(['a14', '20', 'a16']);
+  });
+
   it('shows the lettered form when the chapter opens on a multiple of five', async () => {
     window.history.replaceState(null, '', '/EN/book/1?trans=rackham');
     const book = openingBook('1b', [24, 25, 26], 25, [[24, 0], [25, 11], [26, 21]]);
