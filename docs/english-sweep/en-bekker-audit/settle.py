@@ -52,8 +52,8 @@ for t in T:
             second = 'moved'; i, better, how = best, None, 'votes with the second model'; rule = ('R3 left' if abs(i - x['a']['i']) > 2 else 'R3') if t['first'] else 'R7' if t['links'] is not None and i - t['links'] > 2 else 'R1'
         else: second = 'close' if v(own[-1]) >= v(i) or v(i) - v(own[-1]) == 1 else 'apart'
         SECOND.append((n, second, was, i, own[-1], v(was), v(own[-1]), v(i)))
-    if n in COUNT and second in ('moved', 'close'):
-        COUNTED.append((n, i, COUNT[n]['i'], was)); i, rule, better, how = COUNT[n]['i'], COUNT[n]['rule'], None, 'R7 counted'
+    if n in COUNT and (second in ('moved', 'close') or NAME == 'rackham'):      # for Rackham also where the two R7 counters and the later readers came apart
+        COUNTED.append((n, i, COUNT[n]['i'], was if second else i)); i, rule, better, how = COUNT[n]['i'], COUNT[n]['rule'], None, 'R7 counted'
     rows.append(dict(n=n, before_reread=first_place, chapter=t['chapter'], i=i, rule=rule, how=how, free=free, better=better, readers=[a['i'], b['i']], readers_rule=[a['rule'], b['rule']], objections=[(r.get('objection') or {}).get('i') for r in (a, b)], script=t['rules'], script_rule=t['by'], script_every_stop=t['rules2'], rule_every_stop=t['by2'], closing=t.get('closing'), live=t['live'], first=t['first'], why_third=x['why'], second_model=second, count=COUNT[n]['count'] if how == 'R7 counted' else None, votes=None if x['tap'] or len(G[n]) < 3 else ', '.join(f'{w} {p}' for w, p in G[n])))
 bad = [f'needs a third reader: {lack}'] if lack else []; ns = [r['n'] for r in rows]
 if len(set(ns)) != len(ns): bad.append('a number twice')

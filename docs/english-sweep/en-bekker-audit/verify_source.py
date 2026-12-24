@@ -14,7 +14,10 @@ def ross():
 def peters():
     from aristotle_pipeline import stage1_archive; from aristotle_pipeline.config import Manifest
     return stage1_archive._load_prose(next(c for c in Manifest.for_work('EN', public=True).data['english']['overlays'] if c['id'] == 'peters'))
-for name, f in (('ostwald', ostwald), ('ross', ross), ('peters', peters)):
+def rackham():
+    from aristotle_pipeline import stage1_perseus; from aristotle_pipeline.config import Manifest
+    return stage1_perseus.chapter_prose(Path('sources') / Manifest.for_work('EN', public=True).data['work']['english_source'], 'section', 'book')
+for name, f in (('ostwald', ostwald), ('ross', ross), ('peters', peters), ('rackham', rackham)):
     if not (H / f'anchors-{name}-proposed.yaml').exists(): print(name, 'has no proposed file yet: not examined'); continue
     prose = f(); E = yaml.safe_load(open(H / f'anchors-{name}-proposed.yaml', encoding='utf-8')); bad, last, back = [], (0, 0, -1), []
     for e in E:
