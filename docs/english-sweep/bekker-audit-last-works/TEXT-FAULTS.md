@@ -173,5 +173,14 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | Mirab 840a28, 840a34 | "Heilenia" | Ἑλληνίας | "Hellenia", twice |
 | Mirab 840a13 | "named Pleum and at a still earlier date" |  | a comma perhaps lost after "Pleum" |
 | Mirab 839b, 840a (105, 109) | "‘ Dark Rocks’", "‘ Wandering Islands’", "‘ robe-trailing’" |  | stray spaces inside quotation marks |
+| Mirab 844b5 (137) | "[And they say that its horns contain twenty-four pints, and in some cases even more.]" |  | no Greek here; repeats 842b34–35 (129) |
+| Mirab 846b34 (169) | "the horses that drink of it" | τοὺς πίνοντας | no horses in the Greek; perhaps another reading |
+| Mirab 842b14 (127) | "Taulantii" | Ἀτλαντίνων | another reading |
+| Mirab 844b10 (138) | "Antariates" | Αὐταριατῶν | "Autariates" |
+| Mirab (132, 158) | "‘ Palm-island’", "‘ phoenixai’", "‘ White-leaved’" |  | stray spaces inside quotation marks |
+| Mirab 846b35, 845a14, 845b23, 843a24 | (the Greek) | πτυρτικοὺς, μῆ, εἰςβῆναι, μεταλλάςσειν | slips in the Greek text itself: μὴ, εἰσβῆναι, μεταλλάσσειν expected |
+| Plant (throughout) | 815a19, 817b4, 818b9, 818b31–38, 819b5, 820b4–6, 820b7, 822a30 and others |  | the English and the Greek differ in words and examples; Forster seems to translate the Latin and not this Greek, so these are not faults to correct from the Greek |
+| Plant 818b12 | "desert wind). . . . This does not happen in plants" | Οὐ μένουσι δὲ ταῦτα ἐν τῷ φυτῷ | dots in the English; perhaps the translator's mark of a gap |
+| Plant 816b17 | "coldness is always found in dry food" | ἡ θερμότης … ὑγροῖς | "heat in moist food" has no English; perhaps lost, perhaps the Latin |
 
 Left out by the translator, so not faults: Prob 859a1 (the section's title).

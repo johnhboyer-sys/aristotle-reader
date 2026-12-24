@@ -133,9 +133,13 @@
 "chapter": "1.1",
 "i": 258,
 "rule": "R1",
-"how": "third",
+"how": "unsettled",
 "why": "τοῦ μοχλοῦ βάρος; only κινεῖ θᾶττον comes earlier, πάντων τῶν τοιούτων follows, so no R4; five closing words, so no R5",
-"better": null,
+"better": {
+"i": 246,
+"w": "one can move quite",
+"why": "κινεῖ, among the line's first three words, comes earliest; own words outnumber 'in spite of the additional'"
+},
 "r3": null,
 "untranslated": false,
 "readers": [
@@ -2780,7 +2784,7 @@
 "chapter": "1.17",
 "i": 24,
 "rule": "R7",
-"how": "third",
+"how": "third, confirmed",
 "why": "R1 at 6; own 7 (and masses, and violent pressure be exerted), earlier 11 (can be split, with a wedge which is a small thing): moves",
 "better": {
 "i": 6,
@@ -2946,10 +2950,10 @@
 {
 "n": "853b5",
 "chapter": "1.18",
-"i": 155,
+"i": 150,
 "rule": "R1",
-"how": "third",
-"why": "παρὰ τῆς ἑτέρας; ἐκείνη γὰρ ἔτι follows, so no R4; the clause opens with ὅταν of the line before, so no R6",
+"how": "three of the readings",
+"why": "παρὰ τῆς ἑτέρας ἐπιβληθῇ = is passed on from the other; 'when' is ὅταν of the line before",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -2970,8 +2974,8 @@
 "live": 148,
 "live_chapter": "1.18",
 "greek": "παρὰ τῆς ἑτέρας ἐπιβληθῇ τὸ σχοινίον· ἐκείνη γὰρ ἔτι",
-"words": "from the other pulley for the",
-"at": "from the other pulley : for the other"
+"words": "is passed on to it from",
+"at": "is passed on to it from the other"
 },
 {
 "n": "853b10",
@@ -3891,7 +3895,7 @@
 "chapter": "1.24",
 "i": 137,
 "rule": "R3 overruled",
-"how": "third",
+"how": "third, confirmed",
 "why": "αἱ γραμμαί opens the line and the clause; the fraction falls in ἐξεκυλίσθησαν of the line before",
 "better": null,
 "r3": {
@@ -3972,10 +3976,10 @@
 {
 "n": "855b15",
 "chapter": "1.24",
-"i": 333,
+"i": 330,
 "rule": "R1",
-"how": "third",
-"why": "τῷ ὅλῳ κύκλῳ; ὥστε ὅταν ἡ ΒΗ follows, so no R4",
+"how": "three of the readings",
+"why": "τῷ ὅλῳ κύκλῳ ἴσην = a path equal to that of the other whole circle",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -3996,8 +4000,8 @@
 "live": 327,
 "live_chapter": "1.24",
 "greek": "τῷ ὅλῳ κύκλῳ ἴσην ἐξελιχθήσεται, ὥστε ὅταν ἡ ΒΗ",
-"words": "to that of the other whole",
-"at": "to that of the other whole circle; so"
+"words": "a path equal to that of",
+"at": "a path equal to that of the other"
 },
 {
 "n": "855b20",
