@@ -244,8 +244,14 @@ def build_overlay(spine: dict, chapters: list[dict], cfg: dict,
     """A secondary/third translation as chapter-anchored overlay pieces
     ({seg_id: [{chapter, text, cont, bekker, tables?}]}), with a dense real-anchor
     gutter. Prefers a gloss-aligner map (every-5-line ticks) when one exists for
-    this work/version; falls back to the hand-keyed anchors.yaml."""
+    this work/version; falls back to the hand-keyed anchors.yaml. With
+    `anchor_cuts: true` the anchors file places both the column breaks and the
+    numbers, whatever map exists (cut_at_anchors)."""
     from .stage1_ross import _load_align_map
+    if cfg.get("anchor_cuts"):
+        chunks = cut_at_anchors(spine, chapters, _load_prose(cfg), cfg["anchors"])
+        _attach_tables(chunks, cfg)
+        return chunks
     align_map = _load_align_map(work_id, cfg["id"]) if work_id else {}
     chunks = build_chunks(spine, chapters, _load_prose(cfg), align_map or None)
     if cfg.get("anchors") and not align_map:
@@ -330,6 +336,62 @@ def _column_starts(rel: str, prose: dict[tuple[int, int], str],
     if bad:
         raise ValueError(f"anchor cuts: {rel}: phrase not found exactly once: {bad}")
     return amap, breaks
+
+
+def cut_at_anchors(spine: dict, chapters: list[dict], prose: dict[tuple[int, int], str],
+                   rel: str) -> dict[str, list[dict]]:
+    """Overlay pieces (build_chunks' shape) with `anchor_cuts: true`: each
+    column's English begins at its line-1 entry in the anchors file, and every
+    entry is a real tick where its phrase stands in the prose. A phrase that is
+    not there exactly once, or a break that did not take, raises; a column that
+    opens with the anchor's chapter needs no break. An entry whose
+    words fall in another column's English is reported and gets no tick."""
+    amap, breaks = _column_starts(rel, prose)
+    chunks = build_chunks(spine, chapters, prose, amap)
+    column = {s["id"]: (s["book"], s["column"]) for s in spine["segments"]}
+    opens: dict[tuple[int, str], dict] = {}
+    spans: dict[tuple[int, int], list[tuple]] = {}   # chapter -> (start, end, column, piece)
+    for seg in spine["segments"]:                    # reading order
+        for p in chunks.get(seg["id"], []):
+            p["bekker"] = []
+            body = p["text"].lstrip()
+            if not body:
+                continue
+            opens.setdefault(column[seg["id"]], p)
+            done = spans.setdefault((seg["book"], int(p["chapter"])), [])
+            start = prose[seg["book"], int(p["chapter"])].index(body, done[-1][1] if done else 0)
+            done.append((start, start + len(body), seg["column"], p))
+    if missed := [ref for book, col, pattern, ref in breaks
+                  if not (p := opens.get((book, col)))
+                  or not (re.match(pattern, p["text"].lstrip()) if p["cont"] else re.search(pattern, p["text"]))]:
+        raise ValueError(f"anchor cuts: {rel}: {missed} did not become column breaks")
+
+    bad, astray, placed = [], [], 0
+    for e in yaml.safe_load((SOURCES_DIR / rel).read_text(encoding="utf-8")) or []:
+        ref = str(e["bekker"]).strip()
+        m = _BEKKER.match(ref)
+        pattern = r"\s+".join(re.escape(w) for w in e["at"].split())
+        hits = [(key, h.start()) for key, text in prose.items() for h in re.finditer(pattern, text)]
+        if not m or len(hits) != 1:
+            bad.append(f"{ref} ({len(hits)} matches)")
+            continue
+        [(key, off)] = hits
+        for start, end, col, p in spans.get(key, []):
+            if start <= off < end and col == m.group(1):
+                lead = len(p["text"]) - len(p["text"].lstrip())
+                p["bekker"].append({"n": int(m.group(2)), "offset": lead + off - start, "real": True})
+                placed += 1
+                break
+        else:
+            astray.append(ref)
+    if bad:
+        raise ValueError(f"anchor cuts: {rel}: phrase not found exactly once: {bad}")
+    for pieces in chunks.values():
+        for p in pieces:
+            p["bekker"].sort(key=lambda t: t["offset"])
+    print(f"  {rel}: {len(breaks)} column breaks, {placed} numbers"
+          + (f"; {len(astray)} outside their column: {astray}" if astray else ""))
+    return chunks
 
 
 def _load_paragraphs(cfg: dict, prose: dict[tuple[int, int], str]) -> dict[tuple[int, int], list[dict]]:
