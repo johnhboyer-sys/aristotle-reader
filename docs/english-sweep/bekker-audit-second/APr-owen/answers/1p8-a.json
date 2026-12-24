@@ -1,0 +1,664 @@
+[
+ {
+  "n": "49a15",
+  "i": 126,
+  "w": "For let A be",
+  "rule": "R6",
+  "why": "the line opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "49a20",
+  "i": 186,
+  "w": "it will not be",
+  "rule": "R2",
+  "why": "ἔσται, 'it will ... be true'; own 4, earlier 1 (not)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "49a25",
+  "i": 265,
+  "w": "he is sensible",
+  "rule": "R2",
+  "why": "αἰσθητόν; 'so far as' is ᾗ of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "49a30",
+  "i": 340,
+  "w": "but if it is",
+  "rule": "R1",
+  "why": "ἀλλ' εἰ μὲν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "49a35",
+  "i": 432,
+  "w": "a certain being; therefore",
+  "rule": "R2",
+  "why": "τι is 'a certain': own 2, earlier 1 (being): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "49b1",
+  "i": 519,
+  "w": "that it is being",
+  "rule": "R1",
+  "why": "ὅτι ὄν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "49b5",
+  "i": 567,
+  "w": "a sentence, and always",
+  "rule": "R1",
+  "why": "λόγον; 'and' is καὶ of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "49b10",
+  "i": 647,
+  "w": "Since however it is",
+  "rule": "R1",
+  "why": "the line opens the chapter",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "49b15",
+  "i": 723,
+  "w": "with every individual with",
+  "rule": "R1",
+  "why": "τούτῳ παντὶ, before ὑπάρχει (729); own 3, earlier 3 (with which B): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 720,
+   "w": "A is present with",
+   "why": "'A is present' is also this line's (τὸ Α ὑπάρχει) and opens the assertion"
+  }
+ },
+ {
+  "n": "49b20",
+  "i": 799,
+  "w": "If then A is",
+  "rule": "R7",
+  "why": "'perhaps' (794) own 1, earlier 4 (with every thing white): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "49b25",
+  "i": 884,
+  "w": "predicated of every individual",
+  "rule": "R5",
+  "why": "three closing words, 8 words of the line before still follow: 22/25 of 852-887",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 888,
+   "w": "But if A is",
+   "why": "the fraction falls inside the line before's 'of which B is predicated of every individual'; the line's own English resumes here"
+  }
+ },
+ {
+  "n": "49b30",
+  "i": 959,
+  "w": "also, and if B",
+  "rule": "R7",
+  "why": "'A' (956) own 1, earlier 2 (is predicated): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "49b35",
+  "i": 1022,
+  "w": "as a geometrician says",
+  "rule": "R1",
+  "why": "ὥσπερ ὁ γεωμέτρης; 'but' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50a1",
+  "i": 1097,
+  "w": "a syllogism, but we",
+  "rule": "R2",
+  "why": "συλλογισμός; own 2, earlier 0",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50a5",
+  "i": 1139,
+  "w": "Let us not forget",
+  "rule": "R1",
+  "why": "the line opens the chapter",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50a10",
+  "i": 1196,
+  "w": "conclusion in what figure",
+  "rule": "R1",
+  "why": "συμπεράσματος; 'from the' is ἐκ τοῦ of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50a15",
+  "i": 1258,
+  "w": "is humid potable",
+  "rule": "R1",
+  "why": "ὑγρὸν ποτόν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50a20",
+  "i": 1308,
+  "w": "except there is one",
+  "rule": "R1",
+  "why": "μὴ ᾖ; own 3, earlier 3 (one certain power): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50a25",
+  "i": 1384,
+  "w": "We must yet acknowledge",
+  "rule": "R2",
+  "why": "ὁμολογεῖν ἀναγκαῖον; own 3, earlier 1 (yet)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50a30",
+  "i": 1439,
+  "w": "since neither can we",
+  "rule": "R6",
+  "why": "clause opens with γάρ of this line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50a35",
+  "i": 1505,
+  "w": "and that there was",
+  "rule": "R7",
+  "why": "'of contraries' (1499) own 2, earlier 4 (should have been shown): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50a40",
+  "i": 1559,
+  "w": "it is requisite to",
+  "rule": "R1",
+  "why": "ἐπισκέψασθαι δεῖ; 'which' is οὓς of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50b1",
+  "i": 1571,
+  "w": "differences of these",
+  "rule": "R1",
+  "why": "διαφοραὶ; 'the' is αἱ of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50b5",
+  "i": 1612,
+  "w": "As many problems as",
+  "rule": "R1",
+  "why": "the line opens the chapter",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50b10",
+  "i": 1667,
+  "w": "A is with no",
+  "rule": "R1",
+  "why": "τὸ Α μηδενὶ τῷ Β",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50b15",
+  "i": 1729,
+  "w": "B is with a",
+  "rule": "R1",
+  "why": "Β τινὶ τῷ Γ; 'but' is δὲ of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50b20",
+  "i": 1778,
+  "w": "then by conversion of",
+  "rule": "R6",
+  "why": "clause opens with οὖν of this line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50b25",
+  "i": 1845,
+  "w": "with any C, for",
+  "rule": "R2",
+  "why": "οὐδενί is '(with) any': own 2, earlier 1 (C): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50b30",
+  "i": 1911,
+  "w": "C. When however the",
+  "rule": "R7",
+  "why": "from 'with' (1908) own 1, earlier 2 (a certain): just after them",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50b35",
+  "i": 1980,
+  "w": "third, for let A",
+  "rule": "R2",
+  "why": "τρίτον; 'into the' is εἰς τὸ of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50b40",
+  "i": 2040,
+  "w": "A will be with",
+  "rule": "R1",
+  "why": "Α οὐδενὶ τῷ Β",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51a1",
+  "i": 2051,
+  "w": "Of the syllogisms in",
+  "rule": "R1",
+  "why": "the line opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51a5",
+  "i": 2093,
+  "w": "partially to each extreme",
+  "rule": "R2",
+  "why": "πρὸς ἑκάτερον ἐπὶ μέρους; earlier 0",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51a10",
+  "i": 2161,
+  "w": "B must be taken",
+  "rule": "R2",
+  "why": "own 4, earlier 4 (as the first term): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51a15",
+  "i": 2239,
+  "w": "but A with no",
+  "rule": "R7",
+  "why": "'C' (2232) own 1, earlier 6 (will be with a certain B): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51a20",
+  "i": 2304,
+  "w": "for by conversion of",
+  "rule": "R6",
+  "why": "clause opens with γάρ of this line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51a25",
+  "i": 2342,
+  "w": "a transition is effected",
+  "rule": "R1",
+  "why": "ἡ μετάβασις ἐγίνετο",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51a30",
+  "i": 2391,
+  "w": "wherefore B is with",
+  "rule": "R1",
+  "why": "ὥστε τὸ μὲν Β",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51a35",
+  "i": 2444,
+  "w": "the middle, when the",
+  "rule": "R1",
+  "why": "τὸ μέσον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51a40",
+  "i": 2501,
+  "w": "We see then that",
+  "rule": "R1",
+  "why": "the line opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51b1",
+  "i": 2522,
+  "w": "and that when syllogisms",
+  "rule": "R1",
+  "why": "καὶ ὅτι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51b5",
+  "i": 2557,
+  "w": "There is some difference",
+  "rule": "R1",
+  "why": "the line opens the chapter",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51b10",
+  "i": 2628,
+  "w": "to be white",
+  "rule": "R2",
+  "why": "εἶναι λευκόν; 'not' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51b15",
+  "i": 2699,
+  "w": "and \"he has the",
+  "rule": "R1",
+  "why": "ἢ ἔστι δυνάμενος",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51b20",
+  "i": 2775,
+  "w": "and is cognizant of",
+  "rule": "R1",
+  "why": "καὶ ἐπιστήμων",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51b25",
+  "i": 2845,
+  "w": "is different the other",
+  "rule": "R2",
+  "why": "ᾖ ἕτερα",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51b30",
+  "i": 2934,
+  "w": "wood not white",
+  "rule": "R1",
+  "why": "ξύλον οὐ λευκόν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51b35",
+  "i": 3003,
+  "w": "there is negation",
+  "rule": "R2",
+  "why": "ἀπόφασις ἔστιν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51b40",
+  "i": 3065,
+  "w": "and (each) with nothing",
+  "rule": "R7",
+  "why": "'B' (3061) own 1, earlier 3 (will be present): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52a1",
+  "i": 3101,
+  "w": "for if it is",
+  "rule": "R6",
+  "why": "clause opens with γάρ of this line; only 'if' is earlier",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52a5",
+  "i": 3161,
+  "w": "is not always",
+  "rule": "R1",
+  "why": "οὐκ ἀεί; own 3, earlier 2 (to B): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52a10",
+  "i": 3242,
+  "w": "for, in short, we",
+  "rule": "R1",
+  "why": "γὰρ τοῦ ὅλως",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52a15",
+  "i": 3303,
+  "w": "Privatives also subsist similarly",
+  "rule": "R1",
+  "why": "the line opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52a20",
+  "i": 3351,
+  "w": "not all things are",
+  "rule": "R1",
+  "why": "οὐκ ἔστι λευκὰ πάντα",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52a25",
+  "i": 3414,
+  "w": "is not white",
+  "rule": "R1",
+  "why": "own 3, earlier 3 (signifies something different): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52a30",
+  "i": 3487,
+  "w": "it is true to",
+  "rule": "R1",
+  "why": "ἀληθὲς εἰπεῖν; the clause opens on 'Still', ἀλλὰ of the line before, so no R6",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 3480,
+   "w": "there is the same",
+   "why": "'there is the same mode' is this line's ὁ αὐτὸς τρόπος, set first; R1 passes over it"
+  }
+ },
+ {
+  "n": "52a35",
+  "i": 3556,
+  "w": "to say, \"whatever is",
+  "rule": "R1",
+  "why": "εἰπεῖν ὃ ἂν ᾖ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52a40",
+  "i": 3621,
+  "w": "they cannot be simultaneously",
+  "rule": "R1",
+  "why": "τῷ αὐτῷ μὴ ἐνδέχεσθαι; earlier 1 (simultaneously)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52b1",
+  "i": 3639,
+  "w": "and again C and",
+  "rule": "R1",
+  "why": "καὶ πάλιν τὸ Γ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52b5",
+  "i": 3682,
+  "w": "it appears from this",
+  "rule": "R6",
+  "why": "the clause opens with ἐνθένδε φανερόν of this line; own 7, earlier 3",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52b10",
+  "i": 3753,
+  "w": "and D will be",
+  "rule": "R1",
+  "why": "καὶ τὸ Δ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52b15",
+  "i": 3812,
+  "w": "because of our not",
+  "rule": "R7",
+  "why": "'we are deceived' (3803) own 3, earlier 6 (by such an arrangement of terms): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52b20",
+  "i": 3882,
+  "w": "which is false",
+  "rule": "R7",
+  "why": "'necessarily to be' (3873) own 3, earlier 6 (with that with which D is): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52b25",
+  "i": 3956,
+  "w": "so that H will",
+  "rule": "R1",
+  "why": "the line opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52b30",
+  "i": 4034,
+  "w": "either A or F",
+  "rule": "R1",
+  "why": "τὸ Α ἢ τὸ Ζ",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]

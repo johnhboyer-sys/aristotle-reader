@@ -1,0 +1,632 @@
+[
+ {
+  "n": "52b40",
+  "i": 24,
+  "w": "moreover what points both",
+  "rule": "R1",
+  "why": "'moreover' renders ἔτι δ'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a1",
+  "i": 37,
+  "w": "as well as how",
+  "rule": "R1",
+  "why": "'as well as' renders καὶ of this line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a5",
+  "i": 74,
+  "w": "always conclude a greater",
+  "rule": "R7",
+  "why": "own 1 (all), earlier 2 (the universal): moves past 'universal'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a10",
+  "i": 123,
+  "w": "for example if A",
+  "rule": "R1",
+  "why": "'for example' renders οἷον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a15",
+  "i": 198,
+  "w": "This then is the",
+  "rule": "R1",
+  "why": "opens the new sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a20",
+  "i": 255,
+  "w": "is a conclusion through",
+  "rule": "R1",
+  "why": "'is a conclusion' renders συμπέρασμα, stepping back over 'is a'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a25",
+  "i": 332,
+  "w": "but in the second",
+  "rule": "R6",
+  "why": "clause opens with 'but' for δέ of this line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a30",
+  "i": 405,
+  "w": "though it will not",
+  "rule": "R1",
+  "why": "'though' renders καίτοι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a35",
+  "i": 464,
+  "w": "the conclusion there is",
+  "rule": "R1",
+  "why": "'the conclusion' renders τὸ συμπέρασμα",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a40",
+  "i": 532,
+  "w": "yet not through the",
+  "rule": "R1",
+  "why": "'yet not' renders ἀλλ' οὐ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b1",
+  "i": 559,
+  "w": "but there will be",
+  "rule": "R6",
+  "why": "clause opens with 'but' for δ' of this line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b5",
+  "i": 614,
+  "w": "through which a syllogism",
+  "rule": "R1",
+  "why": "'through which' renders δι' ὧν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b10",
+  "i": 681,
+  "w": "and for what reason",
+  "rule": "R6",
+  "why": "clause opens with 'and' for δ' of this line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b15",
+  "i": 735,
+  "w": "the same thing A",
+  "rule": "R1",
+  "why": "'the same thing' renders τὸ αὐτό",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b20",
+  "i": 803,
+  "w": "but two intervals and",
+  "rule": "R6",
+  "why": "clause opens with 'but' for δὲ of this line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b25",
+  "i": 878,
+  "w": "negatives for we cannot",
+  "rule": "R2",
+  "why": "'negatives' renders στερητικῶν; 'in' belongs to the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b30",
+  "i": 935,
+  "w": "from either Now let",
+  "rule": "R1",
+  "why": "'from either' closes the sentence; too few words for R5",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b35",
+  "i": 1005,
+  "w": "since every man is",
+  "rule": "R6",
+  "why": "'since' renders γάρ and opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b40",
+  "i": 1069,
+  "w": "with what it is",
+  "rule": "R1",
+  "why": "'with what' renders ᾧ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a1",
+  "i": 1110,
+  "w": "The same may be",
+  "rule": "R1",
+  "why": "opens the new sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a5",
+  "i": 1170,
+  "w": "is contrary to the",
+  "rule": "R1",
+  "why": "'is contrary' renders ἐναντίαν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a10",
+  "i": 1245,
+  "w": "it was present with",
+  "rule": "R1",
+  "why": "R7 count own 3, earlier 1 (no): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a15",
+  "i": 1321,
+  "w": "since with whatever B",
+  "rule": "R1",
+  "why": "'since' renders εἴπερ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a20",
+  "i": 1383,
+  "w": "but with a certain",
+  "rule": "R6",
+  "why": "'but' renders δέ and opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a25",
+  "i": 1452,
+  "w": "but with no C",
+  "rule": "R6",
+  "why": "'but' renders δέ and opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a30",
+  "i": 1517,
+  "w": "as nothing prevents A",
+  "rule": "R6",
+  "why": "'as' renders γάρ and opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a35",
+  "i": 1581,
+  "w": "though the whole proposition",
+  "rule": "R1",
+  "why": "'though ... false' renders ψευδοῦς οὔσης",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54b1",
+  "i": 1644,
+  "w": "music with medicine if",
+  "rule": "R2",
+  "why": "'music with medicine' closes the sentence; R5 not met",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54b5",
+  "i": 1697,
+  "w": "the whole of C",
+  "rule": "R1",
+  "why": "'the whole of C' renders Γ ὅλῳ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54b10",
+  "i": 1765,
+  "w": "the proposition A B",
+  "rule": "R1",
+  "why": "R7 count own 5, earlier 1 (negative): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54b15",
+  "i": 1830,
+  "w": "B but B with",
+  "rule": "R1",
+  "why": "'B' renders the line's first word",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54b20",
+  "i": 1877,
+  "w": "but B C the",
+  "rule": "R7",
+  "why": "own 2 (the major), earlier 3 (is partly false): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54b25",
+  "i": 1954,
+  "w": "and animal as the",
+  "rule": "R6",
+  "why": "'and' renders δέ and opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54b30",
+  "i": 2025,
+  "w": "B may be with",
+  "rule": "R1",
+  "why": "'B may be' renders Β",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54b35",
+  "i": 2088,
+  "w": "If again the proposition",
+  "rule": "R7",
+  "why": "own 1 (proposition), earlier 4 (A B is false): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a1",
+  "i": 2158,
+  "w": "the proposition A B",
+  "rule": "R1",
+  "why": "'the proposition A B' renders ἡ Α Β πρότασις",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a5",
+  "i": 2205,
+  "w": "be true but B",
+  "rule": "R1",
+  "why": "'be true' renders ἀληθής",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a10",
+  "i": 2270,
+  "w": "the conclusion will be",
+  "rule": "R1",
+  "why": "R7 count own 4, earlier 1 (true): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a15",
+  "i": 2335,
+  "w": "concurs with no number",
+  "rule": "R1",
+  "why": "'concurs with no number' renders the line's opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a20",
+  "i": 2402,
+  "w": "and the proposition B",
+  "rule": "R6",
+  "why": "'and' renders δέ and opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a25",
+  "i": 2471,
+  "w": "If then A is",
+  "rule": "R1",
+  "why": "opens the new sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a30",
+  "i": 2528,
+  "w": "with no B but",
+  "rule": "R1",
+  "why": "'with no B' renders Β μηδενί",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a35",
+  "i": 2587,
+  "w": "the conclusion indeed will",
+  "rule": "R1",
+  "why": "'the conclusion' renders συμπέρασμα",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a40",
+  "i": 2652,
+  "w": "A is assumed present",
+  "rule": "R1",
+  "why": "'A is assumed' renders ληφθείη τὸ Α",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b1",
+  "i": 2666,
+  "w": "is not with a",
+  "rule": "R2",
+  "why": "R7 count own 3, earlier 2 (a certain): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b5",
+  "i": 2698,
+  "w": "are assumed wholly false",
+  "rule": "R1",
+  "why": "'are assumed wholly false' renders the opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b10",
+  "i": 2753,
+  "w": "syllogisms For if A",
+  "rule": "R2",
+  "why": "'syllogisms' closes the sentence; R5 not met",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b15",
+  "i": 2806,
+  "w": "with every B but",
+  "rule": "R1",
+  "why": "R7 count own 2, earlier 1 (B): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b20",
+  "i": 2862,
+  "w": "and with every man",
+  "rule": "R1",
+  "why": "'and with every man' renders καὶ ἀνθρώπῳ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b25",
+  "i": 2933,
+  "w": "with a certain B",
+  "rule": "R1",
+  "why": "'with a certain B' renders Β τινί",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b30",
+  "i": 2997,
+  "w": "Likewise when the negative",
+  "rule": "R1",
+  "why": "opens the new sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b35",
+  "i": 3055,
+  "w": "but with no pitch",
+  "rule": "R6",
+  "why": "'but' renders δ'; R7 own 3, earlier 1 (pitch)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b40",
+  "i": 3116,
+  "w": "with a certain C",
+  "rule": "R1",
+  "why": "'with a certain C' renders τῷ Γ τινί",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a1",
+  "i": 3129,
+  "w": "with something white and",
+  "rule": "R1",
+  "why": "'with something white' renders λευκῷ τινί",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a5",
+  "i": 3175,
+  "w": "This is evident also",
+  "rule": "R1",
+  "why": "opens the new sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a10",
+  "i": 3238,
+  "w": "the universal premise will",
+  "rule": "R1",
+  "why": "first word ὑπάρχειν has no English; 'the universal premise' follows",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a15",
+  "i": 3291,
+  "w": "but with something white",
+  "rule": "R6",
+  "why": "'but' renders δέ; R7 own 3, earlier 1 (white)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a20",
+  "i": 3351,
+  "w": "prevents A from being",
+  "rule": "R1",
+  "why": "'prevents' renders κωλύει",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a25",
+  "i": 3420,
+  "w": "will be false Likewise",
+  "rule": "R2",
+  "why": "'will be false' closes the sentence; R5 not met",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a30",
+  "i": 3490,
+  "w": "with the whole of",
+  "rule": "R1",
+  "why": "'with the whole of B' renders Β ὅλῳ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a35",
+  "i": 3554,
+  "w": "for if A is",
+  "rule": "R7",
+  "why": "own 1 (consequent), earlier 4 (to a certain C): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a40",
+  "i": 3606,
+  "w": "with a certain C",
+  "rule": "R1",
+  "why": "'with a certain C' renders τινὶ τῷ Γ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56b1",
+  "i": 3626,
+  "w": "If then A is",
+  "rule": "R1",
+  "why": "opens the new sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]

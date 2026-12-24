@@ -1,0 +1,632 @@
+[
+ {
+  "n": "52b40",
+  "i": 24,
+  "w": "moreover, what points",
+  "rule": "R1",
+  "why": "moreover = ἔτι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a1",
+  "i": 37,
+  "w": "as well as how",
+  "rule": "R1",
+  "why": "as well as = καὶ, then how = πῶς",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a5",
+  "i": 74,
+  "w": "always conclude a greater",
+  "rule": "R7",
+  "why": "line opens on 'all'; own 1 (all), earlier 2 (the universal): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a10",
+  "i": 123,
+  "w": "for example, if A",
+  "rule": "R1",
+  "why": "for example = οἷον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a15",
+  "i": 198,
+  "w": "This then is the",
+  "rule": "R1",
+  "why": "opens the sentence, Αὕτη",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a20",
+  "i": 255,
+  "w": "is a conclusion through",
+  "rule": "R1",
+  "why": "συμπέρασμα, back over 'is a'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a25",
+  "i": 332,
+  "w": "but in the second",
+  "rule": "R6",
+  "why": "ἐπὶ τοῦ δευτέρου, 'but' = δέ opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a30",
+  "i": 405,
+  "w": "though it will not",
+  "rule": "R1",
+  "why": "though = καίτοι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a35",
+  "i": 464,
+  "w": "the conclusion, there is",
+  "rule": "R1",
+  "why": "τὸ συμπέρασμα; the words after are own",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a40",
+  "i": 532,
+  "w": "yet not through",
+  "rule": "R1",
+  "why": "yet = ἀλλ'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b1",
+  "i": 559,
+  "w": "but there will be",
+  "rule": "R6",
+  "why": "θατέρου δ' ἔσται, 'but' = δέ opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b5",
+  "i": 614,
+  "w": "through which a syllogism",
+  "rule": "R1",
+  "why": "δι' ὧν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b10",
+  "i": 681,
+  "w": "and for what reason",
+  "rule": "R6",
+  "why": "δι' ἣν αἰτίαν, 'and' = δέ opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b15",
+  "i": 735,
+  "w": "the same thing",
+  "rule": "R1",
+  "why": "τὸ αὐτὸ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b20",
+  "i": 803,
+  "w": "but two intervals",
+  "rule": "R6",
+  "why": "δύο διαστήματα, 'but' = δέ opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b25",
+  "i": 877,
+  "w": "in negatives, for we",
+  "rule": "R7",
+  "why": "from 'It is' (ἔχει) own 2, earlier 3 (the same also): moves to 'in negatives'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b30",
+  "i": 935,
+  "w": "from either. Now let",
+  "rule": "R2",
+  "why": "ὁποτερασοῦν, closes the sentence; no earlier words follow",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b35",
+  "i": 1005,
+  "w": "since every man is",
+  "rule": "R6",
+  "why": "πᾶς ἄνθρωπος, 'since' = γάρ opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b40",
+  "i": 1069,
+  "w": "with what it is",
+  "rule": "R1",
+  "why": "ᾧ ὑπάρχει",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a1",
+  "i": 1110,
+  "w": "The same may be",
+  "rule": "R1",
+  "why": "ὁμοίως opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a5",
+  "i": 1168,
+  "w": "that which is contrary",
+  "rule": "R1",
+  "why": "ἐναντίαν, back over 'that which is'; earlier 2 (that which), own 2: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a10",
+  "i": 1245,
+  "w": "it was present with",
+  "rule": "R1",
+  "why": "ὑπῆρχε; own 3, earlier 2 (with no): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a15",
+  "i": 1321,
+  "w": "since with whatever B",
+  "rule": "R1",
+  "why": "since = εἴπερ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a20",
+  "i": 1383,
+  "w": "but with a certain",
+  "rule": "R6",
+  "why": "Β τινί, 'but' = δέ opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a25",
+  "i": 1452,
+  "w": "but with no C",
+  "rule": "R6",
+  "why": "τῷ Γ μηδενί, 'but' = δέ opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a30",
+  "i": 1517,
+  "w": "as nothing prevents A",
+  "rule": "R6",
+  "why": "οὐδὲν κωλύει, 'as' = γάρ opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54a35",
+  "i": 1581,
+  "w": "though the whole proposition",
+  "rule": "R1",
+  "why": "ψευδοῦς ὅλης οὔσης, 'though' gives the participle",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54b1",
+  "i": 1644,
+  "w": "music with medicine",
+  "rule": "R2",
+  "why": "ἡ μουσικὴ ἰατρικῇ closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54b5",
+  "i": 1690,
+  "w": "concurring with the whole",
+  "rule": "R1",
+  "why": "ὑπάρχειν and ὅλῳ; own 4 (concurring with the whole), earlier 3 (of B and): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54b10",
+  "i": 1764,
+  "w": "if the proposition A",
+  "rule": "R1",
+  "why": "οὔσης τῆς Α Β, 'if' gives the participle",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54b15",
+  "i": 1830,
+  "w": "B, but B with",
+  "rule": "R1",
+  "why": "Β, after 'no' of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54b20",
+  "i": 1877,
+  "w": "but B C (the",
+  "rule": "R7",
+  "why": "line opens on 'the major'; own 2 (the major), earlier 3 (is partly false), A B supplied: moves",
+  "free": false,
+  "text": "Owen names the premises 'A B' and 'B C' and reads 'wholly' (true), not in our Greek",
+  "objection": null
+ },
+ {
+  "n": "54b25",
+  "i": 1954,
+  "w": "and animal as the",
+  "rule": "R6",
+  "why": "πρῶτον τὸ ζῷον, 'and' = δέ opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54b30",
+  "i": 2025,
+  "w": "B may be with",
+  "rule": "R1",
+  "why": "Β, after 'but' = μέντοι of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "54b35",
+  "i": 2088,
+  "w": "If again the proposition",
+  "rule": "R7",
+  "why": "line opens on 'proposition'; own 1, earlier 4 (A B is false): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a1",
+  "i": 2158,
+  "w": "the proposition A B",
+  "rule": "R1",
+  "why": "ἡ Α Β πρότασις",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a5",
+  "i": 2205,
+  "w": "be true, but B",
+  "rule": "R1",
+  "why": "ἀληθὴς, back over 'be'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a10",
+  "i": 2270,
+  "w": "the conclusion will be",
+  "rule": "R1",
+  "why": "ἔσται τὸ συμπέρασμα; own 4, earlier 1 (true): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a15",
+  "i": 2335,
+  "w": "concurs with no number",
+  "rule": "R1",
+  "why": "ἀριθμῷ οὐδενὶ ὑπάρχει",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a20",
+  "i": 2402,
+  "w": "and the proposition B",
+  "rule": "R6",
+  "why": "ψευδὴς καὶ ἡ Β Γ, 'and' = δέ opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a25",
+  "i": 2471,
+  "w": "If then A is",
+  "rule": "R1",
+  "why": "If = ἐὰν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a30",
+  "i": 2528,
+  "w": "with no B, but",
+  "rule": "R1",
+  "why": "Β μηδενί, back over 'with'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a35",
+  "i": 2587,
+  "w": "the conclusion indeed will",
+  "rule": "R1",
+  "why": "συμπέρασμα, back over 'the'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55a40",
+  "i": 2652,
+  "w": "A is assumed present",
+  "rule": "R1",
+  "why": "ληφθείη τὸ Α, after 'if' of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b1",
+  "i": 2666,
+  "w": "is not with a",
+  "rule": "R2",
+  "why": "οὐχ ὑπάρξει; own 3 (is not with), earlier 2 (a certain): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b5",
+  "i": 2698,
+  "w": "are assumed wholly false",
+  "rule": "R1",
+  "why": "ὅλων ψευδῶν λαμβανομένων",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b10",
+  "i": 2753,
+  "w": "syllogisms. For if A",
+  "rule": "R2",
+  "why": "συλλογισμῶν closes the sentence; no earlier words follow",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b15",
+  "i": 2806,
+  "w": "with every B but",
+  "rule": "R1",
+  "why": "παντί, back over 'with'; own 2, earlier 1 (B): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b20",
+  "i": 2862,
+  "w": "and with every man",
+  "rule": "R1",
+  "why": "καὶ ἀνθρώπῳ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b25",
+  "i": 2932,
+  "w": "be with a certain",
+  "rule": "R1",
+  "why": "τινὶ ὑπάρχειν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b30",
+  "i": 2997,
+  "w": "Likewise when the negative",
+  "rule": "R6",
+  "why": "ὡσαύτως, this line's word, opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b35",
+  "i": 3055,
+  "w": "but with no pitch",
+  "rule": "R6",
+  "why": "οὐδεμιᾷ, 'but' = δέ; own 3, earlier 1 (pitch): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b40",
+  "i": 3110,
+  "w": "concur with a certain",
+  "rule": "R1",
+  "why": "τινὶ ὑπάρχειν; own 3 (concur, a certain), earlier 3 (with, B, and): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a1",
+  "i": 3129,
+  "w": "with something white",
+  "rule": "R1",
+  "why": "λευκῷ τινί, back over 'with'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a5",
+  "i": 3175,
+  "w": "This is evident also",
+  "rule": "R1",
+  "why": "Φανερὸν opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a10",
+  "i": 3238,
+  "w": "the universal premise will",
+  "rule": "R7",
+  "why": "ὑπάρχειν = 'present'; own 1, earlier 8 (with no B but with a certain C): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a15",
+  "i": 3291,
+  "w": "but with something white",
+  "rule": "R6",
+  "why": "τινί, 'but' = δέ; own 3, earlier 1 (white): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a20",
+  "i": 3351,
+  "w": "prevents A from being",
+  "rule": "R1",
+  "why": "κωλύει",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a25",
+  "i": 3420,
+  "w": "will be false. Likewise",
+  "rule": "R2",
+  "why": "ψευδής closes the sentence, back over 'will be'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a30",
+  "i": 3489,
+  "w": "present with the whole",
+  "rule": "R1",
+  "why": "ὅλῳ ὑπάρχειν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a35",
+  "i": 3554,
+  "w": "for if A is",
+  "rule": "R7",
+  "why": "ἕπεσθαι = 'consequent'; own 1, earlier 4 (to a certain C): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56a40",
+  "i": 3602,
+  "w": "may not be present",
+  "rule": "R1",
+  "why": "μὴ ὑπάρχειν, back over 'may'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "56b1",
+  "i": 3626,
+  "w": "If then A is",
+  "rule": "R1",
+  "why": "If = ἐὰν",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]
