@@ -1,0 +1,35 @@
+{
+ "ostwald": {
+  "1107b15": {"i": 237, "rule": "R7", "close": true, "count": "from \"we may rest content\": own 4, earlier 6 (with an outline and a summary): moves. If \"with\" is given to ἀρκούμενοι it is 5 and 5 and stays"},
+  "1110a25": {"i": 479, "rule": "R7", "count": "from \"a man\": own 3 (a man, improperly), earlier 4 (acts, under a strain): moves"},
+  "1113b10": {"i": 113, "rule": "R1", "count": "from \"where\": own 1, earlier 3 (not to act), but only \"is base\" would follow in the sentence, so it cannot move: stays"},
+  "1143a15": {"i": 240, "rule": "R1", "count": "from \"by another person\": own 3, earlier 3 (about matters which), \"belong to the realm\" supplied: a tie, stays"},
+  "1148a25": {"i": 668, "rule": "R7", "count": "from \"our earlier distinction\": own 3, earlier many; the last earlier words are \"those which are\" (τὰ δέ): moves to the word after them, not onto them"},
+  "1167a20": {"i": 443, "rule": "R1", "close": true, "count": "from \"a person\": own 2, earlier 2 (strikes us), \"as\" goes with \"beautiful\": a tie, stays"},
+  "1170b30": {"i": 146, "rule": "R1", "close": true, "count": "from \"in number\": own 2, earlier 2 (as possible), \"as our friends\" supplied: a tie, stays. If those three words count, it moves to 153"},
+  "1175b10": {"i": 365, "rule": "R2", "count": "from \"in it\": own 2, earlier 2 (no longer): a tie, stays"},
+  "1176a35": {"i": 76, "rule": "R1", "count": "from \"vegetating\" to the last earlier word, \"possess it\": own 8, earlier 6 (like a plant, could possess it): stays"},
+  "1177b15": {"i": 550, "rule": "R1", "close": true, "count": "from \"and that is\" (οὖσαν): own 3, earlier 2 (something other): stays"},
+  "1178b15": {"i": 616, "rule": "R7", "count": "from \"they\": own 1, earlier 2 (actually have): moves"},
+  "1180a25": {"i": 902, "rule": "R1", "count": "from \"with a few exceptions\": own 5 (and Sparta), earlier 3 (is the only): stays"}
+ },
+ "ross": {
+  "1111a10": {"i": 1206, "rule": "R1", "close": true, "count": "from \"it was\" (ἦν): own 2, earlier 2 (a secret): a tie, stays"},
+  "1154a30": {"i": 313, "rule": "R1", "close": true, "count": "from \"curative agencies\": own 2, earlier 2 (produce intense), \"feeling\" supplied: a tie, stays"},
+  "1167a10": {"i": 237, "rule": "R7", "count": "own 2 (not, anything), earlier 4 (would do, with them): moves"},
+  "1170a15": {"i": 688, "rule": "R1", "close": true, "count": "from \"is good\": own 2, earlier 2 (by nature): a tie, stays"},
+  "1171a10": {"i": 355, "rule": "R7", "count": "from \"are enough\": own 2, earlier 3 (for the purpose, εἰς τό): moves"},
+  "1173a20": {"i": 88, "rule": "R1", "close": true, "count": "from \"and act\": own 2; the second \"more or less\" repeats and is supplied: stays. If the repeat counts, 2 and 3: moves to 93"}
+ },
+ "peters": {
+  "1106a20": {"i": 98, "rule": "R7", "close": true, "count": "from \"makes\": own 1, earlier 2 (a horse), the later \"him\" supplied: moves"},
+  "1110b30": {"i": 1100, "rule": "R7", "close": true, "count": "from \"makes\": own 2 (makes, bad), earlier 3 (unjust, and, generally), \"men\" supplied: moves"},
+  "1126b30": {"i": 342, "rule": "R7", "count": "from \"to avoid giving\": own 4 (from \"to contribute\", 10), earlier 13: moves either way"},
+  "1144b5": {"i": 49, "rule": "R1", "count": "from \"in a certain sense\": own 4, earlier 8, but only \"by nature\" would follow in the sentence, so it cannot move: stays"},
+  "1147b35": {"i": 205, "rule": "R1", "count": "from \"called\": own 1, earlier 3 (in virtue of), but only \"a resemblance\" would follow before the dash, so it cannot move: stays"},
+  "1165a35": {"i": 784, "rule": "R1", "close": true, "count": "from \"We must\": own 2, earlier 2 (not, however), \"on\" goes with \"this account\": a tie, stays"},
+  "1171a5": {"i": 305, "rule": "R7", "close": true, "count": "from \"all\": own 1, earlier 2 (are to, μέλλουσι): moves. If \"to\" goes with \"spend\" it is 1 and 1 and stays"},
+  "1173a25": {"i": 164, "rule": "R1", "count": "from \"the same\": earlier words outnumber own, but only \"and less\" would follow in the sentence, so it cannot move: stays"},
+  "1180a30": {"i": 1005, "rule": "R1", "close": true, "count": "from \"properly carried out\" (ὀρθήν, δρᾶν): own 3, earlier 3 (by the state): a tie, stays. If \"carried out\" is supplied, 1 and 3: moves to 1011"}
+ }
+}
