@@ -1,4 +1,5 @@
 """The numbers that wait for a ruling, each with its place on the site today and its two candidate words: writes waiting.yaml.
+r4/settle.py must be run again after it: it writes John's ruling on R4 over this list.
 usage (repo root, the repairs merged): PIPELINE_PYTHON docs/bekker-rehearsal/waiting.py MAIN_DIST
 MAIN_DIST is a copy of build/dist of the main the numbers go onto; "today" is where it has the number.
 Waiting: every number with two words under R4 or R5 (rulings.py, both_words), and the audits' open numbers (result.json, how: open).

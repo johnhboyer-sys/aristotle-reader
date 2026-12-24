@@ -3,7 +3,7 @@
 # `commits` pins each branch; set them to the heads John approves. `wait: true` leaves a file out.
 # `perseus`: the text comes from the Perseus file by its page marks, and `english.primary` is added to the manifest.
 # `needs_moved_lines`: what the build can place only with claude/ross-moved-lines: true for the whole translation, or the numbers.
-moved_lines_in: false          # true once claude/ross-moved-lines is on main; then run apply.py again
+moved_lines_in: true           # true once claude/ross-moved-lines is on main; then run apply.py again
 main: f2b5ca73                 # until then a number left out keeps the entry it has there, if it has one
 text_before: d0f86473          # main before the repairs: the text the phrases were cut from
 

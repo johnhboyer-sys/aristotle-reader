@@ -33,10 +33,13 @@ chapters:
 # milestones, so the aligner maps it onto the spine via the Bekker-milestoned
 # Rackham primary as reference; this block tells the pipeline where to read it.
 english:
+  primary: { id: rackham, anchors: "en-rackham/anchors.yaml", anchor_cuts: true }
   secondary:
     id: ross
     name: "W. D. Ross (Oxford, 1925)"
     dir: ross
+    anchors: "ross/anchors.yaml"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 10
     marker: number
   # Third translation: Martin Ostwald (Bobbs-Merrill, 1962; public domain by
@@ -49,6 +52,8 @@ english:
     id: ostwald
     name: "Martin Ostwald (Bobbs-Merrill, 1962)"
     dir: ostwald
+    anchors: "ostwald/anchors.yaml"
+    anchor_cuts: true   # the anchors file places the column starts too
     file: ostwald-ethics.md
   # Fourth translation: F. H. Peters, his revised text (Kegan Paul, 5th ed. 1893
   # and later printings, not the 1881 first edition), public domain (Standard Ebooks).
@@ -61,6 +66,8 @@ english:
       name: "F. H. Peters (Kegan Paul, rev. ed. 1893)"
       model: archive
       dir: "en-peters"
+      anchors: "en-peters/anchors.yaml"
+      anchor_cuts: true   # the anchors file places the column starts too
       books: 10
       chapter_marker: number
 

@@ -1,7 +1,7 @@
 # Bekker tick placement in the English: the rules
 
 > A corrected copy, 2026-12-24, of `docs/level-columns/bekker-tick-rules.md` on `claude/level-space`, which this branch can't push to. It differs in
-> R3, the order of the rules, the words of R4 that leaned on R3, and one line of the evidence.
+> R3, R4, the order of the rules, and one line of the evidence.
 
 Where a Bekker line number goes in an English translation. Ruled by John by tap; the record is in the files named below.
 
@@ -22,9 +22,13 @@ opening words; it does not skip ahead to the new sentence. (R5 is the one except
 column starts and treat them like every other line?", John answered: "Yeah column starts are just like any other bekker line." A column's first line
 follows R1, R2 and R4 to R7, as any other line does. (Shown fifteen column starts blind, he chose the readers' word on 12, the fraction on 2, another on 1.)
 
-**R4. Opening words moved later.** When the line's first linked English word comes after most of the line's other
-English (method flag `first-after-bulk`), use the *sentence fraction*: the number goes as far into the English sentence as the line
-break falls in the Greek sentence. Code: `audit/rules3/rules3.py` `frac_rule`.
+**R4. Opening words moved later.** *Provisional.* When the line's first linked English word comes after most of the line's other
+English (method flag `first-after-bulk`), put the number at the line's own first words. If that would leave much of the English on the wrong
+side of the number, go by the percentage: the number goes as far into the English sentence as the line break falls in the Greek sentence
+(`audit/rules3/rules3.py` `frac_rule`).
+John, 2026-12-24, asked about that wording: "Basically yes." He added: "Best we have so far that is."
+*Much*, until something better: at least 0.64 as many words on the wrong side as the line has words of its own; from 0.30 to 0.64 a person reads it.
+On the wrong side are earlier lines' words after the number and this line's own before it (`docs/bekker-rehearsal/r4/`).
 
 **R5. A short sentence ending pulled back.** When a line opens with at most four words
 that close the previous sentence, and at least 8 words of the previous line's English still follow the R1 tick:
@@ -40,7 +44,7 @@ lines, up to the sentence end or a later line's English, the tick goes just afte
 least three of the line's own words follow in that sentence. Adopted 2026-12-21 (`apply/r7/taps.json`: 25 after,
 6 first word, 1 both). Code: `apply/rules.py` `r7`.
 
-Order: R5 if it fires; else R4 (flag) with the fraction; else R1/R2, then R6, then R7.
+Order: R5 if it fires; else R4 (flag); else R1/R2, then R6, then R7.
 
 ## Evidence
 

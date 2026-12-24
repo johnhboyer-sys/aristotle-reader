@@ -10,7 +10,8 @@ A rulings file, for apply.py --rulings:
   works:   { Phys: { R5: readers }, pol-ellis: { R4: rule } }     # a work or one translation; wins over rules
   numbers: { "meta-ross 994b25": readers, "apo-owen 93b20": { at: "the words he tapped" } }      # wins over both
 
-A number no line names stays as it is. R3 is gone (John, 2026-12-24: "column starts are just like any other bekker line"):
+A number no line names stays as it is. `R4: rule` covers the numbers marked "R4, provisional" too (r4/): put a better rule there.
+R3 is gone (John, 2026-12-24: "column starts are just like any other bekker line"):
 a column start has two words only where R4 or R5 fixed it when it was read again (column-starts/settled.json)."""
 import json, re, sys
 from pathlib import Path
@@ -201,7 +202,7 @@ def place_waiting(f, rows, prose, entries, law, used):
     for e in entries:
         rows[by_n[e['bekker']]]['at'] = e[e['stands']]
         works = law.get('works') or {}
-        for take in ((works.get(f['dir']) or {}).get(e['waits_on']), (works.get(f['work']) or {}).get(e['waits_on']), (law.get('rules') or {}).get(e['waits_on'])):
+        for take in ((works.get(f['dir']) or {}).get(e['waits_on'].split(',')[0]), (works.get(f['work']) or {}).get(e['waits_on'].split(',')[0]), (law.get('rules') or {}).get(e['waits_on'].split(',')[0])):
             if take:
                 asked.setdefault(e['bekker'], take)
     two = {e['bekker']: e for e in entries}

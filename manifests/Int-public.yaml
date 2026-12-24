@@ -62,6 +62,7 @@ english:
     name: "Thomas Taylor (1812)"
     model: archive
     dir: "int-taylor"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 1
     chapter_marker: part
     anchors: "int-taylor/anchors.yaml"
@@ -72,6 +73,8 @@ english:
       name: "O. F. Owen (Bohn, 1853)"
       model: archive
       dir: "int-owen"
+      anchors: "int-owen/anchors.yaml"
+      anchor_cuts: true   # the anchors file places the column starts too
       books: 1
       chapter_marker: part
 

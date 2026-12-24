@@ -20,6 +20,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from .config import BUILD_DIR, SOURCES_DIR
+from .refs import line_place
 from .stage1_common import join_paragraph_parts, write_json
 
 # Confidence levels the aligner produces that we trust as *real* Bekker ticks
@@ -430,15 +431,20 @@ def _chapter_segments(spine: dict, chapters: list[dict]):
             idx_of[c["chapter"]] = gidx
             chapter_key[gidx] = (book, int(c["chapter"]))
             gidx += 1
-        # Boundaries as (col_index, line) for advancing the running chapter.
-        bounds = [(col_order.get(c["column"], 0), int(c["line"]), idx_of[c["chapter"]]) for c in chs_sorted]
+        # Boundaries as (col_index, place in the column) for advancing the
+        # running chapter. The place, not the number: 1029b runs 3-12, 1, 2, 13,
+        # and its lines 3-12 end the chapter before the one that opens at 1.
+        bounds = []
+        for c in chs_sorted:
+            ci, n = col_order.get(c["column"], 0), int(c["line"])
+            bounds.append((ci, line_place(segs[ci]["lines"] if segs else [], n), idx_of[c["chapter"]]))
         bi = 0
         cur = bounds[0][2] if bounds else None
         for ci, seg in enumerate(segs):
             run: list[int] = []
-            for line in seg["lines"]:
-                # Advance to the last chapter whose start is <= (ci, line.n).
-                while bi + 1 < len(bounds) and (bounds[bi + 1][0], bounds[bi + 1][1]) <= (ci, line["n"]):
+            for li, line in enumerate(seg["lines"]):
+                # Advance to the last chapter whose start is <= (ci, li).
+                while bi + 1 < len(bounds) and (bounds[bi + 1][0], bounds[bi + 1][1]) <= (ci, li):
                     if run:
                         result[cur].append((seg["id"], seg["column"], run))
                         run = []
@@ -498,6 +504,13 @@ def _real_ticks(piece: str, lns: list[int], column: str,
     return sorted(by_n.values(), key=lambda t: t["offset"])
 
 
+def _column_break(anchors: dict[str, dict], column: str) -> dict | None:
+    """The anchor an anchors file asks to break `column` at, if it does."""
+    asked = {ref: a for ref, a in anchors.items() if a.get("cut") is not None}   # not an aligner's map
+    return next((a for ref, a in asked.items() if a["cut"] and re.fullmatch(column + r"\d+", ref)),
+                asked.get(f"{column}1"))
+
+
 def build_chunks(spine: dict, chapters: list[dict],
                  prose: dict[tuple[int, int], str],
                  align_map: dict | None = None) -> dict[str, list[dict]]:
@@ -517,6 +530,14 @@ def build_chunks(spine: dict, chapters: list[dict],
         anchors = {a["citation"]: a
                    for a in (amap.get(f"{book}:{chap}") or {}).get("anchors", [])
                    if a.get("confidence") in _REAL_CONF}
+        # A column break asked for in this chapter's last words, in the column the
+        # next chapter opens (GA 722a1: "from all the body" ends I.17, and I.18
+        # opens in that line): the chapter keeps those words in that column. Our
+        # Greek gives it no line there, so it adds nothing to the proportions.
+        after = seg_chapters.get(gidx + 1)
+        if (segs and after and chapter_key[gidx + 1][0] == book and after[0][1] != segs[-1][1]
+                and _column_break(anchors, after[0][1])):
+            segs = [*segs, (after[0][0], after[0][1], [])]
         total = sum(len(lns) for _, _, lns in segs) or 1
         # Piece-end offsets: a column's start anchor where confident, else the
         # proportional estimate (kept strictly increasing).
@@ -530,11 +551,13 @@ def build_chunks(spine: dict, chapters: list[dict],
             nxt_col, nxt_lns = segs[i + 1][1], segs[i + 1][2]
             # a column's start anchor is its line 1, or, where the column opens
             # lower, an anchors-file entry marked `cut: true` (Rh. Al. 1420b5)
-            a = anchors.get(f"{nxt_col}1")
-            if not a and nxt_lns:
-                low = anchors.get(f"{nxt_col}{nxt_lns[0]}")
-                a = low if low and low.get("cut") is True else None
+            a = _column_break(anchors, nxt_col) or anchors.get(f"{nxt_col}1")
             cut = a["offset"] if a else None
+            if a and a.get("cut") is True and cut == cuts[-1] == 0:
+                # The translator opens the chapter in this column, our Greek in
+                # the one before, which gets the heading and none of its words.
+                cuts.append(0)
+                continue
             if cut is None or not (cuts[-1] < cut < len(text)):
                 cut = _snap(text, round(len(text) * cum / total), cuts[-1])
             cuts.append(cut)
@@ -566,6 +589,8 @@ def build_chunks(spine: dict, chapters: list[dict],
                 "chapter": str(chap),
                 "text": piece,
                 "cont": i > 0,
+                # its first words open the next column (the break at 0 above)
+                **({"later": True} if i == 0 and len(segs) > 1 and cuts[1] == 0 else {}),
                 **({"para": True} if i > 0 and piece.startswith("\n") else {}),
                 "bekker": ticks,
                 "_g": gidx,
