@@ -1,0 +1,451 @@
+[
+ {
+  "n": "71a10",
+  "i": 65,
+  "w": "through examples which is",
+  "rule": "R1",
+  "why": "διὰ παραδειγμάτων is 'through examples'; 'for ... either' is ἢ γὰρ of 71a9, 'they do so' supplied; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "71a20",
+  "i": 67,
+  "w": "has angles equal to",
+  "rule": "R1",
+  "why": "ἔχει is 'has'; before it in the clause own 3 (he knew before), earlier 4 (For, that every triangle), not most, so R6 does not step back; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "71a25",
+  "i": 65,
+  "w": "that we possess knowledge",
+  "rule": "R4",
+  "why": "'or the assumption of a syllogism' (75) stands after most of the line; sentence 60-85, 60 + round(3/16 x 26) = 65",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "Perhaps however we must confess",
+   "why": "ἴσως φατέον, this line's own words, open the sentence"
+  }
+ },
+ {
+  "n": "71b25",
+  "i": 61,
+  "w": "it will not produce",
+  "rule": "R7",
+  "why": "ποιήσει is 'it will ... produce': own 2 (it will), earlier 1 (not): stays; 'since' is γὰρ of 71b24; the main word stands at 64",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "71b30",
+  "i": 60,
+  "w": "they must be causes and",
+  "rule": "R7",
+  "why": "own 3 (they must be), earlier 4 (causes, and more known), which would move it to 67 'and prior', but only two own words stand there before the semicolon, so the move fails if ';' ends the sentence and holds if it does not: 60 or 67",
+  "settled": false,
+  "better": null
+ },
+ {
+  "n": "72a35",
+  "i": 60,
+  "w": "This however will happen",
+  "rule": "R7",
+  "why": "own 2 (This however, δὲ τοῦτο), earlier 2 (will happen): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "72b10",
+  "i": 75,
+  "w": "things prior of which",
+  "rule": "R1",
+  "why": "πρότερα is 'things prior'; 'by' is διὰ of 72b9; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "72b20",
+  "i": 67,
+  "w": "is indemonstrable And this",
+  "rule": "R1",
+  "why": "ἀναπόδεικτον is 'is indemonstrable'; the clause before it is 72b19; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "73a20",
+  "i": 65,
+  "w": "universal demonstration is possible",
+  "rule": "R1",
+  "why": "πάντων ... ἀπόδειξιν is 'universal demonstration'; 'and that on this account' is 73a19; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "73a25",
+  "i": 64,
+  "w": "of what and what kind",
+  "rule": "R1",
+  "why": "ἐκ τίνων is 'of what'; 'We must comprehend' is ληπτέον of 73a24, 'then' the postpositive ἄρα; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "73b15",
+  "i": 60,
+  "w": "the wound because he will",
+  "rule": "R1",
+  "why": "σφαγήν is 'wound', back over its article; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "74a30",
+  "i": 60,
+  "w": "other triangle besides these",
+  "rule": "R7",
+  "why": "own 2 (other triangle), earlier 2 (besides these): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "74b10",
+  "i": 64,
+  "w": "is necessarily present it",
+  "rule": "R7",
+  "why": "ὑπάρχειν is 'is ... present': own 1 (is), earlier 1 (necessarily): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "74b15",
+  "i": 70,
+  "w": "subsist otherwise wherefore the",
+  "rule": "R7",
+  "why": "own 1 (subsist), earlier 1 (otherwise): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "74b30",
+  "i": 65,
+  "w": "which it is demonstrated",
+  "rule": "R1",
+  "why": "οὗ ἀπεδείχθη is 'which it is demonstrated'; 'through' is δι' of 74b29; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "74b35",
+  "i": 69,
+  "w": "necessary so that he",
+  "rule": "R1",
+  "why": "ἀναγκαῖον is 'necessary'; 'if ... not' is 74b34, 'it is' supplied; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "75a10",
+  "i": 60,
+  "w": "but let it be with",
+  "rule": "R7",
+  "why": "opens on 'be present' (word 53): own 2 (be present), earlier 5 (with C, not of necessity): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "75b5",
+  "i": 67,
+  "w": "the accidents of magnitudes",
+  "rule": "R1",
+  "why": "τὰ τοῖς μεγέθεσι συμβεβηκότα is 'the accidents of magnitudes'; 'to' is ἐπὶ of 75b4; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "75b15",
+  "i": 63,
+  "w": "are so related to",
+  "rule": "R7",
+  "why": "ἔχει is 'are ... related': own 1 (are), earlier 1 (so): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "75b20",
+  "i": 69,
+  "w": "their proper genus but",
+  "rule": "R1",
+  "why": "ἴδιον γένος αὐτῶν is 'their proper genus'; before it in the clause own 4 at most (these things are inherent), earlier 5 (for, not by reason of), not most, so R6 does not step back; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "75b40",
+  "i": 60,
+  "w": "it should be demonstrated from",
+  "rule": "R7",
+  "why": "own 4 (it should be demonstrated), earlier 3 (from true, indemonstrable): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76a1",
+  "i": 68,
+  "w": "not of the same genus",
+  "rule": "R7",
+  "why": "opens on 'these arguments' (word 61): own 2 (these arguments), earlier 5 (are adapted to other things): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76a15",
+  "i": 64,
+  "w": "principles and the principles",
+  "rule": "R1",
+  "why": "ἀρχῶν is 'principles'; 'but from its proper' is 76a14; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76a40",
+  "i": 66,
+  "w": "the genus under science",
+  "rule": "R7",
+  "why": "own 2 (the genus), earlier 2 (under science): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76b5",
+  "i": 60,
+  "w": "arithmetic assumes unities and",
+  "rule": "R7",
+  "why": "own 1 (arithmetic), earlier 1 (unities), 'assumes' supplied: a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76b40",
+  "i": 64,
+  "w": "suppose falsities as some",
+  "rule": "R7",
+  "why": "ὑποτίθεται is 'suppose' ('does' renders nothing of its own): own 1 (suppose), earlier 1 (falsities): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "77a10",
+  "i": 64,
+  "w": "that it is impossible",
+  "rule": "R1",
+  "why": "τὸ δὲ μὴ ἐνδέχεσθαι is 'that it is impossible'; before it only 'no' and 'however' are this line's, 'demonstration' and 'assumes' are 77a11, so R6 does not step back; no earlier line's words follow: stays",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "no demonstration however assumes",
+   "why": "the sentence opens here, on this line's οὐδεμία and δὲ, and the Greek sentence opens with the line"
+  }
+ },
+ {
+  "n": "77a20",
+  "i": 63,
+  "w": "something else in consequence",
+  "rule": "R1",
+  "why": "ἄλλου is 'something else'; 'but also of' is ἀλλὰ καὶ κατ' of 77a19; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "77b15",
+  "i": 67,
+  "w": "sciences Since there are",
+  "rule": "R1",
+  "why": "ἐπιστημῶν is 'sciences'; 'with other' is 77b14; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "77b20",
+  "i": 60,
+  "w": "a syllogism composed from opposites",
+  "rule": "R7",
+  "why": "own 2 (a syllogism), earlier 2 (from opposites), 'composed' supplied: a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "77b35",
+  "i": 60,
+  "w": "an inductive proposition for",
+  "rule": "R7",
+  "why": "own 2 (an inductive), earlier 1 (proposition): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "78a40",
+  "i": 60,
+  "w": "the demonstration will be of",
+  "rule": "R7",
+  "why": "own 2 (the demonstration), earlier 2 (will be): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "78b20",
+  "i": 60,
+  "w": "the proportion of these is",
+  "rule": "R1",
+  "why": "σύμμετρα εἶναι is 'the proportion'; 'of these is the cause' is supplied; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "78b40",
+  "i": 60,
+  "w": "Some of these sciences are",
+  "rule": "R7",
+  "why": "own 4 (Some of these sciences), earlier 3 (are almost synonymous): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "79a15",
+  "i": 64,
+  "w": "circular wounds heal more",
+  "rule": "R1",
+  "why": "τὰ ἕλκη τὰ περιφερῆ is 'circular wounds'; before it only 'for' is this line's ('that' 79a14, 'to know' 79a16), so R6 does not step back; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "79a30",
+  "i": 60,
+  "w": "has no need of those",
+  "rule": "R7",
+  "why": "own 3 (has no need), earlier 2 (of those): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "79b5",
+  "i": 63,
+  "w": "way it can be",
+  "rule": "R1",
+  "why": "τρόπον is 'way'; 'In the same' is τὸν αὐτὸν of 79b4; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "79b35",
+  "i": 60,
+  "w": "but each proposition is taken",
+  "rule": "R7",
+  "why": "own 2 (but each), earlier 2 (is taken), 'proposition' supplied: a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "80a10",
+  "i": 71,
+  "w": "in the first and",
+  "rule": "R1",
+  "why": "ἐν τῷ πρώτῳ is 'in the first'; the clause before it is 80a9 but for 'it occurs'; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "80a30",
+  "i": 60,
+  "w": "but with no individual",
+  "rule": "R7",
+  "why": "own 4 (but with no individual), earlier 3 (of the other): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "81b1",
+  "i": 63,
+  "w": "from universals but induction",
+  "rule": "R1",
+  "why": "ἐκ τῶν καθόλου is 'from universals'; 'demonstration is' is 81a40; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "81b15",
+  "i": 64,
+  "w": "hypotheses since it is",
+  "rule": "R7",
+  "why": "opens on 'the same' (αὗται, word 56): own 3 (the same are), earlier 5 (principles, and what are called): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "81b20",
+  "i": 61,
+  "w": "the syllogism is produced",
+  "rule": "R6",
+  "why": "the line opens on 'is produced' (γίνεται, 63) and its clause on its own ὁ συλλογισμός; 'whether' is εἰ of 81b19; own 4, earlier 1 (from), 'propositions' supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "81b25",
+  "i": 63,
+  "w": "accident but I mean",
+  "rule": "R1",
+  "why": "συμβεβηκός is 'accident'; 'not according to' is μὴ κατὰ of 81b24; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "81b35",
+  "i": 60,
+  "w": "is primarily present with",
+  "rule": "R7",
+  "why": "own 3 (is primarily present), earlier 2 (with H): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "82a30",
+  "i": 60,
+  "w": "there should be infinite media",
+  "rule": "R7",
+  "why": "own 6 (there should be infinite media between), earlier 3 (A and F): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "82b20",
+  "i": 60,
+  "w": "is present with D",
+  "rule": "R7",
+  "why": "own 2 (is present), earlier 2 (with D): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83b20",
+  "i": 63,
+  "w": "per se others after",
+  "rule": "R1",
+  "why": "καθ' αὑτά is 'per se'; 'but some' is 83b19, 'are' supplied; no earlier line's words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83b25",
+  "i": 63,
+  "w": "one thing be predicated",
+  "rule": "R1",
+  "why": "ἓν καθ' ἑνὸς is 'one thing ... of one'; 'Neither' is οὔτ' of 83b24; own 6 (one thing be predicated of one), earlier 1 (upwards): stays",
+  "settled": true,
+  "better": null
+ }
+]
