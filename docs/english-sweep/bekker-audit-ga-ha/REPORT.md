@@ -47,9 +47,12 @@ A fresh reader, no options shown, settled numbers at random, scored on the day.
 | Generation 2, after the close R7 numbers were reread | 60 | 52 | **4 (6.7%)**: 747b30, 748a30, 757a30, 765b10 |
 | Generation 3, after the close R6 numbers were reread | 60 | 54 | **3 (5.0%)**: 744a25, 751b1, 757b25 |
 | History 1 | 100 | 90 | 4 (4.0%): 513b25, 515a20, 535a20, 577b1 |
+| Generation, **a different model** | 60 | 51 | 1 (1.7%): 747a1 |
+| History, **a different model** | 60 | 50 | 3 (5.0%): 489b35, 495a1, 582a25 |
 
 - Over the three checks of the Generation, 7 of 180 are apart (3.9%), but the last two were over the 4 percent line. Say so when it is used.
-- Of the eleven, ten are numbers that had already gone to a third reading or a reread; only 751b1 rested on the first two readings alone. So the plain numbers hold, and the close ones stay close however often they are read.
+- The different model's four are three to five words out: two are column starts where it doubts R3's word, one is a close R7 count, one is the last word of a sentence (582a25).
+- Of the eleven in the first four checks, ten are numbers that had already gone to a third reading or a reread; only 751b1 rested on the first two readings alone. So the plain numbers hold, and the close ones stay close however often they are read.
 - What was done about it: the numbers where R7 turns on a few words were read again by two fresh readers with the count spelled out (178 in the Generation; 57 in the History, in books 1 to 3, whose readers had
   not had that count). So were those where R6 does (24 and 50). After check 2, the R6 reread changed next to nothing. No further pattern was found. 757b25 was made unsettled after check 3. The others stand; 765b10 and 577b1
   have the readers' other word noted.
