@@ -1,7 +1,7 @@
 """Where every English number stands in a built corpus, against the proposals and against another build.
 
 usage (repo root, after the build):
-  uv run --project pipeline python docs/bekker-rehearsal/landed.py BEFORE AFTER [--out changes.tsv]
+  uv run --project pipeline python docs/bekker-rehearsal/landed.py BEFORE AFTER [--out changes.tsv] [--compare]
 BEFORE and AFTER are copies of build/dist (main's, and the one with the numbers in). AFTER is measured
 against sources/<dir>/anchors.yaml as it stands. Exits 1 if a number is missing, doubled, off its word or
 out of an order the manifest declares, if a translation's words are not the source's, or if it examined nothing.
@@ -77,10 +77,13 @@ def carry(a, b):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('before'); ap.add_argument('after'); ap.add_argument('--out')
+    ap.add_argument('--compare', action='store_true', help='only compare the two builds: after a repair, before the numbers')
     a = ap.parse_args()
     doc, files = A.load_config()
+    files = [] if a.compare else files
     faults, rows, seen, audited = [], [], 0, {}
-    print(f"{'translation':16}{'proposed':>9}{'landed':>8}{'missing':>8}{'doubled':>8}{'off':>5}{'order':>6}{'others':>7}")
+    if files:
+        print(f"{'translation':16}{'proposed':>9}{'landed':>8}{'missing':>8}{'doubled':>8}{'off':>5}{'order':>6}{'others':>7}")
     built = {}
     for f in files:
         man = yaml.safe_load(Path('manifests', f['manifest']).read_text(encoding='utf-8'))
@@ -161,7 +164,7 @@ def main():
             print('   ', *r)
     if a.out:
         Path(a.out).write_text('\n'.join(['work\tslot\tnumber\twhat\tproposed\tletters before, then\tnow\tstands at'] + ['\t'.join(r) for r in rows]) + '\n', encoding='utf-8')
-    if not seen or not works:
+    if not works or not (seen or a.compare):
         faults.append('examined nothing')
     print(f'{seen} numbers examined; {len(faults)} faults', *faults, sep='\n  ')
     sys.exit(bool(faults))

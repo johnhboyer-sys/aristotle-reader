@@ -75,12 +75,10 @@ def _resolve_anchors(rel: str, chunks: list[dict],
             if n is not None and r["from"] <= n <= r["to"]:
                 column, n = r["column"], n + FOREIGN
                 break
-        hit = None
-        for i in by_col.get(column, []):
-            off = _find_phrase(chunks[i]["text"], phrase)
-            if off >= 0:
-                hit = (chunks[i]["id"], off)
-                break
+        # The whole phrase first, in every chunk of the column: two books can share
+        # one, and a phrase's first words can recur in the book before.
+        hit = next(((chunks[i]["id"], off) for whole in (True, False) for i in by_col.get(column, [])
+                    if (off := _find_phrase(chunks[i]["text"], phrase, whole)) >= 0), None)
         if not hit and n is not None:
             for i in by_col.get(column, []):
                 off = _pin_across_cut(chunks, i, phrase, n)
@@ -142,7 +140,7 @@ def _pin_across_cut(chunks: list[dict], i: int, phrase: str, n: int) -> int | No
 _BEKKER = re.compile(r"^(\d{1,4}[ab])(\d{1,3})$")
 
 
-def _find_phrase(text: str, phrase: str) -> int:
+def _find_phrase(text: str, phrase: str, whole: bool = False) -> int:
     """Offset of `phrase` in `text`, falling back to progressively shorter
     word-prefixes when the full phrase isn't found verbatim — e.g. when the
     proportional column cut split the anchor phrase across two chunks. Returns
@@ -155,12 +153,13 @@ def _find_phrase(text: str, phrase: str) -> int:
     on `\\s+` between words fixes 66 of the 68 anchors that genuinely failed to
     resolve corpus-wide (HA 24, Phys 24, DA 8, Mete 3, ...), which were being
     written off as column straddles. The remaining 2 are real straddles.
+    With `whole` no shorter prefix is tried.
     """
     off = text.find(phrase)
     if off >= 0:
         return off
     words = phrase.split()
-    for k in (None, 8, 6, 5, 4):
+    for k in (None,) if whole else (None, 8, 6, 5, 4):
         part = words if k is None else words[:k]
         if k is not None and len(words) <= k:
             continue
