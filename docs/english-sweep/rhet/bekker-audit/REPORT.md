@@ -73,8 +73,8 @@ A fresh reader took 60 settled numbers at random, with no options shown. Rates a
 
 ## What ends a Greek sentence
 
-`ticks.json` has the script's place both ways: `rules` counts `.`, the raised dot (U+0387) and the question mark (U+037E), also after a closing bracket or quotation mark;
-`rules_full` counts full stops only, as the shared code does. The two differ on 96 numbers in Roberts (44 by over two words) and 92 in Freese (37). Where they
+`result.json` has the script's place both ways: `script` counts `.`, the raised dot (U+0387) and the question mark (U+037E), also after a closing bracket or quotation mark;
+`script_full_stops` counts full stops only, as the shared code does. The two differ on 96 numbers in Roberts (44 by over two words) and 92 in Freese (37). Where they
 differ, counting every stop is nearer the settled place on 84 and further on 12 in Roberts, nearer on 77 and further on 13 in Freese. The readers
 themselves counted every stop, so this favours it and is no proof.
 
