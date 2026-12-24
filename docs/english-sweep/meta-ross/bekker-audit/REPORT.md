@@ -87,7 +87,7 @@ Run through the text stage of `claude/ross-moved-lines` (74e417d) with `anchor_c
 unchanged at 112,107 words. The one number left over is 1063b35, estimated, on an empty Greek line. On main the four at 1029b cannot be shown: Ross has 1029b3-12 at the end of VII.3, before 1029b1 at the start of
 VII.4, and there the pipeline cannot open a column twice.
 
-The phrases at 1012b35, 1048a1 and 1084a25 hold misprints that `claude/english-text-faults` mends. They need setting again once that is merged; until then they match the text as it is.
+The phrases at 1012b35, 1048a1 and 1084a25 cover words that `claude/english-text-faults` mends. They need setting again once that is merged; until then they match the text as it is.
 
 The chapters also part differently at 1069b3-7: the Greek file ends XII.1 at 1069b7, Ross opens XII.2 at 1069b3. The audit reads those lines with XII.2.
 
