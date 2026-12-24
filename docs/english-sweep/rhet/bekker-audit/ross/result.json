@@ -2557,10 +2557,14 @@
 "chapter": "1.4",
 "i": 301,
 "rule": "R6",
-"how": "two",
-"why": "ἐπισκευάζων = we shall be re-fashioning; clause start; the earlier 'passing' words are not the majority",
+"how": "unsettled",
+"why": "R6: the clause opens with this line's verb, for we shall be re-fashioning; two readers here, two on re-fashioning",
 "rules_word": 301,
-"better": null,
+"better": {
+"i": 305,
+"w": "re-fashioning them",
+"why": "R1: ἐπισκευάζων = re-fashioning, the line's first word"
+},
 "free": false,
 "readers": [
 301,

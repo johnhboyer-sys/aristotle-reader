@@ -26,5 +26,5 @@ for s in ('ross', 'english'):
                 if cs: cur = cs[-1][1]
     assert all(len(seg[k]) == len(C[k]['words']) for k in C) or bad, [k for k in C if len(seg[k]) != len(C[k]['words'])]
     off = [(r['n'], seg[r['chapter']][r['i']]) for r in R if seg[r['chapter']][r['i']] != re.match(r'\d+[ab]', r['n']).group()]
-    print(s, n, 'words;', len(R), 'places;', len(off), 'on a word the site files under another column', off[:12])
+    print(s, n, 'words;', len(R), 'places;', len(off), 'on a word the site files under another column', len([x for x in off if re.fullmatch(r"\d+[ab]1", x[0])]), "of them a column start")
 print('texts the same' if not bad else f'{bad} chapters differ'); sys.exit(bool(bad))

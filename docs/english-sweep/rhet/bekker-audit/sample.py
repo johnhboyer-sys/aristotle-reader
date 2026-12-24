@@ -8,6 +8,7 @@ if '--score' in sys.argv:
     for r in pick:
         y = Y[r['n']]; ys = [y['i']] + ([y['objection']['i']] if y.get('objection') and r['how'].startswith('R3') else []); d = min(abs(i - r['i']) for i in ys); w = C[r['chapter']]['words']
         if d > 2: bad.append(r); print(r['n'], r['how'], r['rule'], r['i'], ' '.join(w[r['i']:r['i'] + 5]), '| fresh', y['rule'], y['i'], ' '.join(w[y['i']:][:5]), y['free'], '|', r['greek'], '|', y['why'], '|| ours:', r['why'])
+    import collections; k = collections.Counter(r['how'] for r in pick); m = collections.Counter(r['how'] for r in bad); print('apart, by how settled:', {q: f'{m[q]} of {k[q]}' for q in k}, '; counted as agreeing by the objection to R3:', [r['n'] for r in pick if r not in bad and abs(Y[r['n']]['i'] - r['i']) > 2])
     print(f"same word {sum(Y[r['n']]['i'] == r['i'] for r in pick)}, within 2 {len(pick) - len(bad)}, apart {len(bad)} of {len(pick)}"); sys.exit()
 if SL == 'english' and Q == 's1': pick = sorted(pick + [R[pos['1365b20']]] * (R[pos['1365b20']] not in pick), key=lambda r: pos[r['n']])      # beside the sample: it has had one reader only
 out = []
