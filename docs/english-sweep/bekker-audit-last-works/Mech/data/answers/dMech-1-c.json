@@ -1,0 +1,51 @@
+[
+ {
+  "n": "847b15",
+  "i": 246,
+  "w": "one can move quite easily",
+  "rule": "R1",
+  "why": "κινεῖ, among the first words, comes first; own 5, earlier 5 (in spite of the additional): a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "853a20",
+  "i": 24,
+  "w": "Is it because the wedge",
+  "rule": "R7",
+  "why": "from 'and masses' (6): own 7, earlier 10 (can be split; with a wedge, which is a small): moves; ἢ διότι follows",
+  "free": false,
+  "objection": {
+   "i": 6,
+   "w": "and masses can be split",
+   "why": "καὶ μεγέθη, the line's opening, has a clear place here, and most of the line's English follows it"
+  }
+ },
+ {
+  "n": "853b5",
+  "i": 150,
+  "w": "is passed on to it",
+  "rule": "R1",
+  "why": "παρὰ τῆς ἑτέρας ἐπιβληθῇ = is passed on from the other; 'when' is ὅταν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "855b1",
+  "i": 137,
+  "w": "the paths along which",
+  "rule": "R1",
+  "why": "αἱ γραμμαί = the paths; R3 gives 142 'roll', inside a phrase that renders the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "855b15",
+  "i": 330,
+  "w": "a path equal to that",
+  "rule": "R1",
+  "why": "τῷ ὅλῳ κύκλῳ ἴσην = a path equal to that of the other whole circle",
+  "free": false,
+  "objection": null
+ }
+]

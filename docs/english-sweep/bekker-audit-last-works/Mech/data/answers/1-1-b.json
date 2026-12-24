@@ -1,0 +1,983 @@
+[
+ {
+  "n": "847a11",
+  "i": 0,
+  "w": "Our wonder is excited",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "847a15",
+  "i": 45,
+  "w": "for she always follows",
+  "rule": "R1",
+  "why": "γὰρ φύσις ἀεὶ = for she always; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "847a20",
+  "i": 102,
+  "w": "of the poet",
+  "rule": "R1",
+  "why": "Ἀντιφῶν ὁ ποιητής = of the poet Antiphon; \"The words\" is ἐποίησεν, line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "847a25",
+  "i": 154,
+  "w": "not quite identical",
+  "rule": "R1",
+  "why": "οὔτε ταὐτά = not identical; only προβλήμασιν comes late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "847b11",
+  "i": 195,
+  "w": "of a mechanical kind",
+  "rule": "R1",
+  "why": "ἐν τῷ γένει τούτῳ; R7: own 4 (of a mechanical kind), earlier 2 (are included): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "847b15",
+  "i": 254,
+  "w": "spite of the additional",
+  "rule": "R4",
+  "why": "τοῦ μοχλοῦ βάρος comes last; 232 + round(14/19 x 30)",
+  "free": false,
+  "objection": {
+   "i": 246,
+   "w": "one can move quite",
+   "why": "κινεῖ θᾶττον is this line's; its English begins with this clause, and 254 splits \"in spite of\""
+  }
+ },
+ {
+  "n": "847b20",
+  "i": 317,
+  "w": "For to begin with",
+  "rule": "R1",
+  "why": "εὐθὺς γὰρ = For to begin with",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "847b25",
+  "i": 373,
+  "w": "the concave and",
+  "rule": "R1",
+  "why": "τὸ κοῖλον = the concave",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "848a1",
+  "i": 426,
+  "w": "they can pass",
+  "rule": "R3",
+  "why": "407 + round(12/31 x 49)",
+  "free": false,
+  "objection": {
+   "i": 431,
+   "w": "other extreme",
+   "why": "ἄκρων ὁποτερονοῦν = other extreme; \"before they can pass\" is the line before"
+  }
+ },
+ {
+  "n": "848a5",
+  "i": 481,
+  "w": "for it moves simultaneously",
+  "rule": "R6",
+  "why": "ἅμα = simultaneously; for, it moves are this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "848a10",
+  "i": 544,
+  "w": "from that position",
+  "rule": "R2",
+  "why": "ἐντεῦθεν = from that position; nothing of the line before follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "848a15",
+  "i": 604,
+  "w": "since no two points",
+  "rule": "R1",
+  "why": "διὰ τὸ = since",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "848a20",
+  "i": 655,
+  "w": "in two contrary forms",
+  "rule": "R1",
+  "why": "τὰς ἐναντίας κινήσεις; clause opens with διὰ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "848a25",
+  "i": 708,
+  "w": "iron which they make",
+  "rule": "R4",
+  "why": "τοῖς ἱεροῖς comes last; 651 + round(48/56 x 66)",
+  "free": false,
+  "objection": {
+   "i": 703,
+   "w": "the wheels of brass",
+   "why": "τροχίσκους χαλκοῦς is this line's and its English begins here"
+  }
+ },
+ {
+  "n": "848a30",
+  "i": 763,
+  "w": "The circle",
+  "rule": "R6",
+  "why": "κινηθήσεται = will move; The circle therefore is this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "848a35",
+  "i": 827,
+  "w": "and hiding the principle",
+  "rule": "R7",
+  "why": "own 2 (Mechanicians, peculiarity), earlier 7 (seizing on this inherent, of the circle): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "848b1",
+  "i": 0,
+  "w": "First, then, a question",
+  "rule": "R3",
+  "why": "sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "848b5",
+  "i": 50,
+  "w": "when the near radius",
+  "rule": "R4",
+  "why": "αὐτῇ ἰσχύϊ κινουμένης comes last; 24 + round(18/25 x 36)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "848b10",
+  "i": 120,
+  "w": "the radius undergoes two",
+  "rule": "R1",
+  "why": "ἡ γράφουσα = the radius; R7: own 2, earlier 1 (undergoes): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "848b15",
+  "i": 176,
+  "w": "and let A be",
+  "rule": "R1",
+  "why": "καὶ τὸ μέν = and let A",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "848b20",
+  "i": 227,
+  "w": "small parallelogram is similar",
+  "rule": "R1",
+  "why": "μικρόν = small, its article is in the line before; R7: own 2, earlier 2 (is similar): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "848b25",
+  "i": 298,
+  "w": "moved according to",
+  "rule": "R2",
+  "why": "φέρεσθαι λόγον; R5: under 8 earlier words; R7: own 5, earlier 3 (of the sides), \"of the parallelogram\" supplied: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "848b30",
+  "i": 371,
+  "w": "the proportion of",
+  "rule": "R5",
+  "why": "three words close the sentence, 9 earlier words follow; 348 + round(13/16 x 28)",
+  "free": false,
+  "objection": {
+   "i": 376,
+   "w": "for this has already",
+   "why": "371 stands in the English of λόγον, line before; τοῦτο γὰρ δέδεικται begins here"
+  }
+ },
+ {
+  "n": "848b35",
+  "i": 434,
+  "w": "proportion during any interval",
+  "rule": "R2",
+  "why": "λόγῳ = proportion; R7: own 4, earlier 4 (a curve is produced): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "849a1",
+  "i": 472,
+  "w": "perpendicular, so as",
+  "rule": "R3",
+  "why": "442 + round(25/33 x 40)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "849a5",
+  "i": 523,
+  "w": "along the diagonal",
+  "rule": "R2",
+  "why": "τὴν διάμετρον = along the diagonal",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "849a10",
+  "i": 587,
+  "w": "to happen in",
+  "rule": "R1",
+  "why": "συμβαίνειν = to happen; \"which seems\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "849a15",
+  "i": 642,
+  "w": "This is the case",
+  "rule": "R1",
+  "why": "τοῦτο = This; R7: own 4, earlier 2 (with every): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "849a20",
+  "i": 693,
+  "w": "of two radii",
+  "rule": "R4",
+  "why": "τὸ παρὰ φύσιν comes late; 689 + round(3/21 x 28)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "849a25",
+  "i": 748,
+  "w": "and MX",
+  "rule": "R7",
+  "why": "own 2 (and BE), earlier 4 (in the large circle): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "849a30",
+  "i": 801,
+  "w": "has been stated",
+  "rule": "R1",
+  "why": "εἴρηται = has been stated; \"as\" is ὥσπερ, line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "849a35",
+  "i": 848,
+  "w": "are equal",
+  "rule": "R2",
+  "why": "ΘΖ ἴσαι; ΘΖ is not a counted word, so the next one",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "849b1",
+  "i": 885,
+  "w": "radius A",
+  "rule": "R3",
+  "why": "883 + round(2/25 x 30)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "849b5",
+  "i": 935,
+  "w": "the two natural motions",
+  "rule": "R1",
+  "why": "τὸ κατὰ φύσιν = the two natural motions",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "849b10",
+  "i": 999,
+  "w": "the natural movement",
+  "rule": "R1",
+  "why": "ἐστι τὸ κατὰ φύσιν = the natural movement is; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "849b15",
+  "i": 1060,
+  "w": "And as HK",
+  "rule": "R6",
+  "why": "ὡς = as; And is this line's δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "849b20",
+  "i": 1130,
+  "w": "quicker by the same",
+  "rule": "R4",
+  "why": "ἰσχύος φέρεται θᾶττον comes after the rest; 1117 + round(8/21 x 33)",
+  "free": false,
+  "objection": {
+   "i": 1122,
+   "w": "the point further from",
+   "why": "τὸ πλέον ἀπέχον σημεῖον is this line's and its English begins here"
+  }
+ },
+ {
+  "n": "849b25",
+  "i": 1197,
+  "w": "the same weight",
+  "rule": "R1",
+  "why": "τοῦ αὐτοῦ βάρους; \"by\" is ἀπό, line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "849b30",
+  "i": 1255,
+  "w": "Whereas in the large",
+  "rule": "R7",
+  "why": "own 1 (invisible), earlier 3 (to the eye): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "849b35",
+  "i": 1309,
+  "w": "in weighing it",
+  "rule": "R1",
+  "why": "ἱστάντες = in weighing it; R7: own 3, earlier 2 (use contrivances): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850a1",
+  "i": 1364,
+  "w": "the part of",
+  "rule": "R3",
+  "why": "1363 + round(1/16 x 20)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850a3",
+  "i": 0,
+  "w": "How is it that",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850a5",
+  "i": 38,
+  "w": "if the cord",
+  "rule": "R1",
+  "why": "ἐάν = if; clause start after the comma",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850a10",
+  "i": 122,
+  "w": "since the weight",
+  "rule": "R1",
+  "why": "τοῦ βάρους = since the weight",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850a15",
+  "i": 185,
+  "w": "which was originally",
+  "rule": "R1",
+  "why": "ἦν = which was; R7: own 2, earlier 1 (originally): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850a20",
+  "i": 249,
+  "w": "cord is attached above",
+  "rule": "R1",
+  "why": "σπαρτίον ἔχῃ, its article is in the line before; R7: own 3, earlier 1 (above): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850a25",
+  "i": 327,
+  "w": "K",
+  "rule": "R2",
+  "why": "ΚΛΜ; R7: own 2 as counted (K, M), earlier 2 (the perpendicular): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850a30",
+  "i": 0,
+  "w": "Why is it that",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850a35",
+  "i": 86,
+  "w": "The fulcrum, then",
+  "rule": "R1",
+  "why": "τὸ γὰρ ὑπομόχλιον = The fulcrum",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850b1",
+  "i": 165,
+  "w": "so, as the weight",
+  "rule": "R3",
+  "why": "163 + round(1/14 x 34)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850b5",
+  "i": 231,
+  "w": "with the exertion",
+  "rule": "R1",
+  "why": "ἀπὸ τῆς αὐτῆς ἰσχύος; \"So\" is ὥστε, line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850b10",
+  "i": 0,
+  "w": "Why is it that",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850b15",
+  "i": 69,
+  "w": "the weight which he",
+  "rule": "R5",
+  "why": "four words close the sentence, 12 earlier words follow; 55 + round(11/15 x 19)",
+  "free": false,
+  "objection": {
+   "i": 74,
+   "w": "for then the radius",
+   "why": "69 stands in the English of βάρος κινεῖ, line before; μείζων γὰρ οὕτω begins here"
+  }
+ },
+ {
+  "n": "850b20",
+  "i": 128,
+  "w": "vessel. The ship",
+  "rule": "R2",
+  "why": "νεώς = vessel; its article is in the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850b25",
+  "i": 190,
+  "w": "and it displaces",
+  "rule": "R6",
+  "why": "διαιρεῖ = displaces; and is this line's δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850b28",
+  "i": 0,
+  "w": "Why is it that",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850b30",
+  "i": 32,
+  "w": "the strength of one",
+  "rule": "R1",
+  "why": "ἑνὸς ἀνθρώπου δυνάμεως; the rest of the line lies partly before, partly after",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "850b35",
+  "i": 90,
+  "w": "does not take",
+  "rule": "R1",
+  "why": "οὐ λαμβάνει = does not take; \"The rudder\" is the next line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851a1",
+  "i": 148,
+  "w": "sea; when the",
+  "rule": "R3",
+  "why": "138 + round(6/10 x 16)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851a5",
+  "i": 197,
+  "w": "causes an oblique motion",
+  "rule": "R6",
+  "why": "εἰς τὸ πλάγιον = oblique; causes is this line's ποιεῖ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851a10",
+  "i": 271,
+  "w": "and if it is",
+  "rule": "R6",
+  "why": "εἰ = if; and is this line's δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851a15",
+  "i": 336,
+  "w": "why the ship advances",
+  "rule": "R1",
+  "why": "(δι' ἣν) αἰτίαν = why",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851a20",
+  "i": 393,
+  "w": "be moved to",
+  "rule": "R1",
+  "why": "οὗ τὸ Δ μετακεκίνηται = be moved to Δ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851a25",
+  "i": 467,
+  "w": "The centre",
+  "rule": "R1",
+  "why": "ἔσται καὶ τὸ μέσον; R7: own 4, earlier 3 (have been displaced): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851a30",
+  "i": 545,
+  "w": "contributes nothing to",
+  "rule": "R4",
+  "why": "συμβάλλεται comes after \"as we saw above\"; 530 + round(13/31 x 35)",
+  "free": false,
+  "objection": {
+   "i": 540,
+   "w": "as we saw above",
+   "why": "ὥσπερ ἐλέχθη ἄνω is this line's and stands first in the English"
+  }
+ },
+ {
+  "n": "851a35",
+  "i": 622,
+  "w": "If the steersman",
+  "rule": "R1",
+  "why": "ἐὰν μέν = If",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851a38",
+  "i": 0,
+  "w": "Why is it that",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851a40",
+  "i": 28,
+  "w": "the mast is",
+  "rule": "R1",
+  "why": "ὁ ἱστός = the mast",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851b1",
+  "i": 42,
+  "w": "fulcrum, and the weight",
+  "rule": "R3",
+  "why": "25 + round(13/29 x 39)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851b5",
+  "i": 94,
+  "w": "from the mast-socket",
+  "rule": "R7",
+  "why": "own 1 (brings), earlier 5 (the sail also further away): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851b6",
+  "i": 0,
+  "w": "Why is it that",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851b10",
+  "i": 47,
+  "w": "the wind when it",
+  "rule": "R1",
+  "why": "ὄντι τῷ πνεύματι = the wind when it is",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851b15",
+  "i": 116,
+  "w": "Why is it that",
+  "rule": "R1",
+  "why": "Διὰ τί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851b20",
+  "i": 175,
+  "w": "the ground, the centre",
+  "rule": "R1",
+  "why": "τὸ ἐπίπεδον = the ground; as much of the line stands after as before",
+  "free": false,
+  "objection": {
+   "i": 168,
+   "w": "as does the",
+   "why": "ὥσπερ ὁ κεραμεικὸς τροχός is this line's; from here on only \"parallel to\" is not"
+  }
+ },
+ {
+  "n": "851b25",
+  "i": 233,
+  "w": "they only are in contact",
+  "rule": "R6",
+  "why": "κατὰ μικρὸν ἅπτεται; R7: own 5, earlier 3 (with it again): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851b30",
+  "i": 325,
+  "w": "but as soon as",
+  "rule": "R5",
+  "why": "two words close the sentence and 9 earlier words follow (divides ... of it)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851b35",
+  "i": 410,
+  "w": "just as bodies",
+  "rule": "R7",
+  "why": "own 1 (continual), earlier 2 (a ... motion): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "851b40",
+  "i": 487,
+  "w": "to the diameter",
+  "rule": "R2",
+  "why": "πρὸς τὴν διάμετρον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852a1",
+  "i": 508,
+  "w": "is greater; for",
+  "rule": "R3",
+  "why": "493 + round(6/7 x 17)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852a5",
+  "i": 594,
+  "w": "for circular objects",
+  "rule": "R7",
+  "why": "own 7 (or with the motion of a pulley), earlier 16 (the circle ... inclination): moves; not R5, those words are of lines before the last",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852a10",
+  "i": 685,
+  "w": "when they move it",
+  "rule": "R7",
+  "why": "own 5 (those who move, move it), earlier 13 (a circle, when it has ... its own): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852a14",
+  "i": 0,
+  "w": "How is it that",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852a15",
+  "i": 24,
+  "w": "Why, for example",
+  "rule": "R7",
+  "why": "from \"more easily\" 8: own 6 (more easily and quickly, drawn along), earlier 7 or more (lifted or, by circles of large circumference): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852a20",
+  "i": 77,
+  "w": "are more accurate",
+  "rule": "R2",
+  "why": "ἀκριβέστερα εἶναι = are more accurate",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852a23",
+  "i": 0,
+  "w": "Why is it that",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852a25",
+  "i": 29,
+  "w": "and lighter is",
+  "rule": "R4",
+  "why": "βαρύτερον, μεῖζον come last; 17 + round(8/16 x 23), 11.5 taken up",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852a29",
+  "i": 0,
+  "w": "Why is it that",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852a30",
+  "i": 13,
+  "w": "than on carts",
+  "rule": "R1",
+  "why": "ἢ ἐπὶ τῶν ἁμαξῶν = than on carts",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852a35",
+  "i": 80,
+  "w": "where the ground",
+  "rule": "R1",
+  "why": "τῇ κάτω χώρᾳ = where the ground ... below",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852a38",
+  "i": 0,
+  "w": "Why is it that",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852b1",
+  "i": 27,
+  "w": "his hand than",
+  "rule": "R3",
+  "why": "15 + round(7/12 x 21)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852b5",
+  "i": 88,
+  "w": "before he lets",
+  "rule": "R2",
+  "why": "ἀφίησιν = before he lets it go",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852b10",
+  "i": 170,
+  "w": "is short as compared",
+  "rule": "R7",
+  "why": "own 2 (a cast), earlier 3 (from the hand): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852b11",
+  "i": 0,
+  "w": "Why is it that",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852b15",
+  "i": 48,
+  "w": "radii? For",
+  "rule": "R2",
+  "why": "(αἱ ἐκ) τοῦ κέντρου = radii",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852b20",
+  "i": 112,
+  "w": "windlasses the part",
+  "rule": "R1",
+  "why": "ὄνοις = windlasses",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852b22",
+  "i": 0,
+  "w": "Why is it that",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852b25",
+  "i": 52,
+  "w": "and places",
+  "rule": "R7",
+  "why": "own 2 (one leans), earlier 3 (upon the ground), \"a piece of wood\" supplied: moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852b29",
+  "i": 0,
+  "w": "Why is it that",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852b30",
+  "i": 10,
+  "w": "are round, though",
+  "rule": "R1",
+  "why": "εἰσίν = are; R7: own 1, earlier 1 (round): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "852b35",
+  "i": 98,
+  "w": "greater space in",
+  "rule": "R4",
+  "why": "ἴσῳ χρόνῳ comes after \"traverses a greater space\"; 93 + round(3/9 x 14)",
+  "free": false,
+  "objection": {
+   "i": 95,
+   "w": "which traverses a greater",
+   "why": "μείζω διεξιόν is this line's and its English begins here; 98 stands inside the phrase"
+  }
+ },
+ {
+  "n": "853a1",
+  "i": 169,
+  "w": "the sea moves",
+  "rule": "R3",
+  "why": "162 + round(4/22 x 36)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "853a5",
+  "i": 0,
+  "w": "Why is it that",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "853a10",
+  "i": 68,
+  "w": "of it, then",
+  "rule": "R1",
+  "why": "αὐτοῦ = of it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "853a15",
+  "i": 134,
+  "w": "If, then, the lever",
+  "rule": "R7",
+  "why": "own 1 (lever), earlier 5 (must be subject to pressure): moves",
+  "free": false,
+  "objection": null
+ }
+]
