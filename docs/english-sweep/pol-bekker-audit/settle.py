@@ -83,9 +83,9 @@ if miss: bad.append(f'Greek lines with no number: {miss}')
 if len(set(ns)) != len(ns): bad.append('a number twice')
 if [IX[n] for n in ns] != sorted(IX[n] for n in ns): bad.append('not in Bekker order')
 back = [(p['n'], p['i'], p['how'], r['n'], r['i'], r['how']) for p, r in zip([x for x in rows if x['how'] != 'no English'], [x for x in rows if x['how'] != 'no English'][1:]) if p['chapter'][0] == r['chapter'][0] and r['g'] <= p['g']]
-MV = {r['n'] for r in rows if r['how'] == 'moved line'}; seen = {n for n in MV if any(p[0] == n for p in back)}
+MV = {r['n'] for r in rows if r['how'] == 'moved line'}; seen = {n for n in MV if any(n in (p[0], p[3]) for p in back)}
 if MV - seen: bad.append(f'declared as moved, but in order: {MV - seen}')
-back = [x for x in back if x[0] not in MV]
+back = [x for x in back if x[0] not in MV and x[3] not in MV]
 if back: bad.append(f'runs backwards or shares a word: {back}')
 for r in rows:
     if r['n'] not in [g[0] for g in C[r['chapter']]['greek']] and 'chapter break' not in r['how'] and 'chapter' not in LATER.get(r['n'], {}): bad.append(f"{r['n']} is not in chapter {r['chapter']}")
