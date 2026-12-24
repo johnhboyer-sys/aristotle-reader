@@ -44216,42 +44216,6 @@
   {
    "work": "GC",
    "book": 1,
-   "column": "325a",
-   "find": "\"one\": on the contrary, it is",
-   "replace": "\"one\": on the 'contrary, it is",
-   "source": "bwb_Y0-EGZ-910 and worksofaristotle0002unse_a5k0 (Joachim, De Generatione et Corruptione, Works vol. II, Oxford 1930), GC 325a30",
-   "dir": "gc-joachim",
-   "kind": "punctuation",
-   "confidence": "scan-agrees",
-   "note": "a quotation mark or stop lost or astray in our copy (2026-12-24)"
-  },
-  {
-   "work": "GC",
-   "book": 1,
-   "column": "325a",
-   "find": "a \"one\": that is",
-   "replace": "a \"one\": 'that is",
-   "source": "bwb_Y0-EGZ-910 and worksofaristotle0002unse_a5k0 (Joachim, De Generatione et Corruptione, Works vol. II, Oxford 1930), GC 325a36",
-   "dir": "gc-joachim",
-   "kind": "punctuation",
-   "confidence": "scan-agrees",
-   "note": "a quotation mark or stop lost or astray in our copy (2026-12-24)"
-  },
-  {
-   "work": "GC",
-   "book": 1,
-   "column": "325b",
-   "find": "\"passion\" take place in",
-   "replace": "\"passion\" take 'place in",
-   "source": "bwb_Y0-EGZ-910 and worksofaristotle0002unse_a5k0 (Joachim, De Generatione et Corruptione, Works vol. II, Oxford 1930), GC 325b3",
-   "dir": "gc-joachim",
-   "kind": "punctuation",
-   "confidence": "scan-agrees",
-   "note": "a quotation mark or stop lost or astray in our copy (2026-12-24)"
-  },
-  {
-   "work": "GC",
-   "book": 1,
    "column": "325b",
    "find": "preceding treatise.' But with",
    "replace": "preceding treatise. But with",
@@ -44470,11 +44434,11 @@
    "book": 2,
    "column": "336b",
    "find": "'originative source. 'God therefore",
-   "replace": "'originative source. God therefore",
+   "replace": "'originative source'. God therefore",
    "source": "bwb_Y0-EGZ-910 and worksofaristotle0002unse_a5k0 (Joachim, De Generatione et Corruptione, Works vol. II, Oxford 1930), GC 336b30",
    "dir": "gc-joachim",
    "kind": "punctuation",
-   "confidence": "scan-agrees",
+   "confidence": "print-checked",
    "note": "a quotation mark or stop lost or astray in our copy (2026-12-24)"
   },
   {
@@ -44541,12 +44505,12 @@
    "work": "Meta",
    "book": 4,
    "column": "1012a",
-   "find": "says that all things",
-   "replace": "says that 'all things",
+   "find": "says that all things are true and all are false also",
+   "replace": "says that 'all things are true and all are false' also",
    "source": "worksofaristotle0008wdro_z2x3 and worksofaristotle0008wdro_h7t3 (W. D. Ross, Metaphysica, Oxford 1928 2nd ed.), Meta 1012a35",
    "dir": "meta-ross",
    "kind": "punctuation",
-   "confidence": "scan-agrees",
+   "confidence": "print-checked",
    "note": "a quotation mark or stop lost or astray in our copy (2026-12-24)"
   },
   {
@@ -44740,6 +44704,30 @@
    "kind": "dropped words",
    "confidence": "print-checked",
    "note": "words lost from our copy; the first sweep had cut this 'in', which the print has in italics and the scan's text misreads (2026-12-24)"
+  },
+  {
+   "work": "GC",
+   "book": 1,
+   "column": "325a",
+   "find": "it is a many\" infinite",
+   "replace": "it is a \"many\" infinite",
+   "source": "bwb_Y0-EGZ-910 and worksofaristotle0002unse_a5k0 (Joachim, De Generatione et Corruptione, Works vol. II, Oxford 1930), GC 325a30",
+   "dir": "gc-joachim",
+   "kind": "punctuation",
+   "confidence": "print-checked",
+   "note": "a quotation mark lost or astray in our copy (2026-12-24)"
+  },
+  {
+   "work": "Meta",
+   "book": 4,
+   "column": "1012b",
+   "find": "we said above,' not that",
+   "replace": "we said above, not that",
+   "source": "worksofaristotle0008wdro_z2x3 and worksofaristotle0008wdro_h7t3 (W. D. Ross, Metaphysica, Oxford 1928 2nd ed.), Meta 1012b6",
+   "dir": "meta-ross",
+   "kind": "punctuation",
+   "confidence": "print-checked",
+   "note": "a quotation mark lost or astray in our copy (2026-12-24)"
   }
  ]
 }

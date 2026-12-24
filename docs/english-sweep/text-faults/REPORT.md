@@ -1,7 +1,7 @@
 # Faults in the English texts, mended against the prints (2026-12-24)
 
 The Bekker audits listed words lost, repeated or garbled in our copies. Each was looked up in a scan of the printed book; then every translation was
-compared with its print, stops and list numbers included. **591 places mended in 33 translations** (357 to begin with, 59 after the last works' faults came in, 175 after the Organon's and Poetics' lists: see "The second look" and "The third"), each with its scan in
+compared with its print, stops and list numbers included. **590 places mended in 33 translations** (357 to begin with, 59 after the last works' faults came in, 174 after the Organon's and Poetics' lists: see "The second look" and "The third"), each with its scan in
 `sources/english-corrections.json`. Not deployed.
 
 ## Counts
@@ -63,9 +63,10 @@ Jowett "guardhouses", "taxpayers": about 60 places). Printer's slips kept in Bou
 
 The lists for the Topics, Sophistical Refutations and Poetics (`claude/bekker-audit-physics-caelo`, `bekker-audit-top-se-poet/FAULTS.md`), and two places in the De Interpretatione.
 
-- **Quotation marks: 163 places.** The archive's copy lost many opening marks and turned footnote numbers into closing ones. Each word's marks were set
+- **Quotation marks: 162 places.** The archive's copy lost many opening marks and turned footnote numbers into closing ones. Each word's marks were set
   against two scans, in every translation that has two; a change was taken only where both agree *and* it repairs an unpaired mark in our text.
-  Unpaired marks in the Topics fell from 98 to 32, the Refutations 53 to 30, Joachim 69 to 31. What is left is partly double marks for verse, set the archive's way (Rhetoric, Politics), and partly not settled.
+  Unpaired marks in the Topics fell from 98 to 32, the Refutations 53 to 30, Joachim 69 to 31. Every added mark was then checked for its partner; that showed one half-mended pair (Meta. 1012a35, now closed) and three marks
+  in Joachim's quotation from Leucippus (GC I.8) that the print only repeats at the head of each line, withdrawn. What is left is partly double marks for verse, set the archive's way (Rhetoric, Politics), and partly not settled.
 - **De Interpretatione 10 and 13: the tables.** Our copy ran straight across the two columns ("that it that it should be. should be.") and drew the diagonals with strokes and an X. The words now stand column by column, as printed.
   `table.py`, run after `level.py --record`, sends each Greek word to its own column.
 - **Letters lost:** "A" three times in the Refutations (17, 19, 30) and once in 6; β in Topics VII.3 (written b, as our copy writes α a).
@@ -190,7 +191,7 @@ Ellis's were not dashes. His print has a semicolon or colon in those places (18 
 
 ## Checks
 
-- The new parse is the old one with exactly the 591 recorded changes (`../apply/verify.py`).
+- The new parse is the old one with exactly the 590 recorded changes (`../apply/verify.py`).
 - Pipeline tests 4,776 passed. Scripts 321 passed. App 255 passed, 1 failed; shared 2,205 passed, 4 failed: all five want the whole built corpus or `/private/tmp` (HANDOFF-ENGLISH 8). Two timing tests failed under load and pass alone.
 - The 26 works touched were built before and after (`check_build.py`): 1.84 million English words, 34,791 markers, Greek and all else the same. The full site and link gate were not run.
 - Three placed numbers changed because the column starts are estimates that snap to a full stop: APr. 54a35 now stands on its phrase; **APo. 83b5 lost its place and is estimated** (the false stop we removed had held it); Phys. 226b35, never on its phrase, fell on another sentence. The audits' own column starts cure all three.
