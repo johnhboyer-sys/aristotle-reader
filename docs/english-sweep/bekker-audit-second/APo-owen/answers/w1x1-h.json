@@ -37,10 +37,10 @@
  },
  {
   "n": "71b30",
-  "i": 67,
-  "w": "and prior causes indeed",
-  "rule": "R7",
-  "why": "own 3 (they must be), earlier 4 (causes and more known): moves",
+  "i": 60,
+  "w": "they must be causes",
+  "rule": "R1",
+  "why": "own 3 (they must be), earlier 4 (causes, and more known), but only 'and prior' (2 own words) follows before the semicolon, so R7 cannot move",
   "settled": true,
   "better": null
  },
