@@ -1,0 +1,567 @@
+[
+ {
+  "n": "86a35",
+  "i": 99,
+  "w": "or premises is superior",
+  "rule": "R2",
+  "why": "line finishes the sentence with 'or premises'; own 2, earlier 2 (is superior): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "86b1",
+  "i": 181,
+  "w": "B, C and D",
+  "rule": "R1",
+  "why": "Β Γ Δ; own 4, earlier 2 (the demonstration), the rest supplied: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "86b5",
+  "i": 254,
+  "w": "and that by which",
+  "rule": "R6",
+  "why": "δι' οὗ is 'that by which', and δέ 'and' opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "86b10",
+  "i": 331,
+  "w": "Further, since it has",
+  "rule": "R1",
+  "why": "Ἔτι ἐπειδή opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "86b15",
+  "i": 389,
+  "w": "can never be more",
+  "rule": "R1",
+  "why": "ἀδύνατον πλείους is 'can never be more'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "86b20",
+  "i": 452,
+  "w": "must be affirmative when",
+  "rule": "R1",
+  "why": "κατηγορικόν ... κεῖται is 'must be affirmative'; 'and D' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "86b25",
+  "i": 508,
+  "w": "but in negative syllogisms",
+  "rule": "R6",
+  "why": "τοῦ δὲ στερητικοῦ, the clause opening with 'but'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "86b30",
+  "i": 574,
+  "w": "and convincing than the",
+  "rule": "R2",
+  "why": "καὶ πιστοτέρα; βελτίων is passed over in the English",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "86b35",
+  "i": 633,
+  "w": "and affirmation is prior",
+  "rule": "R1",
+  "why": "καὶ προτέρα ἡ κατάφασις",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87a1",
+  "i": 688,
+  "w": "Since the affirmative argument",
+  "rule": "R1",
+  "why": "Ἐπεί opens the chapter",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87a5",
+  "i": 734,
+  "w": "When terms are thus",
+  "rule": "R1",
+  "why": "οὕτω ληφθέντων opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87a10",
+  "i": 800,
+  "w": "impossible. Hence the conclusion",
+  "rule": "R2",
+  "why": "ἀδύνατον closes the sentence; no earlier words after it",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87a15",
+  "i": 865,
+  "w": "the conclusion that C",
+  "rule": "R1",
+  "why": "τὸ συμπέρασμα; 'When' is ὅταν of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87a20",
+  "i": 943,
+  "w": "the proposition B is",
+  "rule": "R1",
+  "why": "τὸ δὲ Α τῷ Β",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87a25",
+  "i": 1021,
+  "w": "one another. If then",
+  "rule": "R2",
+  "why": "ἀλλήλας; 'to' is πρός of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87a30",
+  "i": 1090,
+  "w": "it is plainly superior",
+  "rule": "R1",
+  "why": "ἐστι βελτίων is 'it is ... superior'; nothing of the line follows, so no R7",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87a35",
+  "i": 1173,
+  "w": "What I mean by",
+  "rule": "R1",
+  "why": "the first words with English are λέγω δέ",
+  "free": false,
+  "text": "οἷον γεωμετρίας ἀριθμητική ('as arithmetic than geometry') has no English; Bouchier goes from 'a greater number' to 'What I mean'",
+  "objection": null
+ },
+ {
+  "n": "87a40",
+  "i": 1232,
+  "w": "One science differs from",
+  "rule": "R1",
+  "why": "ἐπιστήμη ἐστὶν ἑτέρας; own 4, earlier 1 (differs): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87b1",
+  "i": 1248,
+  "w": "and when the principles",
+  "rule": "R1",
+  "why": "μήθ' ἅτεραι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87b5",
+  "i": 1317,
+  "w": "It is possible to",
+  "rule": "R6",
+  "why": "the line opens the chapter; ἐγχωρεῖ is this line's",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87b10",
+  "i": 1410,
+  "w": "of B, and also",
+  "rule": "R1",
+  "why": "τοῦ Β καὶ τὸ Α",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87b15",
+  "i": 1484,
+  "w": "should be predicable of",
+  "rule": "R1",
+  "why": "κατὰ μηδετέρου λέγεσθαι is 'be predicable of the other'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87b20",
+  "i": 1538,
+  "w": "The fortuitous does not",
+  "rule": "R6",
+  "why": "τὸ ἀπὸ τύχης of the same line opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87b25",
+  "i": 1593,
+  "w": "in most cases only",
+  "rule": "R1",
+  "why": "ἐπὶ τὸ πολύ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87b30",
+  "i": 1649,
+  "w": "must indicate the existence",
+  "rule": "R1",
+  "why": "ἀναγκαῖον τόδε τι; 'an act of perception' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "87b35",
+  "i": 1752,
+  "w": "Even if we could",
+  "rule": "R7",
+  "why": "ἔστιν is in 'cannot': own 1, earlier 8 (acquire ... sense perception): moves",
+  "free": false,
+  "text": "ἀλλὰ δῆλον ὅτι has no English of its own",
+  "objection": null
+ },
+ {
+  "n": "87b40",
+  "i": 1825,
+  "w": "saw the earth shutting",
+  "rule": "R1",
+  "why": "ἑωρῶμεν ἀντιφράττουσαν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88a1",
+  "i": 1840,
+  "w": "of an eclipse. We",
+  "rule": "R2",
+  "why": "τῆς ἐκλείψεως closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88a5",
+  "i": 1915,
+  "w": "But the value of",
+  "rule": "R7",
+  "why": "from 'knowledge' own 4 (knowledge of the universal), earlier 6 (from repeated acts of sense perception): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88a10",
+  "i": 1975,
+  "w": "of any demonstrable thing",
+  "rule": "R1",
+  "why": "τῶν ἀποδεικτῶν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88a15",
+  "i": 2063,
+  "w": "and that the light",
+  "rule": "R7",
+  "why": "from 'we saw' own 2, earlier 4 (the burning-glass was porous): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88a20",
+  "i": 2131,
+  "w": "syllogisms are true, others",
+  "rule": "R1",
+  "why": "εἰσι τῶν συλλογισμῶν; own 2, earlier 1 (true): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88a25",
+  "i": 2199,
+  "w": "will become obvious; since",
+  "rule": "R2",
+  "why": "ἔσονται finishes the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88a30",
+  "i": 2277,
+  "w": "or an ox’",
+  "rule": "R1",
+  "why": "ἢ βοῦν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88a35",
+  "i": 2372,
+  "w": "to use them as",
+  "rule": "R1",
+  "why": "ἁρμόττειν is 'to use them'; only the one word μέσα comes later",
+  "free": true,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88b1",
+  "i": 2435,
+  "w": "resembling the proposition",
+  "rule": "R1",
+  "why": "οἷον is 'resembling'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88b5",
+  "i": 2499,
+  "w": "premises, and may become",
+  "rule": "R1",
+  "why": "προτάσεις closes the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88b10",
+  "i": 2559,
+  "w": "since the conclusions are",
+  "rule": "R7",
+  "why": "from 'limited' own 1, earlier 3 (cannot be identical): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88b15",
+  "i": 2628,
+  "w": "might be proved identical",
+  "rule": "R2",
+  "why": "γίγνεται ταὐτά closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88b20",
+  "i": 2700,
+  "w": "of an immediate premise",
+  "rule": "R2",
+  "why": "προτάσεως ἀμέσου closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88b25",
+  "i": 2790,
+  "w": "from them differ. This",
+  "rule": "R2",
+  "why": "τωνδὶ ταδί; the English runs the two halves together",
+  "free": true,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88b30",
+  "i": 2848,
+  "w": "Scientific knowledge and its",
+  "rule": "R1",
+  "why": "the line opens the chapter",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "88b35",
+  "i": 2901,
+  "w": "of the contingent with",
+  "rule": "R1",
+  "why": "τὰ δυνατὰ ἄλλως ἔχειν is 'the contingent', put before 'the necessary'",
+  "free": true,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "89a1",
+  "i": 2940,
+  "w": "Reason, Knowledge and Opinion",
+  "rule": "R1",
+  "why": "νοῦς καὶ ἐπιστήμη; 'Yet' is δέ of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "89a5",
+  "i": 2989,
+  "w": "with ordinary experience, which",
+  "rule": "R7",
+  "why": "from 'This view' own 2, earlier 3 (is in harmony): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "89a10",
+  "i": 3082,
+  "w": "whereas knowledge relates to",
+  "rule": "R6",
+  "why": "τοῦ δ' ἀναγκαίου ἐπιστήμην, the clause opening with 'whereas'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "89a15",
+  "i": 3150,
+  "w": "the former possess scientific",
+  "rule": "R1",
+  "why": "ἐκεῖνος οἶδε; 'If' is εἴπερ of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "89a20",
+  "i": 3254,
+  "w": "belong essentially and",
+  "rule": "R1",
+  "why": "ὑπάρχειν κατ' οὐσίαν; own 4, earlier 3 (to the subject): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "89a25",
+  "i": 3313,
+  "w": "their objects are similar",
+  "rule": "R1",
+  "why": "οὕτω καὶ ἐπιστήμη καὶ δόξα τοῦ αὐτοῦ; own 4, earlier 10 (in which ... similar), but only καὶ γάρ would be left to follow: stays",
+  "free": false,
+  "text": null,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "89a30",
+  "i": 3391,
+  "w": "a true opinion that",
+  "rule": "R6",
+  "why": "ἀληθῶς δοξάζειν of the same line opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "89a35",
+  "i": 3495,
+  "w": "such that its object",
+  "rule": "R1",
+  "why": "ὥστ' ἐνδέχεσθαι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "89b1",
+  "i": 3566,
+  "w": "was both contingent and",
+  "rule": "R1",
+  "why": "ἄλλως ἔχειν καὶ μὴ ἄλλως",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "89b5",
+  "i": 3622,
+  "w": "cannot but be",
+  "rule": "R1",
+  "why": "μὴ ἐνδέχεσθαι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "89b10",
+  "i": 3674,
+  "w": "Sagacity is a faculty",
+  "rule": "R1",
+  "why": "the line opens the chapter",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "89b15",
+  "i": 3770,
+  "w": "and minor of the",
+  "rule": "R4",
+  "why": "τὰ αἴτια τὰ μέσα comes last: 3766 + round(2/11 × 22)",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 3766,
+   "w": "On seeing the major",
+   "why": "the fraction falls inside τὰ ἄκρα; the sentence start is all this line's (ἰδὼν τὰ ἄκρα)"
+  }
+ },
+ {
+  "n": "89b20",
+  "i": 3850,
+  "w": "because it is true",
+  "rule": "R1",
+  "why": "διὰ τοῦ Β",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]

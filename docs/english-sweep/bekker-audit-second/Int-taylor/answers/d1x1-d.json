@@ -1,0 +1,61 @@
+[
+ {
+  "n": "18b30",
+  "i": 65,
+  "w": "will be casual but",
+  "rule": "R1",
+  "why": "ὁπότερ' ἔτυχεν εἶναι; the clause opens on 'that nothing' (μηδέν, 18b29), so no R6",
+  "settled": true,
+  "better": {
+   "i": 62,
+   "w": "in things generated will",
+   "why": "ἐν τοῖς γιγνομένοις is this line's too, and its English begins here"
+  }
+ },
+ {
+  "n": "19a1",
+  "i": 63,
+  "w": "more be or not",
+  "rule": "R1",
+  "why": "μᾶλλον is the first of the opening words in the English; 'be or not be' is supplied, so own 1 (more), earlier at most 1 (for): stays",
+  "settled": true,
+  "better": {
+   "i": 69,
+   "w": "ten thousand years than",
+   "why": "the line's opening words μυριοστὸν ἔτος stand here; 18b39 ends on εἰς"
+  }
+ },
+ {
+  "n": "22a20",
+  "i": 63,
+  "w": "not to be and",
+  "rule": "R1",
+  "why": "μὴ εἶναι; these words are set whole clauses before 22a19's 'follow that, it is not possible to be...', so the number stays on the line's true words rather than moving by R7",
+  "settled": true,
+  "better": null,
+  "moved": true,
+  "text": "Taylor has 'it is possible to be' where our Greek has τὸ ἀδύνατον εἶναι"
+ },
+ {
+  "n": "22b1",
+  "i": 65,
+  "w": "not necessary to be",
+  "rule": "R4",
+  "why": "'the negation' comes after most of the line's other English (the enunciation, it is not necessary to be); 60 + round(3/12 x 20) = 65",
+  "settled": true,
+  "better": {
+   "i": 61,
+   "w": "the enunciation it is",
+   "why": "the fraction falls inside the phrase; the line's own English begins here"
+  }
+ },
+ {
+  "n": "23a20",
+  "i": 63,
+  "w": "of other things as",
+  "rule": "R1",
+  "why": "τὰ ἄλλα, stepping back over 'of'; no R4, since most of the line does not stand before it (only 'it is necessary to consider')",
+  "settled": true,
+  "better": null
+ }
+]

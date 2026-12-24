@@ -1,0 +1,293 @@
+[
+ {
+  "n": "166a5",
+  "i": 64,
+  "w": "but he is well",
+  "rule": "R7",
+  "why": "the line's κάμνων closes ὁ κάμνων, 'he who was ill': from 'was ill' own 2, earlier 5 (and being ill, became well): moves",
+  "settled": true,
+  "better": null,
+  "text": "Owen has 'both he who was ill, and being ill', the reverse of our καὶ κάμνων καὶ ὁ κάμνων"
+ },
+ {
+  "n": "166a20",
+  "i": 66,
+  "w": "happen one thing but",
+  "rule": "R5",
+  "why": "four words close the sentence and 8 earlier words follow 'and' (signifies if it should so happen, one thing): fraction 58 + round(9/13 x 11) = 66",
+  "settled": true,
+  "better": {
+   "i": 69,
+   "w": "but both conjointly many",
+   "why": "the fraction falls inside 'if it should so happen', the line before; ἄμφω δέ opens the next sentence here"
+  }
+ },
+ {
+  "n": "167a1",
+  "i": 65,
+  "w": "e g if some",
+  "rule": "R7",
+  "why": "ληφθῇ is 'is assumed': own 2, earlier 3 (as spoken simply): moves to οἷον, εἰ",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "170a5",
+  "i": 65,
+  "w": "a part of this",
+  "rule": "R1",
+  "why": "μόριον; own 2 (a part), earlier 2 (of this): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "170a35",
+  "i": 64,
+  "w": "but of those which",
+  "rule": "R1",
+  "why": "ἀλλὰ τῶν παρά; 'of all elenchi' is the line before, and less than half the line (places are to be assumed) stands earlier, so not R4",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "170b25",
+  "i": 64,
+  "w": "If however a person",
+  "rule": "R5",
+  "why": "two words close the sentence; διειλεγμένος is 'discussion' (50), after which 9 words of the line before follow (will belong to the name, or to the reason): next clause, εἰ δέ",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "of the person interrogated",
+   "why": "ἐρωτωμένου, the line's first word, stands here in the Greek order with nothing of the line before after it"
+  }
+ },
+ {
+  "n": "171b20",
+  "i": 68,
+  "w": "even if it be",
+  "rule": "R7",
+  "why": "συλλογισμός is 'the syllogism' (58): own 2, earlier 8 (which seems to be according to the thing): moves to κἂν ᾖ",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "172a10",
+  "i": 60,
+  "w": "the contentious person subsists",
+  "rule": "R1",
+  "why": "εἶχεν ὁ ἐριστικός, with the subject first in the English, at its clause start; own 4, earlier 1 (altogether): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "173a15",
+  "i": 63,
+  "w": "that which is after",
+  "rule": "R1",
+  "why": "τὸ κατὰ φύσιν, at its clause start; αὐτοῖς is only the fourth word",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "according to them that",
+   "why": "'according to them' is αὐτοῖς, this line's own, and would be left with the line before"
+  }
+ },
+ {
+  "n": "174b25",
+  "i": 60,
+  "w": "to be confuted in",
+  "rule": "R1",
+  "why": "ἐλεγχθήσεσθαι; own 4 (to be confuted in), earlier 4 (has a two-fold meaning): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "175a10",
+  "i": 63,
+  "w": "inquiries by oneself for",
+  "rule": "R1",
+  "why": "καθ' αὑτὸν ζητήσεις; 'to' is πρός of the line before; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "175a30",
+  "i": 60,
+  "w": "of the connexion of",
+  "rule": "R1",
+  "why": "συνεῖραι; own 3 (of the connexion), earlier 3 (of the argument): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "176a10",
+  "i": 60,
+  "w": "that there is on",
+  "rule": "R6",
+  "why": "τοῦτο is 'this' (64); its clause opens on 'that there is', the verb of μία ἡ ἐρώτησις, and only 'on' is earlier: back to the clause start; R7 own more than earlier 2 (on, account): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "176b30",
+  "i": 63,
+  "w": "syllogism showing by what",
+  "rule": "R1",
+  "why": "συλλογισμοῦ; 'a false' is ψευδοῦς of the line before; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "177a1",
+  "i": 60,
+  "w": "but those which are",
+  "rule": "R6",
+  "why": "τοὺς δέ is 'those', and the clause opens on 'but' (δέ)",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "177a5",
+  "i": 60,
+  "w": "we may solve it",
+  "rule": "R1",
+  "why": "λύωμεν, third word, stands first; own 4 (we may solve it), earlier 3 (either by division): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "177a25",
+  "i": 63,
+  "w": "the interrogation by an",
+  "rule": "R1",
+  "why": "τῇ ἐρωτήσει is the earliest of the first three words; the clause opens on 'at the end', the line before, so no R6",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "we must correct the",
+   "why": "'we must correct' is διορθωτέον, this line's own, and follows straight on the earlier line's 'at the end'"
+  }
+ },
+ {
+  "n": "177a30",
+  "i": 63,
+  "w": "know cannot at one",
+  "rule": "R1",
+  "why": "ἐπισταμένους; 'those who thus' is τοὺς ὡδί of the line before; the bracket is supplied, so neither R5 nor R7 moves it",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "178a10",
+  "i": 71,
+  "w": "No But it is",
+  "rule": "R7",
+  "why": "own 4 (and to have done), earlier 7 (the same thing at the same time): moves to the answer οὔ and ἀλλὰ μὴν ὁρᾶν, taken together as what follows; only 7 earlier words, so not R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "178b35",
+  "i": 60,
+  "w": "but of those one",
+  "rule": "R6",
+  "why": "ὧν δέ; the clause opens on 'but' (δέ)",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "179b15",
+  "i": 60,
+  "w": "yours therefore it is",
+  "rule": "R1",
+  "why": "σός; the bracket after it is Owen's supplement and counts for neither, so R5 and R7 do not apply",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "180b1",
+  "i": 65,
+  "w": "but he does not",
+  "rule": "R7",
+  "why": "μόνον is 'alone': own 1, earlier 4 (in a proper manner, εὐορκεῖ of the line before): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "180b10",
+  "i": 60,
+  "w": "to one who does",
+  "rule": "R1",
+  "why": "χρωμένῳ, the dative participle; own 3 (to one who), earlier 2 (does not): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "180b35",
+  "i": 60,
+  "w": "those which are unjust",
+  "rule": "R1",
+  "why": "ὄντα; own 3 (those which are), earlier 1 (unjust): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "182a1",
+  "i": 60,
+  "w": "and the other to",
+  "rule": "R5",
+  "why": "three words (τῷ σκέλει, σημαίνειν) close the sentence; 'signifying' (47) stands early, with more than 8 earlier words after it: fraction 24 + round(24/28 x 42) = 60",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "182a20",
+  "i": 63,
+  "w": "Coriscus and then should",
+  "rule": "R7",
+  "why": "ἐστι is 'Is': own 1, earlier 2 (not he): moves; the question is quoted inside the sentence, which runs on in this line's words",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "182b5",
+  "i": 64,
+  "w": "in what manner they",
+  "rule": "R1",
+  "why": "πῶς ἀπαντητέον; 'From what is stated ... manifest' stands earlier but is not most of the line, so not R4",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "182b25",
+  "i": 63,
+  "w": "different one of all",
+  "rule": "R5",
+  "why": "four words (τὸ ἕν, ἢ ἕτερον) close the sentence; after 'the one' (50) 11 earlier words stand before the next sentence: fraction 29 + round(25/29 x 39) = 63",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "or in a different",
+   "why": "the fraction falls inside 'or in a different one', which is this line's ἢ ἕτερον"
+  }
+ },
+ {
+  "n": "182b30",
+  "i": 60,
+  "w": "and it is not",
+  "rule": "R7",
+  "why": "λόγων is 'arguments' (51): own 1, earlier 8 (will be easy to perceive, but others difficult): moves to καί",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "184b5",
+  "i": 63,
+  "w": "other treatises which have",
+  "rule": "R1",
+  "why": "τὰς ἄλλας πραγματείας; 'when compared with' is παρά of the line before; own 8 or more, earlier 4 (has been handled sufficiently): stays",
+  "settled": true,
+  "better": null
+ }
+]

@@ -1,0 +1,169 @@
+[
+ {
+  "n": "16b10",
+  "i": 73,
+  "w": "significant of things asserted",
+  "rule": "R1",
+  "why": "σημεῖον τῶν ὑπαρχόντων; of the clause's words before it 'it is' is own 2, 'always also' earlier 2: not most, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "17a20",
+  "i": 63,
+  "w": "from deliberate intention",
+  "rule": "R2",
+  "why": "προαιρούμενον; 'he' is αὐτόν of the line before; under 8 earlier words follow, so no R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "17a30",
+  "i": 60,
+  "w": "and in like manner about",
+  "rule": "R6",
+  "why": "R1 is 'times' (χρόνους); 'in like manner' (ὡσαύτως) opens the clause; own 4 (in like manner, times), earlier 3 (and, about, external): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "17a40",
+  "i": 65,
+  "w": "but by singular that",
+  "rule": "R7",
+  "why": "own 2 (be predicated), earlier 3 (of many things): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "17b35",
+  "i": 60,
+  "w": "the assertion man is",
+  "rule": "R1",
+  "why": "τό, among the first three words, is 'the assertion'; half the line still follows it at 'seems', so not R4; earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "18b30",
+  "i": 63,
+  "w": "happens casually in those",
+  "rule": "R1",
+  "why": "ὁπότερ' ἔτυχεν εἶναι; 'nothing' is μηδέν of the line before; earlier 0 after it: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "19a1",
+  "i": 60,
+  "w": "more so for ten thousand",
+  "rule": "R1",
+  "why": "μᾶλλον, among the first three words, comes first; own outnumbers earlier: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "19b10",
+  "i": 89,
+  "w": "is not well is not",
+  "rule": "R1",
+  "why": "τὸ οὐχ ὑγιαίνει; 'just as' is ὥσπερ of the line before; the parenthesis is set after the main clause",
+  "settled": true,
+  "better": null,
+  "moved": true,
+  "text": "Owen has 'but an indefinite verb' and 'and negation', not in our Greek"
+ },
+ {
+  "n": "20b15",
+  "i": 73,
+  "w": "manifested from the many",
+  "rule": "R5",
+  "why": "four words close the sentence and 12 earlier words follow (except that is ... the many): 46 + round(24/28 x 31) = 73",
+  "settled": true,
+  "better": {
+   "i": 77,
+   "w": "I mean by one",
+   "why": "the fraction falls inside the English of the line before; the line's next sentence begins here"
+  }
+ },
+ {
+  "n": "21a5",
+  "i": 64,
+  "w": "if a man says",
+  "rule": "R1",
+  "why": "εἴ τις; Ὅτι has no word of its own, 'wherefore' is the postpositive οὖν, 'it is evident' is δῆλον of the next line",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "wherefore it is evident",
+   "why": "the line opens the sentence, and the rule passes over its opening words"
+  }
+ },
+ {
+  "n": "22a10",
+  "i": 60,
+  "w": "those things which produce",
+  "rule": "R1",
+  "why": "ταῦτα ποιοῦντα; own 4, earlier 3 (affirmation and negation; 'we must' goes with 'connect'): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "22a15",
+  "i": 60,
+  "w": "it happens to be",
+  "rule": "R4",
+  "why": "δυνατῷ εἶναι ('it is possible to be') comes after 'it happens to be' (τὸ ἐνδέχεσθαι εἶναι): fraction 0/22, the sentence start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "22a20",
+  "i": 83,
+  "w": "but it is necessary",
+  "rule": "R7",
+  "why": "μὴ εἶναι; own 9 (not to be and it is impossible to be), earlier 13 (it is not possible to be and it does not happen to be): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "22b1",
+  "i": 68,
+  "w": "the negation of it is",
+  "rule": "R1",
+  "why": "ἀπόφασις; 'is not' is the line before; half the line still follows, so not R4",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "it is not necessary",
+   "why": "τὸ οὐκ ἀνάγκη εἶναι is this line's own, set first: its English begins here"
+  }
+ },
+ {
+  "n": "22b15",
+  "i": 60,
+  "w": "the enunciation it is not",
+  "rule": "R1",
+  "why": "τὸ οὐκ ἀδύνατον εἶναι; own 9 or more, earlier 6 (the other it is possible to): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "23a20",
+  "i": 65,
+  "w": "and we should consider",
+  "rule": "R6",
+  "why": "R1 is 'other things'; 'we should consider' (ἐπισκοπεῖν δεῖ) opens the clause; earlier 1 (and): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "24a1",
+  "i": 60,
+  "w": "remains as a contrary",
+  "rule": "R4",
+  "why": "'that it is not good' (ὅτι οὐκ ἀγαθόν) comes after most of the line: 48 + round(6/17 x 34) = 60",
+  "settled": true,
+  "better": null
+ }
+]

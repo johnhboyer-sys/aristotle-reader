@@ -1,0 +1,650 @@
+[
+ {
+  "n": "89b25",
+  "i": 33,
+  "w": "is. Now when we",
+  "rule": "R2",
+  "why": "ἐστιν closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "89b30",
+  "i": 120,
+  "w": "when we know that",
+  "rule": "R1",
+  "why": "εἰδότες; 'For example' is οἷον of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "89b35",
+  "i": 238,
+  "w": "what is a man",
+  "rule": "R1",
+  "why": "τί ἐστιν ἄνθρωπος; 'or' is ἤ of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "90a1",
+  "i": 307,
+  "w": "then we ask what",
+  "rule": "R1",
+  "why": "the first words with English are τότε ζητοῦμεν",
+  "free": false,
+  "text": "τὸ διὰ τί ζητῶμεν ἢ τὸ τί ἐστι has no English; Bouchier goes from 'absolute or partial existence' to 'then we ask'",
+  "objection": null
+ },
+ {
+  "n": "90a5",
+  "i": 360,
+  "w": "a moon, or does",
+  "rule": "R1",
+  "why": "ἢ μὴ σελήνη ἢ νύξ; own 6, earlier 2 (does, exist): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "90a10",
+  "i": 466,
+  "w": "this or that, but",
+  "rule": "R1",
+  "why": "τοδὶ ἢ τοδί",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "90a15",
+  "i": 544,
+  "w": "the nature of the",
+  "rule": "R4",
+  "why": "τὸ αὐτό ἐστι ('are the same') comes last: 536 + round(7/17 × 19)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "90a20",
+  "i": 618,
+  "w": "sharp harmonize with flat",
+  "rule": "R1",
+  "why": "τὸ ὀξὺ τῷ βαρεῖ; own 3, earlier 1 (harmonize): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "90a25",
+  "i": 690,
+  "w": "perceptible to the senses",
+  "rule": "R2",
+  "why": "αἰσθητόν closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "90a30",
+  "i": 792,
+  "w": "that the moon was",
+  "rule": "R1",
+  "why": "ὅτι νῦν ἐκλείπει",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "90a35",
+  "i": 869,
+  "w": "that every kind of",
+  "rule": "R1",
+  "why": "Ὅτι πάντα τὰ ζητούμενα; 'It has now been made clear' is δῆλον of the next line",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 863,
+   "w": "It has now been",
+   "why": "the line opens the Greek chapter, and the rule passes over the opening words of its English sentence"
+  }
+ },
+ {
+  "n": "90b1",
+  "i": 924,
+  "w": "closely connected with the",
+  "rule": "R1",
+  "why": "οἰκειοτάτη; 'begin with a point' is ἀρχή of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "90b5",
+  "i": 988,
+  "w": "Some syllogisms however are",
+  "rule": "R1",
+  "why": "συλλογισμοὶ δ' εἰσὶν οἱ μέν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "90b10",
+  "i": 1060,
+  "w": "a thing demonstratively is",
+  "rule": "R1",
+  "why": "ἐστι τὸ ἀποδεικτόν; 'knowing' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "90b15",
+  "i": 1125,
+  "w": "know anything either of",
+  "rule": "R1",
+  "why": "ἔγνωμεν; own words outnumber the earlier 'from merely defining it'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "90b20",
+  "i": 1201,
+  "w": "or not? One argument",
+  "rule": "R2",
+  "why": "ἢ οὔ closes the question",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "90b25",
+  "i": 1271,
+  "w": "it has been shewn",
+  "rule": "R1",
+  "why": "δέδεικται πρότερον; own 6 (it has been shewn before, of), earlier 5 (that these principles admit, no): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "90b30",
+  "i": 1340,
+  "w": "which can be defined",
+  "rule": "R1",
+  "why": "οὗ ὁρισμός; 'nothing' is οὐ of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "90b35",
+  "i": 1407,
+  "w": "a definition no one",
+  "rule": "R1",
+  "why": "ὁρισμῷ; 'but in' is ἐν δέ of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "91a1",
+  "i": 1445,
+  "w": "By this I mean",
+  "rule": "R1",
+  "why": "no English for the line; this is where it would have stood",
+  "free": true,
+  "text": "From ἔτι ἕτερον τὸ τί ἐστι (90b38) to τῆς ὅλης (91a3) there is no English; Bouchier goes from 'is figure what superficies is' to 'By this I mean' (τοῦτο δὲ λέγω, 91a3)",
+  "objection": null
+ },
+ {
+  "n": "91a5",
+  "i": 1484,
+  "w": "triangle in general a",
+  "rule": "R1",
+  "why": "τὸ δ' ὅλον, γάρ being skipped",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "91a10",
+  "i": 1552,
+  "w": "definition and demonstration cannot",
+  "rule": "R1",
+  "why": "ὁρισμὸς καὶ ἀπόδειξις",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "91a15",
+  "i": 1616,
+  "w": "of another by means",
+  "rule": "R7",
+  "why": "from 'proves' own 1, earlier 2 (one thing): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "91a20",
+  "i": 1688,
+  "w": "A must be essentially",
+  "rule": "R7",
+  "why": "from 'be essentially' own 3 (with predicable), earlier 5 (universally and distributively, of C): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "91a25",
+  "i": 1753,
+  "w": "essentially predicable of C",
+  "rule": "R1",
+  "why": "τοῦ Γ τὸ τί ἐστιν; own 'essentially', 'C', earlier 'predicable' (κατά): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "91a30",
+  "i": 1839,
+  "w": "and further a middle",
+  "rule": "R6",
+  "why": "τοῦτο δ' ἔσται ἄλλος λόγος μέσος, the clause opening with 'and'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "91a35",
+  "i": 1901,
+  "w": "those who prove by",
+  "rule": "R1",
+  "why": "οἱ διὰ τοῦ ἀντιστρέφειν δεικνύντες; 'In fact' is only μὲν οὖν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "91b1",
+  "i": 1975,
+  "w": "and is actually identical",
+  "rule": "R6",
+  "why": "οὕτως ὡς τὸ αὐτὸ ὄν, a clause of its own",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "91b5",
+  "i": 2029,
+  "w": "is predicated of the",
+  "rule": "R1",
+  "why": "κατηγορεῖται κατὰ τοῦ ἀνθρώπῳ εἶναι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "91b10",
+  "i": 2118,
+  "w": "constitutes the essential nature",
+  "rule": "R1",
+  "why": "τί ἐστι τὸ τί ἦν εἶναι; [τὸ Β] alone stands earlier",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "91b15",
+  "i": 2188,
+  "w": "because the other terms",
+  "rule": "R1",
+  "why": "τωνδὶ ὄντων",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "91b20",
+  "i": 2307,
+  "w": "for terrestrial. Yet it",
+  "rule": "R2",
+  "why": "πεζόν closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "91b25",
+  "i": 2381,
+  "w": "to shew that these",
+  "rule": "R1",
+  "why": "κωλύει, loosely 'to shew'; 'nothing' is τί of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "91b30",
+  "i": 2455,
+  "w": "making a postulate of",
+  "rule": "R7",
+  "why": "from 'arranging' own 1, earlier 6 (in order by means of division): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "91b35",
+  "i": 2532,
+  "w": "Induction does not properly",
+  "rule": "R1",
+  "why": "ἐπάγων; own 4, earlier 1 (not): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "92a1",
+  "i": 2610,
+  "w": "man?’ ‘A mortal",
+  "rule": "R2",
+  "why": "ἄνθρωπος closes the question",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "92a5",
+  "i": 2670,
+  "w": "definition would not thereby",
+  "rule": "R1",
+  "why": "ἀλλ' ὅ γ' ὁρισμός",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "92a10",
+  "i": 2746,
+  "w": "the notion of formal",
+  "rule": "R1",
+  "why": "(τὸ τί) ἦν εἶναι, the phrase divided by the line break",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "92a15",
+  "i": 2829,
+  "w": "One should meet an",
+  "rule": "R6",
+  "why": "τοῦτο ἀπαντᾶν of the same line opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "92a20",
+  "i": 2910,
+  "w": "Neither can a definition",
+  "rule": "R6",
+  "why": "Κἂν ... δεικνύῃ opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "92a25",
+  "i": 3020,
+  "w": "for the express purpose",
+  "rule": "R1",
+  "why": "εἰς τὸ δεῖξαι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "92a30",
+  "i": 3137,
+  "w": "a biped animal",
+  "rule": "R1",
+  "why": "ζῷον πεζὸν δίπουν; own 3, earlier 1 (why): stays",
+  "free": false,
+  "text": "πεζόν has no English: 'a biped animal', then ‘an animal’ and ‘biped’",
+  "objection": null
+ },
+ {
+  "n": "92a35",
+  "i": 3199,
+  "w": "Nature of a subject",
+  "rule": "R2",
+  "why": "(τὸ τί) ἐστιν closes the question",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "92b1",
+  "i": 3253,
+  "w": "prove the nature of",
+  "rule": "R1",
+  "why": "ἐστι δείκνυσιν; 'does not' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "92b5",
+  "i": 3316,
+  "w": "the nature of Man",
+  "rule": "R1",
+  "why": "τί ἐστιν ἄνθρωπος",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "92b10",
+  "i": 3399,
+  "w": "and demonstration each prove",
+  "rule": "R1",
+  "why": "δηλοῖ καὶ ἡ ἀπόδειξις; own 3, earlier 3 (one single thing): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "92b15",
+  "i": 3468,
+  "w": "exists, not what it",
+  "rule": "R2",
+  "why": "ἔστιν closes the sentence; 'not what it is' is supplied",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "92b20",
+  "i": 3544,
+  "w": "definitions do not prove",
+  "rule": "R1",
+  "why": "δεικνύουσιν οἱ ὁριζόμενοι; own 2, earlier 1 (not): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "92b25",
+  "i": 3602,
+  "w": "If then definition must",
+  "rule": "R1",
+  "why": "no English for the line; this is where it would have stood",
+  "free": true,
+  "text": "The sentence οὔτε γὰρ ὅτι δυνατὸν ... λέγειν τὸ διὰ τί (92b23-25) has no English; Bouchier goes from 'bronze just as well as circle' to 'If then definition'",
+  "objection": null
+ },
+ {
+  "n": "92b30",
+  "i": 3668,
+  "w": "for even non-existing things",
+  "rule": "R6",
+  "why": "γὰρ ἔστι καὶ τὰ μὴ ὄντα; own 6, earlier 4 (denoted by a name): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "92b35",
+  "i": 3736,
+  "w": "Hence definition and syllogism",
+  "rule": "R1",
+  "why": "Ἐκ τούτων is 'Hence'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "93a1",
+  "i": 3772,
+  "w": "We must now consider",
+  "rule": "R6",
+  "why": "σκεπτέον of the same line opens the chapter",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "93a5",
+  "i": 3840,
+  "w": "and the reason of",
+  "rule": "R6",
+  "why": "λόγος δὲ τούτου, the clause opening with 'and'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "93a10",
+  "i": 3920,
+  "w": "Such is the only",
+  "rule": "R6",
+  "why": "ὁ νῦν ἐξητασμένος ('Such') opens the clause; own 2, earlier 2 (the only): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "93a15",
+  "i": 4001,
+  "w": "before, but it may",
+  "rule": "R2",
+  "why": "πρότερον closes the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "93a20",
+  "i": 4089,
+  "w": "that the thing exists",
+  "rule": "R2",
+  "why": "ὅτι ἔστιν closes the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "93a25",
+  "i": 4189,
+  "w": "we know a thing",
+  "rule": "R1",
+  "why": "κατὰ συμβεβηκὸς οἴδαμεν; 'In every case where' is ὅσα of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "93a30",
+  "i": 4294,
+  "w": "Let Eclipse be A",
+  "rule": "R5",
+  "why": "ὧδε ('The following') closes the sentence, with 22 words of the line before after it: next clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "93a35",
+  "i": 4377,
+  "w": "right angles; no triangle",
+  "rule": "R1",
+  "why": "ὀρθάς; 'two' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "93b1",
+  "i": 4447,
+  "w": "a shadow when nothing",
+  "rule": "R1",
+  "why": "σκιὰν μηδενὸς μεταξὺ ὄντος",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "93b5",
+  "i": 4529,
+  "w": "the nature of B",
+  "rule": "R1",
+  "why": "τὸ Β τί ἐστι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "93b10",
+  "i": 4614,
+  "w": "Quenching of fire B",
+  "rule": "R1",
+  "why": "ἀπόσβεσις πυρός",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "93b15",
+  "i": 4673,
+  "w": "how the nature of",
+  "rule": "R1",
+  "why": "Ὡς λαμβάνεται; 'We have shewn' is εἴρηται of the next line",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 4669,
+   "w": "We have then shewn",
+   "why": "the line opens the Greek sentence, and the rule passes over the opening words of the English one, 'then' among them"
+  }
+ },
+ {
+  "n": "93b20",
+  "i": 4740,
+  "w": "in our previous statement",
+  "rule": "R1",
+  "why": "ἐν τοῖς διαπορήμασιν; 'as' is ὥσπερ of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]

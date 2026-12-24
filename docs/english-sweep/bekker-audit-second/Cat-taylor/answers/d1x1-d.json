@@ -1,0 +1,70 @@
+[
+ {
+  "n": "3b30",
+  "i": 67,
+  "w": "or to ten or",
+  "rule": "R7",
+  "why": "from 'contrary' (60): own 1 (contrary), earlier 6 (to two cubits, or three cubits): moves; 'or ten or any...' follows",
+  "settled": true,
+  "better": null,
+  "text": "Taylor reads 'or three cubits', not in our Greek; it belongs with διπήχει of 3b28"
+ },
+ {
+  "n": "5b1",
+  "i": 63,
+  "w": "we say that other",
+  "rule": "R7",
+  "why": "own 1 (looking), earlier 2 (to these, εἰς ταῦτα): moves; the line's own words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "6b20",
+  "i": 63,
+  "w": "and the less For",
+  "rule": "R1",
+  "why": "καὶ τὸ ἧττον; no R4, since as much of the line's English follows ('For the similar') as precedes ('Relatives... receive')",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "10b10",
+  "i": 60,
+  "w": "Those things therefore are",
+  "rule": "R1",
+  "why": "τὰ ... λεγόμενα; own 4 (Those things, are called), earlier 2 (therefore, qualia): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "11a5",
+  "i": 60,
+  "w": "healthy than another and",
+  "rule": "R1",
+  "why": "ὑγιεινότερος; the second 'than another' is a supplied repetition (ἑτέρου already rendered), own 1, earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "11b5",
+  "i": 63,
+  "w": "the more and the",
+  "rule": "R1",
+  "why": "τὸ μᾶλλον; 'also' goes with the καὶ that ends 11b4 and 'They receive' has no Greek in this line, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "12b35",
+  "i": 64,
+  "w": "a certain medium between",
+  "rule": "R1",
+  "why": "ἀνὰ μέσον τι; the clause opens on 'since' (γάρ, 12b34), so no R6; own 4, earlier 1 (these): stays",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "nothing prevents there being",
+   "why": "οὐδὲν κωλύει ὑπάρχειν is this line's and the English puts it first"
+  }
+ }
+]

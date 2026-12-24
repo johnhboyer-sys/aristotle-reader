@@ -1,0 +1,92 @@
+[
+ {
+  "n": "2a20",
+  "i": 60,
+  "w": "which are predicated of",
+  "rule": "R1",
+  "why": "λεγομένων with its relative: own 3 (which are predicated), earlier 3 (of a subject): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "3a35",
+  "i": 60,
+  "w": "the categories from them",
+  "rule": "R1",
+  "why": "κατηγορίαι with its article: own 2 (the categories), earlier 2 (from them): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "3b30",
+  "i": 64,
+  "w": "nor to ten nor",
+  "rule": "R7",
+  "why": "own 1 (contrary), earlier 7 (to two cubits, nor to three cubits): moves",
+  "settled": true,
+  "better": null,
+  "text": "Owen reads 'nor to \"three\" cubits', not in our Greek; it belongs with διπήχει of 3b28"
+ },
+ {
+  "n": "4a10",
+  "i": 63,
+  "w": "to be especially the",
+  "rule": "R6",
+  "why": "R1 is 'especially' (Μάλιστα); the clause after the comma opens on 'to be' (εἶναι)",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "It appears however to",
+   "why": "'It appears however' is δοκεῖ and δέ of this line and opens the new topic"
+  }
+ },
+ {
+  "n": "6a10",
+  "i": 64,
+  "w": "do not belong to",
+  "rule": "R1",
+  "why": "μὴ τῶν πρός τι with helping 'do'; no R4 (most of the line's English follows); the clause opens on 'so that' (ὥστε), so no R6",
+  "settled": true,
+  "better": {
+   "i": 58,
+   "w": "some one should say",
+   "why": "τις ἐρεῖ is this line's and the English puts it before 'do not belong'"
+  }
+ },
+ {
+  "n": "8a30",
+  "i": 60,
+  "w": "it is either a",
+  "rule": "R6",
+  "why": "R1 is 'of difficulty'; clause opens on 'it is' (ἐστί), own 2 against 1 (either), 'a matter' supplied; R7 earlier only 'either': stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "10a5",
+  "i": 61,
+  "w": "such are qualities for",
+  "rule": "R2",
+  "why": "τὰ τοιαῦτα = such; own 1 (such), earlier 1 (qualities), copula 'are' supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "12a10",
+  "i": 74,
+  "w": "contraries again have something",
+  "rule": "R4",
+  "why": "'one of them need not' comes after most of the line's other English (Those contraries again have something intermediate); 73 + round(1/12 x 15) = 74",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "12a30",
+  "i": 60,
+  "w": "capable of receiving habit",
+  "rule": "R1",
+  "why": "δεκτικῶν; own 3 (capable of receiving), earlier 3 (habit, is deprived), 'of it' supplied: tie, stays",
+  "settled": true,
+  "better": null
+ }
+]

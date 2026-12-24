@@ -1,0 +1,580 @@
+[
+{
+"n": "71a1",
+"i": 0,
+"w": "All doctrine, and all",
+"rule": "R6",
+"why": "chapter opening",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "71a5",
+"i": 35,
+"w": "It is the same",
+"rule": "R1",
+"why": "opens sentence",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "71a10",
+"i": 97,
+"w": "through examples, which is",
+"rule": "R1",
+"why": "'either' is the line before",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "71a15",
+"i": 174,
+"w": "that it signifies so",
+"rule": "R1",
+"why": "ὅτι opens clause",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "71a20",
+"i": 252,
+"w": "has angles equal to",
+"rule": "R1",
+"why": "ἔχει; no earlier words after",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "71a25",
+"i": 314,
+"w": "that we possess knowledge",
+"rule": "R4",
+"why": "most of line precedes 'or the assumption'; 309 + round(3/16×26)=314",
+"free": false,
+"text": null,
+"objection": {
+"i": 324,
+"w": "or the assumption of",
+"why": "the line's true opening words ἢ λαβεῖν συλλογισμόν"
+}
+},
+{
+"n": "71a30",
+"i": 394,
+"w": "either he will learn",
+"rule": "R1",
+"why": "ἢ γὰρ opens clause",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "71b1",
+"i": 485,
+"w": "they know that of",
+"rule": "R1",
+"why": "ἴσασι; καίτοι is the line before",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "71b5",
+"i": 538,
+"w": "or the rectilinear figure",
+"rule": "R1",
+"why": "ἢ ὃ",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "71b10",
+"i": 615,
+"w": "in a sophistical manner,",
+"rule": "R1",
+"why": "σοφιστικὸν with its 'in a'",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "71b15",
+"i": 689,
+"w": "possess it in reality,",
+"rule": "R1",
+"why": "καὶ ἔχουσιν",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "71b20",
+"i": 763,
+"w": "what we have laid",
+"rule": "R1",
+"why": "οἷον ἔθεμεν",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "71b25",
+"i": 820,
+"w": "produce knowledge. It is",
+"rule": "R2",
+"why": "ποιήσει ἐπιστήμην closes the sentence; R5 lacks 8 words",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "71b30",
+"i": 896,
+"w": "they must be causes,",
+"rule": "R7",
+"why": "δεῖ εἶναι; own 2, earlier 4 up to 'known', but only 2 own words ('and prior') before the semicolon: stays",
+"free": false,
+"text": null,
+"objection": {
+"i": 903,
+"w": "and prior; causes indeed,",
+"why": "'causes, and more known' is the line before; the line's own words run on after the semicolon"
+}
+},
+{
+"n": "72a1",
+"i": 973,
+"w": "nor what is more",
+"rule": "R1",
+"why": "οὐδὲ",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "72a5",
+"i": 1031,
+"w": "which are singular, and",
+"rule": "R2",
+"why": "τὰ καθ' ἕκαστα closes sentence",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "72a10",
+"i": 1095,
+"w": "similarly assumes either (part",
+"rule": "R1",
+"why": "ὁμοίως",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "72a15",
+"i": 1154,
+"w": "syllogistic principle, I call",
+"rule": "R7",
+"why": "own 1, earlier 1 (principle): tie, stays",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "72a20",
+"i": 1230,
+"w": "as for instance, I",
+"rule": "R1",
+"why": "οἷον",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "72a25",
+"i": 1293,
+"w": "Notwithstanding, since we must",
+"rule": "R6",
+"why": "δὲ is this line's, sentence start",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "72a30",
+"i": 1364,
+"w": "for example, that on",
+"rule": "R1",
+"why": "οἷον",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "72a35",
+"i": 1439,
+"w": "This however will happen,",
+"rule": "R7",
+"why": "own 2 (this however), earlier 2 (will happen): tie, stays",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "72b1",
+"i": 1508,
+"w": "but also that nothing",
+"rule": "R1",
+"why": "ἀλλὰ μηδ'",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "72b5",
+"i": 1547,
+"w": "To some, because it",
+"rule": "R6",
+"why": "chapter opening",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "72b10",
+"i": 1617,
+"w": "things prior, of which",
+"rule": "R1",
+"why": "πρότερα; 'by' is διὰ of the line before",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "72b15",
+"i": 1688,
+"w": "by hypothesis, if these",
+"rule": "R1",
+"why": "ἐξ ὑποθέσεως",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "72b20",
+"i": 1753,
+"w": "is indemonstrable. And this",
+"rule": "R1",
+"why": "ἀναπόδεικτον with its copula",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "72b25",
+"i": 1819,
+"w": "But that it is",
+"rule": "R6",
+"why": "τε ὅτι ἀδύνατον are this line's",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "72b30",
+"i": 1882,
+"w": "If however this be",
+"rule": "R1",
+"why": "εἰ δ' οὕτως",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "72b35",
+"i": 1952,
+"w": "we may easily demonstrate",
+"rule": "R2",
+"why": "ῥᾴδιον δεῖξαι closes sentence; R7 own 4, earlier 2: stays",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73a1",
+"i": 2025,
+"w": "existing, A exists, (for",
+"rule": "R1",
+"why": "ὄντος τὸ Α",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73a5",
+"i": 2094,
+"w": "nothing else than that",
+"rule": "R7",
+"why": "own 1 (demonstration), earlier 4 (in a circle say): moves",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73a10",
+"i": 2159,
+"w": "but from two first",
+"rule": "R6",
+"why": "'but' is δὲ of this line",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73a15",
+"i": 2225,
+"w": "It has also been",
+"rule": "R1",
+"why": "δέδεικται, sentence start",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73a20",
+"i": 2296,
+"w": "universal demonstration is possible.",
+"rule": "R1",
+"why": "πάντων … ἀπόδειξιν",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73a25",
+"i": 2356,
+"w": "of what, and what",
+"rule": "R1",
+"why": "ἐκ τίνων; ἄρα skipped",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73a30",
+"i": 2412,
+"w": "animal is predicated of",
+"rule": "R1",
+"why": "ζῷον is the earliest of the line's first words",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73a35",
+"i": 2504,
+"w": "the definition of) what",
+"rule": "R1",
+"why": "τῷ τί ἐστιν; 'in' is ἐν of the line before",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73a40",
+"i": 2570,
+"w": "even in number, and",
+"rule": "R1",
+"why": "ἄρτιον",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73b1",
+"i": 2580,
+"w": "and the oblong: and",
+"rule": "R2",
+"why": "καὶ ἑτερόμηκες closes the list; R5 lacks 8 words",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73b5",
+"i": 2631,
+"w": "as the being musical,",
+"rule": "R1",
+"why": "οἷον",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73b10",
+"i": 2705,
+"w": "Again, after another manner,",
+"rule": "R1",
+"why": "ἔτι δ'",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73b15",
+"i": 2793,
+"w": "wound, because he will",
+"rule": "R1",
+"why": "σφαγήν; 'through the' is κατὰ τὴν of the line before",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73b20",
+"i": 2873,
+"w": "the straight and the",
+"rule": "R1",
+"why": "τὸ εὐθὺ; οἷον is the line before",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73b25",
+"i": 2937,
+"w": "Let then the expressions",
+"rule": "R1",
+"why": "sentence start",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73b30",
+"i": 2998,
+"w": "a point and straightness",
+"rule": "R7",
+"why": "own 6, earlier 5 (per se, in a line): stays",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73b35",
+"i": 3080,
+"w": "of a figure that",
+"rule": "R1",
+"why": "κατὰ σχήματος",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "73b40",
+"i": 3139,
+"w": "first demonstrated to possess",
+"rule": "R1",
+"why": "πρῶτον",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "74a1",
+"i": 3153,
+"w": "is the universal inherent,",
+"rule": "R1",
+"why": "ὑπάρχει καθόλου",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "74a5",
+"i": 3198,
+"w": "and that what is",
+"rule": "R1",
+"why": "καὶ μὴ",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "74a10",
+"i": 3266,
+"w": "of which the demonstration",
+"rule": "R2",
+"why": "ἐφ' ᾧ δείκνυται closes sentence",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "74a15",
+"i": 3340,
+"w": "it is in all",
+"rule": "R1",
+"why": "ἐπὶ πασῶν εἶναι",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "74a20",
+"i": 3421,
+"w": "of all by one",
+"rule": "R1",
+"why": "κατὰ πάντων; γε ('at least') skipped",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "74a25",
+"i": 3486,
+"w": "inherent. For this reason",
+"rule": "R2",
+"why": "ὑπάρχειν closes sentence; R5 lacks 8 words",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "74a30",
+"i": 3543,
+"w": "other triangle besides these.",
+"rule": "R2",
+"why": "τρίγωνον ἕτερον closes sentence",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "74a35",
+"i": 3632,
+"w": "and it is inherent",
+"rule": "R6",
+"why": "'and' is δ' of this line",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "74b1",
+"i": 3714,
+"w": "and the being isosceles",
+"rule": "R7",
+"why": "own 4, earlier 3 (are taken away): stays",
+"free": false,
+"text": null,
+"objection": null
+}
+]
