@@ -10,6 +10,7 @@ if again: tag = again[0]; g = random.Random(tag);
 if again and more: want = json.load(open(more[0]))[tag[0]]; pick = [r for r in res if r['n'] in want]
 elif again: pick = g.sample([r for r in res if r['how'] not in ('unsettled', 'chapter opening', 'seam') and not r['untranslated'] and r['n'] not in SEEN], N); pick.sort(key=res.index)
 if '--score' in sys.argv:
+    want = json.load(open(f'{R}/packets/{tag}.json')); pick = [r for r in res if r['n'] in want]      # the numbers that went out, whatever has been settled since
     Y = {x['n']: x for x in json.load(open(f'{R}/answers/{tag}-c.json'))}; bad = []
     for r in pick:
         y = Y[r['n']]; d = y['i'] - r['i']; w = C[r['chapter']]['words']

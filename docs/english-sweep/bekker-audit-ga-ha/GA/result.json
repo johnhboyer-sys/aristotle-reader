@@ -15388,15 +15388,11 @@
 {
 "n": "750b25",
 "chapter": "3.1",
-"i": 1359,
-"rule": "R6",
-"how": "reread, third",
-"why": "R1 at 'pleasant' (ἡδέα, 1362); before it 'They' supplied, own 1 (are, going with pleasant), earlier 1 (less = ἧττον): as many, moves to clause start; R7 from there own 1, earlier 1: a tie, stays",
-"better": {
 "i": 1362,
-"w": "pleasant for food because",
-"why": "if 'They are' is taken as supplied, the first word with Greek is 'less' (ἧττον, line before) and R6 fails"
-},
+"rule": "R1",
+"how": "three of the readings",
+"why": "ἡδέα = pleasant; 'less' is ἧττον of the line before, so no step back and no R6 move; no earlier words follow",
+"better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
@@ -15415,8 +15411,8 @@
 "live": 1359,
 "live_chapter": "3.1",
 "greek": "ἡδέα διὰ τὸ ἀπεπτότερα εἶναι· ἐν πᾶσι γὰρ τὸ πεπεμμένον",
-"words": "They are less pleasant for food",
-"at": "They are less pleasant for food because they"
+"words": "pleasant for food because they are",
+"at": "pleasant for food because they are less concocted,"
 },
 {
 "n": "750b30",
@@ -15923,6 +15919,7 @@
 "r3": null,
 "untranslated": false,
 "readers": [
+0,
 0
 ],
 "objections": [],
@@ -17392,6 +17389,7 @@
 "r3": null,
 "untranslated": false,
 "readers": [
+337,
 337
 ],
 "objections": [],
@@ -18350,9 +18348,13 @@
 "chapter": "3.7",
 "i": 580,
 "rule": "R4",
-"how": "three of the readings",
-"why": "μεταβάλλει πάλιν μετὰ τὴν ὀχείαν is moved to the end (656 on), after the line's other English; fraction 31/48 of 515-614",
-"better": null,
+"how": "unsettled",
+"why": "the line's first words (μεταβάλλει πάλιν) are translated at the end of the chapter; by the fraction, or by the first words that stand here",
+"better": {
+"i": 595,
+"w": "in so far as it",
+"why": "ᾗ δ' οὐ φυτόν, the first of the line's words that stand here"
+},
 "r3": null,
 "untranslated": false,
 "readers": [
