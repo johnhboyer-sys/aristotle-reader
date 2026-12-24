@@ -40,6 +40,8 @@ def from_row(f, r):
         if not fam or r['rules_word'] is None or r['readers_better'] is None:
             return None
         return fam[0], (r['rules_word'], None), (r['readers_better'], None)
+    if r.get('john') is not None or r.get('rule') == 'John' or how == 'John':
+        return None                                                     # he has tapped it: no ruling by rule moves it
     if 'rule_word' in r:                                                # the Organon: its own two words, by name
         a, b = r['rule_word'], r['reader_word']
         return (fam[0], (a['i'], a.get('w')), (b['i'], b.get('w'))) if fam and a and b else None
