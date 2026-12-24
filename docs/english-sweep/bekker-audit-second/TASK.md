@@ -13,3 +13,4 @@ Rules for the work:
 - No script may choose or suggest a place. Code may only write out the JSON you decided, and run the check. To see how the words are counted near a place you have already chosen, the check's message is enough.
 - Read each line's neighbours. Work steadily through to the last line: the end of the packet deserves the same care as its beginning.
 - Do not start other agents. Keep `why` to one short clause, with R7's count wherever R7 is in question.
+- Other readers work at the same time, and share the scratch folder. If you write a script to save your JSON, name it after your folder, packet and letter (`write-Cat-owen-1p1-a.py`), and never run a script you did not just write under that name.

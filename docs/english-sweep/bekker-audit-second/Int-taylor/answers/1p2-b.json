@@ -1,0 +1,610 @@
+[
+ {
+  "n": "20b15",
+  "i": 100,
+  "w": "one affirmation, nor one",
+  "rule": "R1",
+  "why": "κατάφασις μία; \"is not\" is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20b20",
+  "i": 168,
+  "w": "is there one affirmation",
+  "rule": "R7",
+  "why": "after \"any one affirms\": own 3, earlier 5 (one certain thing of these): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20b25",
+  "i": 236,
+  "w": "to these things one",
+  "rule": "R7",
+  "why": "own 3 (to these things), earlier 2 (one answer): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20b30",
+  "i": 314,
+  "w": "whether this particular thing",
+  "rule": "R1",
+  "why": "πότερον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20b35",
+  "i": 379,
+  "w": "white, and these as",
+  "rule": "R1",
+  "why": "λευκόν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20b40",
+  "i": 465,
+  "w": "white white, and this",
+  "rule": "R1",
+  "why": "λευκὸς λευκός",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "21a1",
+  "i": 473,
+  "w": "a musician white walking",
+  "rule": "R1",
+  "why": "μουσικός",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "21a5",
+  "i": 512,
+  "w": "that if any one",
+  "rule": "R1",
+  "why": "Ὅτι εἴ; \"It is evident\" renders δῆλον of the next line",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 508,
+   "w": "It is evident, therefore,",
+   "why": "R1 passes over the sentence's opening, which includes this line's οὖν"
+  }
+ },
+ {
+  "n": "21a10",
+  "i": 577,
+  "w": "one; as, for instance,",
+  "rule": "R2",
+  "why": "ἕν closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "21a15",
+  "i": 664,
+  "w": "simply a good shoemaker;",
+  "rule": "R7",
+  "why": "own 2 (simply good), earlier 2 (a shoemaker): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "21a20",
+  "i": 749,
+  "w": "man is a man;",
+  "rule": "R1",
+  "why": "ἄνθρωπον ἄνθρωπον; \"a certain\" is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "21a25",
+  "i": 829,
+  "w": "true? But when it",
+  "rule": "R2",
+  "why": "ἀληθές finishes the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "21a30",
+  "i": 897,
+  "w": "are asserted instead of",
+  "rule": "R1",
+  "why": "λέγωνται with ἀντ' ὀνομάτων",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "21a35",
+  "i": 970,
+  "w": "affirmations and negations of",
+  "rule": "R7",
+  "why": "own 2 (affirmations and), earlier 1 (negations) before the next line's words: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "21b1",
+  "i": 1039,
+  "w": "the negation of this,",
+  "rule": "R6",
+  "why": "clause opens with this line's ἀπόφασις",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "21b5",
+  "i": 1100,
+  "w": "true to say that",
+  "rule": "R7",
+  "why": "own 3 (true to say), earlier 1 (wood): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "21b10",
+  "i": 1182,
+  "w": "is walking. Hence, if",
+  "rule": "R7",
+  "why": "own 1 (is = εἶναι), earlier 1 (walking): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "21b15",
+  "i": 1268,
+  "w": "does not always energize;",
+  "rule": "R1",
+  "why": "οὐκ ἀεὶ ἐνεργεῖ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "21b20",
+  "i": 1336,
+  "w": "from these things, either",
+  "rule": "R1",
+  "why": "ἐκ τούτων; \"it happens\" is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "21b25",
+  "i": 1420,
+  "w": "the negation of this",
+  "rule": "R1",
+  "why": "τούτου ἀπόφασις",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "21b30",
+  "i": 1477,
+  "w": "to be possible and",
+  "rule": "R1",
+  "why": "δύνασθαι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "21b35",
+  "i": 1571,
+  "w": "Hence, these will appear",
+  "rule": "R1",
+  "why": "διὸ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "22a1",
+  "i": 1638,
+  "w": "it is not possible",
+  "rule": "R1",
+  "why": "μὴ δυνατὸν εἶναι as the quoted proposition",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "22a5",
+  "i": 1724,
+  "w": "it is necessary not",
+  "rule": "R1",
+  "why": "ἀναγκαῖον μὴ εἶναι; \"of this\" is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "22a10",
+  "i": 1814,
+  "w": "which produce these, should",
+  "rule": "R7",
+  "why": "own 3 (which produce these), earlier 1 (should): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "22a15",
+  "i": 1866,
+  "w": "The (enunciation), it may",
+  "rule": "R4",
+  "why": "\"this, it is possible to be\" follows most of the line's English; 0/22 gives the sentence's first word",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "22a20",
+  "i": 1962,
+  "w": "But this, it is",
+  "rule": "R7",
+  "why": "after \"not to be\": own 9, earlier 13 (that it is not possible ... happen to be): moves",
+  "free": false,
+  "text": "Owen prints \"it is possible to be\" where our Greek has τὸ ἀδύνατον εἶναι (impossible).",
+  "objection": {
+   "i": 1939,
+   "w": "not to be, and",
+   "why": "the line's own opening words; R7's place falls on the next line's English"
+  }
+ },
+ {
+  "n": "22a25",
+  "i": 2011,
+  "w": "It may happen to",
+  "rule": "R1",
+  "why": "ἐνδεχόμενον εἶναι",
+  "free": false,
+  "text": "Owen sets the two-column table column by column, as four numbered groups.",
+  "objection": null
+ },
+ {
+  "n": "22a30",
+  "i": 2040,
+  "w": "It is not impossible",
+  "rule": "R1",
+  "why": "οὐκ ἀδύνατον μὴ εἶναι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "22a35",
+  "i": 2127,
+  "w": "the negation of the",
+  "rule": "R7",
+  "why": "own 11 (with the \"viz.\" gloss), earlier 6 (follows it is possible to be): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "22b1",
+  "i": 2223,
+  "w": "the negation of it",
+  "rule": "R1",
+  "why": "ἀπόφασις τοῦ ἀνάγκη",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "22b5",
+  "i": 2283,
+  "w": "signifies the same thing.",
+  "rule": "R7",
+  "why": "after \"being enunciated\": own 2, earlier 7 (in a way contrary to the necessary): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "22b10",
+  "i": 2367,
+  "w": "Or is it impossible",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "22b15",
+  "i": 2434,
+  "w": "the enunciation, it is",
+  "rule": "R1",
+  "why": "τὸ οὐκ ἀδύνατον εἶναι; \"But\" is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "22b20",
+  "i": 2511,
+  "w": "is true, those will",
+  "rule": "R7",
+  "why": "own 1 (is), earlier 1 (true): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "22b25",
+  "i": 2606,
+  "w": "to be; since it",
+  "rule": "R2",
+  "why": "εἶναι closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "22b30",
+  "i": 2674,
+  "w": "For if it does",
+  "rule": "R7",
+  "why": "after \"to be\": own 3 (to be follows), earlier 6 (this it is necessary to be): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "22b35",
+  "i": 2752,
+  "w": "so that that which",
+  "rule": "R1",
+  "why": "ὥστε",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23a1",
+  "i": 2832,
+  "w": "are the powers of",
+  "rule": "R7",
+  "why": "after \"powers\": own 1, earlier 7 (therefore ... with reason): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23a5",
+  "i": 2893,
+  "w": "This, however, has been",
+  "rule": "R1",
+  "why": "τοῦτο",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23a10",
+  "i": 2972,
+  "w": "in energy which is",
+  "rule": "R1",
+  "why": "κατ' ἐνέργειαν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23a15",
+  "i": 3060,
+  "w": "Hence, that which is",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23a20",
+  "i": 3138,
+  "w": "of other things as",
+  "rule": "R1",
+  "why": "τὰ ἄλλα, stepping back over \"of\"",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23a25",
+  "i": 3210,
+  "w": "but posterior in time;",
+  "rule": "R7",
+  "why": "after \"prior\": own 1, earlier 2 (by nature): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23a30",
+  "i": 3256,
+  "w": "every man is just,",
+  "rule": "R1",
+  "why": "πᾶς ἄνθρωπος",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23a35",
+  "i": 3333,
+  "w": "in the affirmations also",
+  "rule": "R1",
+  "why": "καὶ ἐπὶ τῶν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23a40",
+  "i": 3402,
+  "w": "as follows: There is",
+  "rule": "R2",
+  "why": "ὧδε closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23b1",
+  "i": 3421,
+  "w": "that it is not",
+  "rule": "R1",
+  "why": "ὅτι οὐκ ἀγαθόν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23b5",
+  "i": 3488,
+  "w": "of evil, that it",
+  "rule": "R1",
+  "why": "κακοῦ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23b10",
+  "i": 3591,
+  "w": "is to be admitted,",
+  "rule": "R1",
+  "why": "θετέον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23b15",
+  "i": 3656,
+  "w": "deceptions also. If, therefore,",
+  "rule": "R2",
+  "why": "ἀπάται closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23b20",
+  "i": 3742,
+  "w": "of that which is",
+  "rule": "R1",
+  "why": "τοῦ κατὰ συμβεβηκός",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23b25",
+  "i": 3810,
+  "w": "this will be [truly]",
+  "rule": "R1",
+  "why": "αὕτη",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23b30",
+  "i": 3892,
+  "w": "of these, [the opinion]",
+  "rule": "R1",
+  "why": "περὶ τούτων",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23b35",
+  "i": 3969,
+  "w": "good, and the opinion",
+  "rule": "R2",
+  "why": "ἀγαθόν finishes the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "23b40",
+  "i": 4083,
+  "w": "for at one and",
+  "rule": "R6",
+  "why": "clause opens with this line's γάρ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "24a1",
+  "i": 4108,
+  "w": "is not good, is",
+  "rule": "R7",
+  "why": "after \"that\": own 1, earlier 4 (what is not good): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "24a5",
+  "i": 4167,
+  "w": "will be the contrary.",
+  "rule": "R7",
+  "why": "own 2 (will be), earlier 2 (the contrary): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "24b1",
+  "i": 4253,
+  "w": "good. Hence, if this",
+  "rule": "R2",
+  "why": "ἀγαθοῦ closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "24b5",
+  "i": 4310,
+  "w": "is good, this negation",
+  "rule": "R1",
+  "why": "ἀγαθός",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]

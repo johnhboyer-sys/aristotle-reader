@@ -1,0 +1,761 @@
+[
+ {
+  "n": "16a1",
+  "i": 0,
+  "w": "In the first place",
+  "rule": "R1",
+  "why": "Πρῶτον opens the book",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "16a5",
+  "i": 57,
+  "w": "And as there are",
+  "rule": "R1",
+  "why": "καὶ ὥσπερ opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "16a10",
+  "i": 133,
+  "w": "a conception is at",
+  "rule": "R1",
+  "why": "νόημα 'conception', with its article; clause start",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "16a15",
+  "i": 199,
+  "w": "or white when something",
+  "rule": "R1",
+  "why": "ἢ λευκόν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "16a20",
+  "i": 259,
+  "w": "without time of which",
+  "rule": "R1",
+  "why": "ἄνευ χρόνου",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "16a25",
+  "i": 317,
+  "w": "but in the latter",
+  "rule": "R6",
+  "why": "ἐν δὲ τούτοις, 'but' (δέ) opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "16a30",
+  "i": 382,
+  "w": "Not man however is",
+  "rule": "R1",
+  "why": "οὐκ ἄνθρωπος",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "16b1",
+  "i": 439,
+  "w": "such like words are",
+  "rule": "R1",
+  "why": "τοιαῦτα; 'and' is the earlier line's καί",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "16b5",
+  "i": 527,
+  "w": "or what is false",
+  "rule": "R1",
+  "why": "οὔτε ψεύδεται",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "16b10",
+  "i": 606,
+  "w": "an indication of those",
+  "rule": "R1",
+  "why": "σημεῖον 'indication' comes first of the opening words; 'it is always' has the earlier line's ἀεί",
+  "free": false,
+  "text": "Taylor reads 'or which are in a subject' (ἢ ἐν ὑποκειμένῳ), and 'which are asserted of something else', not in our Greek",
+  "objection": null
+ },
+ {
+  "n": "16b15",
+  "i": 681,
+  "w": "because they are similarly",
+  "rule": "R1",
+  "why": "ὅτι ὁμοίως",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "16b20",
+  "i": 753,
+  "w": "are nouns and signify",
+  "rule": "R1",
+  "why": "ἐστι 'are'; R7 count own 1 (are), earlier 1 (nouns): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "16b25",
+  "i": 838,
+  "w": "it is not possible",
+  "rule": "R1",
+  "why": "οὐκ ἔστι; only one opening word (συγκειμένων 'composites') comes late",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "16b30",
+  "i": 899,
+  "w": "if any thing is",
+  "rule": "R2",
+  "why": "ἐάν τι προστεθῇ closes the earlier clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17a1",
+  "i": 959,
+  "w": "significant not as an",
+  "rule": "R1",
+  "why": "σημαντικός",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17a5",
+  "i": 1013,
+  "w": "of other sentences must",
+  "rule": "R1",
+  "why": "ἄλλοι 'other' with its 'of'",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 1010,
+   "w": "The consideration therefore of",
+   "why": "the Greek sentence opens with this line but for its article, and R1 passes over the English sentence's opening words"
+  }
+ },
+ {
+  "n": "17a10",
+  "i": 1058,
+  "w": "that every enunciative sentence",
+  "rule": "R1",
+  "why": "πάντα λόγον, with the 'that' opening its clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17a15",
+  "i": 1127,
+  "w": "To speak of this",
+  "rule": "R2",
+  "why": "τοῦτο εἰπεῖν; R7 count own 4 (to speak of this), earlier 3 (however pertains another): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17a20",
+  "i": 1214,
+  "w": "from deliberate intention But",
+  "rule": "R2",
+  "why": "προαιρούμενον closes the earlier sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17a25",
+  "i": 1270,
+  "w": "But affirmation is the",
+  "rule": "R1",
+  "why": "κατάφασις δέ opens the chapter",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17a30",
+  "i": 1347,
+  "w": "to the present this",
+  "rule": "R7",
+  "why": "R1 falls at 'the times' (χρόνους); own 2 (the times), earlier 3 (which are external): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17a35",
+  "i": 1407,
+  "w": "that the enunciation of",
+  "rule": "R6",
+  "why": "τὴν τοῦ αὐτοῦ, clause start; R7 count own 7, earlier 2 (is opposed): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17a40",
+  "i": 1456,
+  "w": "to be predicated of",
+  "rule": "R1",
+  "why": "κατηγορεῖσθαι; R7 count own 3 (to be predicated), earlier 3 (of many things): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17b1",
+  "i": 1475,
+  "w": "is a universal but",
+  "rule": "R1",
+  "why": "τῶν καθόλου",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17b5",
+  "i": 1531,
+  "w": "But I say to",
+  "rule": "R7",
+  "why": "R1 falls at 'these enunciations'; own 2, earlier 3 (will be contrary): moves to the next sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17b10",
+  "i": 1587,
+  "w": "man is white man",
+  "rule": "R1",
+  "why": "λευκὸς ἄνθρωπος; R7 count own 1 (man), earlier 1 (is): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17b15",
+  "i": 1645,
+  "w": "the universal is predicated",
+  "rule": "R1",
+  "why": "τὸ καθόλου κατηγορηθήσεται; R7 count own 5, earlier 5 (of that which is, predicated): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17b20",
+  "i": 1709,
+  "w": "white But the affirmation",
+  "rule": "R2",
+  "why": "λευκός closes the earlier sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17b25",
+  "i": 1773,
+  "w": "as not every man",
+  "rule": "R1",
+  "why": "οἷον οὐ πᾶς",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17b30",
+  "i": 1837,
+  "w": "the one is not",
+  "rule": "R1",
+  "why": "οὐκ ἀεὶ ἡ μέν, 'the one' stands first",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17b35",
+  "i": 1905,
+  "w": "this assertion man is",
+  "rule": "R1",
+  "why": "τό 'this assertion' comes first of the opening words",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "17b40",
+  "i": 1968,
+  "w": "affirmation affirmed and also",
+  "rule": "R1",
+  "why": "ἡ κατάφασις; R7 count own 1, earlier 1 (affirmed): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "18a1",
+  "i": 1981,
+  "w": "some particular or some",
+  "rule": "R1",
+  "why": "τινος 'some'; R7 count own 1, earlier 1 (particular): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "18a5",
+  "i": 2039,
+  "w": "the enunciation not every",
+  "rule": "R1",
+  "why": "ἡ 'the enunciation', οὐ πᾶς",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "18a10",
+  "i": 2102,
+  "w": "there are other contraries",
+  "rule": "R1",
+  "why": "ἐναντίαι ἄλλαι, with supplied 'there are'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "18a15",
+  "i": 2162,
+  "w": "man is white not",
+  "rule": "R1",
+  "why": "ἄνθρωπος λευκός ἐστιν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "18a20",
+  "i": 2233,
+  "w": "man the affirmation will",
+  "rule": "R4",
+  "why": "'that the garment is white' comes after the rest of the line; sentence 2217-2252, 9/20 of 36 is 16",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "18a25",
+  "i": 2300,
+  "w": "the first enunciation also",
+  "rule": "R1",
+  "why": "ἡ πρώτη; R7 count own 3, earlier 1 (also): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "18a30",
+  "i": 2368,
+  "w": "universals indeed as universals",
+  "rule": "R1",
+  "why": "τῶν καθόλου; 'in' is the earlier ἐπί; R7 count own 1, earlier 1: tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "18a35",
+  "i": 2429,
+  "w": "it is also necessary",
+  "rule": "R1",
+  "why": "καὶ ἅπαν ἀνάγκη",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "18b1",
+  "i": 2510,
+  "w": "white it is necessary",
+  "rule": "R1",
+  "why": "λευκόν closing 'white or not white', then ἀνάγκη",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "18b5",
+  "i": 2582,
+  "w": "Nothing therefore either is",
+  "rule": "R1",
+  "why": "οὐδὲν ἄρα",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "18b10",
+  "i": 2667,
+  "w": "now white it was",
+  "rule": "R1",
+  "why": "λευκὸν νῦν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "18b15",
+  "i": 2759,
+  "w": "It is necessary therefore",
+  "rule": "R1",
+  "why": "ἀναγκαῖον, third of the opening words, comes first",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "18b20",
+  "i": 2830,
+  "w": "being false it will",
+  "rule": "R1",
+  "why": "οὔσης; R7 count own 1 (being), earlier 1 (false): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "18b25",
+  "i": 2921,
+  "w": "For it would be",
+  "rule": "R1",
+  "why": "δέοι γὰρ ἄν opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "18b30",
+  "i": 2985,
+  "w": "will be casual but",
+  "rule": "R1",
+  "why": "ὁπότερ' ἔτυχεν εἶναι; only 'in things generated' of the line stands before it",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 2982,
+   "w": "in things generated will",
+   "why": "these are the line's own words too, and the line's English begins here"
+  }
+ },
+ {
+  "n": "18b35",
+  "i": 3063,
+  "w": "so that from necessity",
+  "rule": "R1",
+  "why": "ὥστε ἐξ ἀνάγκης",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "19a1",
+  "i": 3140,
+  "w": "more be or not",
+  "rule": "R1",
+  "why": "μᾶλλον 'more', third of the opening words, comes first; 'be or not be' is supplied; R7 count own 4, earlier 1 (for): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "19a5",
+  "i": 3206,
+  "w": "it will be it",
+  "rule": "R1",
+  "why": "ἔσται; 'that' is the earlier ὅτι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "19a10",
+  "i": 3277,
+  "w": "of similarly being and",
+  "rule": "R1",
+  "why": "εἶναι καὶ μή",
+  "free": false,
+  "text": "Taylor reads 'similarly' (ὁμοίως) with 'being and not being', not in our Greek",
+  "objection": null
+ },
+ {
+  "n": "19a15",
+  "i": 3362,
+  "w": "for it would not",
+  "rule": "R5",
+  "why": "one word (δυνατόν) closes the sentence, and 8 words of the earlier line (that it may not be cut in pieces) follow it",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "19a20",
+  "i": 3436,
+  "w": "affirmation respecting them is",
+  "rule": "R1",
+  "why": "ἡ κατάφασις; R7 count own 2 (affirmation, is), earlier 2 (not more): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "19a25",
+  "i": 3515,
+  "w": "non-being should not be",
+  "rule": "R1",
+  "why": "τὸ μὴ ὄν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "19a30",
+  "i": 3595,
+  "w": "for instance it is",
+  "rule": "R1",
+  "why": "οἷον ἀνάγκη",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "19a35",
+  "i": 3674,
+  "w": "it is necessary that",
+  "rule": "R1",
+  "why": "ἀνάγκη",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "19b1",
+  "i": 3761,
+  "w": "is not necessary that",
+  "rule": "R1",
+  "why": "οὐκ ἀνάγκη",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "19b5",
+  "i": 3815,
+  "w": "Since however affirmation signifies",
+  "rule": "R1",
+  "why": "Ἐπεὶ δέ opens the chapter",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "19b10",
+  "i": 3907,
+  "w": "is not well is",
+  "rule": "R1",
+  "why": "τὸ οὐχ ὑγιαίνει; the line's end, 'all affirmation and negation will be', is set before the parenthesis",
+  "free": false,
+  "text": "Taylor reads 'but an indefinite verb' and 'and negation', not in our Greek",
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "19b15",
+  "i": 3972,
+  "w": "the first affirmation and",
+  "rule": "R1",
+  "why": "πρώτη κατάφασις",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "19b20",
+  "i": 4027,
+  "w": "then the oppositions are",
+  "rule": "R6",
+  "why": "αἱ ἀντιθέσεις λέγονται; only διχῶς comes late; clause start",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "19b25",
+  "i": 4107,
+  "w": "either is added to",
+  "rule": "R1",
+  "why": "ἢ τῷ δικαίῳ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "19b30",
+  "i": 4177,
+  "w": "is not are added",
+  "rule": "R1",
+  "why": "τὸ οὐκ ἔστιν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "19b35",
+  "i": 4240,
+  "w": "not just except that",
+  "rule": "R2",
+  "why": "οὐ δίκαιος closes the earlier sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20a1",
+  "i": 4316,
+  "w": "which is not man",
+  "rule": "R2",
+  "why": "οὐκ ἄνθρωπος closes the earlier sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20a5",
+  "i": 4370,
+  "w": "when thus posited as",
+  "rule": "R1",
+  "why": "οὕτω τιθέμενα",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20a10",
+  "i": 4433,
+  "w": "But this is evident",
+  "rule": "R6",
+  "why": "δῆλον δὲ ἐκ τοῦδε, sentence start",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20a20",
+  "i": 4557,
+  "w": "is just and some",
+  "rule": "R1",
+  "why": "δίκαιον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20a25",
+  "i": 4625,
+  "w": "is also truly affirmed",
+  "rule": "R1",
+  "why": "καὶ καταφῆσαι ἀληθές; the bracket before it is supplied",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20a30",
+  "i": 4685,
+  "w": "is true And this",
+  "rule": "R2",
+  "why": "ἀληθές closes the earlier sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20a35",
+  "i": 4738,
+  "w": "But he who says",
+  "rule": "R6",
+  "why": "ὁ δ' εἰπών, sentence start",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20a40",
+  "i": 4806,
+  "w": "is just who is",
+  "rule": "R4",
+  "why": "'who is not a man' comes after 'is the same with this'; sentence 4788-4812, 10/14 of 25 is 18",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20b1",
+  "i": 4813,
+  "w": "Nouns and verbs however",
+  "rule": "R1",
+  "why": "τὰ ὀνόματα stands first; chapter-like opening of the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20b5",
+  "i": 4873,
+  "w": "is he is not",
+  "rule": "R7",
+  "why": "R1 falls at 'the negation'; own 2, earlier 8 (of this assertion he is a white man): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "20b10",
+  "i": 4940,
+  "w": "he is a white",
+  "rule": "R1",
+  "why": "ἔστι λευκὸς ἄνθρωπος",
+  "free": false,
+  "text": "Taylor has nothing for ὥστε ἔσονται δύο μιᾶς",
+  "objection": null
+ }
+]
