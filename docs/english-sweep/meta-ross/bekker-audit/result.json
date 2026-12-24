@@ -23283,10 +23283,10 @@
 {
 "n": "1034a10",
 "chapter": "7.9",
-"i": 16,
-"rule": "R7",
-"how": "three readings",
-"why": "ἀπὸ ταὐτομάτου = spontaneously, then καὶ τέχνῃ of the line before, 'as well as by art'; οἷον ὑγίεια follows",
+"i": 10,
+"rule": "R1",
+"how": "second model",
+"why": "ἀπὸ ταὐτομάτου = spontaneously. From there to 'art': own 4 (spontaneously, as well as = καί), earlier 2 (by art): stays",
 "card": null,
 "other": null,
 "r3_word": null,
@@ -23306,8 +23306,8 @@
 "script elsewhere"
 ],
 "greek": "καὶ ἀπὸ ταὐτομάτου, οἷον ὑγίεια, τὰ δ' οὔ, οἷον οἰκία. αἴτιον",
-"words": "e g health while others are",
-"at": "e.g. health, while others are not, e.g. a"
+"words": "spontaneously as well as by art",
+"at": "spontaneously as well as by art, e.g. health,"
 },
 {
 "n": "1034a15",
@@ -39449,6 +39449,33 @@
 "greek": "μὴ ἡ τέχνη (οὐδ' ἔστι γένεσις καὶ φθορὰ τούτων, ἀλλ' ἄλλον",
 "words": "unless the art of building exists",
 "at": "unless the art of building exists apart (nor"
+},
+{
+"n": "1070a20",
+"chapter": "12.3",
+"i": 203,
+"rule": "R6",
+"how": "two",
+"why": "ἅπαντα γὰρ ὕλη = for these are all matter; Ross has moved this sentence up, so the number runs backwards",
+"card": null,
+"other": null,
+"r3_word": null,
+"readers": [
+203,
+203
+],
+"script": 203,
+"script_rule": "R6",
+"script_dot": 203,
+"script_dot_rule": "R6",
+"live": null,
+"live_real": null,
+"on_site": false,
+"column": false,
+"sent": [],
+"greek": "ἅπαντα γὰρ ὕλη ἐστί, καὶ τῆς μάλιστ' οὐσίας ἡ τελευταία*.",
+"words": "for these are all matter and",
+"at": "for these are all matter, and the last"
 },
 {
 "n": "1070a25",

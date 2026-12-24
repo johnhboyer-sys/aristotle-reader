@@ -23,11 +23,10 @@ near = lambda p, q: abs(p - q) <= 2
 prose = {f'{b}.{c}': t for (b, c), t in stage1_archive._load_prose({'dir': 'meta-ross', 'books': 14, 'chapter_marker': 'part', 'strip_quote_repeats': True}).items()}; pos = {}
 for k, t in prose.items():
     sp = tok.split(t)[0]; assert [t[s:e] for s, e, _ in sp] == C[k]['words'], k; pos[k] = [s for s, _, _ in sp]
-# no place that keeps the order: said in the report, not in the anchors
-OMIT = {'1070a20': 'Ross moves this whole line up, between 1070a10 and 1070a15; the site has no number for it either'}
+# Ross moves this whole line up, to stand between 1070a10 and 1070a15: its number runs back, and the site can show that from claude/ross-moved-lines on (`moved_lines` in the manifest)
+MOVED = {'1070a20'}
 rows = []
 for t in T:
-    if t['bekker'] in OMIT: continue
     n = t['bekker']; x = F.get(n); y = third.get(n)
     if x is None or x['third'] and y is None: continue
     ob = [x[r].get('objection') for r in 'ab']; card = None; r3 = None
@@ -70,11 +69,11 @@ for t in T:
 ns = [r['n'] for r in rows]
 if len(set(ns)) != len(ns): bad.append('a number twice')
 if not PART:
-    want = [g[0] for k in C for g in C[k]['greek'] if re.fullmatch(r'\d+[ab](1|\d*[05])', g[0]) and not g[2]]; miss = [w for w in want if w not in ns and w not in OMIT]
+    want = [g[0] for k in C for g in C[k]['greek'] if re.fullmatch(r'\d+[ab](1|\d*[05])', g[0]) and not g[2]]; miss = [w for w in want if w not in ns ]
     if miss: bad.append(f'Greek lines 1, 5, 10 ... with no number: {miss}')
     site = [t['bekker'] for t in T if t['on_site']]; miss = [w for w in site if w not in ns]
     if miss or len(site) != 1837: bad.append(f'numbers of the site not placed: {miss} ({len(site)})')
-back = [(p['n'], p['i'], r['n'], r['i']) for p, r in zip(rows, rows[1:]) if p['chapter'] == r['chapter'] and r['i'] <= p['i']]
+kept = [r for r in rows if r['n'] not in MOVED]; back = [(p['n'], p['i'], r['n'], r['i']) for p, r in zip(kept, kept[1:]) if p['chapter'] == r['chapter'] and r['i'] <= p['i']]
 if back: bad.append(f'runs backwards or shares a word: {back}')
 flat = [g[0] for k in C for g in C[k]['greek'] if not g[2]] ; o = {l: i for i, l in enumerate(flat)}
 if [o[n] for n in ns] != sorted(o[n] for n in ns): bad.append('not in the order of the Greek')
