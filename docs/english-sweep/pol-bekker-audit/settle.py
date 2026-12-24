@@ -44,6 +44,8 @@ def carried(n, i, rule, how, words):
     best = max((z for z in v if abs(z[0] - i) > 2), key=lambda z: k(z[0]))
     if k(best[0]) >= 3 and not read: return best[0], best[1], 'moved by three readings', best[2], None
     if not any(f == 'w' for f, _ in ALLR[n]): MORE.append(n); return i, rule, how, None, None
+    if rule == 'R3, read':      # a column start, all agree on R3's word and fewer than three want another: R3 stands
+        q = next(x for _, x in ALLR[n] if x['rule'] == 'R3'); return q['i'], 'R3', 'R3 stands, two readers against it', q['why'], dict(i=i, w=' '.join(words[i:i + 4]), why='two of the readers')
     return i, rule, 'unsettled', f'{len(v)} readings are split', dict(i=best[0], w=' '.join(words[best[0]:best[0] + 4]), why=best[2])
 GAP = {'ross': ('1311b10', '1311b15', '1311b20', '1335b25')}.get(SLOT, ())      # Ellis leaves out 1311b6-23 and 1335b21-26 (dots in his text): these have no English to stand on, and get no phrase
 rows = []

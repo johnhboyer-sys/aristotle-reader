@@ -1111,18 +1111,23 @@ false
 220,
 220,
 220,
+220,
 220
 ],
 "n": "1254a1",
 "chapter": "1.4",
 "greek_chapter": "1.4",
-"g": 1955,
+"g": 1952,
+"i": 220,
+"words": "would not want servants nor masters",
+"rule": "R3",
+"how": "R3 stands, two readers against it",
+"why": "46/51 of words 158-226",
+"better": {
 "i": 223,
-"words": "servants nor masters slaves Here however",
-"rule": "R3, read",
-"how": "third with a reader against R3",
-"why": "ὑπηρετῶν = servants; 'would not want' is οὐδὲν ἂν ἔδει of the line before",
-"better": null,
+"w": "servants nor masters slaves",
+"why": "two of the readers"
+},
 "readers": [
 220,
 220
@@ -1148,7 +1153,7 @@ false
 "objection"
 ],
 "greek": "ὑπηρετῶν οὔτε τοῖς δεσπόταις δούλων. τὰ μὲν οὖν λεγόμενα",
-"at": "servants, nor masters slaves. Here, however, another distinction"
+"at": "would not want servants, nor masters slaves. Here,"
 },
 {
 "readings": [
@@ -5064,7 +5069,8 @@ false
 491,
 487,
 491,
-479
+479,
+482
 ],
 "n": "1260a15",
 "chapter": "1.13",
@@ -5073,9 +5079,13 @@ false
 "i": 491,
 "words": "all should partake of them but",
 "rule": "R7",
-"how": "third",
-"why": "ὑποληπτέον = be supposed (482); five of the nine words to 'also' are ἔχειν καὶ περὶ τὰς of the line before; δεῖν μετέχειν πάντας follows",
-"better": null,
+"how": "unsettled",
+"why": "5 readings are split",
+"better": {
+"i": 487,
+"w": "the moral virtues also",
+"why": "ὑποληπτέον = be supposed, then 'to be with' (ἔχειν περὶ) is the line before; ἠθικὰς ἀρετὰς follows"
+},
 "readers": [
 491,
 487
@@ -13103,6 +13113,7 @@ false
 798,
 798,
 794,
+794,
 794
 ],
 "n": "1272b5",
@@ -13112,7 +13123,7 @@ false
 "i": 794,
 "words": "and they are allowed also to",
 "rule": "R6",
-"how": "third",
+"how": "third, and three readings",
 "why": "τοῖς κόσμοις = they, δὲ = and at the clause start; only 'are allowed' is the line before, too little for R7",
 "better": null,
 "readers": [
@@ -17393,17 +17404,18 @@ false
 31,
 39,
 39,
+31,
 31
 ],
 "n": "1279a25",
 "chapter": "3.7",
 "greek_chapter": "3.7",
-"g": 4402,
-"i": 39,
-"words": "will at once be apparent The",
-"rule": "R5",
-"how": "third",
-"why": "φανεραὶ τούτων διορισθεισῶν, three words, close the sentence and are pulled back to 31, with eight words before the next sentence; 5/8 of words 30 to 43",
+"g": 4394,
+"i": 31,
+"words": "when they are determined the perversions",
+"rule": "R1",
+"how": "moved by three readings",
+"why": "τούτων διορισθεισῶν is the earliest; 'for' is γάρ of the line before",
 "better": null,
 "readers": [
 31,
@@ -17426,7 +17438,7 @@ false
 "script elsewhere"
 ],
 "greek": "φανεραὶ τούτων διορισθεισῶν. ἐπεὶ δὲ πολιτεία μὲν καὶ",
-"at": "will at once be apparent. The words constitution"
+"at": "when they are determined the perversions of them"
 },
 {
 "readings": [
@@ -18182,18 +18194,23 @@ false
 451,
 451,
 451,
+451,
 451
 ],
 "n": "1280b1",
 "chapter": "3.9",
 "greek_chapter": "3.9",
-"g": 5614,
+"g": 5618,
+"i": 451,
+"words": "parties who will enforce their engagements",
+"rule": "R3",
+"how": "R3 stands, two readers against it",
+"why": "442 + round(5/41 x 70) = 442 + 9",
+"better": {
 "i": 447,
-"words": "common to the contracting parties who",
-"rule": "R3, read",
-"how": "third with a reader against R3",
-"why": "451 is inside a phrase; κοιναί = common starts this line's English",
-"better": null,
+"w": "common to the contracting",
+"why": "two of the readers"
+},
 "readers": [
 451,
 451
@@ -18219,7 +18236,7 @@ false
 "objection"
 ],
 "greek": "τούτοις κοιναὶ καθεστᾶσιν, ἀλλ' ἕτεραι παρ' ἑκατέροις, οὔτε τοῦ",
-"at": "common to the contracting parties who will enforce"
+"at": "parties who will enforce their engagements; different states"
 },
 {
 "readings": [
@@ -29528,7 +29545,8 @@ false
 21,
 0,
 21,
-21
+21,
+0
 ],
 "n": "1297b35",
 "chapter": "4.14",
@@ -29537,7 +29555,7 @@ false
 "i": 0,
 "words": "Having thus gained an appropriate basis",
 "rule": "R6",
-"how": "third, chapter opening",
+"how": "third, chapter opening, and three readings",
 "why": "chapter's first line; the translator put b36 first within the one Greek sentence, and its number would otherwise stand 21 words into the chapter",
 "better": null,
 "readers": [
@@ -35462,17 +35480,18 @@ false
 596,
 593,
 596,
+593,
 593
 ],
 "n": "1307a35",
 "chapter": "5.7",
 "greek_chapter": "5.7",
-"g": 5703,
-"i": 596,
-"words": "the notables are apt to be",
-"rule": "R7",
-"how": "third",
-"why": "εἶναι μᾶλλον = incline, then 'to oligarchy' of the line before; πλεονεκτοῦσιν οἱ γνώριμοι follows",
+"g": 5700,
+"i": 593,
+"words": "incline to oligarchy the notables are",
+"rule": "R1",
+"how": "moved by three readings",
+"why": "εἶναι μᾶλλον = incline to",
 "better": null,
 "readers": [
 596,
@@ -35494,7 +35513,7 @@ false
 "differ"
 ],
 "greek": "εἶναι μᾶλλον πλεονεκτοῦσιν οἱ γνώριμοι, οἷον καὶ ἐν",
-"at": "the notables are apt to be grasping; thus"
+"at": "incline to oligarchy, the notables are apt to"
 },
 {
 "readings": [
@@ -39698,7 +39717,8 @@ false
 510,
 519,
 516,
-519
+519,
+510
 ],
 "n": "1313b20",
 "chapter": "5.11",
@@ -39707,9 +39727,13 @@ false
 "i": 516,
 "words": "by the citizens and the people",
 "rule": "R7",
-"how": "third",
-"why": "τρέφηται = the maintenance, then 'of a guard' (φυλακή) of the line before",
-"better": null,
+"how": "unsettled",
+"why": "5 readings are split",
+"better": {
+"i": 510,
+"w": "against the maintenance of",
+"why": "τρέφηται = the maintenance"
+},
 "readers": [
 510,
 519
@@ -46015,17 +46039,18 @@ false
 297,
 294,
 294,
+297,
 297
 ],
 "n": "1323a40",
 "chapter": "7.1",
 "greek_chapter": "7.1",
-"g": 294,
-"i": 294,
-"words": "by an appeal to facts which",
+"g": 297,
+"i": 297,
+"words": "to facts which easily prove that",
 "rule": "R1",
-"how": "third",
-"why": "(διὰ τῶν) ἔργων λαμβάνειν τὴν πίστιν = by an appeal to facts, one phrase",
+"how": "moved by three readings",
+"why": "ἔργων = facts, stepping back over 'to'",
 "better": null,
 "readers": [
 297,
@@ -46047,7 +46072,7 @@ false
 "differ"
 ],
 "greek": "ἔργων λαμβάνειν τὴν πίστιν, ὁρῶντας ὅτι κτῶνται καὶ",
-"at": "by an appeal to facts, which easily prove"
+"at": "to facts, which easily prove that mankind do"
 },
 {
 "readings": [
@@ -50435,17 +50460,18 @@ false
 678,
 685,
 685,
+678,
 678
 ],
 "n": "1330a20",
 "chapter": "7.10",
 "greek_chapter": "7.10",
-"g": 6708,
-"i": 685,
-"words": "while others are so cautious that",
-"rule": "R7",
-"how": "third",
-"why": "ἔχθρας = to blows, then 'with their neighbors' is a19; οἱ δὲ λίαν = while others are so",
+"g": 6701,
+"i": 678,
+"words": "to come to blows with their",
+"rule": "R2",
+"how": "moved by three readings",
+"why": "ἔχθρας = to come to blows",
 "better": null,
 "readers": [
 678,
@@ -50467,7 +50493,7 @@ false
 "differ"
 ],
 "greek": "ἔχθρας, οἱ δὲ λίαν φροντίζουσι καὶ παρὰ τὸ καλόν. διὸ παρ'",
-"at": "while others are so cautious that they quite"
+"at": "to come to blows with their neighbors, while"
 },
 {
 "readings": [
@@ -50693,17 +50719,18 @@ false
 209,
 202,
 209,
+201,
 201
 ],
 "n": "1330b10",
 "chapter": "7.11",
 "greek_chapter": "7.11",
-"g": 7120,
-"i": 209,
-"words": "and secondly on the use of",
-"rule": "R7",
-"how": "third",
-"why": "τοιοῦτον = the quarter, then 'to which they are exposed' is πρὸς and κεῖσθαι of b9; δεύτερον δέ = and secondly",
+"g": 7113,
+"i": 202,
+"words": "the quarter to which they are",
+"rule": "R1",
+"how": "moved by three readings",
+"why": "τοιοῦτον",
 "better": null,
 "readers": [
 209,
@@ -50726,7 +50753,7 @@ false
 "script elsewhere"
 ],
 "greek": "τοιοῦτον καλῶς, δεύτερον δὲ ὕδασιν ὑγιεινοῖς χρῆσθαι, καὶ",
-"at": "and secondly, on the use of pure water;"
+"at": "the quarter to which they are exposed, and"
 },
 {
 "readings": [
@@ -52318,22 +52345,19 @@ false
 462,
 466,
 466,
+462,
 462
 ],
 "n": "1333a10",
 "chapter": "7.14",
 "greek_chapter": "7.14",
-"g": 9444,
-"i": 466,
-"words": "as in the end and intention",
-"rule": "R7",
-"how": "third",
-"why": "actions = πράξεις, then mostly a9, the last being 'so much' (οὐχ οὕτω)",
-"better": {
+"g": 9440,
 "i": 462,
-"w": "in themselves so much as",
-"why": "καθ' αὑτάς is this line's and stands before ὡς ἐν τῷ τέλει; R7's word passes over it for the sake of 'so much'"
-},
+"words": "in themselves so much as in",
+"rule": "R7",
+"how": "moved by three readings",
+"why": "actions is followed by b9 words to dishonorable; καθ' αὑτάς = in themselves",
+"better": null,
 "readers": [
 462,
 466
@@ -52360,7 +52384,7 @@ false
 "objection"
 ],
 "greek": "αἱ πράξεις καθ' αὑτὰς ὡς ἐν τῷ τέλει καὶ τῷ",
-"at": "as in the end and intention of them."
+"at": "in themselves so much as in the end"
 },
 {
 "readings": [
