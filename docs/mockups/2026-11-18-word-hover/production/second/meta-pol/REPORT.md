@@ -56,7 +56,7 @@ Drawn at random from 6,373 (`python3 -I disagree.py Meta-english 30 1` prints th
 
 - The cuts come from book files built on this branch (it starts from `claude/bekker-rehearsal` at b6a9fbf6), with the pending Greek and English repairs and the new Bekker numbers in them. Their sums are in `src-2026-12-24.sha256`.
 - The live data host still served the text of 11 December; all 22 files matched `../../fable/src-2026-12-11.sha256`. All 804 old Opus outputs still validate against cuts made from it.
-- **220 of 348 chapters have the same words, and the old Opus output stands. 128 differ** and are listed with each difference in `changed.json`: 37 in the Metaphysics, 91 in the Politics (47 Jowett, 44 Ellis). Most differ by a word or two, a quotation mark, or a final sigma. In the Politics some lines also moved between V.10 and 11, VI.4 and 5, and VIII.6 and 7.
+- **220 of 348 chapters have the same words, and the old Opus output stands. 128 differ** and are listed with each difference in `changed.json`: 37 in the Metaphysics, 91 in the Politics (49 Jowett, 42 Ellis). Most differ by a word or two, a quotation mark, or a final sigma. In the Politics some lines also moved between V.10 and 11, VI.4 and 5, and VIII.6 and 7.
 - The changed chapters of the Metaphysics: I 1, 4, 6, 9; III 2, 4, 5; IV 5, 8; V 12, 18, 24, 28; VI 2; VII 1, 5, 7, 14, 16, 17; VIII 1, 4; IX 1, 3, 5, 10; X 1, 3; XI 2, 3, 6, 11; XII 8, 9; XIII 1, 2; XIV 2.
 - **The handoff had the Politics slots wrong.** It said `english` is Rackham and `ross` is Jowett. The files are the public ones: `english` is Jowett and `ross` is Ellis. No gated text was used, in December or now. `HANDOFF-WORDHOVER.md` is corrected.
 
