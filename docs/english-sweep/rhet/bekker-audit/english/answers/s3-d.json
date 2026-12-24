@@ -1,0 +1,574 @@
+[
+ {
+  "n": "1354a5",
+  "i": 46,
+  "w": "a certain point endeavor",
+  "rule": "R1",
+  "why": "τινὸς = a certain point; \"up to\" is μέχρι of the line before; R7: no earlier word after, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1354a30",
+  "i": 369,
+  "w": "laid down a ruling",
+  "rule": "R2",
+  "why": "διώρικεν = laid down a ruling; \"not\" is μὴ of the line before; R7: own 4, earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355a5",
+  "i": 962,
+  "w": "proof is a sort",
+  "rule": "R1",
+  "why": "πίστις ἀπόδειξίς τις = proof is a sort of demonstration; \"that\" repeats ὅτι of the line before; earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358a20",
+  "i": 2237,
+  "w": "and there are propositions",
+  "rule": "R1",
+  "why": "καὶ περὶ τούτων ἄλλαι = and there are propositions concerned with Ethics; earlier 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359b1",
+  "i": 134,
+  "w": "limited to finding out",
+  "rule": "R3",
+  "why": "3/13 of words 130-148 (19): 130 + 4",
+  "free": false,
+  "objection": {
+   "i": 135,
+   "w": "to finding out whether",
+   "why": "\"limited\" is μέχρι τούτου of the line before and is cut from \"is\"; at \"to finding out\" (ἕως ἂν εὕρωμεν) everything that follows is this line's"
+  }
+ },
+ {
+  "n": "1360a20",
+  "i": 879,
+  "w": "the safety of the",
+  "rule": "R1",
+  "why": "ἐστὶν ἡ σωτηρία = the safety … is based; counted from \"it is\", own 2, earlier 3 (on the laws) also leads here",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1361a10",
+  "i": 523,
+  "w": "of women is unsatisfactory",
+  "rule": "R1",
+  "why": "γυναῖκας φαῦλα = of women is unsatisfactory; \"the character\" is τὰ κατὰ of the line before; earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1361a15",
+  "i": 557,
+  "w": "and beauty if they",
+  "rule": "R7",
+  "why": "R1 place is \"remarkable\" 553 (διαφερόντων): own 1 (remarkable), earlier 3 (for number, size): moves after \"size\" to κάλλει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1367a1",
+  "i": 667,
+  "w": "the individual since such",
+  "rule": "R3",
+  "why": "31/32 of words 620-668 (49): 620 + 47",
+  "free": false,
+  "objection": {
+   "i": 669,
+   "w": "since such things are",
+   "why": "\"the individual\" is αὐτῷ of the line before and the word cuts \"for the individual\"; from ἀγαθά \"good\" own 1, earlier 3 (for the individual), so the new sentence αὑτοῦ γὰρ ἕνεκα is the better place"
+  }
+ },
+ {
+  "n": "1367a5",
+  "i": 720,
+  "w": "not for oneself but",
+  "rule": "R1",
+  "why": "μὴ περὶ αὑτόν = not for oneself; own 3, earlier 3 (but for others): a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1367b5",
+  "i": 1225,
+  "w": "much more will he",
+  "rule": "R1",
+  "why": "πολλῷ μᾶλλον = much more; earlier 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1367b35",
+  "i": 1659,
+  "w": "felicitation are identical with",
+  "rule": "R1",
+  "why": "εὐδαιμονισμὸς = felicitation; earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1368b20",
+  "i": 257,
+  "w": "the ambitious in his",
+  "rule": "R1",
+  "why": "ὁ δὲ φιλότιμος = the ambitious; earlier 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1368b35",
+  "i": 442,
+  "w": "to necessity Of those",
+  "rule": "R2",
+  "why": "ἐξ ἀνάγκης closes the sentence = to necessity; own 2, earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1369a25",
+  "i": 777,
+  "w": "what are the usual",
+  "rule": "R1",
+  "why": "ποῖα ποίοις εἴωθεν = what are the usual; clause head \"but we must examine\" is own 1, earlier 3, so no R6; R7 earlier 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1371b1",
+  "i": 1335,
+  "w": "desire the former the",
+  "rule": "R3",
+  "why": "6/18 of words 1327-1351 (25): 1327 + 8",
+  "free": false,
+  "objection": {
+   "i": 1332,
+   "w": "of what we desire",
+   "why": "the word cuts the phrase \"of what we desire\" = ὧν ἐπιθυμοῦσι, which opens the line"
+  }
+ },
+ {
+  "n": "1372a20",
+  "i": 227,
+  "w": "to taking proceedings and",
+  "rule": "R2",
+  "why": "πρὶν ἐπεξελθεῖν = to taking proceedings; own 3, earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1373a5",
+  "i": 1101,
+  "w": "and pleasant to injure",
+  "rule": "R6",
+  "why": "τοὺς δὲ ἡδύ = and pleasant to injure the former; \"and\" is δέ and opens the clause; own 6, earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1373a30",
+  "i": 1500,
+  "w": "eatables things which can",
+  "rule": "R2",
+  "why": "ἐδώδιμα = eatables; \"as\" is οἷον of the line before; own 1, earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1374b10",
+  "i": 1085,
+  "w": "desire arise from vice",
+  "rule": "R2",
+  "why": "ἐπιθυμίαν = desire; \"through\" is δι' of the line before; own 4, earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1375b1",
+  "i": 173,
+  "w": "For this law is",
+  "rule": "R3",
+  "why": "14/23 of words 154-184 (31): 154 + 19; falls on the head of the quoted verse",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1376b1",
+  "i": 1142,
+  "w": "prove them worthy of",
+  "rule": "R3",
+  "why": "19/30 of words 1105-1163 (59): 1105 + 37",
+  "free": false,
+  "objection": {
+   "i": 1131,
+   "w": "If we have them",
+   "why": "the word cuts \"try to prove them worthy\"; the line opens at αὐτῷ ὑπάρχωσι = we have them on our side, and its clause and sentence begin at \"If\""
+  }
+ },
+ {
+  "n": "1377a30",
+  "i": 2150,
+  "w": "it is clear how",
+  "rule": "R7",
+  "why": "R2 place is \"we must deal\" 2143 (λεκτέον): own 3 (we must deal), earlier 4 (with each case individually = καθ' ἕκαστον): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1377b10",
+  "i": 2322,
+  "w": "abide by your oath",
+  "rule": "R1",
+  "why": "ἐμμένειν οἷς = abide by; \"you\" is ὑμᾶς of the line before; earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1379a10",
+  "i": 719,
+  "w": "It is now evident",
+  "rule": "R1",
+  "why": "φανερὸν οὖν = It is now evident; sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1380a5",
+  "i": 1774,
+  "w": "men are angry",
+  "rule": "R2",
+  "why": "ὀργίζονται = men are angry; own 3, earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1380a25",
+  "i": 269,
+  "w": "anger ceases towards those",
+  "rule": "R4",
+  "why": "παύεται ἡ ὀργή comes after 6 of the line's other 10 words (Even the behavior of dogs proves); 5/16 of words 262-284 (23): 262 + 7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1383b1",
+  "i": 1273,
+  "w": "such are abundance of",
+  "rule": "R3",
+  "why": "0/22: the sentence's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1383b5",
+  "i": 1317,
+  "w": "it is well with",
+  "rule": "R1",
+  "why": "καλῶς ἔχῃ αὐτοῖς = it is well with us; own 5, earlier 3 (in regard to = τὰ πρὸς): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1384b1",
+  "i": 858,
+  "w": "keep watch upon them",
+  "rule": "R3",
+  "why": "9/16 of words 839-872 (34): 839 + 19; it is προσέχοντας itself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1385b1",
+  "i": 341,
+  "w": "actuated by benevolence for",
+  "rule": "R3",
+  "why": "10/11 of words 313-343 (31): 313 + 28",
+  "free": false,
+  "objection": {
+   "i": 340,
+   "w": "not actuated by benevolence",
+   "why": "the word cuts \"not actuated by benevolence\" = ἀχαρίστους, the line's first word"
+  }
+ },
+ {
+  "n": "1386b25",
+  "i": 201,
+  "w": "And it is evident",
+  "rule": "R1",
+  "why": "φανερὸν δ' = And it is evident; sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1387b30",
+  "i": 113,
+  "w": "because they think that",
+  "rule": "R6",
+  "why": "πάντας γὰρ οἴονται = because they think that every one; \"because\" is γάρ and opens the clause; earlier 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1388a1",
+  "i": 205,
+  "w": "Nearly all the actions",
+  "rule": "R3",
+  "why": "0/41: the sentence's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1388a20",
+  "i": 464,
+  "w": "they do not obtain",
+  "rule": "R1",
+  "why": "οὐ τυγχάνουσι = they do not obtain; earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1390a5",
+  "i": 373,
+  "w": "are mostly bad and",
+  "rule": "R2",
+  "why": "φαῦλά ἐστιν = are … bad; own 1 (are), earlier 1 (mostly = τὰ πλείω): a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1391b1",
+  "i": 169,
+  "w": "and thoughtless owing to",
+  "rule": "R3",
+  "why": "4/32 of words 163-209 (47): 163 + 6; opens the phrase of ἀλογιστότεροι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1393a20",
+  "i": 1170,
+  "w": "for the possible and",
+  "rule": "R1",
+  "why": "περὶ δυνατοῦ καὶ ἀδυνάτου = for the possible and impossible; \"Let this suffice\" is εἰρήσθω ταῦτα of a later line; earlier 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1395a30",
+  "i": 982,
+  "w": "but as if one",
+  "rule": "R1",
+  "why": "ἀλλ' ὡς = but as if; earlier 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1398a5",
+  "i": 883,
+  "w": "against Aristophon when he",
+  "rule": "R7",
+  "why": "R1 place is \"Iphicrates\" 880: own 1 (Iphicrates), earlier 2 (employed it = ᾧ ἐχρήσατο): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1398a30",
+  "i": 1232,
+  "w": "Another from division For",
+  "rule": "R1",
+  "why": "ἄλλος ἐκ διαιρέσεως = Another, from division",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399a25",
+  "i": 2007,
+  "w": "speak in public for",
+  "rule": "R2",
+  "why": "δημηγορεῖν = speak in public; \"you should\" is δεῖ of the line before; own 3, earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399b5",
+  "i": 2219,
+  "w": "Another topic consists in",
+  "rule": "R1",
+  "why": "ἄλλος = Another topic; sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399b20",
+  "i": 2429,
+  "w": "Another topic consists in",
+  "rule": "R1",
+  "why": "ἄλλος = Another topic; sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400b35",
+  "i": 14,
+  "w": "real but only apparent",
+  "rule": "R1",
+  "why": "εἶναι μὲν φαίνεσθαι δέ = real but only apparent; \"not\" is μὴ of the line before; earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402a35",
+  "i": 52,
+  "w": "is brought as shown",
+  "rule": "R1",
+  "why": "φέρονται = is brought; earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1403a25",
+  "i": 95,
+  "w": "of a different kind",
+  "rule": "R7",
+  "why": "from \"are\" 88 (ἐστιν): own 1, earlier 6 (enthymemes by which arguments are refuted): moves to εἶδός τι ἄλλο",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1407b5",
+  "i": 308,
+  "w": "do not further define",
+  "rule": "R2",
+  "why": "οὐ προσορίζονται = do not further define; own 7, earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1408a1",
+  "i": 175,
+  "w": "conversed with him Also",
+  "rule": "R3",
+  "why": "13/15 of words 152-177 (26): 152 + 23",
+  "free": false,
+  "objection": {
+   "i": 172,
+   "w": "having gone I conversed",
+   "why": "the word cuts the example \"having gone, I conversed with him\" = πορευθεὶς διελέχθην, which opens the line"
+  }
+ },
+ {
+  "n": "1408a10",
+  "i": 0,
+  "w": "Propriety of style will",
+  "rule": "R1",
+  "why": "τὸ δὲ πρέπον = Propriety; first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1408b10",
+  "i": 468,
+  "w": "are harshly expressed or",
+  "rule": "R1",
+  "why": "σκληρῶς … λέγηται = are harshly expressed; earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1411a15",
+  "i": 555,
+  "w": "of the Piraeus Pericles",
+  "rule": "R2",
+  "why": "Πειραιέως = of the Piraeus; own 3, earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1412a1",
+  "i": 166,
+  "w": "arrow flew The arrow",
+  "rule": "R3",
+  "why": "17/35 of words 136-196 (61): 136 + 30",
+  "free": false,
+  "objection": {
+   "i": 165,
+   "w": "The arrow flew",
+   "why": "the word cuts \"The arrow flew\" = ἔπτατ' ὀιστός, the quotation that opens the line"
+  }
+ },
+ {
+  "n": "1412a15",
+  "i": 352,
+  "w": "Similarly if one were",
+  "rule": "R7",
+  "why": "R2 place is \"the wronged\" 343: own 4 (the wronged betakes itself), earlier 5 (to one or the other = ἐπ' ἄμφω): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1412a20",
+  "i": 437,
+  "w": "from misleading the hearer",
+  "rule": "R2",
+  "why": "ἐκ τοῦ προσεξαπατᾶν = from misleading; own 5, earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1412a35",
+  "i": 652,
+  "w": "the player on the",
+  "rule": "R1",
+  "why": "τὸν κιθαρῳδὸν = the player on the cithara; earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1413b20",
+  "i": 223,
+  "w": "repetition of the same",
+  "rule": "R1",
+  "why": "τὸ αὐτὸ εἰπεῖν = repetition of the same word; \"frequent\" is πολλάκις of the line before; earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1414a1",
+  "i": 446,
+  "w": "I conversed I besought",
+  "rule": "R3",
+  "why": "1/8 of words 444-462 (19): 444 + 2; it is διελέχθην itself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1418a1",
+  "i": 256,
+  "w": "makes misstatements about the",
+  "rule": "R3",
+  "why": "4/9 of words 249-263 (15): 249 + 7",
+  "free": false,
+  "objection": {
+   "i": 254,
+   "w": "that he makes misstatements",
+   "why": "the word cuts \"he makes\"; the line's English begins at \"that\" = ὅτι ψεύδεται"
+  }
+ },
+ {
+  "n": "1419b25",
+  "i": 177,
+  "w": "one should rouse the",
+  "rule": "R6",
+  "why": "ἄγειν τὸν ἀκροατήν = one should rouse the hearer; the clause opens with the helping words of ἄγειν; own 5, earlier 0: stays",
+  "free": false,
+  "objection": null
+ }
+]
