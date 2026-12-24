@@ -1,7 +1,7 @@
 """Put the audits' proposed Bekker numbers into sources/ and manifests/.
 
 usage (repo root, pipeline's python, after the repairs are merged):
-  uv run --project pipeline python docs/bekker-rehearsal/apply.py [--rulings FILE [--waiting-only]] [--only DIR,DIR] [--vi2] [--check]
+  uv run --project pipeline python docs/bekker-rehearsal/apply.py [--rulings FILE [--waiting-only]] [--only DIR,DIR] [--check]
 
 files.yaml names each audit's file, the commit it is read at (git show; its branch is not merged),
 and what the manifest needs. The numbers go in as proposed, but for three things:
@@ -25,12 +25,9 @@ flat = lambda s: re.sub(r'\s+', ' ', str(s)).strip()
 git = lambda *a: subprocess.run(['git', *a], capture_output=True, text=True, check=True).stdout
 
 
-def load_config(only=None, vi2=False):
+def load_config(only=None, vi2=True):          # vi2: Ethics VI.2 opens at 1139a17 since 2026-12-24; kept for the older tools
     doc = yaml.safe_load((HERE / 'files.yaml').read_text(encoding='utf-8'))
     out = [dict(f, commit=doc['commits'][f['branch']]) for f in doc['files'] if not f.get('wait')]
-    for f in out:
-        if not vi2 and f.get('until_vi2'):
-            f['leave_out'] = [*f.get('leave_out', []), *f['until_vi2']]
     if not doc['moved_lines_in']:                             # this pipeline cannot place them yet
         out = [f for f in out if f.get('needs_moved_lines') is not True]
         for f in out:
@@ -224,6 +221,8 @@ def build_file(f, doc, waiting=True, law=None, used=None):
     rows = [r for r in rows if r['bekker'] not in f.get('leave_out', [])] + extra
     for n, flag in (f.get('replace') or {}).items():          # an entry that must also open its column
         next(r for r in rows if r['bekker'] == str(n))[flag] = True
+    for n, at in (f.get('set') or {}).items():
+        next(r for r in rows if r['bekker'] == str(n))['at'] = at
     old, new, notes, bad = prose_of(f, doc['text_before']), prose_of(f), [], []
     # John's ruling of 2026-12-24 on column starts: the places settled without R3 (column-starts/)
     ruled = yaml.safe_load(STARTS.read_text(encoding='utf-8'))['places'].get(f['dir'], {}) if STARTS.exists() else {}
@@ -253,6 +252,9 @@ def build_file(f, doc, waiting=True, law=None, used=None):
                 notes.append(f"  {r['bekker']}: found {len(many)} times in the work, kept: the build looks in its column")
                 continue
             why = "ran past its chapter's end" if not many else 'found more than once'
+        if len(now) == 1 and now[0][0] != was[0][0]:
+            notes.append(f"  {r['bekker']}: kept; its chapter's break has moved")          # en-chapter-breaks
+            continue
         to = carry(old, new, *was[0])
         if to is None:
             hand = flat((f.get('by_hand') or {}).get(r['bekker'], ''))
@@ -338,11 +340,10 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--rulings')
     ap.add_argument('--only', type=lambda s: s.split(','))
-    ap.add_argument('--vi2', action='store_true', help='with the VI.2 change in: every number of the Ethics')
     ap.add_argument('--waiting-only', action='store_true', help='numbers already in: only set the waiting ones again, by --rulings')
     ap.add_argument('--check', action='store_true', help='write nothing')
     a = ap.parse_args()
-    doc, files = load_config(a.only, a.vi2)
+    doc, files = load_config(a.only)
     import rulings
     law, used = rulings.law_of(a.rulings), set()
     done, stop = [], []

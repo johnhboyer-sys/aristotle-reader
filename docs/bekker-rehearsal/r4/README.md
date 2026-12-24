@@ -13,6 +13,7 @@ John, 2026-12-24. He was asked about this wording: "Put the number at the line's
 | **All** | **209** | **44** | **13** |
 
 `waiting.yaml` marks the 253 "R4, provisional" and keeps today's place and both words for each, so a better rule can be put in with one command (`R4: rule` or `R4: readers`, or number by number). `choices.json` has the score and the counts for every one.
+Ethics 1139a10 (Rackham) joined them when VI.2 moved: score 1.83, the percentage. So the list has 254.
 At two of the 44, Physics 196b30 and Freese 1419b30, the audit doesn't say which word is the rule's; the one taken is where the line's English begins.
 
 ## The measure

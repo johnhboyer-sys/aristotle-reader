@@ -1,17 +1,19 @@
 # The new Bekker numbers
 
+> **This commit is the right-hand column below:** all 59 translations, with `claude/ross-moved-lines` in. The next commit takes that branch out. "This commit" below is this one.
+
 `claude/bekker-rehearsal`, from main at f2b5ca73, 2026-12-24. The rehearsal that came before, with its merge steps, is this file at b6a9fbf6.
 
 **What the branch puts on the site:** 20,677 numbers in 42 translations. 11,236 move, 7,794 of them by more than two words; 67 are new. 145 of them wait for John and stay at today's place, but for three.
 Seventeen translations wait for `claude/ross-moved-lines`, and stay exactly as they are today.
 
-| | This branch | With `claude/ross-moved-lines` as well (commit 9342ce8b92) |
+| | This branch | With `claude/ross-moved-lines` as well (this commit) |
 |---|---|---|
 | Translations | 42 | 59 |
-| Numbers placed | 20,677 | 34,027 |
-| Move; by more than two words | 11,236; 7,794 | 22,337; 17,248 |
+| Numbers placed | 20,677 | 34,043 |
+| Move; by more than two words | 11,236; 7,794 | 22,353; 17,263 |
 | New | 67 | 159 |
-| Placed by John's ruling on R4, provisional | 173 | 253 |
+| Placed by John's ruling on R4, provisional | 173 | 254 |
 | Still waiting on R4; on R5 | 9; 131 | 13; 186 |
 
 ## Why seventeen translations wait
@@ -26,11 +28,11 @@ In the 42, 46 numbers wait for it too (`needs_moved_lines` in `files.yaml`), mos
 **To add them**, once that branch is on main as it is now (e4124e05): set `moved_lines_in: true` in `files.yaml`, then
 
 ```
-git checkout 9342ce8b92 -- pipeline shared/__tests__            # tests and level columns, already carried along
+git checkout <this commit> -- pipeline shared/__tests__            # tests and level columns, already carried along
 uv run --project pipeline python docs/bekker-rehearsal/apply.py
 ```
 
-and run the checks below. 9342ce8b92 was built and tested in full; it is the parent of the commit that takes `ross-moved-lines` out.
+and run the checks below. This commit was built and tested in full; it is the parent of the commit that takes `ross-moved-lines` out.
 **Merge this branch by squash.** Its history contains `ross-moved-lines`, so after an ordinary merge Git would think that branch is in already, and a later merge of it would bring nothing.
 
 ## The numbers that wait for John
@@ -43,15 +45,15 @@ and run the checks below. 9342ce8b92 was built and tested in full; it is the par
 | R5 | 186 | 131 | at today's place; 3 can't (3 in the 42) |
 | Open, from the audit's `LIST.md` (34, with 3 in Taylor's Categories) | 31 | 5 | at today's place; 3 can't (none in the 42) |
 
-- **R4 is settled for now.** John ruled on it on 2026-12-24, with the words "Basically yes" and "Best we have so far that is". 253 numbers went in by it, marked "R4, provisional"; the wording, the measure and the close calls are in `r4/README.md`. The 13 are twelve that couldn't be settled and GC 334b10, kept as a blind test.
+- **R4 is settled for now.** John ruled on it on 2026-12-24, with the words "Basically yes" and "Best we have so far that is". 254 numbers went in by it, marked "R4, provisional"; the wording, the measure and the close calls are in `r4/README.md`. The 13 are twelve that couldn't be settled and GC 334b10, kept as a blind test.
 - **R5 is open.** John, the same day: "I don't know on this. It depends doesn't it". Its numbers don't move.
 - **Three newer rules, "based on clear cases"**, are to replace both. They were tested on his taps and not applied, because one of them does worse than the present rules: `r4/clear-cases/README.md`.
 - *Waiting* means that the rule's word and the readers' differ. Where both agree the number is in, whatever its rule.
 - The few that can't stay would stand at or past a neighbour that moves (`why_not_today`). They take whichever of their two words is nearer.
 - Five records don't say which word is the rule's (`unclear`): Physics 196b30, Parts of Animals 679a35, Meteorology 389a10, Freese 1356a35 and 1419b30.
-- R6's 28 pairs are listed too, but not held back. Ethics 1139a10 (Rackham) waits for the VI.2 change instead.
+- R6's 28 pairs are listed too, but not held back.
 - **Taylor's Categories** is left out whole (`wait: true`): John placed those numbers by hand.
-- **Ethics VI.2** stays as it is. He hasn't ruled on it; `vi2.patch` and `apply.py --vi2` are ready.
+- **Ethics VI.2 opens at 1139a17** since 24 December ("Sure"), and five of Ross's and Peters's chapter breaks moved to match the Greek: `docs/english-sweep/en-chapter-breaks/README.md`. Both are in this branch and in the other version; the sixteen numbers at 1139a1-15 go in with the rest of the Ethics.
 
 **To apply a ruling**, write it down and run one command. It needs only this repository, not the audit branches:
 
@@ -64,7 +66,7 @@ uv run --project pipeline python docs/bekker-rehearsal/apply.py --waiting-only -
 ```
 
 Each run starts from `stands`, so keep all rulings in one file. A word that would meet or pass a neighbour's is not taken, and is listed as KEPT.
-`R4: …` also moves the 253 provisional ones, so a better rule takes one line. Tried on all 59 (`test/`): everything to the rule's word moves 381; everything to the readers' word 211, with Ellis's Politics 1316a1 kept back. Then run `level_check.py`, and build.
+`R4: …` also moves the 254 provisional ones, so a better rule takes one line. Tried on all 59 (`test/`): everything to the rule's word moves 381; everything to the readers' word 211, with Ellis's Politics 1316a1 kept back. Then run `level_check.py`, and build.
 
 ## The check in `stage1_archive.py`
 
@@ -118,12 +120,12 @@ Run on 2026-12-24, on both versions:
 | | This branch | With `ross-moved-lines` |
 |---|---|---|
 | Site build | 7,564 pages, 0 broken links | the same |
-| Tests: pipeline; scripts; app; shared; type check | 5,095; 321; 270; 2,210; pass | 5,177; 321; 271; 2,244; pass |
+| Tests: pipeline; scripts; app; shared; type check | 5,100; 321; 270; 2,210; pass | 5,182; 321; 271; 2,244; pass |
 | `landed.py`: numbers off their word, missing, doubled or out of order | 0 | 0 |
 | Held numbers that left today's place | 0 | 0 |
 | Level-column words that slipped, after `--write` | 0 | 0 |
 | The five data gates (`make-bundle.mjs`) | pass | pass |
-| 120 page views, Chromium: numbers printed over each other | 263 (299 on the site before the repairs) | 0 |
+| 120 page views, Chromium: numbers printed over each other | 266 (299 on the site before the repairs) | 0 |
 | Level columns, pairs given up, desktop (38 before) | 11 | 8 |
 | Level columns, pairs given up, phone (108 before) | 69 | 66 |
 

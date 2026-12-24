@@ -41,6 +41,8 @@ english:
     model: archive
     dir: "pa-ogle"
     anchor_cuts: true   # the anchors file places the column starts too
+    moved_lines:
+      - { column: "673b", from: 1, to: 3, into: "673a" }
     books: 4
     chapter_marker: number
     anchors: "pa-ogle/anchors.yaml"   # gloss-aligned Bekker ticks (batch runner, 2026-10-25)

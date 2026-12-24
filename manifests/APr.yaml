@@ -62,6 +62,8 @@ english:
     name: "O. F. Owen (Bohn, 1853)"
     model: archive
     dir: "apr-owen"
+    anchors: "apr-owen/anchors.yaml"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 2
     chapter_marker: part
 

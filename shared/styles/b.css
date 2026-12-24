@@ -393,6 +393,11 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
 .dir-b .b-ln, .dir-b .b-ec .bk-num[data-bekker-open] { white-space: nowrap; }
 .dir-b .b-ec .bk-num.approx { font-style: italic; opacity: 1; }
 .dir-b .b-row[style*="--n:1"] .b-ec .bk-num { left: -60px; width: 48px; }
+/* Two numbers on one line: side by side, or the lesser hidden (lib/level-layout). Print wraps its own lines. */
+@media screen {
+  .dir-b .b-ec .bk-num { translate: var(--bk-step, 0); }
+  .dir-b .b-ec .bk-num[data-overprinted] { visibility: hidden; }
+}
 .dir-b .b-text.busse .bk-num { display: none; }
 .dir-b .b-ec .eng-table { font-size: 1em; display: block; max-width: 100%; overflow-x: auto; }
 
@@ -554,9 +559,6 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
   .dir-b .b-text[data-view="both"] .b-ln.col { top: var(--b-number-top); left: -40px; width: 34px; text-align: right; text-indent: 0; white-space: nowrap; }
   .dir-b .b-text[data-view="both"] .b-ec .bk-num { --b-number-size: 12px; left: auto; right: -24px; width: 20px; text-align: left; }
   .dir-b .b-text[data-view="english"] .b-row[style*="--n:2"] { grid-template-columns: minmax(0, 1fr); row-gap: 14px; }
-}
-@media (max-width: 700px), (max-width: 960px) and (max-height: 500px) {
-  .dir-b .b-text[data-view="both"] .b-ec .bk-num[data-overprinted] { visibility: hidden; }
 }
 /* Rounds 5–7: a phone held sideways. The bar stays sticky and hides on scroll. */
 @media (max-width: 960px) and (max-height: 500px) {
