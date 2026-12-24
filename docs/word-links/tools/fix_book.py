@@ -47,7 +47,7 @@ for c in sorted(chapters, key=lambda x: [int(y) for y in x.split("-")]):
         if to in ("join", "split"): mine.append(dict(book=book, chapters=ch, greek=g, **{to: [full(n, x) for x in words]}, why=why)); continue
         ws = [find(n, g, w) for w in words]; spoken |= set(ws)
         if to != "skip": mine.append(dict(book=book, chapters=ch, greek=g, to=to, words=[[w, W[w]] for w in ws], why=why))
-    used = {w for u in m for k in ("lit", "loose", "sup") for w in u[k]}; base = oth["claude-opus-5-5"]; back = set()
+    used = {w for u in m for k in ("lit", "loose", "sup") for w in u[k]}; base = oth["o"]; back = set()
     for u in m:
         ws = sorted({w for g in u["g"] for w in base[g]["lit"]} - used - spoken); back |= set(ws)
         if ws: rows.append(dict(book=book, chapters=ch, greek=u["g"][0], to="lit", words=[[w, W[w]] for w in ws], why="one model gave it and the vote dropped it; read and restored"))

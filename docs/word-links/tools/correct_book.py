@@ -7,7 +7,7 @@ rows=[];left=collections.OrderedDict()
 seen=set()
 for f in sorted(glob.glob(f'{dump.P}/merged3/en-{book}-*.json'),key=lambda p:[int(x) for x in p.split('/en-')[1][:-5].split('-')]):
     c=f.split(f'en-{book}-')[1][:-5];d,m,pos,oth=dump.load(book,c);G,E,sp=dump.sents(d);W=d['words'];chs=d['chapters']
-    used={w for u in m for k in('lit','loose','sup') for w in u[k]};base=oth['claude-opus-5-5']
+    used={w for u in m for k in('lit','loose','sup') for w in u[k]};base=oth['o']
     def lab(w):
         same=[x for x in range(len(W)) if E[x]==E[w] and W[x].lower()==W[w].lower()];return W[w]+(str(same.index(w)+1) if len(same)>1 else '')
     for u in m:

@@ -1,10 +1,12 @@
 import json,sys,re,random,glob
 import os;S=os.environ['WL_WORK'];P=os.getcwd()+'/docs/mockups/2026-11-18-word-hover/production'
+# the three aligners' files, known here by a letter: their names are in the file names only
+AL=dict(zip('ocg',sorted({f.rsplit('.',1)[0].split('-p',1)[1].split('-',1)[1] for f in glob.glob(P+'/out/*-p*-*.json')})))
 def load(b,c):
     n=f'en-{b}-{c}';d=json.load(open(f'{S}/cuts/{n}.json'));m=json.load(open(f'{P}/merged3/{n}.json'))['units']
     pos={g:i for i,(g,_) in enumerate(d['greek'])};oth={}
-    for a in('codex','grok','claude-opus-5-5'):
-        for f in glob.glob(f'{P}/out/{n}-p*-{a}.json'):
+    for a in('c','g','o'):
+        for f in glob.glob(f'{P}/out/{n}-p*-{AL[a]}.json'):
             for u in json.load(open(f))['units']:
                 for g in u['g']: oth.setdefault(a,{})[g]=u
     return d,m,pos,oth
@@ -27,7 +29,7 @@ def line(d,u,oth):
     L=set(u['lit']);dis=''
     for a in oth:
         o=set().union(*(oth[a][g]['lit'] for g in u['g'] if g in oth[a]))
-        if o!=L: dis+={'codex':' C:','grok':' G:','claude-opus-5-5':' O:'}[a]+(','.join(f"+{d['words'][w]}{w}" for w in sorted(o-L))+','.join(f"-{d['words'][w]}{w}" for w in sorted(L-o)))
+        if o!=L: dis+=f' {a.upper()}:'+(','.join(f"+{d['words'][w]}{w}" for w in sorted(o-L))+','.join(f"-{d['words'][w]}{w}" for w in sorted(L-o)))
     r=f"{u['g'][0]} {t} = {W(d,u['lit'])}"
     if u['loose']: r+=f" | L {W(d,u['loose'])}"
     if u['sup']: r+=f" | S {W(d,u['sup'])}"
@@ -77,7 +79,7 @@ def terse(b,c):
         if u['loose']: r+=' ~'+ws(u['loose'])
         if u['sup']: r+=' +'+ws(u['sup'])
         L=set(u['lit']);
-        for a,q in(('claude-opus-5-5','o'),('codex','c'),('grok','g')):
+        for a,q in(('o','o'),('c','c'),('g','g')):
             if a in oth:
                 o=set().union(*(oth[a][g]['lit'] for g in u['g'] if g in oth[a]))-L-set(u['loose'])-set(u['sup'])
                 if o and (q=='o' or any(w not in used for w in o)): r+=f" «{q}:{ws(sorted(o))}»"
