@@ -163,5 +163,15 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | Phgn 813a12 | "vainglorious" | γαλεαγκῶνες | perhaps another reading |
 | Phgn 813a35, 808a8, 812a19 | (the Greek) | ἀξείαις, κατακεκλαςμένα, δυςκίνητα | slips in the Greek text itself: ὀξείαις, κατακεκλασμένα, δυσκίνητα expected |
 | Mirab 832a24 | "by mice in large numbers" | παρὰ πλειόνων | the translator seems to have read μυῶν |
+| Phgn 810b16 | "as in frogs" | ἐπὶ τοὺς βοῦς ἢ | no English for "oxen or" |
+| Phgn 807b2 | "not glistening; the body of a brilliant hue" | αὐχμηρότερον τὸ χρῶμα | perhaps another reading |
+| Phgn 808b8 | "Loquacity is indicated by" |  | the Greek has no word for it and goes on about the φίλυπνοι; perhaps another reading |
+| Phgn 807b10, 807b35 | (the Greek) | ἐκ ταῖς, ἀσμενής | slips in the Greek text itself: ἐν ταῖς, ἀσθενής expected |
+| Mirab 834b18 | "Chalcedonians" | Καρχηδονίων | the Greek has Carthaginians; perhaps another reading |
+| Mirab 839b13 | "the waters there are not innavigable" | τὰ ἐκεῖ ἄπλωτα εἶναι | the reverse of the Greek; perhaps another reading |
+| Mirab 836a17 | "Aeneas" | Αἰνέου | the Greek has Aeneus; perhaps a slip |
+| Mirab 840a28, 840a34 | "Heilenia" | Ἑλληνίας | "Hellenia", twice |
+| Mirab 840a13 | "named Pleum and at a still earlier date" |  | a comma perhaps lost after "Pleum" |
+| Mirab 839b, 840a (105, 109) | "‘ Dark Rocks’", "‘ Wandering Islands’", "‘ robe-trailing’" |  | stray spaces inside quotation marks |
 
 Left out by the translator, so not faults: Prob 859a1 (the section's title).
