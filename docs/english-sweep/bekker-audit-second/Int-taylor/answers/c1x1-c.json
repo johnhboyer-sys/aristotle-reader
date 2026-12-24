@@ -1,0 +1,160 @@
+[
+ {
+  "n": "17a5",
+  "i": 78,
+  "w": "of other sentences must",
+  "rule": "R1",
+  "why": "ἄλλοι with its 'of'; no earlier words follow",
+  "settled": true,
+  "better": {
+   "i": 75,
+   "w": "The consideration therefore of",
+   "why": "R1 passes over the opening of the sentence, which is this line's but for the article οἱ"
+  }
+ },
+ {
+  "n": "17b1",
+  "i": 60,
+  "w": "is a universal but",
+  "rule": "R1",
+  "why": "τῶν καθόλου; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "17b15",
+  "i": 68,
+  "w": "the universal is predicated",
+  "rule": "R1",
+  "why": "τὸ καθόλου κατηγορηθήσεται; own 5 (the universal is predicated, universally), earlier 5 (of that which is, predicated): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "18b1",
+  "i": 60,
+  "w": "white it is necessary",
+  "rule": "R1",
+  "why": "λευκόν closes 'white or not white'; ἀνάγκη follows, no earlier words",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "18b30",
+  "i": 65,
+  "w": "will be casual but",
+  "rule": "R1",
+  "why": "ὁπότερ' ἔτυχεν εἶναι; only 'in things generated' of the line stands before it, so no R4; no earlier words follow",
+  "settled": true,
+  "better": {
+   "i": 62,
+   "w": "in things generated will",
+   "why": "ἐν τοῖς γιγνομένοις is this line's too, and its English begins here"
+  }
+ },
+ {
+  "n": "19a1",
+  "i": 63,
+  "w": "more be or not",
+  "rule": "R1",
+  "why": "μᾶλλον, third of μυριοστὸν ἔτος μᾶλλον, comes first; own 1 (more), earlier 1 (for = εἰς), 'be or not be' supplied: tie, stays",
+  "settled": true,
+  "better": {
+   "i": 68,
+   "w": "for ten thousand years",
+   "why": "the line's opening words μυριοστὸν ἔτος stand here, after supplied words"
+  }
+ },
+ {
+  "n": "19b10",
+  "i": 89,
+  "w": "is not well is",
+  "rule": "R1",
+  "why": "τὸ οὐχ ὑγιαίνει; the line's end (ἔσται πᾶσα κατάφασις) is set before the parenthesis; earlier words do not outnumber",
+  "settled": true,
+  "better": null,
+  "text": "Taylor reads \"but an indefinite verb\" and \"and negation\", not in our Greek"
+ },
+ {
+  "n": "20a1",
+  "i": 60,
+  "w": "which is not man",
+  "rule": "R2",
+  "why": "οὐκ ἄνθρωπος closes the sentence; no earlier words follow, so no R5 or R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "20a25",
+  "i": 64,
+  "w": "is also truly affirmed",
+  "rule": "R1",
+  "why": "καὶ καταφῆσαι ἀληθές; the bracket before it is supplied",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "21a5",
+  "i": 64,
+  "w": "that if any one",
+  "rule": "R1",
+  "why": "Ὅτι, εἴ τις; 'It is evident' is δῆλον of the next line",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "It is evident therefore",
+   "why": "R1 passes over the opening of the sentence, with this line's οὖν, though the line opens the Greek sentence"
+  }
+ },
+ {
+  "n": "22a20",
+  "i": 63,
+  "w": "not to be and",
+  "rule": "R1",
+  "why": "μὴ εἶναι; the line's words are set whole clauses before the earlier 'that, it is not possible to be, and does not happen to be' (own 9, earlier 13), so by the rule for lines set out of order it stays on its true words; the place R7 would give (86) opens on the next line's English",
+  "settled": true,
+  "better": null,
+  "text": "Taylor has 'it is possible to be' where our Greek has τὸ ἀδύνατον εἶναι",
+  "moved": true
+ },
+ {
+  "n": "22b1",
+  "i": 65,
+  "w": "not necessary to be",
+  "rule": "R4",
+  "why": "'the negation of it is necessary' comes after 'the enunciation, it is not necessary to be'; 60 + 3/12 x 20 = 65",
+  "settled": true,
+  "better": {
+   "i": 61,
+   "w": "the enunciation it is",
+   "why": "the fraction falls inside the phrase; the line's own English begins here"
+  }
+ },
+ {
+  "n": "22b15",
+  "i": 60,
+  "w": "the enunciation it is",
+  "rule": "R1",
+  "why": "τὸ οὐκ ἀδύνατον εἶναι, only the first εἶναι comes late; own 9, earlier 4 (this, it is possible): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "23a20",
+  "i": 60,
+  "w": "necessary to consider of",
+  "rule": "R4",
+  "why": "'other things' comes after most of the line's other English (it is necessary to consider); 37 + round(17/24 x 33) = 60",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "24a1",
+  "i": 60,
+  "w": "is not good is",
+  "rule": "R7",
+  "why": "from 'that' (ὅτι) own 1, earlier 4 (what is not good): moves",
+  "settled": true,
+  "better": null
+ }
+]

@@ -1,0 +1,660 @@
+[
+ {
+  "n": "74b5",
+  "i": 70,
+  "w": "If then demonstrative knowledge",
+  "rule": "R1",
+  "why": "Εἰ οὖν, chapter opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "74b10",
+  "i": 129,
+  "w": "then it is clear",
+  "rule": "R7",
+  "why": "opens on 'be true': own 2, earlier 7 (have the subjects inhering in their definition): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "74b15",
+  "i": 196,
+  "w": "and consequently that the",
+  "rule": "R7",
+  "why": "opens on 'be': own 1, earlier 4 (other than it is): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "74b20",
+  "i": 273,
+  "w": "There is no necessity",
+  "rule": "R1",
+  "why": "ὅτι οὐκ ἀνάγκη; 'in the form' is οὕτω",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "74b25",
+  "i": 366,
+  "w": "but the primary properties",
+  "rule": "R1",
+  "why": "ἀλλὰ τὸ πρῶτον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "74b30",
+  "i": 452,
+  "w": "which the demonstration has",
+  "rule": "R1",
+  "why": "οὗ ἀπεδείχθη",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "74b35",
+  "i": 564,
+  "w": "In such a case",
+  "rule": "R7",
+  "why": "opens on 'necessary': own 1, earlier 4 (it may pass away): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75a1",
+  "i": 660,
+  "w": "When the conclusion is",
+  "rule": "R1",
+  "why": "Ὅταν μὲν οὖν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75a5",
+  "i": 713,
+  "w": "the conclusion also is",
+  "rule": "R1",
+  "why": "καὶ τὸ συμπέρασμα",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75a10",
+  "i": 768,
+  "w": "is A, and again",
+  "rule": "R2",
+  "why": "ὑπάρχειν; own 1, earlier 1 (A): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75a15",
+  "i": 844,
+  "w": "but one will either",
+  "rule": "R1",
+  "why": "ἀλλ' ἢ οἰήσεται",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75a20",
+  "i": 925,
+  "w": "It is not in",
+  "rule": "R1",
+  "why": "ἔστιν = It is ... possible; own 2, earlier 1 (not): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75a25",
+  "i": 1008,
+  "w": "the conclusion were subjoined",
+  "rule": "R2",
+  "why": "συμπέρασμα; own 2, earlier 2 (were subjoined): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75a30",
+  "i": 1073,
+  "w": "that scientific demonstrations both",
+  "rule": "R4",
+  "why": "'essential attributes' comes last; 1052 + round(19/30 x 33)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75a35",
+  "i": 1146,
+  "w": "By ‘knowledge of why",
+  "rule": "R1",
+  "why": "τὸ δὲ διότι ἐπίστασθαι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75a40",
+  "i": 1230,
+  "w": "the conclusion which is",
+  "rule": "R1",
+  "why": "ἓν μὲν τὸ ἀποδεικνύμενον, τὸ συμπέρασμα",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75b1",
+  "i": 1256,
+  "w": "whose properties, i.e.",
+  "rule": "R1",
+  "why": "οὗ τὰ πάθη",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75b5",
+  "i": 1308,
+  "w": "attributes of spatial magnitudes",
+  "rule": "R1",
+  "why": "τὰ τοῖς μεγέθεσι συμβεβηκότα",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75b10",
+  "i": 1377,
+  "w": "Otherwise such a transference",
+  "rule": "R1",
+  "why": "ἄλλως δ'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75b15",
+  "i": 1456,
+  "w": "one is subordinate to",
+  "rule": "R1",
+  "why": "θάτερον ὑπὸ θάτερον; ἔχει πρὸς ἄλληλα has no words of its own",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75b20",
+  "i": 1544,
+  "w": "its particular genus, but",
+  "rule": "R1",
+  "why": "ἴδιον γένος αὐτῶν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75b25",
+  "i": 1596,
+  "w": "but only accidentally, because",
+  "rule": "R7",
+  "why": "opens on 'properly speaking': own 2, earlier 3 (of perishable things): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75b30",
+  "i": 1671,
+  "w": "but only one referring",
+  "rule": "R7",
+  "why": "opens on 'universal': own 1, earlier 4 (conclusion can be drawn): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75b35",
+  "i": 1751,
+  "w": "while in so far",
+  "rule": "R1",
+  "why": "ᾗ δ' οὐκ ἀεί",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "75b40",
+  "i": 1822,
+  "w": "shall have been demonstrated",
+  "rule": "R2",
+  "why": "δειχθῇ; own 4, earlier 3 (from true, indemonstrable): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76a1",
+  "i": 1876,
+  "w": "distinct in kind. Thus",
+  "rule": "R7",
+  "why": "opens on 'the same arguments': own 2, earlier 6 (are of service in other sciences): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76a5",
+  "i": 1916,
+  "w": "we see it in",
+  "rule": "R1",
+  "why": "κατ' ἐκεῖνο γινώσκωμεν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76a10",
+  "i": 2011,
+  "w": "proportions in harmonics are",
+  "rule": "R1",
+  "why": "τὰ ἁρμονικά",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76a15",
+  "i": 2105,
+  "w": "elementary principles. In this",
+  "rule": "R2",
+  "why": "ἀρχῶν closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76a20",
+  "i": 2189,
+  "w": "and the principles through",
+  "rule": "R6",
+  "why": "προτέρων γὰρ οἶδεν; the clause opens on this line's words",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76a30",
+  "i": 2358,
+  "w": "should belong to the",
+  "rule": "R1",
+  "why": "συγγενῆ δεῖ εἶναι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76a35",
+  "i": 2421,
+  "w": "or Straight, or Triangle",
+  "rule": "R1",
+  "why": "ἢ τί τὸ εὐθύ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76a40",
+  "i": 2482,
+  "w": "Principles peculiar to one",
+  "rule": "R7",
+  "why": "opens on 'each genus': own 2, earlier 6 (as comprehended by a particular science): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76b1",
+  "i": 2542,
+  "w": "whether it be treated",
+  "rule": "R1",
+  "why": "κἂν μὴ κατὰ πάντων",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76b5",
+  "i": 2584,
+  "w": "arithmetic investigates units",
+  "rule": "R2",
+  "why": "ἀριθμητική; own 1, earlier 1 (units): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76b10",
+  "i": 2644,
+  "w": "while the existence of",
+  "rule": "R6",
+  "why": "clause opens on δ' ἔστι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76b15",
+  "i": 2713,
+  "w": "and (3) Properties, the meaning",
+  "rule": "R1",
+  "why": "καὶ τρίτον τὰ πάθη",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76b20",
+  "i": 2780,
+  "w": "just as in the",
+  "rule": "R1",
+  "why": "ὥσπερ οὐδέ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76b25",
+  "i": 2861,
+  "w": "but with its inner",
+  "rule": "R1",
+  "why": "ἀλλὰ πρὸς τόν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76b30",
+  "i": 2919,
+  "w": "only one with reference",
+  "rule": "R1",
+  "why": "πρὸς ἐκεῖνον μόνον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76b35",
+  "i": 2988,
+  "w": "Definitions are not hypotheses",
+  "rule": "R1",
+  "why": "Οἱ μὲν οὖν ὅροι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "76b40",
+  "i": 3057,
+  "w": "saying that, though one",
+  "rule": "R7",
+  "why": "opens on 'The hypotheses': own 5 (with as some assert), earlier 6 (of the geometrician are not, false): moves",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 3053,
+   "w": "as some assert, false",
+   "why": "the line's connected English begins here, and only 'false' of the earlier line follows it"
+  }
+ },
+ {
+  "n": "77a1",
+  "i": 3100,
+  "w": "The geometrician in reality",
+  "rule": "R7",
+  "why": "opens on 'is': own 1, earlier 2 (not straight): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77a5",
+  "i": 3147,
+  "w": "It does not follow",
+  "rule": "R6",
+  "why": "chapter opening; οὐκ ἀνάγκη is this line's",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77a10",
+  "i": 3233,
+  "w": "that it is impossible",
+  "rule": "R1",
+  "why": "τὸ μὴ ἐνδέχεσθαι; the clause before is mostly the next line's (demonstration lays down)",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 3229,
+   "w": "No demonstration lays down",
+   "why": "the line opens a sentence, and the English sentence opens with its οὐδεμία"
+  }
+ },
+ {
+  "n": "77a15",
+  "i": 3324,
+  "w": "the thing denoted by",
+  "rule": "R2",
+  "why": "τὸ τρίτον closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77a20",
+  "i": 3394,
+  "w": "something else outside it",
+  "rule": "R1",
+  "why": "ἄλλου",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77a25",
+  "i": 3481,
+  "w": "that genus with which",
+  "rule": "R1",
+  "why": "ὃ γένος",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77a30",
+  "i": 3551,
+  "w": "of the common principles",
+  "rule": "R1",
+  "why": "τὰ κοινά",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77a35",
+  "i": 3643,
+  "w": "on the syllogism",
+  "rule": "R1",
+  "why": "περὶ συλλογισμοῦ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77a40",
+  "i": 3701,
+  "w": "It is plain then",
+  "rule": "R1",
+  "why": "δῆλον ἄρα",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77b1",
+  "i": 3733,
+  "w": "which some of the",
+  "rule": "R1",
+  "why": "ὧν δείκνυταί τι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77b5",
+  "i": 3788,
+  "w": "but no account need",
+  "rule": "R6",
+  "why": "clause opens on this line's δέ ... λόγον οὐχ ὑφεκτέον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77b10",
+  "i": 3858,
+  "w": "it is clear that",
+  "rule": "R1",
+  "why": "φανερὸν ὅτι; οὕτως has no English of its own",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77b15",
+  "i": 3923,
+  "w": "sciences. Since then",
+  "rule": "R2",
+  "why": "ἐπιστημῶν is the whole line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77b20",
+  "i": 3985,
+  "w": "or rather a fallacy",
+  "rule": "R7",
+  "why": "opens on 'a syllogism': own 2, earlier 10 (formed from premises ... belongs to): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77b25",
+  "i": 4050,
+  "w": "One thing may be",
+  "rule": "R1",
+  "why": "μὲν ἕτερον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77b30",
+  "i": 4128,
+  "w": "The predicate is not",
+  "rule": "R7",
+  "why": "opens on 'predicated distributively': own 2, earlier 3 (of another subject): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77b35",
+  "i": 4215,
+  "w": "are inductive, for just",
+  "rule": "R2",
+  "why": "ἐπακτική closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "77b40",
+  "i": 4285,
+  "w": "The laws of the",
+  "rule": "R1",
+  "why": "sentence opens here",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "78a1",
+  "i": 4314,
+  "w": "that ‘fire increases",
+  "rule": "R1",
+  "why": "ὅτι τὸ πῦρ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "78a5",
+  "i": 4371,
+  "w": "Thus it is sometimes",
+  "rule": "R1",
+  "why": "ἐνίοτε μὲν οὖν",
+  "free": false,
+  "text": "The English breaks off in dots after 'motion'; the closing ἀναλογία of this line is not rendered.",
+  "objection": null
+ },
+ {
+  "n": "78a10",
+  "i": 4455,
+  "w": "By conversion then it",
+  "rule": "R6",
+  "why": "τούτων ἄρα δείξω; 'By conversion' is supplied and opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "78a15",
+  "i": 4515,
+  "w": "as A under B",
+  "rule": "R1",
+  "why": "οἷον τὸ Α τοῦ Β",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "78a20",
+  "i": 4573,
+  "w": "C). Again",
+  "rule": "R2",
+  "why": "τοῦ Γ closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]

@@ -1,0 +1,740 @@
+[
+ {
+  "n": "164a20",
+  "i": 0,
+  "w": "Concerning sophistical elenchi",
+  "rule": "R1",
+  "why": "opening words",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "164a25",
+  "i": 47,
+  "w": "through a certain similarity",
+  "rule": "R1",
+  "why": "διά τινος starts at 'through'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "164b20",
+  "i": 79,
+  "w": "some, again, are",
+  "rule": "R1",
+  "why": "οἱ μὲν καλοὶ opens at 'some'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "164b25",
+  "i": 136,
+  "w": "In the same manner",
+  "rule": "R1",
+  "why": "τὸν αὐτὸν τρόπον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "165a1",
+  "i": 172,
+  "w": "for syllogism is from",
+  "rule": "R1",
+  "why": "γὰρ συλλογισμὸς",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "165a5",
+  "i": 227,
+  "w": "place most natural and",
+  "rule": "R1",
+  "why": "τόπος; 'one' is the earlier εἷς",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "165a10",
+  "i": 267,
+  "w": "those who calculate, but",
+  "rule": "R1",
+  "why": "τοῖς λογιζομένοις; 'as with' is earlier; no earlier words remain for R5",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "165a15",
+  "i": 320,
+  "w": "in the same manner",
+  "rule": "R7",
+  "why": "after 'are deceived': own 2, earlier 3 (by the skilful): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "165a20",
+  "i": 383,
+  "w": "the endeavour to seem",
+  "rule": "R1",
+  "why": "πρὸ ἔργου; 'more' is earlier",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "165a25",
+  "i": 453,
+  "w": "business of him who",
+  "rule": "R4",
+  "why": "πρὸς ἓν εἰπεῖν comes after most of the line; 4/23 of 446-486",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "165a30",
+  "i": 530,
+  "w": "for a power of",
+  "rule": "R1",
+  "why": "ἡ γὰρ τοιαύτη δύναμις",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "165a35",
+  "i": 585,
+  "w": "number this power consists",
+  "rule": "R1",
+  "why": "τὸν ἀριθμόν; 'from what' is earlier",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "165b1",
+  "i": 631,
+  "w": "The didactic, indeed, are",
+  "rule": "R1",
+  "why": "διδασκαλικοὶ μὲν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "165b5",
+  "i": 681,
+  "w": "things appearing to the",
+  "rule": "R1",
+  "why": "τῶν δοκούντων; 'from' is earlier ἐκ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "165b10",
+  "i": 736,
+  "w": "the dialectic and peirastic",
+  "rule": "R1",
+  "why": "τῶν διαλεκτικῶν; 'concerning' is earlier περὶ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "165b15",
+  "i": 791,
+  "w": "and the fifth, to",
+  "rule": "R1",
+  "why": "καὶ πέμπτον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "165b20",
+  "i": 847,
+  "w": "and fourthly, to make",
+  "rule": "R7",
+  "why": "after 'to lead': own 2, earlier 3 (to a paradox): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "165b25",
+  "i": 905,
+  "w": "according to diction, are",
+  "rule": "R1",
+  "why": "παρὰ τὴν λέξιν",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 900,
+   "w": "which cause appearance (of",
+   "why": "the line's ἐμποιοῦντα τὴν φαντασίαν stands before its opening phrase and is passed over"
+  }
+ },
+ {
+  "n": "165b30",
+  "i": 960,
+  "w": "Such arguments as these",
+  "rule": "R5",
+  "why": "two words close the sentence and 8+ earlier words follow 'we may signify': next clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "165b35",
+  "i": 1007,
+  "w": "for that things necessary",
+  "rule": "R1",
+  "why": "τὰ γὰρ δέοντα",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "166a1",
+  "i": 1072,
+  "w": "became well, is well",
+  "rule": "R1",
+  "why": "ὑγιάζετο; 'he who' is earlier ὅσπερ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "166a5",
+  "i": 1129,
+  "w": "being ill, became well",
+  "rule": "R1",
+  "why": "κάμνων; R7 own 2 (being ill), earlier 2 (became well): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "166a10",
+  "i": 1184,
+  "w": "but he sees a",
+  "rule": "R1",
+  "why": "τις τοῦτο ὁρᾷ is left in Greek, so the first English word of the line is 'but'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "166a15",
+  "i": 1220,
+  "w": "the equivocal and ambiguous",
+  "rule": "R1",
+  "why": "ὁμωνυμίαν with its article",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "166a20",
+  "i": 1271,
+  "w": "happen, one thing, but",
+  "rule": "R5",
+  "why": "four words close the sentence, 8 earlier words follow 'and': fraction 9/13 of 1263-1273",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 1265,
+   "w": "and γράμματα, signifies if",
+   "why": "the fraction lands in the earlier line's English; the line's own words begin at the Greek terms and 'and'"
+  }
+ },
+ {
+  "n": "166a25",
+  "i": 1322,
+  "w": "For it does not",
+  "rule": "R6",
+  "why": "'For' renders this γὰρ; before 'signify' own 2 (for, does), earlier 1 (not)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "166a30",
+  "i": 1406,
+  "w": "of writing; also he",
+  "rule": "R1",
+  "why": "τοῦ γράφειν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "166a35",
+  "i": 1464,
+  "w": "and something more; for",
+  "rule": "R1",
+  "why": "καὶ ἔτι πρός",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "166b1",
+  "i": 1489,
+  "w": "But from accent, in",
+  "rule": "R1",
+  "why": "Παρὰ δὲ τὴν προσῳδίαν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "166b5",
+  "i": 1529,
+  "w": "for they solve this",
+  "rule": "R1",
+  "why": "the quotation is left in Greek; first English of the line is 'for'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "166b10",
+  "i": 1568,
+  "w": "Those (arguments) occur from",
+  "rule": "R1",
+  "why": "Οἱ δὲ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "166b15",
+  "i": 1635,
+  "w": "For what is not",
+  "rule": "R1",
+  "why": "ἔστι γὰρ τὸ μὴ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "166b20",
+  "i": 1706,
+  "w": "The elenchi, then, which",
+  "rule": "R1",
+  "why": "Οἱ μὲν οὖν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "166b25",
+  "i": 1767,
+  "w": "from the consequent; the",
+  "rule": "R1",
+  "why": "παρὰ τὸ ἑπόμενον; 'the fourth' is earlier",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "166b30",
+  "i": 1814,
+  "w": "for since there are",
+  "rule": "R7",
+  "why": "after 'is present': own 2, earlier 6 (similarly with a subject and accident): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "166b35",
+  "i": 1875,
+  "w": "they say that it",
+  "rule": "R1",
+  "why": "φασὶν; R7 own 6, earlier 6: tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "167a1",
+  "i": 1935,
+  "w": "e.g. if (some one",
+  "rule": "R7",
+  "why": "after 'is assumed': own 2, earlier 3 (as spoken simply): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "167a5",
+  "i": 2016,
+  "w": "from the affinity of",
+  "rule": "R1",
+  "why": "διὰ τὸ πάρεγγυς; 'seems' is earlier",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "167a10",
+  "i": 2087,
+  "w": "Such a case, however",
+  "rule": "R7",
+  "why": "after 'are present': own 2, earlier 4 (at the same time): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "167a15",
+  "i": 2166,
+  "w": "an assertion is made",
+  "rule": "R1",
+  "why": "λέγηται; R7 own 4, earlier 4 (in a certain respect): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "167a20",
+  "i": 2235,
+  "w": "whether is it, (the",
+  "rule": "R1",
+  "why": "πότερον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "167a25",
+  "i": 2290,
+  "w": "the same (collected) necessarily",
+  "rule": "R1",
+  "why": "αὐτοῦ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "167a30",
+  "i": 2354,
+  "w": "for two are the",
+  "rule": "R6",
+  "why": "'for' renders this line's γὰρ and opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "167a35",
+  "i": 2435,
+  "w": "A person, however, might",
+  "rule": "R1",
+  "why": "ἕλκοι δ' ἄν τις",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "167b1",
+  "i": 2487,
+  "w": "The elenchus on account",
+  "rule": "R1",
+  "why": "Ὁ δὲ ... ἔλεγχος",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "167b5",
+  "i": 2530,
+  "w": "For often men take",
+  "rule": "R1",
+  "why": "πολλάκις γὰρ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "167b10",
+  "i": 2591,
+  "w": "to show that a",
+  "rule": "R1",
+  "why": "δεῖξαι; 'when persons desire' is earlier βουλόμενοι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "167b15",
+  "i": 2657,
+  "w": "nothing can be generated",
+  "rule": "R1",
+  "why": "ὄντος οὐδὲν; R7 own 6, earlier 2: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "167b25",
+  "i": 2798,
+  "w": "in necessary interrogations, for",
+  "rule": "R1",
+  "why": "ἐν τοῖς ἀναγκαίοις; 'it be reckoned' is the earlier verb",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "167b30",
+  "i": 2855,
+  "w": "life is generation, and",
+  "rule": "R1",
+  "why": "ζωὴ; R7 own 1 (life), earlier 1 (generation), 'is' supplied: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "167b35",
+  "i": 2923,
+  "w": "but unsyllogistic as to",
+  "rule": "R7",
+  "why": "after 'arguments': own 1, earlier 5 (then are not simply unsyllogistic): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168a1",
+  "i": 2990,
+  "w": "In some cases, therefore",
+  "rule": "R5",
+  "why": "two words close the sentence, 8 earlier words follow 'one answer' (R7 own 2, earlier 7 agrees)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168a5",
+  "i": 3050,
+  "w": "as, whether is this",
+  "rule": "R7",
+  "why": "after 'seem': own 1, earlier 3 (to be confuted): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168a10",
+  "i": 3118,
+  "w": "for to say that",
+  "rule": "R6",
+  "why": "'for' renders this γὰρ and opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168a15",
+  "i": 3198,
+  "w": "have not sight, but",
+  "rule": "R1",
+  "why": "ἔχοντα; 'which' is earlier τὰ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168a20",
+  "i": 3259,
+  "w": "the modes mentioned into",
+  "rule": "R1",
+  "why": "τοὺς λεχθέντας τρόπους",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168a25",
+  "i": 3322,
+  "w": "equivocation, and a sentence",
+  "rule": "R1",
+  "why": "ὁμωνυμία",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168a30",
+  "i": 3390,
+  "w": "thus, if a garment",
+  "rule": "R1",
+  "why": "οἷον εἰ λώπιον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168a35",
+  "i": 3448,
+  "w": "for it is necessary",
+  "rule": "R7",
+  "why": "after 'become evident': own 2, earlier 5 (when the syllogism is defined): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168a40",
+  "i": 3509,
+  "w": "to be white on",
+  "rule": "R1",
+  "why": "λευκὸν εἶναι; 'necessary' is earlier",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168b1",
+  "i": 3522,
+  "w": "angles equal to two",
+  "rule": "R1",
+  "why": "δυοῖν ὀρθαῖν ἴσας",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168b5",
+  "i": 3588,
+  "w": "a certain syllogism, that",
+  "rule": "R1",
+  "why": "τις is 'a certain'; R7 own 2, earlier 1: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168b15",
+  "i": 3721,
+  "w": "he does not produce",
+  "rule": "R1",
+  "why": "οὐ ποιεῖ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168b20",
+  "i": 3776,
+  "w": "by those who thus",
+  "rule": "R1",
+  "why": "διαιρουμένοις; 'and' is earlier καὶ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168b25",
+  "i": 3830,
+  "w": "non-causes;\" and again",
+  "rule": "R1",
+  "why": "τοῖς ἀναιτίοις; 'amongst' is earlier ἐν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168b30",
+  "i": 3882,
+  "w": "as that yellow and",
+  "rule": "R1",
+  "why": "οἷον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168b35",
+  "i": 3948,
+  "w": "the same, so far",
+  "rule": "R1",
+  "why": "ταὐτόν is the first of the line's words in the English",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "168b40",
+  "i": 4031,
+  "w": "what was finite. Likewise",
+  "rule": "R1",
+  "why": "τὸ πεπερασμένον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "169a1",
+  "i": 4040,
+  "w": "if those which receive",
+  "rule": "R1",
+  "why": "εἰ τὰ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "169a5",
+  "i": 4094,
+  "w": "the consequent, and this",
+  "rule": "R1",
+  "why": "ἑπόμενον with its article; 'from' is earlier παρὰ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "169a10",
+  "i": 4154,
+  "w": "man only, and similarly",
+  "rule": "R1",
+  "why": "μόνου ἀνθρώπου; 'of one' is earlier ἑνὸς",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "169a15",
+  "i": 4216,
+  "w": "he (who errs) in",
+  "rule": "R1",
+  "why": "καὶ οὗτος; 'that' is earlier ὅτι",
+  "free": false,
+  "text": "Owen reads 'he (who errs) in the definition of syllogism, is in ignorance of an elenchus'; our Greek has only 'this too is in the ignorance of elenchus'",
+  "objection": null
+ },
+ {
+  "n": "169a20",
+  "i": 4285,
+  "w": "because there is apparent",
+  "rule": "R1",
+  "why": "ὅτι φαινομένη",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]

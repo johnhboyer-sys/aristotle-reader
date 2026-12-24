@@ -1,0 +1,597 @@
+[
+ {
+  "n": "394a7",
+  "i": 70,
+  "w": "Let us now deal",
+  "rule": "R6",
+  "why": "opens the chapter",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "394a10",
+  "i": 105,
+  "w": "into the air above",
+  "rule": "R1",
+  "why": "'into the air' renders εἰς τὸν ἀέρα",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "394a15",
+  "i": 167,
+  "w": "From the latter are",
+  "rule": "R6",
+  "why": "sentence opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "394a20",
+  "i": 219,
+  "w": "exhalation which does not",
+  "rule": "R1",
+  "why": "'exhalation' renders ἀναθυμίασις",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "394a25",
+  "i": 281,
+  "w": "ice is water congealed",
+  "rule": "R1",
+  "why": "'ice' renders κρύσταλλος",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "394a30",
+  "i": 334,
+  "w": "when the pressure is",
+  "rule": "R7",
+  "why": "R5 no; own 1 (pressure), earlier 3 (on the cloud): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "394a35",
+  "i": 400,
+  "w": "its resemblance to foam",
+  "rule": "R1",
+  "why": "'resemblance to foam' renders τὸ ἀφρῶδες",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "394b1",
+  "i": 432,
+  "w": "and falls heavily we",
+  "rule": "R7",
+  "why": "own 1 (snow), earlier 2 (is violent): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "394b5",
+  "i": 472,
+  "w": "of the broken fragments",
+  "rule": "R5",
+  "why": "four words close the sentence, 11 earlier words follow; 458+round(11/16×20)=472",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 463,
+   "w": "the fall more violent",
+   "why": "the fraction lands in the earlier line's 'in proportion to the size' phrase; the line's own words begin here"
+  }
+ },
+ {
+  "n": "394b10",
+  "i": 524,
+  "w": "in another sense of",
+  "rule": "R1",
+  "why": "'in another sense' renders ἑτέρως",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "394b15",
+  "i": 585,
+  "w": "those which spring up",
+  "rule": "R1",
+  "why": "'those from gulfs' opens the line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "394b20",
+  "i": 652,
+  "w": "are called Euri those",
+  "rule": "R1",
+  "why": "'are called Euri' renders εὖροι κέκληνται",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "394b25",
+  "i": 721,
+  "w": "Of the west winds",
+  "rule": "R6",
+  "why": "sentence opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "394b30",
+  "i": 799,
+  "w": "Thracias is the wind",
+  "rule": "R7",
+  "why": "own 1 (blows), earlier 7 (in a southerly direction from the pole): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "394b35",
+  "i": 858,
+  "w": "Some winds are direct",
+  "rule": "R7",
+  "why": "R5 no (6 earlier words); own 2 (is called), earlier 6 (by some ... Libophoenix): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395a1",
+  "i": 879,
+  "w": "the wind called Caecias",
+  "rule": "R1",
+  "why": "'the wind called Caecias' opens the line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395a5",
+  "i": 927,
+  "w": "type of wind Of",
+  "rule": "R1",
+  "why": "'type' renders τῷ γένει; R5 no",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395a10",
+  "i": 994,
+  "w": "when it comes forth",
+  "rule": "R1",
+  "why": "'when' renders ὅταν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395a15",
+  "i": 1053,
+  "w": "When the wind in",
+  "rule": "R2",
+  "why": "finishes Κατὰ, opening the sentence's words",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395a20",
+  "i": 1132,
+  "w": "than anything else while",
+  "rule": "R1",
+  "why": "'than anything else' renders τῶν ὄντων",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395a25",
+  "i": 1212,
+  "w": "because they swoop down",
+  "rule": "R6",
+  "why": "'swoop down' renders κατασκῆψαν, clause opens with 'because'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395a30",
+  "i": 1281,
+  "w": "while others have actual",
+  "rule": "R1",
+  "why": "'while others' renders τὰ δὲ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395a35",
+  "i": 1344,
+  "w": "appearance and taking a",
+  "rule": "R5",
+  "why": "'seen' is R1 place, four words close the sentence; 1312+round(21/25×38)=1344",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395b1",
+  "i": 1370,
+  "w": "shining round a star",
+  "rule": "R1",
+  "why": "'shining round a star' renders ἄστρου περίαυγος",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395b5",
+  "i": 1421,
+  "w": "The shooting is the",
+  "rule": "R6",
+  "why": "sentence opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395b10",
+  "i": 1478,
+  "w": "a considerable time others",
+  "rule": "R1",
+  "why": "'a considerable time' renders πλείονα χρόνον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395b15",
+  "i": 1530,
+  "w": "but rarely in the",
+  "rule": "R7",
+  "why": "own 1 (appear), earlier lines' words up to 'quarters': moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395b20",
+  "i": 1588,
+  "w": "are subterranean and invisible",
+  "rule": "R1",
+  "why": "'are subterranean' renders ὑπὸ γῆν εἰσιν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395b25",
+  "i": 1633,
+  "w": "cause some streams to",
+  "rule": "R7",
+  "why": "'cause' renders ἀνιᾶσι; own 4, earlier 2 (some, tepid): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395b30",
+  "i": 1694,
+  "w": "as the one in",
+  "rule": "R1",
+  "why": "'as' renders καθάπερ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "395b35",
+  "i": 1751,
+  "w": "it shakes the earth",
+  "rule": "R1",
+  "why": "'it shakes' renders αὐτὴν συνετίναξε",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396a1",
+  "i": 1773,
+  "w": "the shock is oblique",
+  "rule": "R1",
+  "why": "'the shock is oblique' renders εἰς πλάγια σείοντες",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396a5",
+  "i": 1827,
+  "w": "are called 'rending",
+  "rule": "R1",
+  "why": "'are called rending' renders ῥῆκται καλοῦνται",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396a10",
+  "i": 1884,
+  "w": "the effect of their",
+  "rule": "R1",
+  "why": "renders τὸ σειόμενον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396a15",
+  "i": 1944,
+  "w": "Blasts which penetrate into",
+  "rule": "R2",
+  "why": "sentence words after Συσσωματοποιεῖται",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396a20",
+  "i": 1986,
+  "w": "and sometimes there is",
+  "rule": "R7",
+  "why": "own 1 (followed), earlier 3 (by a recoil): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396a25",
+  "i": 2051,
+  "w": "sometimes in straits and",
+  "rule": "R1",
+  "why": "'sometimes in straits' renders αἱ δὲ κατὰ τοὺς εὐρίπους",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396a30",
+  "i": 2099,
+  "w": "causing decay and generation",
+  "rule": "R7",
+  "why": "own 3 (similar are produced), earlier 12 (conditions, in air ... sea): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396a33",
+  "i": 2114,
+  "w": "Yet some have wondered",
+  "rule": "R6",
+  "why": "opens the chapter",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396a35",
+  "i": 2134,
+  "w": "moist hot and cold",
+  "rule": "R1",
+  "why": "'moist' renders ὑγρῶν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396b1",
+  "i": 2144,
+  "w": "been destroyed It is",
+  "rule": "R1",
+  "why": "'been destroyed' renders ἀπόλωλεν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396b5",
+  "i": 2196,
+  "w": "that it evolves unity",
+  "rule": "R1",
+  "why": "'that' renders λέγω δὲ τὸ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396b10",
+  "i": 2248,
+  "w": "members of the same",
+  "rule": "R1",
+  "why": "'members of the same sex' renders ἑκάτερον πρὸς τὸ ὁμόφυλον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396b15",
+  "i": 2301,
+  "w": "Music too mingling together",
+  "rule": "R7",
+  "why": "R5 no; own 2 (which correspond), earlier 4 (to the original object): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396b20",
+  "i": 2332,
+  "w": "The saying found in",
+  "rule": "R6",
+  "why": "renders τὸ λεγόμενον, sentence opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396b25",
+  "i": 2398,
+  "w": "mingling of the most",
+  "rule": "R1",
+  "why": "'mingling' renders κράσεως; R7 move leaves under 3 own words",
+  "free": false,
+  "text": null,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "396b30",
+  "i": 2462,
+  "w": "earth fire and water",
+  "rule": "R1",
+  "why": "'earth' renders γῆς; 'air' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "396b35",
+  "i": 2508,
+  "w": "and the reason of",
+  "rule": "R6",
+  "why": "'the reason' with 'and' for δὲ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "397a1",
+  "i": 2526,
+  "w": "is more powerful than",
+  "rule": "R7",
+  "why": "'is' with 'powerful' renders δύνασθαι; own 5, earlier 1 (more): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "397a5",
+  "i": 2584,
+  "w": "For what created thing",
+  "rule": "R5",
+  "why": "one word (κόσμου) closes the sentence, 15 earlier words follow: next clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "397a10",
+  "i": 2656,
+  "w": "and the moon which",
+  "rule": "R1",
+  "why": "'and the moon' renders καὶ σελήνης",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "397a15",
+  "i": 2710,
+  "w": "the universe is pre-eminent",
+  "rule": "R1",
+  "why": "renders οὗτος πανυπέρτατος",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "397a20",
+  "i": 2775,
+  "w": "are really accomplished in",
+  "rule": "R7",
+  "why": "own 1 (changes), earlier 2 (in it, for Τούτου): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "397a25",
+  "i": 2821,
+  "w": "gushing forth with streams",
+  "rule": "R1",
+  "why": "renders νάμασί τε περιβλύζουσα",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "397a30",
+  "i": 2873,
+  "w": "All these things seem",
+  "rule": "R6",
+  "why": "sentence opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "397a35",
+  "i": 2935,
+  "w": "it is purified above",
+  "rule": "R6",
+  "why": "clause is all this line's",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "397b1",
+  "i": 2942,
+  "w": "the fires soften that",
+  "rule": "R1",
+  "why": "'the fires' renders αἱ φλόγες",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "397b5",
+  "i": 2982,
+  "w": "Thus an unbroken permanence",
+  "rule": "R6",
+  "why": "sentence opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "397b7",
+  "i": 3001,
+  "w": "being dominated preserves the",
+  "rule": "R1",
+  "why": "'being dominated' renders κρατουμένων",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]

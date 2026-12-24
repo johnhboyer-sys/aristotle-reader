@@ -1,0 +1,377 @@
+[
+ {
+  "n": "1b1",
+  "i": 60,
+  "w": "and are in a subject",
+  "rule": "R7",
+  "why": "opens on 'predicated': own 1, earlier 3 (of a subject): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "2a20",
+  "i": 66,
+  "w": "it is necessary that both",
+  "rule": "R7",
+  "why": "λεγομένων is 'are predicated': own 2, earlier 3 (of a subject): moves; 'which' goes with τῶν of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "3a1",
+  "i": 60,
+  "w": "are said to be most",
+  "rule": "R2",
+  "why": "λέγονται closes the sentence; own 4 (are said to be), earlier 3 (most properly essences): stays; R5 fails, under 8 words between",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "3a30",
+  "i": 71,
+  "w": "the parts of essences are",
+  "rule": "R4",
+  "why": "ὄντα τοῖς ὅλοις ('they are in their wholes') follows most of the line; 54 + round(11/22 x 33) = 71",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "lest we should be at",
+   "why": "the fraction falls in τὰ μέρη τῶν οὐσιῶν of the line before; this line's English (μή ποτε ἀναγκασθῶμεν) begins here"
+  }
+ },
+ {
+  "n": "3a35",
+  "i": 60,
+  "w": "the categories from these are",
+  "rule": "R1",
+  "why": "κατηγορίαι; own 2 (the categories), earlier 2 (from these): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "3b30",
+  "i": 67,
+  "w": "or to ten or any",
+  "rule": "R7",
+  "why": "opens on 'contrary': own 1, earlier 3 (to two cubits), and 'or three cubits' stands with them in the earlier line's Greek: moves past both",
+  "settled": true,
+  "better": null,
+  "text": "Taylor reads 'or three cubits', not in our Greek"
+ },
+ {
+  "n": "4a1",
+  "i": 65,
+  "w": "one white thing is more",
+  "rule": "R1",
+  "why": "τὸ λευκόν; 'in the same manner as' is ὥσπερ of the line before",
+  "settled": true,
+  "better": null,
+  "text": "Taylor has 'or less' twice, not in our Greek"
+ },
+ {
+  "n": "4a10",
+  "i": 60,
+  "w": "It appears however to be",
+  "rule": "R1",
+  "why": "the sentence and paragraph open here; δοκεῖ and δέ are this line's",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "5a30",
+  "i": 60,
+  "w": "of time is prior but",
+  "rule": "R2",
+  "why": "χρόνου; own 2 (of time), earlier 2 (is prior): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "5b1",
+  "i": 63,
+  "w": "we say that other things",
+  "rule": "R7",
+  "why": "opens on 'looking': own 1, earlier 2 (to these, εἰς ταῦτα): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "6a1",
+  "i": 60,
+  "w": "at one and the same",
+  "rule": "R1",
+  "why": "ἅμα τὰ ἐναντία ἐπιδέχεσθαι; every word to the stop is the line's own: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "6a10",
+  "i": 66,
+  "w": "do not belong to relatives",
+  "rule": "R1",
+  "why": "μὴ τῶν πρός τι; the clause opens on 'though' (κἂν) of the line before, so no R6",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "some one should say that",
+   "why": "τις ἐρεῖ ταῦτα is this line's and opens its English just after 'though'"
+  }
+ },
+ {
+  "n": "6a25",
+  "i": 60,
+  "w": "It is however especially the",
+  "rule": "R1",
+  "why": "the line has no English; it would have stood before this sentence",
+  "settled": true,
+  "better": null,
+  "text": "Taylor has no English for ὥστε τὸ ποσὸν οὐκ ἐπιδέχεται τὸ μᾶλλον καὶ τὸ ἧττον"
+ },
+ {
+  "n": "6b10",
+  "i": 60,
+  "w": "is said to be similar",
+  "rule": "R1",
+  "why": "λέγεται; own 4 (is said to be), earlier 3 (similar to something): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "6b20",
+  "i": 60,
+  "w": "receive the more and the",
+  "rule": "R4",
+  "why": "'and the less' follows 'Relatives' and 'receive', most of the line's other English; 56 + round(5/12 x 10) = 60",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "7a20",
+  "i": 64,
+  "w": "he assigns names to those",
+  "rule": "R6",
+  "why": "R1 is 'to those'; its clause opens with τιθείη τὰ ὀνόματα of this line; only 'also' is earlier: no R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "8a30",
+  "i": 68,
+  "w": "difficult or among the number",
+  "rule": "R1",
+  "why": "χαλεπῶν; 'among the number of things very' is τῶν πάνυ of the line before, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "8b15",
+  "i": 67,
+  "w": "it is referred It is",
+  "rule": "R7",
+  "why": "opens on 'definitely know': own 2, earlier 3 (that to which): moves; 'it is referred' (λέγεται) follows; R5 fails",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "9b1",
+  "i": 60,
+  "w": "suffer any thing For neither",
+  "rule": "R2",
+  "why": "πεπονθέναι τι ends the sentence; own 3, earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "9b20",
+  "i": 66,
+  "w": "receive their beginning from certain",
+  "rule": "R7",
+  "why": "opens on 'symptoms': own 1, earlier 5 (therefore, of this kind, as): moves",
+  "settled": true,
+  "better": {
+   "i": 69,
+   "w": "from certain passions which are",
+   "why": "'receive their beginning' is the next line's τὴν ἀρχὴν εἴληφε; the line's own ἀπό τινων παθῶν begins here"
+  }
+ },
+ {
+  "n": "10a20",
+  "i": 60,
+  "w": "each of them rather appears",
+  "rule": "R1",
+  "why": "ἑκάτερον is among the first three; own 6 (each of them, appears to manifest), earlier 4 (rather, a certain position): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "10b10",
+  "i": 60,
+  "w": "Those things therefore are called",
+  "rule": "R1",
+  "why": "τὰ ... λεγόμενα, λέγεται; own 4 (Those things, are called), earlier 2 (therefore, qualia): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "10b30",
+  "i": 64,
+  "w": "with all but with most",
+  "rule": "R1",
+  "why": "πάντα, stepping back over 'with'; 'is not the case' is οὐ of the line before; nothing earlier follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "11a5",
+  "i": 63,
+  "w": "and in a similar manner",
+  "rule": "R7",
+  "why": "opens on 'healthy': own 1, earlier 2 (than another, ἑτέρου of 11a4, which governs all the comparatives): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "11b5",
+  "i": 63,
+  "w": "the more and the less",
+  "rule": "R1",
+  "why": "τὸ μᾶλλον; 'also' is καί of the line before and 'They receive' is supplied, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "11b20",
+  "i": 60,
+  "w": "thus speaking according to a",
+  "rule": "R1",
+  "why": "ὡς τύπῳ εἰπεῖν is set first; own 10, earlier 5 (each of things, is opposed): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "11b30",
+  "i": 63,
+  "w": "an opposite viz science for",
+  "rule": "R7",
+  "why": "opens on 'is said' (λέγεται): own 4 with 'to be', earlier 7 (that which it is, with reference to): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "12a1",
+  "i": 68,
+  "w": "that it is necessary one",
+  "rule": "R1",
+  "why": "ὥστε is this 'that'; 'of that kind' is τοιαῦτα of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "12a10",
+  "i": 65,
+  "w": "it is not necessary that",
+  "rule": "R1",
+  "why": "μὴ ἀναγκαῖον, stepping back over 'it is'; 'in which' is ὧν of the line before; before the place own 2 (But, those), earlier 2: not most, so no R6",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "But those contraries in which",
+   "why": "the new sentence opens here, and the line begins only one word (ὧν) into it, with δέ γε, 'But'"
+  }
+ },
+ {
+  "n": "12a20",
+  "i": 60,
+  "w": "has worth is the medium",
+  "rule": "R2",
+  "why": "σπουδαῖον closes the sentence; 'is the medium' is supplied; own 2, earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "12b1",
+  "i": 60,
+  "w": "yet he is by no",
+  "rule": "R6",
+  "why": "the clause opens with δέ, ὁ ἄνθρωπος of this line; only 'blindness' is earlier: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "12b35",
+  "i": 64,
+  "w": "a certain medium between these",
+  "rule": "R1",
+  "why": "ἀνὰ μέσον τι; the clause opens on 'since' (γάρ) of the line before, so no R6; own outweighs 'these': stays",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "nothing prevents there being a",
+   "why": "οὐδὲν κωλύει ὑπάρχειν is this line's and opens its English just after 'since'"
+  }
+ },
+ {
+  "n": "13a1",
+  "i": 66,
+  "w": "one of them should be",
+  "rule": "R1",
+  "why": "θάτερον αὐτῶν; own 6, earlier at most 3 (in every thing): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "13a30",
+  "i": 65,
+  "w": "to a contrary habit unless",
+  "rule": "R1",
+  "why": "εἰς τὴν ἐναντίαν ἕξιν; the clause opens on a supplied 'that' and holds τελείως of the line before, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "13b15",
+  "i": 67,
+  "w": "But neither in these is",
+  "rule": "R7",
+  "why": "opens on 'is the contrary': own 3, earlier 4 (of Socrates is ill): moves to the new sentence",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "14a5",
+  "i": 61,
+  "w": "this indeed may be seen",
+  "rule": "R1",
+  "why": "τὸ τοιοῦτον ἴδοι τις; own 4 (this, may be seen), earlier 4 (in a few things): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "15a1",
+  "i": 60,
+  "w": "things of this kind appear",
+  "rule": "R2",
+  "why": "τοιαῦτα δοκεῖ εἶναι; own 7, earlier 2 (naturally simultaneous): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "15a15",
+  "i": 65,
+  "w": "motions therefore it is evident",
+  "rule": "R1",
+  "why": "κινήσεις; own 1 (motions), earlier 1 (therefore): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "15b5",
+  "i": 71,
+  "w": "as for instance ascent to",
+  "rule": "R7",
+  "why": "opens on 'mutation': own 2 (mutation, place), earlier 9 (according to a contrary, appears to be especially opposed): moves",
+  "settled": true,
+  "better": null,
+  "text": "Taylor makes 'the mutation according to a contrary place' the subject of 'appears to be especially opposed', with nothing for εἰ ἄρα"
+ }
+]
