@@ -89,3 +89,27 @@ boundaries, which both audited files refuse. In `build()` of `test_rhet_book_sta
         for key in ("anchors", "anchor_cuts"):
             manifest.data["english"]["secondary"].pop(key, None)
 ```
+
+## For whoever applies the audited files
+
+All 43 proposed files were built together on 2026-12-24 with `anchor_cuts: true`. These points stopped a build:
+
+| Work | What it needs |
+|---|---|
+| Generation of Animals | `moved_lines: { column: "755b", from: 1, to: 1, into: "755a" }`; keep the 755b2 entry |
+| Parts of Animals | `moved_lines: { column: "673b", from: 1, to: 3, into: "673a" }`; keep the 673b4 entry |
+| History of Animals | Take out the 511b2 entry; it is no longer needed |
+| Politics, Jowett | Add 1315a2, "and they are less disposed to conspire against him", `cut: true`, `number: false` |
+| De mirabilibus | Mark 833a1 `cut: true`: our Greek opens chapter 35 three words before the column |
+| Ethics, Ross and Ostwald | 1139a1 cannot be a break, because of VI.2. The trial left out 1139a1-15, in Peters too |
+| Rhetoric, both | Need the new book starts and the test edit above |
+
+## Chapters still out of place in the Greek
+
+Found while mending eight that opened a word out; none of these is mended.
+
+- One word late, because the division file drops the first word: Generation of Animals I.21 (729a34), De mirabilibus 60
+  (834b35), 118 (841b15) and 121 (842a11). Four words late: Problems 19.19 (919a9).
+- Lines early, because the opening was not matched and the Perseus line mark stands in: Politics V.11 (at 1313a15, opens
+  1313a18), VI.5 (1319b30, opens 1319b33) and VIII.7 (1341b15, opens 1341b19).
+- Rhetoric II.3 stands at 1380a10, in the middle of a sentence; it opens at 1380a6. Two words run together in the division file.
