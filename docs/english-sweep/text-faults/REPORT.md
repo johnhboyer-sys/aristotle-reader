@@ -192,9 +192,10 @@ Ellis's were not dashes. His print has a semicolon or colon in those places (18 
 ## Checks
 
 - The new parse is the old one with exactly the 590 recorded changes (`../apply/verify.py`).
-- Pipeline tests 4,776 passed. Scripts 321 passed. App 255 passed, 1 failed; shared 2,205 passed, 4 failed: all five want the whole built corpus or `/private/tmp` (HANDOFF-ENGLISH 8). Two timing tests failed under load and pass alone.
-- The 26 works touched were built before and after (`check_build.py`): 1.84 million English words, 34,791 markers, Greek and all else the same. The full site and link gate were not run.
+- With the whole corpus built: pipeline 5,007 passed, scripts 321, app 258, shared 2,209; 0 failed. (Three shared tests write to `/private/tmp`, which has to exist.)
+- **Full public build and link gate at 41c50b97: 7,564 pages, 422,052 links, 0 broken.** `check_build.py` against the build of caf3901a: 2.16 million English words, 41,815 markers, Greek and all else the same. The deploy rehearsal and its leak check were not run.
 - Three placed numbers changed because the column starts are estimates that snap to a full stop: APr. 54a35 now stands on its phrase; **APo. 83b5 lost its place and is estimated** (the false stop we removed had held it); Phys. 226b35, never on its phrase, fell on another sentence. The audits' own column starts cure all three.
+- Since caf3901a three more: Meta. 1012a35 had stood on the wrong sentence, out of order, and is now estimated at the end of its column; the column starts GC 316b1 and Top. 154a1 fell one sentence on. All three want the audits' placing.
 
 ## Files
 
