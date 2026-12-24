@@ -193,3 +193,32 @@ def test_paragraph_start_on_a_dropped_empty_column_passes_on():
     kept = carry_trailing_paragraphs(chunks, lambda c: c["text"].strip() or c["notes"])
     assert [c["column"] for c in kept] == ["1094a", "1095a"]
     assert kept[1].get("paraStart") is True
+
+
+def test_a_chapter_heading_on_a_dropped_empty_column_passes_on():
+    # Rackham's Ethics V and VIII: the first chapter's div opens before the page
+    # mark of its column, so its heading fell in the empty column before.
+    from aristotle_pipeline.stage1_common import carry_trailing_paragraphs
+    head = {"kind": "section", "n": "1", "offset": 0}
+    chunks = [
+        {"book": 4, "column": "1128b", "text": "End.", "markers": [], "notes": []},
+        {"book": 5, "column": "1128b", "text": "", "markers": [head], "notes": []},
+        {"book": 5, "column": "1129a", "text": "In regard to Justice.", "markers": [], "notes": []},
+        {"book": 6, "column": "1129b", "text": "", "markers": [head], "notes": []},
+        {"book": 7, "column": "1130a", "text": "Another book.", "markers": [], "notes": []},
+    ]
+    kept = carry_trailing_paragraphs(chunks, lambda c: c["text"].strip() or c["notes"])
+    assert [(c["book"], c["markers"]) for c in kept] == [(4, []), (5, [head]), (7, [])]
+
+
+def test_every_book_of_the_perseus_ethics_opens_on_its_first_word():
+    from aristotle_pipeline import stage1_english
+    from aristotle_pipeline.config import Manifest
+    manifest = Manifest.for_work("EN", public=True)
+    chunks = stage1_english.parse_english(manifest.perseus_eng(), manifest)["chunks"]
+    first = {}
+    for c in chunks:
+        first.setdefault(c["book"], c)
+    assert len(first) == 10
+    for book, c in first.items():
+        assert [m["offset"] for m in c["markers"] if (m["kind"], m["n"]) == ("section", "1")] == [0], book
