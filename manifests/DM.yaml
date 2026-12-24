@@ -34,6 +34,7 @@ english:
     books: 1
     chapter_marker: part
     anchors: "dm-forster/anchors.yaml"   # gloss-aligned Bekker ticks (batch runner, 2026-10-25)
+    anchor_cuts: true   # for 399b1 alone: the file has no other column start but the first
 
 books:
   - { n: 1, start: "391a1", end: "401b29" }

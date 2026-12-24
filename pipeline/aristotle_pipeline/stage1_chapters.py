@@ -135,6 +135,13 @@ def _step_back_match(joined: str, spine_words: list[str], ow: list[str],
                     # there. Keep the historical position either way, but
                     # never label an inference as word-exact.
                     anchor = w >= start and spine_words[w - start:w] == ow[:start]
+                    if not anchor and start:
+                        # A word more or less in the TEI ("Διὰ τί δέ, ἐὰν", Prob
+                        # I.11, for our "Διὰ τί, ἐὰν") puts that place a word out:
+                        # the chapter opens where its first word stands.
+                        near = [j for j in range(max(first, widx - 2), w)
+                                if spine_words[j] == ow[0]]
+                        widx = min(near, key=lambda j: abs(j - widx), default=widx)
                     return widx, p, anchor
                 # Stepping back from this occurrence lands above the previous
                 # chapter; the window's next occurrence may be this chapter's.
