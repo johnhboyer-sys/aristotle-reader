@@ -385,6 +385,24 @@ def _column_starts(rel: str, prose: dict[tuple[int, int], str],
     return amap, breaks
 
 
+def anchor_places(rel: str, prose: dict) -> list[tuple]:
+    """(key, offset, column, line) of every numbered entry of an anchors file, by
+    the whole phrase in `prose` ({key: text}). A phrase that is not there exactly
+    once raises; one with `number: false` only places a break."""
+    places, bad = [], []
+    for e in yaml.safe_load((SOURCES_DIR / rel).read_text(encoding="utf-8")) or []:
+        m = _BEKKER.match(str(e["bekker"]).strip())
+        pattern = r"\s+".join(re.escape(w) for w in e["at"].split())
+        hits = [(key, h.start()) for key, text in prose.items() for h in re.finditer(pattern, text)]
+        if not m or len(hits) != 1:
+            bad.append(f"{e['bekker']} ({len(hits)} matches)")
+        elif e.get("number") is not False:
+            places.append((*hits[0], m.group(1), int(m.group(2))))
+    if bad:
+        raise ValueError(f"anchor cuts: {rel}: phrase not found exactly once: {bad}")
+    return places
+
+
 def cut_at_anchors(spine: dict, chapters: list[dict], prose: dict[tuple[int, int], str],
                    rel: str) -> dict[str, list[dict]]:
     """Overlay pieces (build_chunks' shape) with `anchor_cuts: true`: each
@@ -413,26 +431,16 @@ def cut_at_anchors(spine: dict, chapters: list[dict], prose: dict[tuple[int, int
                   or not (re.match(pattern, p["text"].lstrip()) if p["cont"] else re.search(pattern, p["text"]))]:
         raise ValueError(f"anchor cuts: {rel}: {missed} did not become column breaks")
 
-    bad, astray, placed = [], [], 0
-    for e in yaml.safe_load((SOURCES_DIR / rel).read_text(encoding="utf-8")) or []:
-        ref = str(e["bekker"]).strip()
-        m = _BEKKER.match(ref)
-        pattern = r"\s+".join(re.escape(w) for w in e["at"].split())
-        hits = [(key, h.start()) for key, text in prose.items() for h in re.finditer(pattern, text)]
-        if not m or len(hits) != 1:
-            bad.append(f"{ref} ({len(hits)} matches)")
-            continue
-        [(key, off)] = hits
+    astray, placed = [], 0
+    for key, off, column_, n in anchor_places(rel, prose):
         for start, end, col, p in spans.get(key, []):
-            if start <= off < end and col == m.group(1):
+            if start <= off < end and col == column_:
                 lead = len(p["text"]) - len(p["text"].lstrip())
-                p["bekker"].append({"n": int(m.group(2)), "offset": lead + off - start, "real": True})
+                p["bekker"].append({"n": n, "offset": lead + off - start, "real": True})
                 placed += 1
                 break
         else:
-            astray.append(ref)
-    if bad:
-        raise ValueError(f"anchor cuts: {rel}: phrase not found exactly once: {bad}")
+            astray.append(f"{column_}{n}")
     for pieces in chunks.values():
         for p in pieces:
             p["bekker"].sort(key=lambda t: t["offset"])

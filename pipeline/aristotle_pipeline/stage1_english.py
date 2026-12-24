@@ -21,7 +21,7 @@ from pathlib import Path
 from lxml import etree
 
 from .config import BUILD_DIR, Manifest
-from .refs import FOREIGN, printed_order
+from .refs import FOREIGN, column_key, printed_order
 from .stage1_common import StandoffChunkMixin, carry_trailing_paragraphs, local_name, write_json
 
 _WS = re.compile(r"\s+")
@@ -343,9 +343,102 @@ def build_alignment(spine: dict, english: dict) -> dict:
     }
 
 
+def cut_at_anchors(english: dict, spine: dict, rel: str) -> None:
+    """`english.primary: {anchors, anchor_cuts: true}` for a Perseus text: its
+    column breaks and numbers come from the anchors file, not from its page and
+    line milestones. Each book's chunks are joined and cut again at the
+    `{column}1` (and `cut: true`) entries; a column without one keeps the
+    Perseus page mark. A note stays with the word before it, a paragraph,
+    chapter or section mark with the word after it."""
+    from .stage1_archive import _column_starts, anchor_places
+
+    prose: dict[int, str] = {}
+    cuts: dict[int, dict[str, int]] = defaultdict(dict)
+    notes: dict[int, list] = defaultdict(list)
+    marks: dict[int, dict] = defaultdict(dict)     # (word offset, kind, n), once each, in order
+    for c in english["chunks"]:
+        book, text = c["book"], c["text"]
+        base = len(prose[book]) + 1 if prose.get(book) else 0
+        prose[book] = f"{prose[book]} {text}" if base else text
+        cuts[book][c["column"]] = base
+        notes[book] += [(base + n["offset"], n) for n in c["notes"]]
+        if c.get("paraStart"):
+            marks[book][base, "paragraph", ""] = None
+        for m in c["markers"]:
+            marks[book][base + m["offset"], m["kind"], m["n"]] = None
+    for book, text in prose.items():
+        to_word = lambda off: off + len(text[off:]) - len(text[off:].lstrip())
+        marks[book] = {(to_word(off), kind, n): None for off, kind, n in marks[book]}
+
+    amap, _ = _column_starts(rel, {(book, 0): text for book, text in prose.items()})
+    for key, entry in amap.items():
+        for a in entry["anchors"]:
+            cuts[int(key.split(":")[0])][re.match(r"\d+[ab]", a["citation"])[0]] = a["offset"]
+    known = {(s["book"], s["column"]) for s in spine["segments"]}
+    chunks, spans = [], []
+    for book, text in prose.items():
+        order = sorted(cuts[book].items(), key=lambda x: column_key(x[0]))
+        starts = [off for _, off in order]
+        if starts[0] != 0 or starts != sorted(set(starts)):
+            raise ValueError(f"anchor cuts: {rel}: book {book}'s columns do not follow each other: "
+                             f"{[c for (c, a), b in zip(order, [0, *starts]) if a < b or (a == b and a)] or order[0]}")
+        for (column, start), end in zip(order, [*starts[1:], len(text) + 1]):
+            body = text[start:end].rstrip()
+            # a note after a chunk's last word stands at its end; none comes before the first word
+            held = [{**n, "offset": off - start} for off, n in notes[book]
+                    if start < off <= start + len(body) or off == start == 0]
+            here = [(off - start, kind, n) for off, kind, n in marks[book]
+                    if start <= off < end or off == end > len(text)]
+            chunks.append({
+                "id": f"{book}:{column}", "book": book, "column": column, "text": body, "notes": held,
+                "markers": [{"kind": kind, "n": n, "offset": min(off, len(body))} for off, kind, n in here
+                            if off or kind != "paragraph"],
+                **({"paraStart": True} if (0, "paragraph", "") in here else {}),
+            })
+            spans.append((book, start, end, column))
+    kept = lambda key: sum(len(c[key]) for c in chunks)
+    paras = sum(bool(c.get("paraStart")) for c in chunks)
+    if (kept("notes"), kept("markers") + paras) != (
+            sum(map(len, notes.values())), sum(map(len, marks.values()))):
+        raise ValueError(f"anchor cuts: {rel}: a note or a break was lost")
+
+    line_ms, astray = defaultdict(list), []
+    places = anchor_places(rel, prose)
+    if lost := sorted({f"{col} in book {book}" for book, off, col, _ in places if (book, col) not in known}):
+        raise ValueError(f"anchor cuts: {rel}: the Greek has no {', '.join(lost)}")
+    for book, off, column, n in places:
+        start, col = next((s, col) for b, s, e, col in spans if b == book and s <= off < e)
+        if col == column:
+            line_ms[f"{book}:{col}"].append((n, off - start))
+        else:
+            astray.append(f"{column}{n}")
+    english["chunks"], english["_line_ms"] = chunks, dict(line_ms)
+    print(f"  {rel}: {sum(len(e['anchors']) for e in amap.values())} column breaks, "
+          f"{len(places) - len(astray)} numbers"
+          + (f"; {len(astray)} outside their column: {astray}" if astray else ""))
+
+
+def _headings_astray(english: dict, chapters: list[dict]) -> set[str]:
+    """Chapters whose heading is not in the English of the column their Greek
+    opens in, where the reader looks for it."""
+    at = {(c["book"], m["n"]): c["column"] for c in english["chunks"]
+          for m in c["markers"] if m["kind"] == "section"}
+    return {f"{c['book']}.{c['chapter']} ({c['column']}, heading in {at.get((c['book'], c['chapter']))})"
+            for c in chapters if at.get((c["book"], c["chapter"])) != c["column"]}
+
+
 def run(manifest: Manifest, spine: dict, chapters_override=None) -> tuple[Path, Path]:
     english = parse_english(manifest.perseus_eng(), manifest)
-    add_bekker_gutter(english, spine)        # uses _line_ms before refine pops it
+    cfg = (manifest.data.get("english") or {}).get("primary") or {}
+    if cfg:
+        if not (cfg.get("anchors") and cfg.get("anchor_cuts")) or cfg.get("moved_lines") or not chapters_override:
+            raise ValueError(f"{manifest.work_id}: a Perseus primary takes `anchors` with `anchor_cuts: true` "
+                             "and `chapters.grc_tei`, and no moved_lines")
+        before = _headings_astray(english, chapters_override)
+        cut_at_anchors(english, spine, cfg["anchors"])
+        if off := sorted(_headings_astray(english, chapters_override) - before):
+            raise ValueError(f"anchor cuts: {cfg['anchors']}: chapters away from their column: {off}")
+    add_bekker_gutter(english, spine, dense=bool(cfg))   # uses _line_ms before refine pops it
     if chapters_override is not None:
         # Exact chapter lines from grc text-alignment (stage1_chapters) replace
         # the milestone-interpolated estimate. The English section markers (for

@@ -61,3 +61,31 @@ Eighteen columns whose numbers are misplaced, not moved. In nine the audits' pro
 order: De caelo 270a; Generation of Animals 722b; Metaphysics 1012a; Parts of Animals 652a; Physics 225a; Politics 1276a,
 1277a, 1287a, 1298b. Nine have no audit: Prior Analytics 56a, 70a; De interpretatione 19b, 21b, 22b; Topics 132b, 133a, 136a,
 137a.
+
+## Anchors on the Perseus texts
+
+Freese's Rhetoric and Rackham's Ethics take their columns and numbers from the page and line marks of the Perseus files
+(`stage1_english.py`). So do the private Metaphysics (Tredennick) and Politics (Rackham); the public builds of those
+two use Ross and Jowett. A manifest can now give that path an anchors file:
+
+```yaml
+english:
+  primary: { id: freese, anchors: "rhet-freese/anchors.yaml", anchor_cuts: true }
+```
+
+Column breaks and numbers then come from the file; a column with no entry keeps its Perseus page mark. Notes, paragraph
+breaks and headings keep their words. The build stops if a phrase is not found exactly once, a break would put columns out
+of order, or a chapter heading would leave its column. No manifest asks for it yet. `moved_lines` is not read here.
+
+Trial with the audited file for Freese and the new book starts (`claude/rhetoric-book-starts`): all 1,026 numbers on
+their words, with the 639 notes, 913 paragraph starts and every letter in place.
+
+**For whoever applies the Rhetoric's files.** `test_the_check_sees_the_old_boundaries_lose_freese` rebuilds the old book
+boundaries, which both audited files refuse. In `build()` of `test_rhet_book_starts.py`, after
+`manifest.data["books"] = books`, add:
+
+```python
+        manifest.data["english"].pop("primary", None)
+        for key in ("anchors", "anchor_cuts"):
+            manifest.data["english"]["secondary"].pop(key, None)
+```
