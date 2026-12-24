@@ -69,7 +69,7 @@ def printed_order(line_ns: list[int], runs: list[dict], away: list[dict] = ()) -
 
     `runs` are the moves into the column, each {from, to, before}: the lines
     from..to stand directly before the line `before` (Ross's Metaphysics prints
-    1029b3-12 before 1029b1). A run with a `column` brings that column's lines,
+    1029b3-12 before 1029b1), or at the column's end without one. A run with a `column` brings that column's lines,
     written FOREIGN + n. `away` holds the column's own lines printed elsewhere,
     {from, to, column}. The rest keep the order of their numbers. A run that
     names a line the column lacks, or that moves nothing, raises."""
@@ -79,15 +79,15 @@ def printed_order(line_ns: list[int], runs: list[dict], away: list[dict] = ()) -
             raise ValueError(f"moved lines {r}: a line is not in the column")
         order = [n for n in order if not r["from"] <= n <= r["to"]]
     for r in runs:
-        lo, hi, before = r["from"], r["to"], r["before"]
+        lo, hi, before = r["from"], r["to"], r.get("before")
         if r.get("column"):
             run, rest = [FOREIGN + n for n in range(lo, hi + 1)], order
         else:
             run = [n for n in order if lo <= n <= hi]
             rest = [n for n in order if not lo <= n <= hi]
-        if not run or run[0] % FOREIGN != lo or run[-1] % FOREIGN != hi or before not in rest:
+        if not run or run[0] % FOREIGN != lo or run[-1] % FOREIGN != hi or before not in (*rest, None):
             raise ValueError(f"moved lines {r}: a line is not in the column")
-        at = rest.index(before)
+        at = len(rest) if before is None else rest.index(before)
         moved = rest[:at] + run + rest[at:]
         if moved == order:
             raise ValueError(f"moved lines {r}: they already stand there")

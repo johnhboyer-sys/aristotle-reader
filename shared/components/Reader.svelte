@@ -2074,7 +2074,9 @@
   // number. A joined chapter's next column keeps its own.
   function openFlow(flow: FlowPart[], column: string, block: Block): FlowPart[] {
     const o = chapterOpen(column, block);
-    if (!o) return flow;
+    // A translator who opens the chapter a column later has this line's English
+    // before the heading, with its number (moved to the column's end).
+    if (!o || block.sources?.[0].seg.english?.moved?.some(r => r.column && r.before === undefined)) return flow;
     const isTick = (p: FlowPart) => p.text === null && p.n !== null && !p.para;
     const firstText = flow.findIndex(p => p.text !== null && p.text !== '\n');
     const lead = firstText === -1 ? flow.length : firstText;

@@ -504,6 +504,13 @@ def _real_ticks(piece: str, lns: list[int], column: str,
     return sorted(by_n.values(), key=lambda t: t["offset"])
 
 
+def _column_break(anchors: dict[str, dict], column: str) -> dict | None:
+    """The anchor an anchors file asks to break `column` at, if it does."""
+    asked = {ref: a for ref, a in anchors.items() if a.get("cut") is not None}   # not an aligner's map
+    return next((a for ref, a in asked.items() if a["cut"] and re.fullmatch(column + r"\d+", ref)),
+                asked.get(f"{column}1"))
+
+
 def build_chunks(spine: dict, chapters: list[dict],
                  prose: dict[tuple[int, int], str],
                  align_map: dict | None = None) -> dict[str, list[dict]]:
@@ -523,6 +530,14 @@ def build_chunks(spine: dict, chapters: list[dict],
         anchors = {a["citation"]: a
                    for a in (amap.get(f"{book}:{chap}") or {}).get("anchors", [])
                    if a.get("confidence") in _REAL_CONF}
+        # A column break asked for in this chapter's last words, in the column the
+        # next chapter opens (GA 722a1: "from all the body" ends I.17, and I.18
+        # opens in that line): the chapter keeps those words in that column. Our
+        # Greek gives it no line there, so it adds nothing to the proportions.
+        after = seg_chapters.get(gidx + 1)
+        if (segs and after and chapter_key[gidx + 1][0] == book and after[0][1] != segs[-1][1]
+                and _column_break(anchors, after[0][1])):
+            segs = [*segs, (after[0][0], after[0][1], [])]
         total = sum(len(lns) for _, _, lns in segs) or 1
         # Piece-end offsets: a column's start anchor where confident, else the
         # proportional estimate (kept strictly increasing).
@@ -536,9 +551,13 @@ def build_chunks(spine: dict, chapters: list[dict],
             nxt_col, nxt_lns = segs[i + 1][1], segs[i + 1][2]
             # a column's start anchor is its line 1, or, where the column opens
             # lower, an anchors-file entry marked `cut: true` (Rh. Al. 1420b5)
-            a = next((x for c, x in anchors.items() if x.get("cut") is True
-                      and re.fullmatch(nxt_col + r"\d+", c)), None) or anchors.get(f"{nxt_col}1")
+            a = _column_break(anchors, nxt_col) or anchors.get(f"{nxt_col}1")
             cut = a["offset"] if a else None
+            if a and a.get("cut") is True and cut == cuts[-1] == 0:
+                # The translator opens the chapter in this column, our Greek in
+                # the one before, which gets the heading and none of its words.
+                cuts.append(0)
+                continue
             if cut is None or not (cuts[-1] < cut < len(text)):
                 cut = _snap(text, round(len(text) * cum / total), cuts[-1])
             cuts.append(cut)

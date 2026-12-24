@@ -29,7 +29,7 @@ export function printedOrder(seg: Lines): number[] | null {
     const own = (n: number) => !column && n >= from && n <= to;
     const run = column ? Array.from({ length: to - from + 1 }, (_, i) => FOREIGN + from + i) : order.filter(own);
     const rest = order.filter(n => !own(n));
-    const at = rest.indexOf(before);
+    const at = before === undefined ? rest.length : rest.indexOf(before);
     if (at >= 0) order = [...rest.slice(0, at), ...run, ...rest.slice(at)];
   }
   return order;

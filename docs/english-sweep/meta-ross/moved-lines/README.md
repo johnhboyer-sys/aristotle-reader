@@ -6,6 +6,13 @@ How a move is declared: `moved_lines` under `english.primary` in the manifest, o
 - `{ column, from, to, into, before }`: the same, in another column. A column takes lines from one other at most.
 - `{ column, by_number: true }`: only the Greek is out of order.
 
+- `{ column, from, to, into }`: the lines stand at the end of the column `into`. For a chapter the translator opens a
+  column later than our Greek (Parts of Animals 673b1: Ogle opens III.11 at 673b4, our Greek at 673a32). The heading
+  then stands at his words. The column needs a break at his first word (`cut: true, number: false`).
+
+Where our Greek opens a chapter in a column's first line and the line begins in the chapter before (Generation of Animals
+722a1), nothing is declared: with `anchor_cuts: true` the line-1 anchor breaks the column inside that chapter's English.
+
 `pipeline/aristotle_pipeline/refs.py` (`printed_order`) and `shared/lib/moved-lines.ts` read it. If a column loses its
 first line, its break needs an anchor on the next line: `cut: true`, and `number: false` to print no number there
 (Politics 1315a2). In a column that takes another's lines, a moved number and the next one after it carry their

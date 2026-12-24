@@ -43,7 +43,7 @@ export interface EnglishChunk {
   // Lines printed out of the order of their numbers (lib/moved-lines.ts).
   // A run with a `column` is that column's; `away` is this column's own lines
   // that the translation prints in another.
-  moved?: { from: number; to: number; before: number; column?: string }[];
+  moved?: { from: number; to: number; before?: number; column?: string }[];
   away?: { from: number; to: number; column: string }[];
 }
 

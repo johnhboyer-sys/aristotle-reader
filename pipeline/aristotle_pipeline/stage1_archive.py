@@ -273,7 +273,8 @@ def _moved_lines(entries: list[dict]) -> dict[str, dict]:
     """The manifest's `moved_lines` by column, {column: {runs, away}}: the runs
     printed in it out of order, and its own lines printed in another column.
       {column, from, to, before}        the run stands before that line
-      {column, from, to, into, before}  the same, in the column `into`
+      {column, from, to, into, before}  the same, in the column `into`, or at its
+                                        end without a `before`
       {column, by_number: true}         only the Greek is out of order"""
     moved: dict[str, dict] = {}
 
@@ -284,7 +285,7 @@ def _moved_lines(entries: list[dict]) -> dict[str, dict]:
         home = at(r["column"])
         if r.get("by_number") is True:
             continue
-        run = {k: r[k] for k in ("from", "to", "before")}
+        run = {k: r[k] for k in ("from", "to", "before") if k in r or not r.get("into")}
         if into := r.get("into"):
             at(into)["runs"].append({**run, "column": r["column"]})
             home["away"].append({"from": r["from"], "to": r["to"], "column": into})
