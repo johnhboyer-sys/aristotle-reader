@@ -68,8 +68,8 @@ def test_stage1_chapters_matches_golden(tmp_path):
 
 
 def test_stage1_chapters_clamps_to_spine_book_cut(tmp_path):
-    """A grc TEI that divides book 2 earlier than the spine does (Rhet: TEI book
-    II opens at 1377b16, spine cuts book 2 at 1378a16). The chapter's opening
+    """A grc TEI that divides book 2 earlier than the spine does (as Rhet's once
+    did: TEI book II opens at 1377b16, the spine cut book 2 at 1378a16). The chapter's opening
     words text-match inside book 1's spine segments; without the clamp the
     chapter is recorded at a (book=2, column-of-book-1) pair no spine segment
     carries, and stage7 silently drops its heading anchor (ch-2-1)."""

@@ -131,8 +131,8 @@ def test_the_gutter_keeps_a_found_tick_at_the_column_start():
 
 
 def test_the_gutter_keeps_a_mid_column_start_line():
-    # Rhet 1404a: the book begins at line 6 and a milestone gives line 1 at
-    # offset 0. Line 6 still anchors the column's start for the estimates.
+    # A book that begins at line 6 of its column, with a milestone giving line 1
+    # at offset 0. Line 6 still anchors the column's start for the estimates.
     english = {"chunks": [{"id": "3:1404a", "text": "word " * 600}],
                "_line_ms": {"3:1404a": [(1, 0), (20, 1400)]}}
     spine = {"segments": [{"id": "3:1404a", "lines": [{"n": n} for n in range(6, 40)]}]}

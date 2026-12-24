@@ -159,9 +159,10 @@ entered US PD in 2022) → first new work that's fully **deployable**. Chapters 
   returns (book,chap,opening,col,line) from each chapter div's first line
   milestone, so a chapter whose opening orthography diverges (Rhet II.3 had two
   words fused with no space in the TEI) still pins via its milestone.
-- Freese's TEI places the I/II + II/III book divisions one column before the
-  Greek → 2 unpaired Greek segs + 2 unpaired English chunks; `stage2` allowance
-  now covers english_only too. `expected_line_gaps`: 1377b(13-15), 1403b(4-5).
+- Books II and III begin at 1377b16 and 1403b6, as Freese's TEI has them. Until
+  2026-12-23 the manifest cut them a column late (1378a16, 1404a6), and the
+  mismatch was allowed for instead of read as a fault: 609 words of Freese were
+  not on the site. See `docs/rhet-book-starts/`.
 - Clean build (stage2 PASS, key_failures=0); registered (Roman I–III, Freese).
   App prerenders 3 pages; home index now lists all 6 works.
 

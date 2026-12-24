@@ -275,6 +275,16 @@ const intro =
 </div>
 </div>
 
+{workId === 'Rhet' && <script>
+  // Old links to the Rhetoric can name a line that has moved to the next book. The
+  // code that sends them on loads only when the linked line is not on this page.
+  const cite = new URLSearchParams(location.search).get('loc') ?? location.hash.slice(1);
+  const [, column, line] = /^(\d+[ab]):?(\w*)$/.exec(cite) ?? [];
+  if (column && !document.getElementById(line ? `L${column}-${line}` : `col-${column}`)) {
+    import('../lib/moved-line').then(({ followMovedLine }) => followMovedLine(cite)).catch(() => {});
+  }
+</script>}
+
 <script>
   // Contents drawer, the Book menu, Help, and the head's one-row fit. The
   // reader island owns the view, translation and Aa state (Reader.svelte).
