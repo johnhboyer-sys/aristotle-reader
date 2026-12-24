@@ -154,6 +154,9 @@ Text that differs from our Greek (no fault, perhaps)
 - ch. 33, 187: and the merchant." Is he : should be merchant.' 'Is he (closing double mark misplaced) (6)
 - ch. 34, 179: "sophistry (sophistic)": the word seems given twice, the bracket a variant or gloss
 - Line note, ch 34, 183b20: the first word ὕστερον (183b19-20, "took over later") has no English; "later" at word 470 belongs to 183b22
+- ch. 24, 1081: 'Yet it is conceivably: stray opening quotation mark
+- ch. 25, 936: "to speak of things be of use": "be" looks wrong
+- Set before the English of an earlier line: 175b10 ("would have been fulfilled"), 176b10 ("one should"), 178b20 ("the true solution"), 179b35, 180a20
 
 ## Poetics (Fyfe)
 

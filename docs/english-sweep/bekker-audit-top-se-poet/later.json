@@ -59,11 +59,64 @@
    "washow": "third"
   },
   "182b25": {
-   "i": 247,
-   "rule": "R7",
-   "why": "τὸ ἕν = One: own 1, earlier 7 (to \"applications\"); \"or different; for some think\" follows",
-   "how": "vote: 3 of 4",
+   "i": 239,
+   "rule": "R2",
+   "why": "τὸ ἕν = One; own 1, earlier 7 (to \"applications\"), but only \"or different\" follows before the semicolon, under three own words: stays",
+   "how": "vote: 4 of 7",
    "was": 239,
+   "washow": "third"
+  },
+  "168a5": {
+   "i": 1450,
+   "rule": "R7",
+   "why": "φαίνονται = apparent; own 1, earlier 3 (to an ... refutation = ἐλέγχεσθαι): goes on to the new sentence",
+   "how": "recount, after a second model’s reading",
+   "was": 1446,
+   "washow": "third"
+  },
+  "170b25": {
+   "i": 229,
+   "rule": "R5",
+   "why": "two closing words; διειλεγμένος = discussion ... directed (213), and over 8 earlier words follow it",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 225,
+    "w": "of the person questioned If",
+    "why": "ἐρωτωμένου stands in its own place at the end of the sentence; only διειλεγμένος was moved forward",
+    "rule": "R1"
+   },
+   "was": 229,
+   "washow": "two"
+  },
+  "168a1": {
+   "i": 1380,
+   "rule": "R5",
+   "why": "two closing words, ἀπόκρισις μία = a single answer; exactly 8 earlier words follow, so R5 comes before R3",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 1377,
+    "w": "a single question Now in",
+    "why": "a column’s first line, 18/20 of its sentence",
+    "rule": "R3"
+   },
+   "was": 1380,
+   "washow": "third"
+  },
+  "171a20": {
+   "i": 776,
+   "rule": "R2",
+   "why": "λέγειν = speaking; own 1, earlier 4 (of the silent, possible), but only two own words (or not) would follow in that sentence: stays",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 781,
+    "w": "or not as follows",
+    "why": "own 1, earlier 4, so on to ἢ οὔ = or not",
+    "rule": "R7"
+   },
+   "was": 776,
    "washow": "third"
   }
  },

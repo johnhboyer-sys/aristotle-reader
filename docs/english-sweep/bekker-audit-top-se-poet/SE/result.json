@@ -1684,8 +1684,8 @@
 "chapter": "1.5",
 "i": 1380,
 "rule": "R5",
-"how": "third",
-"card": null,
+"how": "vote: split",
+"card": "split",
 "both": {
 "rule": "R5",
 "rule_word": {
@@ -1704,8 +1704,13 @@
 "of": 2
 },
 "added": false,
-"why": "two closing words, ἀπόκρισις μία = a single answer; 8 earlier words follow (is returned as if to a single question); next clause ἐπ' ἐνίων μὲν οὖν",
-"better": null,
+"why": "two closing words, ἀπόκρισις μία = a single answer; exactly 8 earlier words follow, so R5 comes before R3",
+"better": {
+"i": 1377,
+"w": "a single question Now in",
+"why": "a column’s first line, 18/20 of its sentence",
+"rule": "R3"
+},
 "readers": [
 1380,
 1377
@@ -1729,13 +1734,13 @@
 {
 "n": "168a5",
 "chapter": "1.5",
-"i": 1446,
-"rule": "R2",
-"how": "third",
+"i": 1450,
+"rule": "R7",
+"how": "recount, after a second model’s reading",
 "card": null,
 "both": null,
 "added": false,
-"why": "φαίνονται = apparent, stepping back over 'to an'; own 3, earlier 1 (refutation): stays",
+"why": "φαίνονται = apparent; own 1, earlier 3 (to an ... refutation = ἐλέγχεσθαι): goes on to the new sentence",
 "better": null,
 "readers": [
 1446,
@@ -1749,12 +1754,12 @@
 "now": 1444,
 "estimated": false,
 "greek": "φαίνονται. οἷον ἆρ' οὗτος καὶ οὗτός ἐστιν ἄνθρωπος; ὥστ' ἄν",
-"words": "to an apparent refutation Thus 'Is",
+"words": "Thus 'Is A and is B",
 "sent": [
 "R7 test"
 ],
 "r3": null,
-"at": "to an apparent refutation. Thus 'Is A and"
+"at": "Thus 'Is A and is B a man?'"
 },
 {
 "n": "168a10",
@@ -3303,8 +3308,8 @@
 "chapter": "1.10",
 "i": 229,
 "rule": "R5",
-"how": "two",
-"card": null,
+"how": "vote: split",
+"card": "split",
 "both": {
 "rule": "R5",
 "rule_word": {
@@ -3323,8 +3328,13 @@
 "of": 2
 },
 "added": false,
-"why": "two closing words, διειλεγμένος = discussion; over 8 earlier words follow",
-"better": null,
+"why": "two closing words; διειλεγμένος = discussion ... directed (213), and over 8 earlier words follow it",
+"better": {
+"i": 225,
+"w": "of the person questioned If",
+"why": "ἐρωτωμένου stands in its own place at the end of the sentence; only διειλεγμένος was moved forward",
+"rule": "R1"
+},
 "readers": [
 229,
 229
@@ -3577,12 +3587,17 @@
 "chapter": "1.10",
 "i": 776,
 "rule": "R2",
-"how": "third",
-"card": null,
+"how": "vote: split",
+"card": "split",
 "both": null,
 "added": false,
-"why": "λέγειν = speaking; own 1, earlier 4 (of the silent possible), but only 'or not' follows before the question mark, under three own words: stays",
-"better": null,
+"why": "λέγειν = speaking; own 1, earlier 4 (of the silent, possible), but only two own words (or not) would follow in that sentence: stays",
+"better": {
+"i": 781,
+"w": "or not as follows",
+"why": "own 1, earlier 4, so on to ἢ οὔ = or not",
+"rule": "R7"
+},
 "readers": [
 776,
 781
@@ -10030,13 +10045,13 @@
 {
 "n": "182b25",
 "chapter": "1.33",
-"i": 247,
-"rule": "R7",
-"how": "vote: 3 of 4",
+"i": 239,
+"rule": "R2",
+"how": "vote: 4 of 7",
 "card": null,
 "both": null,
 "added": false,
-"why": "τὸ ἕν = One: own 1, earlier 7 (to \"applications\"); \"or different; for some think\" follows",
+"why": "τὸ ἕν = One; own 1, earlier 7 (to \"applications\"), but only \"or different\" follows before the semicolon, under three own words: stays",
 "better": null,
 "readers": [
 247,
@@ -10050,12 +10065,12 @@
 "now": 248,
 "estimated": false,
 "greek": "τὸ ἕν, ἢ ἕτερον· τοῖς μὲν γὰρ δοκεῖ ταὐτὸ σημαίνειν τὸ ὂν",
-"words": "or different for some think that",
+"words": "'One' is the same in all",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "or different; for some think that 'Being' and"
+"at": "'One' is the same in all their applications"
 },
 {
 "n": "182b30",
