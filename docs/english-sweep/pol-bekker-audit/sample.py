@@ -1,8 +1,8 @@
-"""The end check: python3 -I sample.py OUT AUD RESULT.json [--score] [--again] [N]. N settled numbers at random, no options shown; the excerpt is cut off-centre, so the
+"""The end check: python3 -I sample.py OUT AUD RESULT.json [--score] [--again | --third] [N]. N settled numbers at random, no options shown; the excerpt is cut off-centre, so the
 place cannot be guessed from the middle. Column starts set by reading against R3 are asked for by R3 and by reading (`objection`), and either answer is compared as such."""
 import json, random, sys
-O, A, RF = sys.argv[1:4]; N = next((int(x) for x in sys.argv[4:] if x.isdigit()), 60); R = json.load(open(RF)); C = json.load(open(f'{O}/chapters.json')); RD = 2 if '--again' in sys.argv else 1; g = random.Random(20261223 if RD == 1 else 20261224)
-if RD == 2: OLD = set(json.load(open(f'{A}/packets/s1.json')))      # a second check, after a rereading: none of the first check's numbers
+O, A, RF = sys.argv[1:4]; N = next((int(x) for x in sys.argv[4:] if x.isdigit()), 60); R = json.load(open(RF)); C = json.load(open(f'{O}/chapters.json')); RD = 3 if '--third' in sys.argv else 2 if '--again' in sys.argv else 1; g = random.Random(20261222 + RD)
+if RD > 1: OLD = {n for k in range(1, RD) for n in json.load(open(f'{A}/packets/s{k}.json'))}      # a second check, after a rereading: none of the first check's numbers
 else: OLD = set()
 CK = [r for r in R if r['how'] not in ('unsettled', 'open R3', 'no English', 'John') and r['n'] not in OLD]; pick = sorted(g.sample([r['n'] for r in CK], N), key=[r['n'] for r in R].index); D = {r['n']: r for r in R}; pick = [D[n] for n in pick]
 if '--score' in sys.argv:

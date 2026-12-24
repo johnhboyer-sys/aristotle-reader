@@ -88,7 +88,7 @@ if MV - seen: bad.append(f'declared as moved, but in order: {MV - seen}')
 back = [x for x in back if x[0] not in MV and x[3] not in MV]
 if back: bad.append(f'runs backwards or shares a word: {back}')
 for r in rows:
-    if r['n'] not in [g[0] for g in C[r['chapter']]['greek']] and 'chapter break' not in r['how'] and 'chapter' not in LATER.get(r['n'], {}): bad.append(f"{r['n']} is not in chapter {r['chapter']}")
+    if r['n'] not in [g[0] for g in C[r['chapter']]['greek']] and 'chapter break' not in r['how'] and not (r['n'] in LATER and LATER[r['n']].get('chapter') != r['greek_chapter']): bad.append(f"{r['n']} is not in chapter {r['chapter']}")
 rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); out = []
 for r in rows:
     if r['how'] == 'no English': continue
