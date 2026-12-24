@@ -104,6 +104,10 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | HA 579a25 | "Pairing takes Place" |  | a stray capital |
 | HA 579b22-23 | "resembles the organ of the male" | τῷ τῆς θηλείας λεγομένῳ αἰδοίῳ | "female" in the Greek |
 | HA 580a4-5 | "greater part Of the fissipeds" |  | a stray capital |
+| HA 582b3-4 | "sparsely every month, and more abundantly every third month" | παρὰ δὲ μῆνα τρίτον ταῖς πλείσταις | "in most women" is missing; "more abundantly" is not in the Greek |
+| HA 582b27-28 | "to its proper place..." | Ἐνίοτε δὲ κἂν συμβῇ ... ἀποφυσᾷ τοῦ σπέρματος τὸ ὑγρότερον | a sentence is not translated; dots stand for it |
+| HA 585a26-28 | "When women have partaken of salt in over-abundance" opens chapter 5 | it closes chapter 4 in the Greek | the chapters part at different places |
+| HA 586a3 | "the woman in Elis" | ἐν Σικελίᾳ | "Sicily" in the Greek; another reading or a slip |
 
 Left out by the translator, so not faults: GA 719b34-720a3 and 726b24-29 (bracketed in the Greek), 744a18 καὶ τὰ σώματα, 746a28 and
 746a34 (editor's supplements), 748a19-20 and 765a20-21 (bracketed).

@@ -973,16 +973,14 @@
 "chapter": "1.4",
 "i": 236,
 "rule": "R1",
-"how": "third",
-"why": "τοῦ σπερματικοῦ περιττώματος = of the spermatic secretion",
-"better": {
-"i": 231,
-"w": "for they make the movement",
-"why": "the line opens the Greek sentence and γάρ = for opens its English; 236 splits a phrase"
-},
+"how": "reread",
+"why": "τοῦ σπερματικοῦ; R6: own 1 (for = γάρ), later 4 (they make the movement): stays",
+"better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+236,
+236,
 236,
 236
 ],
@@ -2617,12 +2615,14 @@
 "chapter": "1.15",
 "i": 107,
 "rule": "R1",
-"how": "third",
-"why": "ὁ αὐτός = the same",
+"how": "reread",
+"why": "ὁ αὐτὸς = the same; clause opens here after the bracket; R7: own 2 (the same), earlier 1 (passage): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+107,
+107,
 107,
 107
 ],
@@ -3078,12 +3078,14 @@
 "chapter": "1.17",
 "i": 449,
 "rule": "R7",
-"how": "two",
-"why": "children comes early, then likeness to parents, not congenital is the line before; ἀλλὰ καὶ = but also",
+"how": "reread",
+"why": "R1 at 437 children (οἱ παῖδες): own 1, earlier 10 or 11 (are born with a likeness to their parents, not in congenital): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+449,
+449,
 449,
 449
 ],
@@ -4013,12 +4015,14 @@
 "chapter": "1.18",
 "i": 2070,
 "rule": "R6",
-"how": "two",
-"why": "καὶ οὐ κολοβὰ ἐκ κολοβῶν; clause opens with this line",
+"how": "reread",
+"why": "R1 at 2073 (of mutilated); before it own 1 (And = δέ), the young supplied, others 0: back to clause start; R7: only 'are' is earlier: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+2070,
+2070,
 2070,
 2070
 ],
@@ -8276,12 +8280,14 @@
 "chapter": "2.1",
 "i": 2156,
 "rule": "R1",
-"how": "two",
-"why": "εἴτε πάντα τὰ μέρη = either all the parts",
+"how": "reread",
+"why": "εἴτε πάντα; R6: own 3 (it is absurd), earlier 4 or 5 (that it perishes after making), to say supplied: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+2156,
+2156,
 2156,
 2156
 ],
@@ -10393,12 +10399,14 @@
 "chapter": "2.4",
 "i": 1361,
 "rule": "R1",
-"how": "two",
-"why": "ἀποκρίνεται τὰ περιττώματα τὰ γεννητικά = the generative secretions are formed",
+"how": "reread",
+"why": "τὰ περιττώματα τὰ γεννητικά; R6: own 3 (We have stated), earlier 5 (thus, the reason for which): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+1361,
+1361,
 1361,
 1361
 ],
@@ -10417,13 +10425,15 @@
 "n": "739a10",
 "chapter": "2.4",
 "i": 1421,
-"rule": "R2",
-"how": "third",
-"why": "προέσεως = emission; 'in a single' is τῆς εἰσάπαξ of the line before",
+"rule": "R1",
+"how": "reread",
+"why": "προέσεως = emission; 'in a single' is τῆς εἰσάπαξ of the line before, so R6 own 0, earlier 3: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+1421,
+1421,
 1421,
 1421
 ],
@@ -13565,14 +13575,16 @@
 "chapter": "2.7",
 "i": 725,
 "rule": "R1",
-"how": "third, confirmed",
-"why": "τὴν σπάνιν τοῦ ὕδατος = the want of water; 'because of' is διά of the line before, and only 'for' before it is this line's",
+"how": "reread",
+"why": "τὴν σπάνιν; R6: own 1 (for), earlier 2 (because of = διὰ), 'it is said that' supplied: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 725,
-718
+718,
+725,
+725
 ],
 "objections": [],
 "sent": [
@@ -14197,12 +14209,14 @@
 "chapter": "2.8",
 "i": 700,
 "rule": "R1",
-"how": "two",
-"why": "τῶν ὁμοειδῶν = of the same species",
+"how": "reread",
+"why": "τῶν ὁμοειδῶν; clause opens with because = διὰ τό, line before, so no R6",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+700,
+700,
 700,
 700
 ],
@@ -15440,16 +15454,18 @@
 {
 "n": "751a5",
 "chapter": "3.1",
-"i": 1534,
-"rule": "R7",
-"how": "two",
-"why": "εἶναι = is, then \"small\" is earlier; own words resume at καί",
+"i": 1532,
+"rule": "R1",
+"how": "reread",
+"why": "εἶναι = is; R7: own 1 (is), earlier 1 (small): tie, stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 1534,
-1534
+1534,
+1532,
+1532
 ],
 "objections": [],
 "sent": [],
@@ -15459,8 +15475,8 @@
 "live": 1574,
 "live_chapter": "3.1",
 "greek": "εἶναι καὶ πρὸς τῷ διαζώματι ἄνω τὰς ὑστέρας, συλλείβεται",
-"words": "and the uterus is high up",
-"at": "and the uterus is high up by the"
+"words": "is small and the uterus is",
+"at": "is small and the uterus is high up"
 },
 {
 "n": "751a10",
@@ -17063,15 +17079,17 @@
 "n": "755a5",
 "chapter": "3.3",
 "i": 696,
-"rule": "R1",
-"how": "two",
-"why": "ἐπέρχεται ἡ σὰρξ = the flesh encroaches; the consuming is the line before",
+"rule": "R7",
+"how": "reread",
+"why": "R1 at 'encroaches'; R6: own 6 (and = τε, the flesh in like manner), earlier 5 (as it is being consumed): back to 'and'; R7 from there own 1, earlier 5: moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 696,
-698
+698,
+696,
+696
 ],
 "objections": [],
 "sent": [],
@@ -17431,12 +17449,14 @@
 "chapter": "3.5",
 "i": 315,
 "rule": "R1",
-"how": "two",
-"why": "ἐξ αὑτῶν γεννᾷ = generate from themselves; 'all those that' is the line before's",
+"how": "reread",
+"why": "ἐξ αὑτῶν γεννᾷ; R6: own 1 (for), earlier 4 (of all those that = ὅσα): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+315,
+315,
 315,
 315
 ],
@@ -20167,16 +20187,18 @@
 {
 "n": "762a10",
 "chapter": "3.11",
-"i": 830,
-"rule": "R1",
-"how": "two",
-"why": "τὰ συνιστάμενα = formed; 'all things' is πάντα before",
+"i": 827,
+"rule": "R6",
+"how": "reread",
+"why": "R1 at 829 things formed; R6: own 1 (Now = δέ), earlier 1 (all): tie, back to clause start; R7: own 1, earlier 1: tie, stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 830,
-829
+829,
+827,
+827
 ],
 "objections": [],
 "sent": [],
@@ -20186,8 +20208,8 @@
 "live": 827,
 "live_chapter": "3.11",
 "greek": "δὲ τὰ συνιστάμενα τὸν τρόπον τοῦτον καὶ ἐν γῇ καὶ ἐν ὕδατι",
-"words": "formed in this way whether in",
-"at": "formed in this way, whether in earth or"
+"words": "Now all things formed in this",
+"at": "Now all things formed in this way, whether"
 },
 {
 "n": "762a15",
@@ -20915,12 +20937,14 @@
 "chapter": "4.1",
 "i": 250,
 "rule": "R7",
-"how": "two",
-"why": "αἰτίαν = the cause (243), then \"of the heat or cold\" is the line before's",
+"how": "reread",
+"why": "R1 at 243 the cause: own 2, earlier 5 (of the heat or cold): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+250,
+250,
 250,
 250
 ],
@@ -21248,12 +21272,14 @@
 "chapter": "4.1",
 "i": 1162,
 "rule": "R1",
-"how": "two",
-"why": "φλέβας; the article is in the line before",
+"how": "reread",
+"why": "φλέβας; the = τάς, line before; first and foremost is the line before, so no R6",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+1162,
+1162,
 1162,
 1162
 ],
@@ -21564,18 +21590,16 @@
 "chapter": "4.1",
 "i": 1853,
 "rule": "R1",
-"how": "third, confirmed",
-"why": "τὸ δυνάμενον πέττειν; 'the male' is ἄρρεν of line 11",
-"better": {
-"i": 1849,
-"w": "For the male is that",
-"why": "the line opens the Greek sentence and γάρ is its own; the English sentence opens here"
-},
+"how": "reread",
+"why": "τὸ δυνάμενον; R6: own 1 (For), later 2 (the male), is supplied: stays",
+"better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 1853,
-1849
+1849,
+1853,
+1853
 ],
 "objections": [
 1849
@@ -23572,12 +23596,14 @@
 "chapter": "4.4",
 "i": 313,
 "rule": "R7",
-"how": "two",
-"why": "ἔχοντες = having, then σῶμα καὶ κεφαλὴν μίαν; moves to σκέλη δέ",
+"how": "reread",
+"why": "R1 at 308 having: own 1, earlier 4 (one body and head): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+313,
+313,
 313,
 313
 ],
@@ -24022,12 +24048,14 @@
 "chapter": "4.4",
 "i": 1355,
 "rule": "R1",
-"how": "two",
-"why": "τὰ μεγάλα = the large animals",
+"how": "reread",
+"why": "τὰ μεγάλα; R6: own 1 (for), earlier 3 (we should expect = εὔλογον): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+1355,
+1355,
 1355,
 1355
 ],
@@ -26428,15 +26456,17 @@
 {
 "n": "777a15",
 "chapter": "4.8",
-"i": 892,
-"rule": "R1",
-"how": "third",
-"why": "τὴν αὐτὴν εἶναι φύσιν; 'because' is διά of the line before",
+"i": 890,
+"rule": "R4",
+"how": "reread",
+"why": "τὴν αὐτὴν εἶναι = 'is the same' comes last; fraction 6/16 of words 881-903 gives 890; 'the nature' (892) is a little better but within two words",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 892,
+892,
+890,
 892
 ],
 "objections": [],
@@ -26449,8 +26479,8 @@
 "live": 889,
 "live_chapter": "4.8",
 "greek": "τὸ τὴν αὐτὴν εἶναι φύσιν τοῦ γάλακτος καὶ τῶν καταμηνίων·",
-"words": "the nature of the milk and",
-"at": "the nature of the milk and of the"
+"words": "is because the nature of the",
+"at": "is because the nature of the milk and"
 },
 {
 "n": "777a20",
@@ -27190,12 +27220,14 @@
 "chapter": "5.1",
 "i": 692,
 "rule": "R1",
-"how": "third",
-"why": "καὶ τοῦ μὴ ζῆν = and not living",
+"how": "reread",
+"why": "καὶ τοῦ μὴ ζῆν; R6: 'being' is supplied and the first word with Greek is 'as it were' = οἷον, line before; own 2 (a boundary), earlier 4 (as it were, living): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+692,
+692,
 692,
 692
 ],
@@ -27217,12 +27249,14 @@
 "chapter": "5.1",
 "i": 760,
 "rule": "R7",
-"how": "two",
-"why": "after 'we ought to consider' the words are mostly 778b34's; ὕπνῳ = sleep",
+"how": "reread",
+"why": "R1 at 745: own 4 (we ought to consider), earlier at least 9 (the original condition, not sleep but only something resembling): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+760,
+760,
 760,
 760
 ],
@@ -27265,15 +27299,17 @@
 {
 "n": "779a5",
 "chapter": "5.1",
-"i": 827,
+"i": 825,
 "rule": "R7",
-"how": "two",
-"why": "ἀναγκαῖον = It is necessary, then earlier lines' words to \"most of the\"; χρόνον = time",
+"how": "reread",
+"why": "R1 at 'It is necessary' (ἀναγκαῖον), 814: own 3, earlier 7 (then, for the animal, to sleep, most): moves; 'of the' goes with time = χρόνον",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 827,
+827,
+825,
 827
 ],
 "objections": [],
@@ -27284,8 +27320,8 @@
 "live": 828,
 "live_chapter": "5.1",
 "greek": "χρόνον ἀναγκαῖον διὰ τὸ τὴν αὔξησιν καὶ τὸ βάρος ἐπικεῖσθαι",
-"words": "time because the growth takes place",
-"at": "time because the growth takes place in the"
+"words": "of the time because the growth",
+"at": "of the time because the growth takes place"
 },
 {
 "n": "779a10",
@@ -28236,12 +28272,14 @@
 "chapter": "5.2",
 "i": 123,
 "rule": "R1",
-"how": "third",
-"why": "σφύξιν = pulsation; its article stands in the line before",
+"how": "reread",
+"why": "σφύξιν; 'the' is τὴν of the line before; R6: own 4 (ends at the place), earlier about 9 (where the innate spiritus causes in some animals the): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+123,
+123,
 123,
 123
 ],
