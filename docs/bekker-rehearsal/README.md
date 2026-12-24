@@ -3,8 +3,8 @@
 Rehearsed 2026-12-24 on `claude/bekker-rehearsal`, from main at d0f86473. That branch is a trial: do not merge it. Make a fresh branch from main and follow the steps.
 The tools in this folder do the work; copy them from the rehearsal branch first (step 0). Times are for a machine with 4 cores and 15 GB.
 
-**Result (second run, with the final audits).** Four repairs and the numbers of 49 translations, Freese and Rackham among them. 29,998 numbers, every one on its
-proposed word: none missing, doubled or out of order. 19,055 move and 160 are new. The full build has 7,561 pages and 0 broken links; all suites, the leak check and the other data gates pass.
+**Result (third run: the final audits, and column starts without R3).** Four repairs and the numbers of 49 translations, Freese and Rackham among them. 29,998 numbers, every one on its
+proposed word: none missing, doubled or out of order. 19,026 move and 160 are new. The full build has 7,564 pages and 0 broken links; all suites, the leak check and the other data gates pass.
 
 On Plants is only a fair guess: Forster's English often leaves this Greek. Its 266 numbers are the least sure.
 
@@ -71,15 +71,15 @@ docs/bekker-rehearsal/try-text.sh                                               
 `apply.py` writes `sources/*/anchors.yaml` and the manifests (`anchors`, `anchor_cuts: true`, `moved_lines`). It sets again the phrases that quote mended words (77 at these commits), on the same word, and stops if it can't tell the place.
 It also puts in the column starts John ruled on (`column-starts/places.yaml`, below). Commit. If a branch moves later, change its commit in `files.yaml` and run it again: it always starts from the audits' files.
 
-**6. The tests and the level columns.** 16 tests quote the old places, and `KNOWN_BACK` in `preflight.py` excuses 18 columns that are now in order. Take them from the rehearsal branch, and commit:
+**6. The tests and the level columns.** 17 tests quote the old places, and `KNOWN_BACK` in `preflight.py` excuses 18 columns that are now in order. Take them from the rehearsal branch, and commit:
 
 ```
-git checkout origin/claude/bekker-rehearsal -- pipeline/aristotle_pipeline/preflight.py pipeline/tests/test_chapter_side_breaks.py pipeline/tests/test_overlay_anchor_cuts.py \
+git checkout origin/claude/bekker-rehearsal -- pipeline/aristotle_pipeline/preflight.py pipeline/aristotle_pipeline/stage1_archive.py pipeline/tests/test_anchor_cuts.py pipeline/tests/test_chapter_side_breaks.py pipeline/tests/test_overlay_anchor_cuts.py \
   pipeline/tests/test_moved_lines.py pipeline/tests/test_mm_stock_clean.py pipeline/tests/test_rhet_book_starts.py pipeline/tests/test_lin_joachim_clean.py \
   pipeline/tests/test_plant_forster_clean.py pipeline/tests/test_rhetal_forster_clean.py pipeline/tests/test_spir_dobson_clean.py shared/__tests__/s1-round3-real.test.ts
 ```
 
-Build, then `level_check.py build/dist ../dist-4 --write` (`dist-4` is step 4's), and commit. Where a column now breaks elsewhere, 318 words of the level columns slip in Ethics III and VI, GC II and Metaphysics V.
+Build, then `level_check.py build/dist ../dist-4 --write` (`dist-4` is step 4's), and commit. Where a column now breaks elsewhere, some 400 words of the level columns slip in Ethics III and VI, GC II, Metaphysics V and History of Animals IX.
 A ruling moves breaks too, so run it again after one. Rebuild, then the checks, and these three:
 
 ```
@@ -139,7 +139,7 @@ numbers: { "Meta 994b25": readers, "pol-jowett 1260a15": { at: "the words he tap
 ```
 
 The narrower ruling wins. His own taps are never moved. A word that would cross a neighbour's number is not taken, and is listed as KEPT.
-Tested both ways (`test/`): everything to the rule's word switches 25 and keeps none; everything to the readers' switches 425 and keeps one, Ellis's Politics 1316a1.
+Tested both ways (`test/`): everything to the rule's word switches 25 and keeps none; everything to the readers' switches 425 and keeps one, Ellis's Politics 1316a1. The text stage passed for all 44 works both ways; the full build was not repeated for them.
 Five recorded numbers don't say which word is the rule's (marked `?`): Physics 196b30, Parts of Animals 679a35, Meteorology 389a10, Freese 1356a35 and 1419b30. No ruling moves them; name them under `numbers`.
 
 ## If the repairs go live first
@@ -168,19 +168,19 @@ Metaphysics 1012a35 and Topics 154a1 were thought to get worse; they get better 
 
 ## Pages, weight, speed
 
-- 16 places, all views, 390 and 1280 px, 108 page views: no number printed over another in the whole book, no sideways scroll, no errors. Main has faults on 49 of 100 of the same, nearly all overprinted numbers.
+- 18 places, all views, 390 and 1280 px, 120 page views (Chromium only): no number printed over another in the whole book, no sideways scroll, no errors. Main has faults on 49 of 100 of the same, nearly all overprinted numbers.
 - Weight is the same: book pages about 33.2 MB gzipped, the data 466.5 MB.
-- Not slower: at four times slowdown Ethics VI is ready in 1,044 ms, against 1,224 on main in the same run (the difference is within what single runs vary by).
+- Not slower (second run; not timed again, as only places changed): at four times slowdown Ethics VI is ready in 1,044 ms, against 1,224 on main in the same run (the difference is within what single runs vary by).
 
 **Level columns** (`docs/level-columns/tools/trace.mjs`, five books, main against the new numbers, its code unchanged):
 
 | | Desktop, today | new | Phone, today | new |
 |---|---|---|---|---|
-| Pairs it gives up on (over a line off), of about 920 | 38 | 7 | 108 | 66 |
-| Politics I; Ethics I; Metaphysics VII; Physics VI; Categories | 9; 1; 10; 3; 15 | 3; 0; 0; 1; 3 | 21; 9; 25; 15; 38 | 19; 7; 8; 7; 25 |
-| Mean distance from level, in lines, by book | 0.28-0.52 | 0.21-0.40 | 0.31-0.97 | 0.18-0.49 |
-| Greek waits or catches up, px in all | 28,100 | 28,200 | 74,400 | 72,300 |
-| Turns back the other way | 4 | 2 | 63 | 43 |
+| Pairs it gives up on (over a line off), of about 920 | 38 | 6 | 108 | 67 |
+| Politics I; Ethics I; Metaphysics VII; Physics VI; Categories | 9; 1; 10; 3; 15 | 3; 0; 0; 0; 3 | 21; 9; 25; 15; 38 | 20; 7; 7; 8; 25 |
+| Mean distance from level, in lines, by book | 0.28-0.52 | 0.21-0.41 | 0.31-0.97 | 0.18-0.51 |
+| Greek waits or catches up, px in all | 28,100 | 28,200 | 74,400 | 72,000 |
+| Turns back the other way | 4 | 2 | 63 | 40 |
 
 ## Undo
 
@@ -190,6 +190,7 @@ Metaphysics 1012a35 and Topics 154a1 were thought to get worse; they get better 
 
 ## Still open
 
+- **A misprint in our Greek:** Parts of Animals 688b1 reads λέγων where the sense needs λέων, "the lion" (two readers, apart). Check it against the edition; not touched here.
 - **The audits' files lack** `cut` on Soph. Ref. 164b20, Physics 242a35 and 242b35, and Politics 1315a2; `files.yaml` adds them, with the Physics' ten missing numbers. It leaves out History of Animals 511b2.
 - **Harmless:** some 140 phrases run past their chapter's end, mostly in the Problems; `apply.py` cuts them.
 - **Seen on main too, not touched:** 1,297 level-column words of the Isagoge do not stand where their file says.

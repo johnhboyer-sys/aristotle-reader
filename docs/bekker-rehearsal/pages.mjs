@@ -18,6 +18,8 @@ export const PLACES = [
   ['Poet', 1, '1456a', 10, 'moved into 1455b'],
   ['PA', 3, '673b', 1, 'chapter opened a column late'],
   ['GA', 3, '755b', 1, 'the same'],
+  ['MA', 1, '698a', 1, 'the number stands inside the chapter that opens its column'],
+  ['SE', 1, '175a', 1, 'the same'],
   ['HA', 3, '511b', 1, 'the same'],
   ['EE', 4, '1241a', 1, 'chapter opens on the column start'],
   ['EN', 3, '1116a', 15, 'Ross beside Ostwald', ['ross', 'ostwald']],
