@@ -1,6 +1,6 @@
 # What the second readings change, work by work
 
-`move`: put the number on the new word. `record`: both words, for John's answers. `stay`: both new readings were elsewhere, but the count or the readings keep the audit's word. Full detail, with every reading, in the JSON files.
+`move`: put the number on the new word. `record`: both words, for John's answers. `stay`: both new readings were elsewhere, but the count or the readings keep the audit's word. In a move settled by count, "stays" means the number stays on the line's own first words, not on the audit's. Full detail, with every reading, in the JSON files.
 
 ## Meta: 5 move, 2 recorded, 2 stay, of 100 read
 
