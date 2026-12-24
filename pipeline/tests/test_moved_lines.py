@@ -301,3 +301,9 @@ def test_the_physics_numbers_stand_where_the_translation_has_them():
     assert [r for r, _ in host][-3:] == ["226b30", "227a7", "226b35"]
     assert host[-2][1] == "Now every change implies"
     assert home[:3] == [("227a1", "there is nothing of"), ("227a5", "for one is not"), ("227a10", "The 'continuous' is a")]
+
+
+def test_poetics_13_opens_on_line_30():
+    [c] = _built("Poet", "1452b")
+    assert [r for r, _ in c][-3:] == ["1452b30", "1452b28", "1452b35"]
+    assert c[-3][1] == "Following upon what has" and c[-2][1] == "what ought to be"

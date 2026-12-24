@@ -1023,6 +1023,15 @@ describe('Reader.svelte', () => {
     expect(ticks).toEqual(['1a:14', '1a:16', '1b:1']);
   });
 
+  it("keeps the opening reference with its own words when moved lines open the chapter", async () => {
+    window.history.replaceState(null, '', '/EN/book/1?trans=rackham');
+    const book = openingBook('1a', [14, 15, 16, 17, 20], 16, [[14, 0], [20, 11], [16, 17]]);
+    book.segments[0].english!.moved = [{ from: 20, to: 20, before: 16 }];
+    const { container } = render(Reader, { props: { work: 'EN', bookNum: 1, bookData: book, b: true } });
+    await screen.findByText(/Alpha/);
+    expect([...container.querySelectorAll('.english-col .bk-num')].map(t => t.textContent)).toEqual(['a14', '20', 'a16']);
+  });
+
   it('shows the lettered form when the chapter opens on a multiple of five', async () => {
     window.history.replaceState(null, '', '/EN/book/1?trans=rackham');
     const book = openingBook('1b', [24, 25, 26], 25, [[24, 0], [25, 11], [26, 21]]);

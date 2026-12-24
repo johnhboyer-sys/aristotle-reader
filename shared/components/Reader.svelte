@@ -2083,6 +2083,11 @@
     const lead = firstText === -1 ? flow.length : firstText;
     const at = flow.findIndex((p, i) => i < lead && isTick(p) && p.n === o.n);
     const mark = { open: o.label, openRef: o.ref, real: true };
+    // Moved lines can open the chapter before its first line (Poetics 1452b30
+    // before 28): the reference stays with that line's own words.
+    if (primary && block.sources?.[0].seg.english?.moved?.some(r => r.before === o.n)) {
+      return flow.map(p => isTick(p) && p.n === o.n && (!p.sourceColumn || p.sourceColumn === column) ? { ...p, ...mark } : p);
+    }
     if (at !== -1) return flow.map((p, i) => i === at ? { ...p, ...mark } : p);
     const dup = flow.findIndex((p, i) => i >= lead && isTick(p) && p.n === o.n && (!p.sourceColumn || p.sourceColumn === column));
     const rest = flow.filter((_, i) => i !== dup);

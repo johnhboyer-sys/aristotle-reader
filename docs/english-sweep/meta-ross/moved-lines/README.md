@@ -34,7 +34,8 @@ wrong chapter. The places below were then read in the text. The links are machin
 |---|---|---|
 | Politics 1300b25, Jowett | The courts for homicide come after 1300b30 | Declared |
 | Politics 1315a1, Jowett | "If men think that a ruler is religious" comes before 1314b40 (found by the Politics audit) | Declared; it crosses a column |
-| Poetics 1456a7-10, Fyfe | Plot and denouement come before "There are four varieties", 1455b32 | Declared; it crosses a column. 1456a10 added, 1456a1 mended. No audit has read the Poetics: these two words were chosen here |
+| Poetics 1456a7-10, Fyfe | Plot and denouement come before "There are four varieties", 1455b32 | Declared; it crosses a column. 1456a10 added, 1456a1 mended. The Poetics audit read both words blind and agrees |
+| Poetics 1452b30, Fyfe | Chapter 13 opens on the words of line 30, before those of 28 (found by the Poetics audit) | Declared |
 | Physics 227a7-10, the Oxford translation | "Every change implies a pair of opposites" comes before 226b32. The Greek moves these lines as well, to after 226b23; Bekker has them after 227a6 | Declared, in a commit of its own while John's card on 227a7 is open. 227a1 and 227a5, which had no number, are set with it: once 7-9 leave, the column opens at line 1. 226b35 now stands on its own words |
 
 ### The Greek is moved, and the English keeps the old order
