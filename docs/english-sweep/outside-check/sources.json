@@ -1,0 +1,394 @@
+[
+ {
+  "id": "Cat",
+  "work": "Cat",
+  "title": "Categories, tr. Edghill",
+  "branch": "claude/bekker-audit-wallace-gc-mete",
+  "commit": "e643a685f9b3173680e3933ba99277a9f91e095c",
+  "result": "docs/english-sweep/bekker-audit-organon/Cat/result.json",
+  "take": 6,
+  "slot": "english"
+ },
+ {
+  "id": "Int",
+  "work": "Int",
+  "title": "On Interpretation, tr. Edghill",
+  "branch": "claude/bekker-audit-wallace-gc-mete",
+  "commit": "e643a685f9b3173680e3933ba99277a9f91e095c",
+  "result": "docs/english-sweep/bekker-audit-organon/Int/result.json",
+  "take": 6,
+  "slot": "english"
+ },
+ {
+  "id": "APr",
+  "work": "APr",
+  "title": "Prior Analytics, tr. Jenkinson",
+  "branch": "claude/bekker-audit-wallace-gc-mete",
+  "commit": "e643a685f9b3173680e3933ba99277a9f91e095c",
+  "result": "docs/english-sweep/bekker-audit-organon/APr/result.json",
+  "take": 6,
+  "slot": "english"
+ },
+ {
+  "id": "APo",
+  "work": "APo",
+  "title": "Posterior Analytics, tr. Mure",
+  "branch": "claude/bekker-audit-wallace-gc-mete",
+  "commit": "e643a685f9b3173680e3933ba99277a9f91e095c",
+  "result": "docs/english-sweep/bekker-audit-organon/APo/result.json",
+  "take": 20,
+  "slot": "english"
+ },
+ {
+  "id": "Top",
+  "work": "Top",
+  "title": "Topics, tr. Pickard-Cambridge",
+  "branch": "claude/bekker-audit-physics-caelo",
+  "commit": "42093b0bc23e08a929f6b5790b62feede5fe4310",
+  "result": "docs/english-sweep/bekker-audit-top-se-poet/Top/result.json",
+  "take": 6,
+  "slot": "english"
+ },
+ {
+  "id": "SE",
+  "work": "SE",
+  "title": "Sophistical Refutations, tr. Pickard-Cambridge",
+  "branch": "claude/bekker-audit-physics-caelo",
+  "commit": "42093b0bc23e08a929f6b5790b62feede5fe4310",
+  "result": "docs/english-sweep/bekker-audit-top-se-poet/SE/result.json",
+  "take": 6,
+  "slot": "english"
+ },
+ {
+  "id": "Poet",
+  "work": "Poet",
+  "title": "Poetics, tr. Fyfe",
+  "branch": "claude/bekker-audit-physics-caelo",
+  "commit": "42093b0bc23e08a929f6b5790b62feede5fe4310",
+  "result": "docs/english-sweep/bekker-audit-top-se-poet/Poet/result.json",
+  "take": 20,
+  "slot": "english"
+ },
+ {
+  "id": "Phys",
+  "work": "Phys",
+  "title": "Physics, tr. Hardie and Gaye",
+  "branch": "claude/bekker-audit-physics-caelo",
+  "commit": "42093b0bc23e08a929f6b5790b62feede5fe4310",
+  "result": "docs/english-sweep/bekker-audit-phys-cael/Phys/result.json",
+  "take": 8,
+  "slot": "english"
+ },
+ {
+  "id": "Cael",
+  "work": "Cael",
+  "title": "On the Heavens, tr. Stocks",
+  "branch": "claude/bekker-audit-physics-caelo",
+  "commit": "42093b0bc23e08a929f6b5790b62feede5fe4310",
+  "result": "docs/english-sweep/bekker-audit-phys-cael/Cael/result.json",
+  "take": 20,
+  "slot": "english"
+ },
+ {
+  "id": "GC",
+  "work": "GC",
+  "title": "On Generation and Corruption, tr. Joachim",
+  "branch": "claude/bekker-audit-wallace-gc-mete",
+  "commit": "e643a685f9b3173680e3933ba99277a9f91e095c",
+  "result": "docs/english-sweep/bekker-audit-wallace-gc-mete/GC/result.json",
+  "take": 6,
+  "slot": "english"
+ },
+ {
+  "id": "Mete",
+  "work": "Mete",
+  "title": "Meteorology, tr. Webster",
+  "branch": "claude/bekker-audit-wallace-gc-mete",
+  "commit": "e643a685f9b3173680e3933ba99277a9f91e095c",
+  "result": "docs/english-sweep/bekker-audit-wallace-gc-mete/Mete/result.json",
+  "take": 6,
+  "slot": "english"
+ },
+ {
+  "id": "DA-Wallace",
+  "work": "DA",
+  "title": "On the Soul, tr. Wallace",
+  "branch": "claude/bekker-audit-wallace-gc-mete",
+  "commit": "e643a685f9b3173680e3933ba99277a9f91e095c",
+  "result": "docs/english-sweep/bekker-audit-wallace-gc-mete/DA/result.json",
+  "take": 6,
+  "slot": "ross"
+ },
+ {
+  "id": "DA-Smith",
+  "work": "DA",
+  "title": "On the Soul, tr. Smith",
+  "branch": "claude/ross-moved-lines",
+  "commit": "a9541525ac670e4de8e26aa5d5b7ecdaacaf2454",
+  "result": "docs/english-sweep/da-smith/bekker-audit/result.json",
+  "take": 6,
+  "slot": "english"
+ },
+ {
+  "id": "Sens",
+  "work": "Sens",
+  "title": "On Sense, tr. Beare",
+  "branch": "claude/bekker-audit-pa-parva",
+  "commit": "eea9f1411b911871882194f8feb58d689e1c4e11",
+  "result": "docs/english-sweep/bekker-audit-pn-ma-ia-pa/result.json",
+  "take": 4,
+  "slot": "english"
+ },
+ {
+  "id": "Mem",
+  "work": "Mem",
+  "title": "On Memory, tr. Beare",
+  "branch": "claude/bekker-audit-pa-parva",
+  "commit": "eea9f1411b911871882194f8feb58d689e1c4e11",
+  "result": "docs/english-sweep/bekker-audit-pn-ma-ia-pa/result.json",
+  "take": 4,
+  "slot": "english"
+ },
+ {
+  "id": "Somn",
+  "work": "Somn",
+  "title": "On Sleep, tr. Beare",
+  "branch": "claude/bekker-audit-pa-parva",
+  "commit": "eea9f1411b911871882194f8feb58d689e1c4e11",
+  "result": "docs/english-sweep/bekker-audit-pn-ma-ia-pa/result.json",
+  "take": 4,
+  "slot": "english"
+ },
+ {
+  "id": "Insomn",
+  "work": "Insomn",
+  "title": "On Dreams, tr. Beare",
+  "branch": "claude/bekker-audit-pa-parva",
+  "commit": "eea9f1411b911871882194f8feb58d689e1c4e11",
+  "result": "docs/english-sweep/bekker-audit-pn-ma-ia-pa/result.json",
+  "take": 4,
+  "slot": "english"
+ },
+ {
+  "id": "DivSomn",
+  "work": "DivSomn",
+  "title": "On Divination in Sleep, tr. Beare",
+  "branch": "claude/bekker-audit-pa-parva",
+  "commit": "eea9f1411b911871882194f8feb58d689e1c4e11",
+  "result": "docs/english-sweep/bekker-audit-pn-ma-ia-pa/result.json",
+  "take": 3,
+  "slot": "english"
+ },
+ {
+  "id": "Long",
+  "work": "Long",
+  "title": "On Length of Life, tr. Ross",
+  "branch": "claude/bekker-audit-pa-parva",
+  "commit": "eea9f1411b911871882194f8feb58d689e1c4e11",
+  "result": "docs/english-sweep/bekker-audit-pn-ma-ia-pa/result.json",
+  "take": 3,
+  "slot": "english"
+ },
+ {
+  "id": "Juv",
+  "work": "Juv",
+  "title": "On Youth, Life and Respiration, tr. Ross",
+  "branch": "claude/bekker-audit-pa-parva",
+  "commit": "eea9f1411b911871882194f8feb58d689e1c4e11",
+  "result": "docs/english-sweep/bekker-audit-pn-ma-ia-pa/result.json",
+  "take": 6,
+  "slot": "english"
+ },
+ {
+  "id": "MA",
+  "work": "MA",
+  "title": "Movement of Animals, tr. Farquharson",
+  "branch": "claude/bekker-audit-pa-parva",
+  "commit": "eea9f1411b911871882194f8feb58d689e1c4e11",
+  "result": "docs/english-sweep/bekker-audit-pn-ma-ia-pa/result.json",
+  "take": 4,
+  "slot": "english"
+ },
+ {
+  "id": "IA",
+  "work": "IA",
+  "title": "Progression of Animals, tr. Farquharson",
+  "branch": "claude/bekker-audit-pa-parva",
+  "commit": "eea9f1411b911871882194f8feb58d689e1c4e11",
+  "result": "docs/english-sweep/bekker-audit-pn-ma-ia-pa/result.json",
+  "take": 4,
+  "slot": "english"
+ },
+ {
+  "id": "PA",
+  "work": "PA",
+  "title": "Parts of Animals, tr. Ogle",
+  "branch": "claude/bekker-audit-pa-parva",
+  "commit": "eea9f1411b911871882194f8feb58d689e1c4e11",
+  "result": "docs/english-sweep/bekker-audit-pn-ma-ia-pa/result.json",
+  "take": 8,
+  "slot": "english"
+ },
+ {
+  "id": "EE",
+  "work": "EE",
+  "title": "Eudemian Ethics, tr. Solomon",
+  "branch": "claude/bekker-audit-pa-parva",
+  "commit": "eea9f1411b911871882194f8feb58d689e1c4e11",
+  "result": "docs/english-sweep/bekker-audit-ee-mm/result.json",
+  "take": 6,
+  "slot": "english"
+ },
+ {
+  "id": "MM",
+  "work": "MM",
+  "title": "Magna Moralia, tr. Stock",
+  "branch": "claude/bekker-audit-pa-parva",
+  "commit": "eea9f1411b911871882194f8feb58d689e1c4e11",
+  "result": "docs/english-sweep/bekker-audit-ee-mm/result.json",
+  "take": 6,
+  "slot": "english"
+ },
+ {
+  "id": "GA",
+  "work": "GA",
+  "title": "Generation of Animals, tr. Platt",
+  "branch": "claude/bekker-audit-ga-ha",
+  "commit": "5b69ede468d7add91b11e9b88ff38e98dc4e9b92",
+  "result": "docs/english-sweep/bekker-audit-ga-ha/GA/result.json",
+  "take": 6,
+  "slot": "english"
+ },
+ {
+  "id": "HA",
+  "work": "HA",
+  "title": "History of Animals, tr. Thompson",
+  "branch": "claude/bekker-audit-ga-ha",
+  "commit": "5b69ede468d7add91b11e9b88ff38e98dc4e9b92",
+  "result": "docs/english-sweep/bekker-audit-ga-ha/HA/result.json",
+  "take": 8,
+  "slot": "english"
+ },
+ {
+  "id": "Prob",
+  "work": "Prob",
+  "title": "Problems, tr. Forster",
+  "branch": "claude/bekker-audit-ga-ha",
+  "commit": "5b69ede468d7add91b11e9b88ff38e98dc4e9b92",
+  "result": "docs/english-sweep/bekker-audit-last-works/Prob/result.json",
+  "take": 8,
+  "slot": "english"
+ },
+ {
+  "id": "RhetAl",
+  "work": "RhetAl",
+  "title": "Rhetoric to Alexander, tr. Forster",
+  "branch": "claude/bekker-audit-ga-ha",
+  "commit": "5b69ede468d7add91b11e9b88ff38e98dc4e9b92",
+  "result": "docs/english-sweep/bekker-audit-last-works/RhetAl/result.json",
+  "take": 6,
+  "slot": "english"
+ },
+ {
+  "id": "Oec",
+  "work": "Oec",
+  "title": "Economics, tr. Forster",
+  "branch": "claude/bekker-audit-ga-ha",
+  "commit": "5b69ede468d7add91b11e9b88ff38e98dc4e9b92",
+  "result": "docs/english-sweep/bekker-audit-last-works/Oec/result.json",
+  "take": 4,
+  "slot": "english"
+ },
+ {
+  "id": "Mech",
+  "work": "Mech",
+  "title": "Mechanics, tr. Forster",
+  "branch": "claude/bekker-audit-ga-ha",
+  "commit": "5b69ede468d7add91b11e9b88ff38e98dc4e9b92",
+  "result": "docs/english-sweep/bekker-audit-last-works/Mech/result.json",
+  "take": 4,
+  "slot": "english"
+ },
+ {
+  "id": "Phgn",
+  "work": "Phgn",
+  "title": "Physiognomonics, tr. Loveday and Forster",
+  "branch": "claude/bekker-audit-ga-ha",
+  "commit": "5b69ede468d7add91b11e9b88ff38e98dc4e9b92",
+  "result": "docs/english-sweep/bekker-audit-last-works/Phgn/result.json",
+  "take": 4,
+  "slot": "english"
+ },
+ {
+  "id": "Meta",
+  "work": "Meta",
+  "title": "Metaphysics, tr. Ross",
+  "branch": "claude/bekker-audit-metaphysics",
+  "commit": "1af4efcfcb567075731cdd516c696bbb7c7a939c",
+  "result": "docs/english-sweep/meta-ross/bekker-audit/result.json",
+  "take": 8,
+  "slot": "english"
+ },
+ {
+  "id": "EN-Peters",
+  "work": "EN",
+  "title": "Nicomachean Ethics, tr. Peters",
+  "branch": "claude/bekker-audit-ethics",
+  "commit": "4952c7a572af49f1c6d52ad5882e0deb2d52fac2",
+  "result": "docs/english-sweep/en-bekker-audit/result-peters.json",
+  "take": 24,
+  "anchors": "docs/english-sweep/en-bekker-audit/anchors-peters-proposed.yaml",
+  "slot": "peters"
+ },
+ {
+  "id": "EN-Ross",
+  "work": "EN",
+  "title": "Nicomachean Ethics, tr. Ross",
+  "branch": "claude/bekker-audit-ethics",
+  "commit": "4952c7a572af49f1c6d52ad5882e0deb2d52fac2",
+  "result": "docs/english-sweep/en-bekker-audit/result-ross.json",
+  "take": 8,
+  "anchors": "docs/english-sweep/en-bekker-audit/anchors-ross-proposed.yaml",
+  "slot": "ross"
+ },
+ {
+  "id": "Pol-Jowett",
+  "work": "Pol",
+  "title": "Politics, tr. Jowett",
+  "branch": "claude/bekker-audit-politics",
+  "commit": "6040c1702e1868cb457bfdb07920d7122d2a633b",
+  "result": "docs/english-sweep/pol-bekker-audit/jowett/result.json",
+  "take": 8,
+  "slot": "english"
+ },
+ {
+  "id": "Pol-Ellis",
+  "work": "Pol",
+  "title": "Politics, tr. Ellis",
+  "branch": "claude/bekker-audit-politics",
+  "commit": "6040c1702e1868cb457bfdb07920d7122d2a633b",
+  "result": "docs/english-sweep/pol-bekker-audit/ellis/result.json",
+  "take": 8,
+  "slot": "ross"
+ },
+ {
+  "id": "Rhet-Roberts",
+  "work": "Rhet",
+  "title": "Rhetoric, tr. Roberts",
+  "branch": "claude/bekker-audit-rhetoric",
+  "commit": "5da3b13f5485f90f446ac286f01cfb98957e7297",
+  "result": "docs/english-sweep/rhet/bekker-audit/ross/result.json",
+  "take": 8,
+  "slot": "ross"
+ },
+ {
+  "id": "Rhet-Freese",
+  "work": "Rhet",
+  "title": "Rhetoric, tr. Freese",
+  "branch": "claude/bekker-audit-rhetoric",
+  "commit": "5da3b13f5485f90f446ac286f01cfb98957e7297",
+  "result": "docs/english-sweep/rhet/bekker-audit/english/result.json",
+  "take": 8,
+  "slot": "english"
+ }
+]
