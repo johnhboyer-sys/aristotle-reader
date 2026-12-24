@@ -28,7 +28,8 @@ were then held against the new word links below: 9 were over two words off, 4 of
 readings of the same phrase. In all, two anchors were moved and five taken out.
 
 **Old links.** `/Rhet/book/1?loc=1377b:20` and `/Rhet/book/1#1378a5` go on to book II
-(`app/src/lib/moved-line.ts`, for every work). The desktop app does not do this.
+(`app/src/lib/moved-line.ts`). Only the Rhetoric's pages carry the check, and the rest
+of the code loads only when the linked line is not on the page. The desktop app does not do this.
 
 **Word hover.** The site does not read these links yet. The chapters whose Greek changed
 were aligned again on 2026-12-23 by the same prompt (v6) and method, 14 prompts:
