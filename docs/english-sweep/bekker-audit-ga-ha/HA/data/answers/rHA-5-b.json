@@ -1,0 +1,441 @@
+[
+ {
+  "n": "488b10",
+  "i": 2168,
+  "w": "such as merely have",
+  "rule": "R1",
+  "why": "R6 fails: before it own 2 at most (and, are), earlier 4 (of the latter kind): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "490b25",
+  "i": 258,
+  "w": "Serpents in general are",
+  "rule": "R1",
+  "why": "own 1 (Serpents), earlier 2 (in general), but only two own words (are oviparous) would follow before the semicolon: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "492a5",
+  "i": 55,
+  "w": "Man is the only",
+  "rule": "R6",
+  "why": "clause opens with this line's ἄνθρωπος; own 3 (Man is the), earlier 0: moves back",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "495a15",
+  "i": 370,
+  "w": "and do not meet",
+  "rule": "R7",
+  "why": "own 1 (run), earlier 3 (side by side): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "498b15",
+  "i": 1014,
+  "w": "of the pithecoids we",
+  "rule": "R1",
+  "why": "τῶν πιθηκοειδῶν = of the pithecoids; clause opens with περί of the line before, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "501a30",
+  "i": 3355,
+  "w": "are blue and its",
+  "rule": "R1",
+  "why": "γλαυκόν = are blue; clause opens with 'its eyes' of the line before, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "510b5",
+  "i": 1180,
+  "w": "in male animals In",
+  "rule": "R7",
+  "why": "own 2 (So much), earlier 5 (for the properties of testicles): moves, 'in male animals' counted as three own words",
+  "settled": false,
+  "better": {
+   "i": 1172,
+   "w": "So much then for",
+   "why": "if 'male' is supplied and not counted, only two own words follow and the number stays"
+  }
+ },
+ {
+  "n": "512a10",
+  "i": 563,
+  "w": "extend from the main",
+  "rule": "R1",
+  "why": "own 1 (extend), earlier 3 (from the main), but only 'veins' would follow in that sentence: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "512b25",
+  "i": 172,
+  "w": "for pains in the",
+  "rule": "R6",
+  "why": "before 'of the loins' own 2 (for pains), earlier 2 at most (in the), 'muscles' supplied: moves back",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "515a15",
+  "i": 775,
+  "w": "In the above description",
+  "rule": "R1",
+  "why": "own 9 (In the above description we have thrown light upon), earlier 5-6 (the course of the veins and): stays",
+  "settled": true,
+  "better": {
+   "i": 790,
+   "w": "their points of departure",
+   "why": "τὰς ἀρχάς, the line's first words, are 'their points of departure', and all before it reads with the line above"
+  }
+ },
+ {
+  "n": "524a30",
+  "i": 876,
+  "w": "the teuthus differs from",
+  "rule": "R1",
+  "why": "own 2 (the teuthus), earlier 1 (differs): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "527b5",
+  "i": 53,
+  "w": "it has already been",
+  "rule": "R6",
+  "why": "clause opens with εἴρηται; own 6 or so (it has been stated that it has), later 1 (already): moves back",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "529a10",
+  "i": 1031,
+  "w": "in the region of",
+  "rule": "R7",
+  "why": "own 1-2 (The gut), earlier 4-5 (has its point of origin): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "530a5",
+  "i": 1880,
+  "w": "It does not adhere",
+  "rule": "R1",
+  "why": "own 2 (does adhere, with ἔχει), earlier 1 (not): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "530b30",
+  "i": 433,
+  "w": "eggs identical in number",
+  "rule": "R7",
+  "why": "own 1 (are), earlier 2 (the so-called): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "531b20",
+  "i": 588,
+  "w": "So much for the",
+  "rule": "R1",
+  "why": "own 3 (So much, internal), earlier about 11, but nothing of the line follows in the chapter: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "532a10",
+  "i": 328,
+  "w": "and the gadfly this",
+  "rule": "R1",
+  "why": "καὶ οἱ οἶστροι = and the gadfly; clause opens with the line before, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "533a5",
+  "i": 118,
+  "w": "but if the skin-a",
+  "rule": "R6",
+  "why": "own 1 (but = δέ), earlier 1 (if): tie, moves back",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "535b25",
+  "i": 451,
+  "w": "seem to squeak But",
+  "rule": "R7",
+  "why": "own 1 (Some), earlier 2 (cartilaginous fish): moves; three own words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "536b25",
+  "i": 9,
+  "w": "all creatures that are",
+  "rule": "R6",
+  "why": "own 1 (all = πάντα), earlier 1 (that = ὅσα), 'creatures' supplied: tie, moves back",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "540a5",
+  "i": 281,
+  "w": "the hind only very",
+  "rule": "R1",
+  "why": "the hind = αἱ θήλειαι; only later words (very rarely) between, earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "540b5",
+  "i": 56,
+  "w": "in the act of",
+  "rule": "R7",
+  "why": "own 1 (they), earlier 4 (coil round one another): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "541b10",
+  "i": 94,
+  "w": "and they further assert",
+  "rule": "R6",
+  "why": "and = δέ own, 'they assert' asked for again by the infinitive εἶναι, own: moves back",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "541b15",
+  "i": 158,
+  "w": "their so-called nostrils into",
+  "rule": "R1",
+  "why": "R6 fails: own 1 (and), earlier 2 (they fit): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "542a10",
+  "i": 146,
+  "w": "above described the fly",
+  "rule": "R7",
+  "why": "own 1 (copulate), earlier 3 (in the manner): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "543b15",
+  "i": 142,
+  "w": "between the middle of",
+  "rule": "R7",
+  "why": "own 2 (the chelon), earlier 5 (begins to be in roe): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "550b20",
+  "i": 758,
+  "w": "apart from this distinction",
+  "rule": "R6",
+  "why": "own 2 (apart from = τε ... καί), earlier 1 (this): moves back",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "551b10",
+  "i": 643,
+  "w": "large grub which has",
+  "rule": "R1",
+  "why": "own 1 (large), earlier 1 (grub): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "552a5",
+  "i": 933,
+  "w": "ascarids After a few",
+  "rule": "R1",
+  "why": "ἀσκαρίδες = ascarids; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "552a20",
+  "i": 1132,
+  "w": "in pulse in the",
+  "rule": "R7",
+  "why": "own 3 (Certain winged insects), earlier 8 (also come from the grubs that are found): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "557a25",
+  "i": 419,
+  "w": "and universal in locality",
+  "rule": "R7",
+  "why": "own 1 (Sea-lice), earlier 4 (are uniform in shape): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "557b5",
+  "i": 61,
+  "w": "any moisture that may",
+  "rule": "R1",
+  "why": "R6 fails: own 1 (for), earlier 2 (drinks up), 'the creature' supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "557b30",
+  "i": 439,
+  "w": "on to fig-trees and",
+  "rule": "R7",
+  "why": "own 2 (country folk), earlier 8 (are in the habit of tying wild figs): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "561b20",
+  "i": 578,
+  "w": "chick comes the yolk",
+  "rule": "R1",
+  "why": "νεοττόν = chick; 'the' is τόν of the line before; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "564a5",
+  "i": 292,
+  "w": "palatable and fat One",
+  "rule": "R7",
+  "why": "own 2 (The young), earlier 4 (of hawks also get): moves; three own words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "566b10",
+  "i": 112,
+  "w": "in the Euxine it",
+  "rule": "R1",
+  "why": "R6 fails: own 1 (and), earlier 2 (is found): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "570a20",
+  "i": 230,
+  "w": "in rivers especially where",
+  "rule": "R7",
+  "why": "own 4 (Such earthworms are found), earlier 5 (both in the sea and): moves; 'in' goes with rivers",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "570b30",
+  "i": 485,
+  "w": "Of ordinary fishes the",
+  "rule": "R6",
+  "why": "R7: own 2 (Of fishes), earlier 4 (the most prolific is), but only two own words (the sprat) follow before the semicolon: stays",
+  "settled": true,
+  "better": {
+   "i": 492,
+   "w": "the sprat of cartilaginous",
+   "why": "the line's μαινίς and all that follows in it begin at 'the sprat'"
+  }
+ },
+ {
+  "n": "572b30",
+  "i": 1140,
+  "w": "to menstrual discharges but",
+  "rule": "R1",
+  "why": "own 1 (menstrual), earlier 1 (discharges): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "575a20",
+  "i": 86,
+  "w": "The bull is the",
+  "rule": "R6",
+  "why": "clause opens with this line's βοῦς; own 4 (The bull is the), earlier 1 (least): stays there under R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "575b20",
+  "i": 547,
+  "w": "like mares but in",
+  "rule": "R7",
+  "why": "own 1 (Kine), earlier 2 (herd together): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "579a5",
+  "i": 408,
+  "w": "owing to its sexual",
+  "rule": "R7",
+  "why": "own 2 (The animal), earlier 4 (acts in this way): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "583b20",
+  "i": 579,
+  "w": "are of great size",
+  "rule": "R1",
+  "why": "μέγιστοι = are of great size; clause opens with the line before, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "583b25",
+  "i": 639,
+  "w": "than the male and",
+  "rule": "R7",
+  "why": "own 3 (the female infant), earlier 9 (accomplishes ... more slowly): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "584a15",
+  "i": 282,
+  "w": "for these latter look",
+  "rule": "R6",
+  "why": "own 1 (for = γάρ), 'these latter' supplied, earlier 1 (look): tie, moves back; R7 own 4, earlier 2: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "584b35",
+  "i": 1072,
+  "w": "a certain woman who",
+  "rule": "R1",
+  "why": "τις = a certain; the words before it are supplied, and 'a' has μία of the line before behind it, so no R6",
+  "settled": false,
+  "better": {
+   "i": 1066,
+   "w": "There was once upon",
+   "why": "if 'a certain' is all this line's, the clause opens with it and R6 goes back to the sentence start"
+  }
+ },
+ {
+  "n": "586b5",
+  "i": 118,
+  "w": "and approach the term",
+  "rule": "R1",
+  "why": "R6 fails: own 1 (but), earlier 3 (as they grow): stays",
+  "settled": true,
+  "better": null
+ }
+]

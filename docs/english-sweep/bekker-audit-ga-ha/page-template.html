@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bekker ticks — Ross, Metaphysics</title>
-<meta name="claude:search" content="A ruling page of cards, each a Greek line of the Metaphysics with Ross’s English and two marked places where the Greek line could begin. The reader picks one or taps another word.">
+<title>Bekker ticks — Platt and Thompson</title>
+<meta name="claude:search" content="A ruling page of cards. Each shows a Greek line of the Generation of Animals or the History of Animals with its English and two marked places where the line’s number could go. Questions about the rules come first, then single numbers. The reader picks one or taps another word.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Gentium+Book+Plus:ital@0;1&display=swap" rel="stylesheet">
 <style>
@@ -33,6 +33,7 @@ h1{font:600 clamp(30px,6vw,44px)/1.05 Oswald,"Arial Narrow",sans-serif;text-tran
 .opt[aria-pressed=true]{border-color:var(--pick);box-shadow:0 0 0 2px var(--pick)}
 .saved{font-size:15px;color:var(--mut);min-height:1.4em;margin-top:8px}
 .foot{font-size:15px;color:var(--mut)}
+.ask{font-size:18px;line-height:1.4;margin:0 0 14px}.part{font:600 22px/1.2 Oswald,sans-serif;margin:34px 0 14px}.part:first-child{margin-top:0}
 /*CTX-CSS*/
 .ctxl{display:flex;gap:8px;align-items:baseline;margin:0}
 .ctxl .ln{flex:none;width:3.6em;text-align:right;font:11px/1 sans-serif;color:var(--mut);opacity:.8;font-variant-numeric:tabular-nums}
@@ -55,7 +56,7 @@ h1{font:600 clamp(30px,6vw,44px)/1.05 Oswald,"Arial Narrow",sans-serif;text-tran
 <body>
 <div class="count"><span id="count">0 / /*N*/</span></div>
 <section class="band">
-  <h1>Bekker ticks — Ross, Metaphysics</h1>
+  <h1>Bekker ticks — Platt and Thompson</h1>
   <p class="foot" style="margin:10px 0 0">/*INTRO*/</p>
   <div id="cs" style="margin-top:20px"></div>
   <p class="foot" id="dbnote"></p>
@@ -73,17 +74,17 @@ const GW = /[̀-ΆΈ-Ͽἀ-ᾼι-῿]+['’ʼ᾽]?/g;
 const gk = t => { let o = '', at = 0; for (const m of t.matchAll(GW)) { o += esc(t.slice(at, m.index)) + `<span class="gw" role="button" tabindex="0" data-f="${esc(m[0].replace(/[’ʼ᾽]/, "'"))}">${esc(m[0])}</span>`; at = m.index + m[0].length; } return o + esc(t.slice(at)); };
 /*GW-JS-END*/
 const cs = document.getElementById('cs');
-cs.innerHTML = D.map(c => `<div class="case side" data-q="${esc(c.id)}"><div class="key">${esc(c.id)}</div><div class="tr">${esc(c.tr)}</div>
+cs.innerHTML = D.map(c => (c.part ? `<h2 class="part">${esc(c.part)}</h2>` : '') + `<div class="case side" data-q="${esc(c.id)}"><div class="key">${esc(c.key)}</div><div class="tr">${esc(c.tr)}</div>${c.ask ? `<p class="ask">${esc(c.ask)}</p>` : ''}
 <div class="gcol">${c.before.map(x => gl(x.n, x.t, 'ctx')).join('')}${gl(c.ln, c.greek, 'gr')}${c.after.map(x => gl(x.n, x.t, 'ctx')).join('')}
 </div><div class="en">… ${c.w.map(([g, w, i]) => esc(g) + (i === c.a[0] ? '<span class="mk A">A</span>' : i === c.b[0] ? '<span class="mk B">B</span>' : '') + `<span class="w" data-w="${i}">${esc(w)}</span>`).join('')} …</div>
-<div class="opts"><button class="opt" type="button" data-k="A" aria-pressed="false"><b class="A">A</b>${esc(c.a[1])}</button><button class="opt" type="button" data-k="B" aria-pressed="false"><b class="B">B</b>${esc(c.b[1])}</button><button class="opt" type="button" data-k="neither" aria-pressed="false">Another word</button></div>
+<div class="opts"><button class="opt" type="button" data-k="A" aria-pressed="false"><b class="A">A</b>${esc(c.a[1])}</button><button class="opt" type="button" data-k="B" aria-pressed="false"><b class="B">B</b>${esc(c.b[1])}</button><button class="opt" type="button" data-k="${c.ask ? 'case' : 'neither'}" aria-pressed="false">${c.ask ? 'Case by case' : 'Another word'}</button></div>
 <div class="saved" aria-live="polite"></div></div>`).join('');
 const cnt = () => { const n = cs.querySelectorAll('.opt[aria-pressed=true]').length; document.getElementById('count').textContent = n + ' / ' + D.length; };
 const show = (qid, k, msg, w) => { const box = cs.querySelector(`[data-q="${qid}"]`); box.querySelectorAll('.opt').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.k === k))); box.classList.toggle('pick', k === 'neither' && w == null); box.querySelectorAll('.w.start').forEach(x => x.classList.remove('start')); if (k === 'neither' && w != null) box.querySelector(`.w[data-w="${w}"]`)?.classList.add('start'); box.querySelector('.saved').textContent = msg; cnt(); };
 const card = id => D.find(c => c.id === id);
 const save = async (qid, rec, msg) => {
   const c = card(qid), k = rec.choice, q = k === 'A' ? c.a : k === 'B' ? c.b : null;
-  const out = { choice: q ? k : 'C', i: q ? q[0] : rec.word, word: q ? q[1] : rec.text, at: new Date().toISOString() };
+  const out = { choice: q ? k : k === 'case' ? 'case' : 'C', i: q ? q[0] : rec.word ?? null, word: q ? q[1] : rec.text ?? null, at: new Date().toISOString() };
   if (!db) return show(qid, k, 'Not saved: sign in on claude.ai to save.', rec.word);
   try { await db.doc('answers/' + qid).set(out); show(qid, k, msg, rec.word); } catch { show(qid, k, 'Could not save. Tap again.', rec.word); }
 };
