@@ -45,6 +45,7 @@ and run the checks below. 9342ce8b92 was built and tested in full; it is the par
 
 - **R4 is settled for now.** John ruled on it on 2026-12-24, with the words "Basically yes" and "Best we have so far that is". 253 numbers went in by it, marked "R4, provisional"; the wording, the measure and the close calls are in `r4/README.md`. The 13 are twelve that couldn't be settled and GC 334b10, kept as a blind test.
 - **R5 is open.** John, the same day: "I don't know on this. It depends doesn't it". Its numbers don't move.
+- **Three newer rules, "based on clear cases"**, are to replace both. They were tested on his taps and not applied, because one of them does worse than the present rules: `r4/clear-cases/README.md`.
 - *Waiting* means that the rule's word and the readers' differ. Where both agree the number is in, whatever its rule.
 - The few that can't stay would stand at or past a neighbour that moves (`why_not_today`). They take whichever of their two words is nearer.
 - Five records don't say which word is the rule's (`unclear`): Physics 196b30, Parts of Animals 679a35, Meteorology 389a10, Freese 1356a35 and 1419b30.
