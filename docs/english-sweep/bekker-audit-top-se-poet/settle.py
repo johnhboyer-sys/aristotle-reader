@@ -10,6 +10,7 @@ O, R, HERE = sys.argv[1:4]; W = os.path.basename(O); T = json.load(open(f'{O}/ti
 # the site's own order is not Bekker's everywhere (225a35 stood before 225a10), so take the Greek's
 T.sort(key=lambda t: (list(C).index(t['chapter']), next((i for i, g in enumerate(C[t['chapter']]['greek']) if g[0] == t['line']), 10**6)))
 bs = sys.argv[4].split(',') if len(sys.argv) > 4 else sorted({k.split('.')[0] for k in C}); T = [t for t in T if t['chapter'].split('.')[0] in bs]; whole = len(sys.argv) <= 4
+EMPTY = [t['bekker'] for t in T if not t['greek']]; T = [t for t in T if t['greek']]; print('left out, the Greek line is empty and there is nothing to mark:', EMPTY)
 F = {x['n']: x for x in json.load(open(f'{O}/first.json'))}; third = {}
 for f in sorted(glob.glob(f'{R}/answers/{W}t*-c.json')): third.update({x['n']: x for x in json.load(open(f))})
 need = {t['bekker'] for t in T if t['greek'] and F[t['bekker']]['third']}; assert need <= set(third), ('no third reading', need - set(third))
@@ -40,6 +41,7 @@ if len(set(ns)) != len(ns): bad.append('a number twice')
 if whole:
     site = {f"{s['id'].split(':')[1]}{t['n']}" for f in glob.glob(f'{os.path.dirname(O)}/dist/{W}/book-*.json') for s in json.load(open(f))['segments'] for t in (s.get('english') or {}).get('bekker', [])}
     add = {r['n'] for r in rows if r['added']}; print('added, no number on the site:', sorted(add))
+    site -= set(EMPTY)
     if set(ns) - add != site or add & site: bad.append(f'numbers: missing {site - set(ns)}, extra {set(ns) - site}')
     lines = [g[0] for k in C for g in C[k]['greek'] if re.fullmatch(r'\d+[ab](1|\d*[05])', g[0])]; print('Greek lines 1, 5, 10 ... that have no number on the site:', [l for l in dict.fromkeys(lines) if l not in ns])
 mv = [r['n'] for r in rows if r['how'] == 'moved line']; print('moved lines, on their true words:', mv)
