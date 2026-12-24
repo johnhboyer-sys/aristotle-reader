@@ -11,11 +11,13 @@ Every reader in the audits so far belongs to one maker's models. This packet put
 John ruled on by tap, in the Organon, Peters, Ross and Smith's De anima. They are shuffled in and not marked.
 
 **Left out.** Ostwald (in copyright), Rackham (gated here), and the six short works not settled yet (Virtues and Vices, Marvellous Things, Plants, Things Heard, Winds, MXG). Every number that waits on John: R3, R4 and R5 where a reader thinks another word better, and R6
-places after a short opener. Lines in which a chapter opens, or whose English stands in another chapter.
+places after a short opener. Lines in which a chapter opens, or where the English divides the chapter elsewhere.
 
 **The key is not in the repo** until both have answered. To make it again: fetch the branches in `sources.json` and `claude/level-space`, put the live book files (`https://aristotle-data.johnhboyer.com/<Work>/book-NN.json`) in a folder as
 `<Work>/book-NN.json`, check them with `sha256sum -c dist.sha256`, and run `python3 draw.py REPO DIST KEYDIR`. It is right if `read/` comes out unchanged and the key's sha256 is
-`b651a708ae65c401afe321148d19e810cd414dc338678b8a24d7aa2525c25b67`. New numbers on the live site do not disturb it, since the draw reads only the text and the chapter openings.
+`f0346070e0b9a1145eaa95a25b68b0fc1bed458437e086917e718e0e8afae380`. New numbers on the live site do not disturb it, since the draw reads only the text and the chapter openings.
+
+**Tried first** on one small reader, who answered all 340 of an earlier draw in 21 minutes. That was a test of the instructions and is no result. The passages that gave a place away or were cut short were mended, and the prompt's gaps filled, before this packet was made.
 
 **How to read the result.** An outside reader who differs is not thereby right. The figures to look at are the last column, where both differ from us and agree with each other, and how near each comes to John.
 Nothing moves because of a finding until John or the rules have settled it.

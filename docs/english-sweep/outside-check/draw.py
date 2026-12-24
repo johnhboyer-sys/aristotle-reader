@@ -4,7 +4,7 @@ The key can be made again from this script alone: same commits, same files, same
 
 300 settled numbers, half from those the first two readers agreed on, half from those that went on to a deciding reader, a recount or a vote; and 40 lines John ruled on by tap, from the works he has tapped. Shuffled together and numbered 001 to 340.
 Left out: Ostwald (in copyright) and Rackham (gated here); the works not settled yet; every number that waits on John: R3, R4 or R5 where a reader thinks another word better, and an R6 place cut off from a short opener by a comma;
-what an audit left open or set by hand; lines whose English stands in another chapter; lines in which a chapter opens; and what this session's second readings recorded or left contested."""
+what an audit left open or set by hand; lines whose English stands in another chapter; lines in which a chapter opens, or where the English divides the chapter elsewhere; and what this session's second readings recorded or left contested."""
 import collections, glob, hashlib, json, os, random, re, subprocess, sys
 import yaml
 REPO, DIST, KEY = sys.argv[1:4]; H = os.path.dirname(os.path.abspath(__file__)); SEED = 'outside-20261224'; HALF, TAPS, SIZE = 150, 40, 20; os.makedirs(KEY, exist_ok=True); os.makedirs(f'{H}/read', exist_ok=True)
@@ -56,6 +56,7 @@ for r in SRC:
         phrase = FN.sub('', x.get('at') or at.get(x['n'], '')).split(); hit = [m.start() for m in re.finditer(r'\s+'.join(re.escape(w) for w in phrase), u['english_raw'])] if phrase else []
         if len(hit) != 1: out['phrase not found once in its chapter'] += 1; continue
         i = next(z for z, e in enumerate(u['wend']) if e > hit[0]); it = dict(id=r['id'], n=x['n'], chapter=ch, j=j, i=i, rule=x['rule'] if x['rule'] != 'John' else x.get('script_rule'), how=x['how'], top=top)
+        if i == 0 < j or i < 25 and j > 2 or len(u['words']) - i < 12 and j < len(G) - 3 or len(u['words']) - i < 3: out['the English divides the chapter elsewhere'] += 1; continue      # the passage would begin or end at the place itself
         if G[j][2] or j == 0: out['a chapter opens in it'] += 1; continue
         if john and (r['id'], x['n']) in TWO:      # John accepted two words; the other one, by its distance from the settled one
             q = TWO[r['id'], x['n']]; me = next(z for z, w in enumerate(q['words']) if WRE.findall(w)[:3] == u['words'][i:i + 3]); it['also'] = [i + v - q['js'][me] for z, v in enumerate(q['js']) if z != me]
@@ -80,7 +81,8 @@ for z, (k, kind) in enumerate(mix, 1):
     while s > 0 and not stop(s): s -= 1
     e = i + 1
     while e < len(W) and not stop(e): e += 1
-    lo = max(0, i - 190, min(s - g.randint(3, 25), i - g.randint(45, 95))); hi = min(len(W), i + 190, max(e + g.randint(3, 25), i + g.randint(45, 95))); t, p = '', u['wstart'][lo]
+    k_, n_ = G[j][3:5]; cap = 340 if it['top'] else 190      # the whole Greek sentence should have its English in the passage: about two English words to a Greek one
+    lo = max(0, i - cap, min(s - g.randint(3, 25), i - g.randint(45, 95), i - 2 * k_ - g.randint(10, 35))); hi = min(len(W), i + cap, max(e + g.randint(3, 25), i + g.randint(45, 95), i + 2 * (n_ - k_) + g.randint(10, 35))); t, p = '', u['wstart'][lo]
     for q in range(lo, hi): t += raw[p:u['wstart'][q]] + (f'‹{q - lo}›' if (q - lo) % 10 == 0 else ''); p = u['wstart'][q]
     t = ' '.join((t + raw[p:u['wend'][hi - 1]]).split()); no = f'{z:03d}'; key[no] = dict(it, kind=kind, title=r['title'], lo=lo, word=i - lo, also=[w - lo for w in it.get('also', [])], words=W[lo:hi], greek=G[j][1])
     blocks.append('\n'.join([f"## {no}   {r['title']}, line {it['n']}" + ('   COLUMN START' if it['top'] else ''), ''] + [('> ' if q == j else '  ') + f'{G[q][0]}  {G[q][1]}' for q in range(max(0, j - 3), min(len(G), j + 4))] + ['', f"The marked line's first word is number {G[j][3]}, counting from 0, of the {G[j][4]} words of its Greek sentence.", '', ('… ' if lo else '') + t + (' …' if hi < len(W) else ''), '']))
