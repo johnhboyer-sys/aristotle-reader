@@ -8631,19 +8631,19 @@ false
 "book": 1,
 "chapter": "1.22",
 "greek_chapter": "1.22",
-"i": 199,
+"i": 195,
 "half": 0,
-"rule": "R7",
+"rule": "R1",
 "how": "open",
-"why": "opens on 'thing' (own 1), then earlier 3 (distinct from stick, ἕτερον): moves",
+"why": "τί ἐστι λευκόν; 'another' is the line before",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
 "better": null,
 "other": {
-"i": 195,
-"w": "thing distinct from stick is",
-"why": "τί ἐστι λευκόν; 'another' is the line before"
+"i": 199,
+"w": "is white and that stick",
+"why": "opens on 'thing' (own 1), then earlier 3 (distinct from stick, ἕτερον): moves"
 },
 "text": null,
 "moved": [
@@ -8685,8 +8685,8 @@ false
 "script": 196,
 "script_rule": "R1",
 "now": 205,
-"words": "is white and that stick is",
-"at": "is white, and that stick is"
+"words": "thing distinct from stick is white",
+"at": "thing distinct from stick is white,"
 },
 {
 "n": "83a15",
@@ -10229,19 +10229,19 @@ false
 "book": 1,
 "chapter": "1.24",
 "greek_chapter": "1.24",
-"i": 380,
+"i": 374,
 "half": 0,
-"rule": "R7",
+"rule": "R1",
 "how": "open",
-"why": "παρὰ ταῦτά τι is at most 'the universal' (own 2) among earlier 3 (is, of analogy): moves",
+"why": "ἀλλὰ παρὰ ταῦτά τι",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
 "better": null,
 "other": {
-"i": 374,
-"w": "is the universal of analogy",
-"why": "ἀλλὰ παρὰ ταῦτά τι"
+"i": 380,
+"w": "Since then universal demonstration is",
+"why": "παρὰ ταῦτά τι is at most 'the universal' (own 2) among earlier 3 (is, of analogy): moves"
 },
 "text": [
 "ἀλλὰ παρὰ ταῦτά τι is not rendered as such; Bouchier has only 'is the universal of analogy'",
@@ -10290,8 +10290,8 @@ false
 "script": null,
 "script_rule": null,
 "now": 416,
-"words": "Since then universal demonstration is of",
-"at": "Since then universal demonstration is of"
+"words": "is the universal of analogy ’",
+"at": "is the universal of analogy.’ Since"
 },
 {
 "n": "85b5",

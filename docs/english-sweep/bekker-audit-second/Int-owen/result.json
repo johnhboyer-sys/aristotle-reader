@@ -4145,23 +4145,19 @@ false
 "book": 1,
 "chapter": "1.13",
 "greek_chapter": "1.13",
-"i": 92,
+"i": 69,
 "half": 0,
-"rule": "R7",
+"rule": "R1",
 "how": "open",
-"why": "opens on 'not to be': own 9, earlier 13 (it is not possible to be, and it does not happen to be): moves",
+"why": "renders μὴ εἶναι; line 19's consequents are set after it, so R7 not applied",
 "rule_word": null,
 "reader_word": null,
-"reader_votes": 1,
-"better": {
-"i": 69,
-"w": "not to be and it",
-"why": "the translator sets the consequents before 22a19's antecedents by a whole clause; 60 is the line's true opening, while 83 is followed at once by the English of 22a21 and 22a22"
-},
+"reader_votes": null,
+"better": null,
 "other": {
-"i": 69,
-"w": "not to be and it",
-"why": "renders μὴ εἶναι; line 19's consequents are set after it, so R7 not applied"
+"i": 92,
+"w": "but it is necessary to",
+"why": "opens on 'not to be': own 9, earlier 13 (it is not possible to be, and it does not happen to be): moves"
 },
 "text": null,
 "moved": [
@@ -4203,8 +4199,8 @@ false
 "script": 92,
 "script_rule": "R7",
 "now": 91,
-"words": "but it is necessary to be",
-"at": "but, \"it is necessary to be,\""
+"words": "not to be and it is",
+"at": "not to be,\" and, \"it is impossible"
 },
 {
 "n": "22a25",

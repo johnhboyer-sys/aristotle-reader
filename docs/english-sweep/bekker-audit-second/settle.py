@@ -22,7 +22,11 @@ rows, short = [], []
 for t in T:
     n, b = t['bekker'], str(t['book']); vs = V[t['book'], n]; j = J.get((t['book'], n)); s, sent = status(t, vs, j); W = BK[b]['words']; r = {v['reader']: v for v in vs}
     if s not in ('done', 'open'): short.append((n, s)); continue
-    y, m, riv, m2 = tally(vs); how = 'two readers' if not sent else f'{m} of {len(vs)}' if s == 'done' else 'open'; two = other = None; near = [v for v in vs if abs(v['i'] - y['i']) <= 2]
+    y, m, riv, m2 = tally(vs)
+    if s == 'open' and m == m2:                                   # evenly split over R7: the number stays where it stood before the move
+        r7 = lambda q: sum(v['rule'] == 'R7' for v in vs if abs(v['i'] - q['i']) <= 2)
+        if r7(y) > r7(riv): y, riv = riv, y
+    how = 'two readers' if not sent else f'{m} of {len(vs)}' if s == 'done' else 'open'; two = other = None; near = [v for v in vs if abs(v['i'] - y['i']) <= 2]
     rule = collections.Counter(v['rule'] for v in near).most_common(1)[0][0]; y = next(v for v in near if v['i'] == y['i']); why = y['why']
     o = [v['other'] for v in near if v['other'] and abs(v['other']['i'] - y['i']) > 2]
     if s == 'open': other = riv

@@ -1,0 +1,606 @@
+[
+ {
+  "n": "25b40",
+  "i": 114,
+  "w": "we predicate \"of every;\"",
+  "rule": "R1",
+  "why": "'we predicate of every' renders the line's opening; 'how' is the line before; no previous-line words stand before the next sentence, so R5 does not apply",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "26a10",
+  "i": 115,
+  "w": "the first term is",
+  "rule": "R1",
+  "why": "πρῶτον, stepping back over 'the'; 'neither' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "29a1",
+  "i": 124,
+  "w": "when the minor is",
+  "rule": "R1",
+  "why": "ὅταν ὁ ἐλάττων; 'let the terms of absence' goes with ὅροι before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "29b20",
+  "i": 85,
+  "w": "in the third, when",
+  "rule": "R1",
+  "why": "ἐν τῷ τρίτῳ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "30a5",
+  "i": 95,
+  "w": "the conclusion is necessary,",
+  "rule": "R1",
+  "why": "τὸ συμπέρασμα; 'that' is a conjunction, not stepped over",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "32a30",
+  "i": 91,
+  "w": "all contingent propositions are",
+  "rule": "R1",
+  "why": "πάσας after the postpositive; 'that' not stepped over",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "33a1",
+  "i": 115,
+  "w": "thus we stated the",
+  "rule": "R6",
+  "why": "'the universal contingent' renders the opening, but the clause opens with this line's 'thus we stated'; most of the line does not precede, so not R4",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "33b30",
+  "i": 75,
+  "w": "will not be of",
+  "rule": "R1",
+  "why": "οὐ, stepping back over 'will'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "34a1",
+  "i": 126,
+  "w": "that when a pure",
+  "rule": "R1",
+  "why": "Ὅτι is 'that'; 'It appears' renders φανερόν in 34a2",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 123,
+   "w": "It appears then that",
+   "why": "R1 passes over the opening of the English sentence, which is where the line's new sentence begins"
+  }
+ },
+ {
+  "n": "34b25",
+  "i": 113,
+  "w": "the third figure, but",
+  "rule": "R1",
+  "why": "τοῦ τρίτου σχήματος; 'in' renders διά before; no earlier words follow, so R5 does not apply",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "35a20",
+  "i": 129,
+  "w": "there will be again",
+  "rule": "R1",
+  "why": "ἔσται; R7 count own 3 (there will be), earlier 1 (again): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "35b30",
+  "i": 92,
+  "w": "necessary, the conclusion will",
+  "rule": "R1",
+  "why": "ἀναγκαῖον; 'is' renders ᾖ before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "36a25",
+  "i": 76,
+  "w": "But if the minor",
+  "rule": "R6",
+  "why": "'if' is ἐάν; the clause opens with 'But' (δέ) of this line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "36b40",
+  "i": 70,
+  "w": "and B is contingently",
+  "rule": "R7",
+  "why": "from 'and contradictory': own 2 (and contradictory), earlier 4 (are convertible into negatives): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39b15",
+  "i": 76,
+  "w": "premise in the first",
+  "rule": "R1",
+  "why": "προτάσεων; 'one' renders ἡ ἑτέρα before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39b20",
+  "i": 107,
+  "w": "the first figure. Now",
+  "rule": "R7",
+  "why": "from 'again': own 1 (again), earlier 2 (there arises): moves; three own words follow",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40a5",
+  "i": 77,
+  "w": "the terms being affirmative",
+  "rule": "R1",
+  "why": "κατηγορικῶν τῶν ὅρων",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40a25",
+  "i": 67,
+  "w": "contingent. But if the",
+  "rule": "R2",
+  "why": "ἐνδεχόμενον closes the sentence; no previous-line words between it and the next sentence, so no R5",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40b10",
+  "i": 91,
+  "w": "there will be a",
+  "rule": "R1",
+  "why": "ἔσται συλλογισμός",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41b35",
+  "i": 69,
+  "w": "of the above modes.",
+  "rule": "R1",
+  "why": "τῶν εἰρημένων τρόπων, stepping back over 'of the'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "42a5",
+  "i": 71,
+  "w": "there are many conclusions,",
+  "rule": "R1",
+  "why": "ἐστιν is 'there are'; R7 count own 2 (there are), earlier 1 (many): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "43a15",
+  "i": 119,
+  "w": "it is easier to",
+  "rule": "R1",
+  "why": "ἐστὶ ῥᾷον; R7 count up to 'plain' own 5 (is easier than to construct), earlier 4 (to subvert, is plain): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "44a25",
+  "i": 70,
+  "w": "again, if B and",
+  "rule": "R1",
+  "why": "πάλιν εἰ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "44a40",
+  "i": 66,
+  "w": "more to K F",
+  "rule": "R7",
+  "why": "from 'E': own 1 (E), earlier 3 (we must look): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "45a5",
+  "i": 110,
+  "w": "cannot be with the",
+  "rule": "R1",
+  "why": "ἐνδέχεται; no previous-line words before the next clause, so no R5",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "45b1",
+  "i": 101,
+  "w": "that A will be",
+  "rule": "R1",
+  "why": "ὅτι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "45b20",
+  "i": 120,
+  "w": "but it is necessary",
+  "rule": "R6",
+  "why": "δεῖ; the clause opens with 'but' (δέ); R7 count own 4, earlier 2 (to consider): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "46b10",
+  "i": 72,
+  "w": "wherefore it is necessary",
+  "rule": "R7",
+  "why": "from 'is' (ἔσται): own 1, earlier 4 (either B or C): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "47a20",
+  "i": 103,
+  "w": "and another to be",
+  "rule": "R6",
+  "why": "'another' is τὸ δ'; the clause opens with 'and' for δ'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "47a25",
+  "i": 62,
+  "w": "essence is not subverted,",
+  "rule": "R1",
+  "why": "μὴ ἀναιρεῖσθαι οὐσίαν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "47a35",
+  "i": 93,
+  "w": "but not every thing",
+  "rule": "R6",
+  "why": "οὐ πᾶν; the clause opens with 'but' (δ')",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "47a40",
+  "i": 120,
+  "w": "in all the figures.",
+  "rule": "R7",
+  "why": "from 'exist': own 1 (exist), earlier 2 (in both): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "48a35",
+  "i": 75,
+  "w": "through B, but no",
+  "rule": "R7",
+  "why": "from 'A': own 1 (A), earlier 4 (then is with C): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "49a35",
+  "i": 101,
+  "w": "a certain being; therefore",
+  "rule": "R1",
+  "why": "τι; R7 count own 2 (a certain), earlier 1 (being): stays; no R5",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "50a40",
+  "i": 109,
+  "w": "it is requisite to",
+  "rule": "R1",
+  "why": "ἐπισκέψασθαι δεῖ; 'which' renders οὓς before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "51a1",
+  "i": 109,
+  "w": "Of the syllogisms in",
+  "rule": "R1",
+  "why": "Τῶν συλλογισμῶν opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52a25",
+  "i": 80,
+  "w": "is not white,\" signifies",
+  "rule": "R1",
+  "why": "R7 count own 3 (is not white), earlier 3 (signifies something different): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "52b30",
+  "i": 124,
+  "w": "either A or F",
+  "rule": "R1",
+  "why": "τὸ Α ἢ τὸ Ζ; 'that' not stepped over",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53a35",
+  "i": 119,
+  "w": "the conclusion, there is",
+  "rule": "R1",
+  "why": "τὸ συμπέρασμα; 'under' renders ὑπό before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b15",
+  "i": 91,
+  "w": "the same thing (A)",
+  "rule": "R1",
+  "why": "τὸ αὐτό; 'or' renders ἤ before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b20",
+  "i": 60,
+  "w": "but two intervals and",
+  "rule": "R6",
+  "why": "δύο; the clause opens with 'but' (δέ); no R5",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "53b30",
+  "i": 121,
+  "w": "from either. Now let",
+  "rule": "R1",
+  "why": "ὁποτερασοῦν; no previous-line words before the next sentence, so no R5",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "55b20",
+  "i": 72,
+  "w": "and with every man,",
+  "rule": "R1",
+  "why": "καὶ ἀνθρώπῳ; R7 count own 2 (and with), earlier 1 (every): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "57b35",
+  "i": 129,
+  "w": "or the middle with",
+  "rule": "R7",
+  "why": "from 'is': own 1 (is), earlier 3 (with the middle): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "58a10",
+  "i": 129,
+  "w": "C is assumed present",
+  "rule": "R1",
+  "why": "ληφθῇ τὸ Γ; 'If' renders ἐάν before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "59b10",
+  "i": 75,
+  "w": "and contrarily being present",
+  "rule": "R6",
+  "why": "ἐναντίως; the clause opens with 'and' (δέ)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "61b15",
+  "i": 59,
+  "w": "so that if this",
+  "rule": "R1",
+  "why": "ὥστ' εἰ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "62b5",
+  "i": 60,
+  "w": "Through the last figure",
+  "rule": "R1",
+  "why": "διὰ τοῦ ἐσχάτου; chapter opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "62b10",
+  "i": 66,
+  "w": "but the proposition is",
+  "rule": "R6",
+  "why": "clause opens with 'but' (δέ); R7 count own 3 (but the proposition), earlier 3 (is not proved): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "63b35",
+  "i": 89,
+  "w": "nor negative, because contradictories",
+  "rule": "R7",
+  "why": "from 'negation': own 1, earlier 2 (are contradictories): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "64a1",
+  "i": 94,
+  "w": "A be good, but",
+  "rule": "R1",
+  "why": "ἀγαθὸν ἐφ' οὗ Α; 'let' renders ἔστω before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "64a25",
+  "i": 64,
+  "w": "a person assumes that",
+  "rule": "R1",
+  "why": "λάβοι; 'if' renders εἰ before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "64b15",
+  "i": 97,
+  "w": "it is not odd,",
+  "rule": "R1",
+  "why": "μὴ εἶναι, stepping back over 'it is' but not the conjunction 'that'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "65b20",
+  "i": 83,
+  "w": "for the false is",
+  "rule": "R6",
+  "why": "clause opens with 'for' (γάρ); R7 count own 4 (for the false is), earlier 3 (by no means): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "66a5",
+  "i": 56,
+  "w": "and this with D,",
+  "rule": "R1",
+  "why": "καὶ τοῦτο",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "67a1",
+  "i": 71,
+  "w": "is present, but knows",
+  "rule": "R1",
+  "why": "ὑπάρχειν; 'A' renders τὸ Α before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "67a20",
+  "i": 122,
+  "w": "but by particular science",
+  "rule": "R6",
+  "why": "ὡς δὲ τῇ καθ' ἕκαστον; clause opens with 'but'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "68b30",
+  "i": 65,
+  "w": "A syllogism of this",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "69b10",
+  "i": 125,
+  "w": "science of contraries, it",
+  "rule": "R1",
+  "why": "ἐναντίων ἐπιστήμην; 'one' renders μίαν before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "70b1",
+  "i": 103,
+  "w": "Either therefore the sign",
+  "rule": "R1",
+  "why": "Ἢ δή; sentence opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]

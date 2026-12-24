@@ -204,19 +204,19 @@ false
 "book": 1,
 "chapter": "1.1",
 "greek_chapter": "1.1",
-"i": 281,
+"i": 275,
 "half": 0,
-"rule": "R7",
+"rule": "R1",
 "how": "open",
-"why": "from 'assumed' own 2 (assumed, hypotheses), earlier 4 (through, from the beginning): moves",
+"why": "own 3 (assumed through hypotheses), earlier 3 (from the beginning): tie, stays",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
 "better": null,
 "other": {
-"i": 275,
-"w": "assumed through hypotheses from the",
-"why": "own 3 (assumed through hypotheses), earlier 3 (from the beginning): tie, stays"
+"i": 281,
+"w": "and the dialectic proposition is",
+"why": "from 'assumed' own 2 (assumed, hypotheses), earlier 4 (through, from the beginning): moves"
 },
 "text": null,
 "moved": [
@@ -258,8 +258,8 @@ false
 "script": 274,
 "script_rule": "R1",
 "now": 247,
-"words": "and the dialectic proposition is to",
-"at": "and the dialectic proposition is to"
+"words": "assumed through hypotheses from the beginning",
+"at": "assumed through hypotheses from the beginning,"
 },
 {
 "n": "24b15",
