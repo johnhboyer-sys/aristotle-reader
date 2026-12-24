@@ -44,6 +44,7 @@ def _stage1(manifest):
                 chapters_cfg.get("grc_book"),
                 chapters_cfg.get("extra"),
                 chapters_cfg.get("skip"),
+                chapters_cfg.get("starts"),
             )
         # Some source TEIs use zero-based or discontinuous chapter labels.  A
         # chapter-anchored archive translation is numbered in reading order, so
@@ -76,6 +77,7 @@ def _stage1(manifest):
                 chapters_cfg.get("chapter_subtype", "chapter"),
                 chapters_cfg.get("book_subtype", "book"),
                 chapters_cfg.get("chapter_marker", "div"),
+                starts=chapters_cfg.get("starts"),
             )
             print(f"  chapters: {len(override)} (grc-aligned, overriding milestones)")
         eng_path, align_path = stage1_english.run(manifest, spine, override)

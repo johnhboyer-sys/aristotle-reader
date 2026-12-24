@@ -316,3 +316,36 @@ def test_chapters_that_opened_a_word_out(work, places):
            for q in stage1_chapters.extract_chapters_grc(
                spine, c["grc_tei"], skip=c.get("skip"), extra=c.get("extra"))}
     assert {k: got[k] for k in places} == {k: (ref, 0) for k, ref in places.items()}
+
+
+@pytest.mark.parametrize("work, places", [
+    ("Pol", {(5, "11"): "1313a18", (6, "5"): "1319b33", (8, "7"): "1341b19"}), ("Rhet", {(2, "3"): "1380a6"}),
+    ("GA", {(1, "21"): "729a34"}), ("Mirab", {(1, "60"): "834b35", (1, "118"): "841b15", (1, "121"): "842a11"}),
+    ("Prob", {(19, "19"): "919a9"}), ("Cael", {(4, "6"): "313a14"}),
+])
+def test_chapters_open_where_the_berlin_edition_prints_them(work, places):
+    manifest = Manifest.for_work(work, public=True)
+    spine = stage1_greek.parse_spine(stage1_greek.spine_source(manifest), manifest)
+    c = manifest.data["chapters"]
+    got = {(q["book"], q["chapter"]): (q["column"] + q["line"], q["wordIndex"])
+           for q in stage1_chapters.extract_chapters_grc(
+               spine, c["grc_tei"], c.get("chapter_subtype", "chapter"), c.get("book_subtype", "book"),
+               c.get("chapter_marker", "div"), skip=c.get("skip"), extra=c.get("extra"), starts=c.get("starts"))}
+    assert {k: got[k] for k in places} == {k: (ref, 0) for k, ref in places.items()}
+
+
+@pytest.mark.parametrize("start, says", [
+    ({"n": 3, "bekker": "1a2"}, "no such chapter"), ({"n": 2, "bekker": "1a9"}, "no such chapter or line"),
+    ({"n": 2, "bekker": "1a2"}, "opens there already"), ({"n": 1, "bekker": "1a3"}, "out of order"),
+])
+def test_a_named_start_that_cannot_be_right_stops_the_build(tmp_path, start, says):
+    spine = {"work": "TST", "segments": [{"id": "1:1a", "book": 1, "column": "1a", "lines": [
+        {"n": 1, "text": "alpha beta gamma delta"}, {"n": 2, "text": "epsilon zeta eta theta"},
+        {"n": 3, "text": "iota kappa lamda mu"}]}]}
+    path = tmp_path / "chapters.xml"
+    path.write_text("""<TEI><text><body><div subtype="book" n="1">
+<div subtype="chapter" n="1"><p>alpha beta gamma delta</p></div>
+<div subtype="chapter" n="2"><p>epsilon zeta eta theta</p></div>
+</div></body></text></TEI>""", encoding="utf-8")
+    with pytest.raises(ValueError, match=says):
+        stage1_chapters.extract_chapters_grc(spine, str(path), starts=[start])

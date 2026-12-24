@@ -17,6 +17,12 @@ chapters:
   source: grc_tei
   grc_tei: "tlg0086.tlg027.1st1K-grc1.xml"
   chapter_subtype: chapter
+  # Openings the division file misprints, or prints without their first words;
+  # each checked on the page scans of Bekker's Berlin edition (1831).
+  starts:
+    - { book: 1, n: 60, bekker: "834b35" }
+    - { book: 1, n: 118, bekker: "841b15" }
+    - { book: 1, n: 121, bekker: "842a11" }
 
 english:
   primary:
