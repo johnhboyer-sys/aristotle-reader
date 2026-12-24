@@ -61,7 +61,7 @@ So it reread every disputed number, blind (206, 141 and 182), and each reading w
 | **Moved in the end** | 2: 1148a25, 1170b30 | 1: 1119a25 | 1: 1180a30 |
 
 - **R7 is settled by the count, not the vote**, as in the cross-check of the eight other translations: the words are counted as `R7-COUNT.md` says, and a tie leaves the number where it stands. `counts.json` has
-  all 27 counts, 13 of them marked close, with what they turn on. I made the counts knowing every reading, so they are not blind. The count undid six of the nine moves of the vote.
+  all 27 counts, 13 of them marked close, with what they turn on. I made the counts knowing every reading, so they are not blind. The count undid seven of the nine moves of the vote (1107b15, 1167a20, 1175b10, 1176a35; 1154a30; 1165a35, 1171a5).
 - On the other rules a number moves only when the votes for another word outnumber its own. On a column start a reader who objects to R3's word votes for the better word only.
 - `check-*.txt` lists the close ones with the votes. `result-*.json` keeps every reading (`votes`), the script's two places and the second model's verdict.
 - **A last sample, on the final files:** 60 more numbers of each, none from the earlier checks, read by the second model. Apart by over two words: **Ostwald 3 (5%), Ross 0, Peters 6 (10%)**; 9 of 180 in all (5%).
