@@ -1,0 +1,610 @@
+[
+ {
+  "n": "1a1",
+  "i": 0,
+  "w": "Things are said to",
+  "rule": "R1",
+  "why": "work opens on 'Things are said'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "1a20",
+  "i": 97,
+  "w": "Of things likewise some",
+  "rule": "R1",
+  "why": "'of things' renders ton onton",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "1b25",
+  "i": 86,
+  "w": "Of the things which",
+  "rule": "R1",
+  "why": "chapter opens on 'Of the things'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "2a1",
+  "i": 66,
+  "w": "is such as that",
+  "rule": "R1",
+  "why": "'is such as' renders hoion",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "2a5",
+  "i": 120,
+  "w": "of the above-mentioned categories",
+  "rule": "R1",
+  "why": "'of the above-mentioned' renders ton eiremenon; 'Each' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "2a20",
+  "i": 120,
+  "w": "it is necessary that",
+  "rule": "R7",
+  "why": "from 'are predicated': own 2, earlier 3 (of a subject): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "2b5",
+  "i": 59,
+  "w": "or are in them",
+  "rule": "R7",
+  "why": "from 'predicated': own 1, earlier 7 (of the first essence as subjects): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "2b35",
+  "i": 75,
+  "w": "will be introduced foreign",
+  "rule": "R7",
+  "why": "from 'he may introduce': own 3, earlier 4 (among all other things): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "3a25",
+  "i": 104,
+  "w": "is biped nor pedestrious",
+  "rule": "R2",
+  "why": "'is biped' finishes the previous sentence; R7 own 4, earlier 2",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "3a30",
+  "i": 96,
+  "w": "the parts of essences",
+  "rule": "R4",
+  "why": "'are in their wholes' follows most of the line's English; fraction 11/22 of words 79-111",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 103,
+   "w": "because they are in",
+   "why": "'because they are in their wholes' renders the line's opening; the fraction falls in the earlier line's English"
+  }
+ },
+ {
+  "n": "3b5",
+  "i": 93,
+  "w": "so many may also",
+  "rule": "R7",
+  "why": "from 'are asserted': own 2, earlier 5 (of that which is predicated): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "4a25",
+  "i": 66,
+  "w": "some one sits when",
+  "rule": "R1",
+  "why": "'some one' renders tina; R7 own 2, earlier 1",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "4a30",
+  "i": 107,
+  "w": "essences the essences being",
+  "rule": "R1",
+  "why": "'essences' renders ton ousion; 'in' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "4a35",
+  "i": 68,
+  "w": "opinion however remain indeed",
+  "rule": "R1",
+  "why": "'opinion' renders doxa",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "4b25",
+  "i": 74,
+  "w": "For of the parts",
+  "rule": "R6",
+  "why": "clause start with 'For'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "5a1",
+  "i": 100,
+  "w": "But a line is",
+  "rule": "R1",
+  "why": "'But a line' opens the line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "5a25",
+  "i": 83,
+  "w": "have a certain position",
+  "rule": "R1",
+  "why": "'have a certain position' renders thesin tina echei",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "5b25",
+  "i": 117,
+  "w": "and but few in",
+  "rule": "R7",
+  "why": "from 'many': own 1, earlier 3 (in the house): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "6a5",
+  "i": 100,
+  "w": "It will happen also",
+  "rule": "R1",
+  "why": "'It will happen' renders sumbainei",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "6a10",
+  "i": 70,
+  "w": "do not belong to",
+  "rule": "R1",
+  "why": "'do not belong to relatives' renders me ton pros ti",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 64,
+   "w": "some one should say",
+   "why": "the line's own 'some one should say that these' stands before the rules' word"
+  }
+ },
+ {
+  "n": "6b20",
+  "i": 69,
+  "w": "and the less For",
+  "rule": "R1",
+  "why": "'and the less' renders kai to hetton",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "7a25",
+  "i": 103,
+  "w": "they are referred they",
+  "rule": "R2",
+  "why": "'they are referred' renders legetai",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "7b10",
+  "i": 125,
+  "w": "Hence it is necessary",
+  "rule": "R1",
+  "why": "sentence opens the line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "7b25",
+  "i": 64,
+  "w": "things pre-existing we obtain",
+  "rule": "R1",
+  "why": "'things' renders ton pragmaton; R7 tie 1-1",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "8a5",
+  "i": 91,
+  "w": "but there will still",
+  "rule": "R6",
+  "why": "clause start with 'but'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "8b5",
+  "i": 118,
+  "w": "double he will also",
+  "rule": "R1",
+  "why": "'double' renders diplasion",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "8b25",
+  "i": 73,
+  "w": "I denominate quality that",
+  "rule": "R1",
+  "why": "chapter opens on 'I denominate quality'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "9a30",
+  "i": 78,
+  "w": "sourness and every thing",
+  "rule": "R1",
+  "why": "'sourness' renders struphnotes",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "9a35",
+  "i": 75,
+  "w": "The like also takes",
+  "rule": "R1",
+  "why": "sentence opens the line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "9b20",
+  "i": 75,
+  "w": "receive their beginning from",
+  "rule": "R7",
+  "why": "from 'symptoms': own 1, earlier 5 (therefore of this kind as): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "9b25",
+  "i": 57,
+  "w": "paleness or blackness happens",
+  "rule": "R1",
+  "why": "'paleness or blackness happens' renders the line's first words",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "10b30",
+  "i": 62,
+  "w": "with all but with",
+  "rule": "R1",
+  "why": "'with all' renders panta",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "10b35",
+  "i": 102,
+  "w": "But they say that",
+  "rule": "R1",
+  "why": "'But' renders mentoi",
+  "free": false,
+  "text": "Taylor reads 'has more of health' where our Greek has hetton (less)",
+  "objection": null
+ },
+ {
+  "n": "11a1",
+  "i": 95,
+  "w": "one person has less",
+  "rule": "R1",
+  "why": "'one person has less' renders hetton heteron heterou",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "11a15",
+  "i": 122,
+  "w": "Hence of the above-mentioned",
+  "rule": "R6",
+  "why": "clause start with 'Hence'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "11a20",
+  "i": 87,
+  "w": "It is not however",
+  "rule": "R1",
+  "why": "sentence opens the line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "11a25",
+  "i": 72,
+  "w": "being a genus that",
+  "rule": "R1",
+  "why": "'being a genus' renders genos ousa",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "11b5",
+  "i": 125,
+  "w": "the more and the",
+  "rule": "R1",
+  "why": "'the more' renders to mallon",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "11b20",
+  "i": 69,
+  "w": "thus speaking according to",
+  "rule": "R1",
+  "why": "'thus speaking according to a rude delineation' renders hos typoi eipein",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "11b25",
+  "i": 94,
+  "w": "with reference to opposites",
+  "rule": "R7",
+  "why": "from 'are said': own 2, earlier 7 (to be that which they are): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "11b30",
+  "i": 66,
+  "w": "an opposite viz science",
+  "rule": "R7",
+  "why": "from 'is said': own 2, earlier 10 (to be that which it is with reference to): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12b5",
+  "i": 84,
+  "w": "is opposed to the",
+  "rule": "R2",
+  "why": "'is opposed' renders antikeitai",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12b15",
+  "i": 109,
+  "w": "also the thing which",
+  "rule": "R1",
+  "why": "'also' renders kai",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12b30",
+  "i": 60,
+  "w": "But between these there",
+  "rule": "R6",
+  "why": "clause start with 'But'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12b40",
+  "i": 103,
+  "w": "in whatever way it",
+  "rule": "R2",
+  "why": "'in whatever way it may happen' renders hopoteron etychen",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13a5",
+  "i": 126,
+  "w": "since that which is",
+  "rule": "R7",
+  "why": "from 'one': own 6, earlier 8 (in that which is capable of receiving it): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13a10",
+  "i": 74,
+  "w": "to have sight then",
+  "rule": "R7",
+  "why": "from 'is': own 1, earlier 3 (now naturally adapted): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13b20",
+  "i": 94,
+  "w": "But in privation and",
+  "rule": "R6",
+  "why": "clause start with 'But'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14a10",
+  "i": 89,
+  "w": "there will be whiteness",
+  "rule": "R1",
+  "why": "'there will be whiteness' renders leukotes estai",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14a15",
+  "i": 94,
+  "w": "But it is evident",
+  "rule": "R1",
+  "why": "sentence opens the line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14a20",
+  "i": 118,
+  "w": "or in contrary genera",
+  "rule": "R7",
+  "why": "from 'be': own 1, earlier 4 (in the same genus): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14a25",
+  "i": 75,
+  "w": "of certain things",
+  "rule": "R2",
+  "why": "'of certain things' renders tinon",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14b5",
+  "i": 77,
+  "w": "to be prior by",
+  "rule": "R1",
+  "why": "'to be' renders einai; R7 own 4, earlier 1",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14b10",
+  "i": 63,
+  "w": "But besides the above-mentioned",
+  "rule": "R7",
+  "why": "from 'are': own 1, earlier 7 (the modes of priority which are adopted): moves; R5 lacks 8 words",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14b15",
+  "i": 65,
+  "w": "the consequence of existence",
+  "rule": "R1",
+  "why": "'the consequence' renders akolouthesin; R7 tie 2-2",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14b25",
+  "i": 128,
+  "w": "in the same time",
+  "rule": "R2",
+  "why": "'in the same time' finishes the previous sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15a5",
+  "i": 110,
+  "w": "always prior to species",
+  "rule": "R2",
+  "why": "'always prior' renders aei protera",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15a15",
+  "i": 114,
+  "w": "motions therefore it is",
+  "rule": "R1",
+  "why": "'motions' renders kineseis; R7 tie 1-1",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15b25",
+  "i": 106,
+  "w": "for the amphora is",
+  "rule": "R6",
+  "why": "clause start with 'for'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15b30",
+  "i": 98,
+  "w": "we signify nothing else",
+  "rule": "R2",
+  "why": "'we signify' renders semainomen; R7 tie 2-2",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]
