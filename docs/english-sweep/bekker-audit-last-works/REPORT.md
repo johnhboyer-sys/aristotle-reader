@@ -151,13 +151,14 @@ Three columns open at a line other than 1: Rhetoric to Alexander 1420b5, Plants 
 
 ## A trial build
 
-`trial_build.py` runs the text stage of `claude/ross-moved-lines` (05e40ff) in memory. In all fourteen works the English comes out unchanged, word for word. 3,967 numbers are proposed.
+`trial_build.py` runs the site's text stage in memory. In all fourteen works the English comes out unchanged, word for word. 3,967 numbers are proposed.
 
-- **As the pipeline is now, 3,956 land on the proposed word.** Eleven do not: ten in the Problems, one in Marvellous Things.
-- **Nine of the ten in the Problems** (880b15, 887b30, 889b10, 889b20, 906a30, 907b35, 931a35, 947b25, 953a10) fail because `_find_phrase` cuts a phrase down to four words. In a column that holds the end of one book and the start of the next, “Why is it that” is then found in the wrong book. If the whole phrase is looked for, all nine land (`trial_build.py … --whole`).
-- **Problems 861a1 and Marvellous Things 833a1** are column starts on a chapter's first word, where the site starts the Greek chapter at the end of the column before. The pipeline refuses that break. For 861a1 the chapter start is itself wrong: the site starts four chapters of the Problems one Greek word early (1.11, 1.15, 10.34, 19.17).
+- **With the pipeline of `claude/bekker-rehearsal` (8b1ba01) all 3,967 land on the proposed word.** That pipeline looks for an anchor's whole phrase before its first words; before that, nine Problems numbers in columns that two books share were
+  found in the wrong book.
+- **Problems 861a1 and Marvellous Things 833a1** stand on a chapter's first word, where the site starts the Greek chapter at the end of the column before. Their entries have `cut: true`; without it they stop the build.
+- For 861a1 the chapter start is itself wrong: the site starts four chapters of the Problems one Greek word early (1.11, 1.15, 10.34, 19.17).
 
-**What applying these files needs:** that pipeline; `anchor_cuts: true` in the manifests of the nine works that lack it (Economics, Mechanics, Physiognomonics, Marvellous Things, Virtues and Vices, Melissus, Colours, Things Heard, The Winds); the `moved_lines` entry for Plants; and the two changes above.
+**What applying these files needs:** that pipeline; `anchor_cuts: true` in the manifests of the nine works that lack it (Economics, Mechanics, Physiognomonics, Marvellous Things, Virtues and Vices, Melissus, Colours, Things Heard, The Winds); and the `moved_lines` entry for Plants.
 
 ## Left out of the anchors, or without Greek or English
 

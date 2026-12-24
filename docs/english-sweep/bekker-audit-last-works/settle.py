@@ -140,7 +140,7 @@ for r in rows:
     elif hits != [own]: bad.append(f"{r['n']}: phrase stands at {len(hits)} places, not once at its own")
     h = rx(at).match(allp, own)
     if h and any(own < q < h.end() for q in MARKS): at = ' '.join(full_span(own, h.end()).split())            # the site's text has a note's marker inside the phrase: the phrase must have it too
-    r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n' + ('  cut: true\n' if r['n'] in OPENS and not COL.search(r['n']) else ''))
+    r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n' + ('  cut: true\n' if r['n'] in OPENS and not COL.search(r['n']) or COL.search(r['n']) and r['i'] == 0 and C[r['chapter']]['greek'][0][0] != r['n'] else ''))
 if os.path.exists(f'{HERE}/moved-lines.yaml'):            # column breaks that stand after a moved line: no number, only the break
     for e in yaml.safe_load(open(f'{HERE}/moved-lines.yaml')).get('extra_anchors', []):
         q = next(i for i, x in enumerate(out) if '"%s"' % re.sub(r'(?<=[ab])\d+$', '1', e['bekker']) in x); out.insert(q + 1, f'- bekker: "{e["bekker"]}"\n  at: {json.dumps(e["at"], ensure_ascii=False)}\n  cut: true\n  number: false\n')
