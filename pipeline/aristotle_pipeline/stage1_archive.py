@@ -20,7 +20,7 @@ import yaml
 
 from . import stage1_italics, stage1_perseus
 from .config import BUILD_DIR, SOURCES_DIR, Manifest
-from .refs import printed_order, runs_back
+from .refs import FOREIGN, printed_order, runs_back
 from .stage1_english import add_bekker_gutter, build_alignment
 from .stage1_common import write_json
 from .stage1_ross import build_chunks, parse_translation
@@ -42,13 +42,16 @@ def _load_prose(cfg: dict) -> dict[tuple[int, int], str]:
 
 
 def _resolve_anchors(rel: str, chunks: list[dict],
-                     orders: dict[str, list[int]] | None = None) -> dict[str, list]:
+                     orders: dict[str, list[int]] | None = None,
+                     moved: dict[str, dict] | None = None) -> dict[str, list]:
     """Hand-keyed Bekker anchors → {chunk_id: [(line, offset), ...]}.
 
     anchors file is a YAML list of {bekker: "412a10", at: "verbatim phrase"}.
     Each phrase is located in the chunk(s) of its Bekker column; the resulting
     (line, offset) becomes a real gutter tick. Unresolved anchors are reported.
-    `orders` holds the printed order of each column with moved lines.
+    `orders` holds the printed order of each column with moved lines, `moved` the
+    moves: an anchor of a line printed in another column is looked for there. One
+    with `number: false` only places a column break.
     """
     path = SOURCES_DIR / rel
     if not path.exists():
@@ -66,6 +69,12 @@ def _resolve_anchors(rel: str, chunks: list[dict],
         column = ref[: len(ref) - len(line)] if line else ref
         n = int(line) if line.isdigit() else None
         phrase = e["at"].strip()
+        if e.get("number") is False:
+            continue
+        for r in ((moved or {}).get(column) or {}).get("away", []):
+            if n is not None and r["from"] <= n <= r["to"]:
+                column, n = r["column"], n + FOREIGN
+                break
         hit = None
         for i in by_col.get(column, []):
             off = _find_phrase(chunks[i]["text"], phrase)
@@ -260,28 +269,61 @@ def build_overlay(spine: dict, chapters: list[dict], cfg: dict,
     return chunks
 
 
-def _moved_orders(moved: dict[str, list[dict]], spine: dict) -> dict[str, list[int]]:
+def _moved_lines(entries: list[dict]) -> dict[str, dict]:
+    """The manifest's `moved_lines` by column, {column: {runs, away}}: the runs
+    printed in it out of order, and its own lines printed in another column.
+      {column, from, to, before}        the run stands before that line
+      {column, from, to, into, before}  the same, in the column `into`
+      {column, by_number: true}         only the Greek is out of order"""
+    moved: dict[str, dict] = {}
+
+    def at(col: str) -> dict:
+        return moved.setdefault(col, {"runs": [], "away": []})
+
+    for r in entries:
+        home = at(r["column"])
+        if r.get("by_number") is True:
+            continue
+        run = {k: r[k] for k in ("from", "to", "before")}
+        if into := r.get("into"):
+            at(into)["runs"].append({**run, "column": r["column"]})
+            home["away"].append({"from": r["from"], "to": r["to"], "column": into})
+        else:
+            home["runs"].append(run)
+    return moved
+
+
+def _moved_orders(moved: dict[str, dict], spine: dict) -> dict[str, list[int]]:
     """{column: its lines in the order the translation prints them} for the
     manifest's `moved_lines`; a column the work lacks raises."""
     lines = {s["column"]: [l["n"] for l in s["lines"]] for s in spine["segments"]}
     if unknown := sorted(set(moved) - set(lines)):
         raise ValueError(f"moved lines: no such column: {unknown}")
-    if idle := [col for col, runs in moved.items() if not runs and lines[col] == sorted(lines[col])]:
+    if idle := [col for col, m in moved.items() if not m["runs"] and not m["away"]
+                and lines[col] == sorted(lines[col])]:
         raise ValueError(f"moved lines: by_number, but the Greek keeps the numbers too: {idle}")
-    return {col: printed_order(lines[col], runs) for col, runs in moved.items()}
+    for col, m in moved.items():
+        foreign = [r for r in m["runs"] if r.get("column")]
+        if len(home := {r["column"] for r in foreign}) > 1:
+            raise ValueError(f"moved lines: {col} takes lines from {sorted(home)}; one column is the most")
+        for r in foreign:
+            if gap := set(range(r["from"], r["to"] + 1)) - set(lines[r["column"]]):
+                raise ValueError(f"moved lines: {r['column']} has no line {sorted(gap)}")
+    return {col: printed_order(lines[col], **m) for col, m in moved.items()}
 
 
-def _check_moved(english: dict, spine: dict, moved: dict[str, list[dict]]) -> None:
+def _check_moved(english: dict, spine: dict, moved: dict[str, dict]) -> None:
     """Every declared run holds a placed number, and in a column with moved
     lines the numbers run in the declared order and no other."""
     lines = {s["id"]: [l["n"] for l in s["lines"]] for s in spine["segments"]}
     for c in english["chunks"]:
-        if (runs := moved.get(c["column"])) is None:
+        if (m := moved.get(c["column"])) is None:
             continue
-        for r in runs:
-            if not any(t["real"] and r["from"] <= t["n"] <= r["to"] for t in c["bekker"]):
+        for r in m["runs"]:
+            if not any(t["real"] and r["from"] <= t["n"] <= r["to"] and t.get("column") == r.get("column")
+                       for t in c["bekker"]):
                 raise ValueError(f"moved lines: no anchor in {c['column']}{r['from']}-{r['to']}")
-        if back := runs_back(c["bekker"], lines[c["id"]], runs):
+        if back := runs_back(c["bekker"], lines[c["id"]], **m):
             raise ValueError(f"moved lines: {c['column']} runs back at {back}")
 
 
@@ -307,6 +349,10 @@ def _column_starts(rel: str, prose: dict[tuple[int, int], str],
     the entries marked `cut: true`, are cut."""
     opens = opens or {}
     entries = yaml.safe_load((SOURCES_DIR / rel).read_text(encoding="utf-8")) or []
+    listed = {str(e["bekker"]).strip() for e in entries}
+    if lacking := [f"{col}{n}" for col, n in opens.items() if f"{col}{n}" not in listed]:
+        raise ValueError(f"anchor cuts: {rel}: no entry for {lacking}, the first line moved lines "
+                         "leave in its column")
     amap: dict[str, dict] = {}
     breaks, bad = [], []
     for e in entries:
@@ -436,16 +482,13 @@ def build_english(manifest: Manifest, spine: dict, chapters: list[dict],
     # line-1 entries rather than from the proportional estimate.
     # `moved_lines`: runs of lines this translation prints out of order, and,
     # as {column, by_number: true}, columns where the Greek does and it does not.
-    moved: dict[str, list[dict]] = {}
-    for r in cfg.get("moved_lines", []):
-        runs = moved.setdefault(r["column"], [])
-        if r.get("by_number") is not True:
-            runs.append({k: r[k] for k in ("from", "to", "before")})
+    moved = _moved_lines(cfg.get("moved_lines", []))
     orders = _moved_orders(moved, spine)
-    opens = {col: order[0] for col, order in orders.items() if order[0] != min(order)}
+    lowest = {s["column"]: min(l["n"] for l in s["lines"]) for s in spine["segments"]}
+    opens = {col: order[0] for col, order in orders.items() if order[0] != lowest[col]}
     cuts = bool(cfg.get("anchor_cuts"))
     amap, breaks = (_column_starts(cfg["anchors"], prose, opens, cuts)
-                    if cuts or opens else (None, []))
+                    if cuts or moved else (None, []))
     pieces = build_chunks(spine, chapters, prose, amap)
     paragraphs = _load_paragraphs(cfg, prose)
     placed = 0
@@ -509,7 +552,7 @@ def build_english(manifest: Manifest, spine: dict, chapters: list[dict],
         "translation": cfg["name"],
         "chunks": [c for c in chunks if c["text"].strip()],
         "chapters": chapters,
-        "_line_ms": _resolve_anchors(cfg["anchors"], chunks, orders) if cfg.get("anchors") else {},
+        "_line_ms": _resolve_anchors(cfg["anchors"], chunks, orders, moved) if cfg.get("anchors") else {},
     }
     # Dense gutter (tick at every resolved anchor line) when the translation is
     # hand-anchored per Bekker segment; otherwise the plain 5-line cadence.

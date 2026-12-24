@@ -1059,14 +1059,19 @@
             // flow, numbered 1 or not: some columns' English starts at a later
             // line. A column with no tick here gets a bare anchor (anchorless).
             const opens = source.bi === 0 && source.seg.column !== first.seg.column;
-            const firstTick = opens ? flow.findIndex(p => p.text === null && p.n !== null && !p.para) : -1;
-            const marked = flow.map((p, j) => ({ ...p, sourceColumn: source.seg.column,
-              ...(p.n === 1 && !p.para ? { column: source.seg.column } : {}),
+            const isTick = (p: FlowPart) => p.text === null && p.n !== null && !p.para;
+            const firstTick = opens ? flow.findIndex(p => isTick(p) && !p.home) : -1;
+            // A number that is not its neighbour's column's names its own (a10),
+            // and so does the next one after it (b40).
+            const strayed = (j: number) => isTick(flow[j]) && flow[j].n !== 1
+              && (!!flow[j].home || !!flow.slice(0, j).filter(isTick).at(-1)?.home);
+            const marked = flow.map((p, j) => ({ ...p, sourceColumn: p.home ?? source.seg.column,
+              ...(p.n === 1 && !p.para ? { column: p.home ?? source.seg.column } : {}),
               ...(j === firstTick ? { anchor: source.seg.column } : {}),
               // A column that opens on a moved line names itself there (b3), as
               // no line 1 stands at its head to do it.
-              ...(j === firstTick && source.seg.english?.moved && p.n !== 1
-                ? { open: `${source.seg.column.slice(-1)}${p.n}`, openRef: String(p.n) } : {}),
+              ...((j === firstTick && source.seg.english?.moved && p.n !== 1) || strayed(j)
+                ? { open: `${(p.home ?? source.seg.column).slice(-1)}${p.n}`, openRef: String(p.n) } : {}),
             }));
             // A paragraph start inside a joined row keeps its break in the English.
             const join: FlowPart = source.paragraph ? { text: null, n: null, real: false, para: true } : { text: ' ', n: null, real: false };
@@ -1418,7 +1423,7 @@
   interface EnrichedBlock extends Block { currentChapter: string; }
   // A flowing-prose part: either a text run (n null) or a Bekker margin marker
   // (text null) placed at an exact mid-sentence offset — no row break.
-  interface FlowPart { text: string | null; n: number | null; real: boolean; para?: boolean; column?: string; sourceColumn?: string; anchor?: string; open?: string; openRef?: string; }
+  interface FlowPart { text: string | null; n: number | null; real: boolean; para?: boolean; column?: string; sourceColumn?: string; anchor?: string; open?: string; openRef?: string; home?: string; }
 
   // The char position where token `w` begins in a line's text (0 at the start,
   // text.length at/after the end), so a cut preserves the verbatim
@@ -1471,10 +1476,10 @@
   // Flowing prose with Bekker numbers floated into the margin at their EXACT
   // offsets (no row break, no in-text number, no sentence-boundary snapping).
   // Used for precisely-placed translations like the gloss-aligned Ross.
-  function flowParts(text: string, ticks: { n: number; real: boolean; off: number }[], paraOffsets: number[] = []): FlowPart[] {
+  function flowParts(text: string, ticks: { n: number; real: boolean; off: number; home?: string }[], paraOffsets: number[] = []): FlowPart[] {
     const ts = [
       ...ticks.map(t => ({ ...t, para: false })),
-      ...paraOffsets.map(off => ({ n: 0, real: false, off, para: true })),
+      ...paraOffsets.map(off => ({ n: 0, real: false, off, para: true, home: undefined })),
     ].sort((a, b) => a.off - b.off || Number(a.para) - Number(b.para));
     const parts: FlowPart[] = [];
     let cur = 0;
@@ -1491,7 +1496,7 @@
       if (t.para) {
         parts.push({ text: null, n: null, real: false, para: true });
       } else {
-        parts.push({ text: null, n: t.n, real: t.real });
+        parts.push({ text: null, n: t.n, real: t.real, ...(t.home ? { home: t.home } : {}) });
       }
     }
     if (cur < text.length) addText(text.slice(cur));
@@ -1577,7 +1582,7 @@
     const flowFor = (a: number, b: number): FlowPart[] => {
       const slice = text.slice(a, b);
       const ticks = allTicks
-        .map(t => ({ n: t.n, real: t.real, off: snapPastMarker(text, t.offset) }))
+        .map(t => ({ n: t.n, real: t.real, off: snapPastMarker(text, t.offset), home: t.column }))
         .filter(t => t.off >= a && (t.off < b || (b === text.length && a < b)))
         .map(t => ({ ...t, off: t.off - a }))
         .sort((x, y) => x.off - y.off);

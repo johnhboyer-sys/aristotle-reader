@@ -11,7 +11,7 @@
 // Pure: no Svelte, no fetching. Ported between the sister readers as one file.
 import type { BookData, Segment } from './data';
 import { englishPlace, overlayPieces, plainEnglish, translationTexts } from './english-hit';
-import { lineIndex, placeIn, printedOrder } from './moved-lines';
+import { FOREIGN, awayColumn, foreignColumn, lineIndex, placeIn, printedOrder, tickLine } from './moved-lines';
 import { englishWords } from './search';
 import type { TranslationRef } from './works';
 
@@ -109,7 +109,7 @@ export function pairUnits(book: Book, translations: Ref[]): PairIndex {
       const ticks = seg.english?.bekker ?? [];
       const order = printedOrder(seg);
       if (order) {
-        const units = movedUnits(seg, order, translations);
+        const units = movedUnits(seg, order, translations, segs);
         index.units.push(...units);
         index.bySection.set(seg.column, units);
         index.owners.set(seg.id, seg.greek.flatMap(l => l.tokens.map(() => units.find(u => u.greek.some(g => g.n === l.n && g.sub === l.sub))!)));
@@ -232,31 +232,41 @@ export function pairUnits(book: Book, translations: Ref[]): PairIndex {
 function printedEnglish(seg: Segment, order: number[], from: number, to: number): string {
   const place = placeIn(order);
   const { text, bekker: ticks = [] } = seg.english!;
-  const start = [...ticks].reverse().find(t => place(t.n) <= from)?.offset ?? 0;
-  return text.slice(start, ticks.find(t => place(t.n) >= to)?.offset ?? text.length).trim();
+  const start = [...ticks].reverse().find(t => place(tickLine(t)) <= from)?.offset ?? 0;
+  return text.slice(start, ticks.find(t => place(tickLine(t)) >= to)?.offset ?? text.length).trim();
 }
 
 // The tick units of a column whose primary prints lines out of order. A unit
 // is a run of lines that stand together in the Greek and in the English both,
-// so it ends at a tick and wherever a moved line parts the two.
-function movedUnits(seg: Segment, order: number[], translations: Ref[]): PairUnit[] {
-  const ticks = new Set(seg.english?.bekker?.map(t => t.n));
+// so it ends at a tick and wherever a moved line parts the two. Lines printed in
+// another column are units here, with their English from there.
+function movedUnits(seg: Segment, order: number[], translations: Ref[], segs: Segment[]): PairUnit[] {
+  const ticks = new Set(seg.english?.bekker?.map(tickLine));
   const at = order.map(n => lineIndex(seg.greek, n));
   const starts = order.flatMap((n, i) => {
-    const follows = i > 0 && seg.greek.slice(at[i - 1], at[i]).every(l => l.n === order[i - 1]) && at[i] > at[i - 1];
+    const follows = i > 0 && order[i - 1] < FOREIGN && n < FOREIGN && seg.greek.slice(at[i - 1], at[i]).every(l => l.n === order[i - 1]) && at[i] > at[i - 1];
     return !follows || ticks.has(n) ? [i] : [];
   });
-  return starts.map((from, i): PairUnit => {
-    const to = starts[i + 1] ?? order.length;
-    const lines = new Set(order.slice(from, to));
-    return {
-      section: seg.column, turn: -1,
-      first: seg.greek.slice(0, at[from]).reduce((sum, l) => sum + l.tokens.length, 0),
-      greek: seg.greek.filter(l => lines.has(l.n)).map(l => ({ n: l.n, sub: l.sub, from: 0, to: l.text.length, text: l.text.trim() })),
-      english: Object.fromEntries(translations.map(t => [t.id, t.slot === 'english'
-        ? printedEnglish(seg, order, from, to) : bekkerEnglish(seg, t, order[from], order[to - 1] + 1)])),
-    };
+  const unit = (lines: number[], english: string): PairUnit => ({
+    section: seg.column, turn: -1,
+    first: seg.greek.slice(0, lineIndex(seg.greek, lines[0])).reduce((sum, l) => sum + l.tokens.length, 0),
+    greek: seg.greek.filter(l => lines.includes(l.n)).map(l => ({ n: l.n, sub: l.sub, from: 0, to: l.text.length, text: l.text.trim() })),
+    english: Object.fromEntries(translations.map(t => [t.id, t.slot === 'english'
+      ? english : bekkerEnglish(seg, t, lines[0], lines.at(-1)! + 1)])),
   });
+  const here = starts.flatMap((from, i) => {
+    const to = starts[i + 1] ?? order.length;
+    return order[from] > FOREIGN ? [] : [unit(order.slice(from, to), printedEnglish(seg, order, from, to))];
+  });
+  const away = (seg.english?.away ?? []).flatMap(({ from, to, column }) => {
+    const host = segs.find(s => s.column === column);
+    const printed = host && printedOrder(host);
+    if (!printed) return [];
+    const place = placeIn(printed);
+    return [unit(seg.greek.map(l => l.n).filter(n => n >= from && n <= to),
+      printedEnglish(host, printed, place(FOREIGN + from), place(FOREIGN + to) + 1))];
+  });
+  return [...here, ...away];
 }
 
 // The old B-view rule: text from the last tick at or before the line,
@@ -292,9 +302,11 @@ export function pairContext(index: PairIndex, seg: Segment, unit: PairUnit, cont
     const places = unit.greek.map(l => placeIn(order)(l.n));
     const greek = seg.greek.slice(Math.max(0, lineIndex(seg.greek, from) - reach), lineIndex(seg.greek, to) + reach + 1);
     return { ...unit, greek: greek.map(l => ({ n: l.n, sub: l.sub, from: 0, to: l.text.length, text: l.text })),
-      english: Object.fromEntries(index.translations.map(t => [t.id, t.slot === 'english'
-        ? printedEnglish(seg, order, Math.min(...places) - reach, Math.max(...places) + reach + 1)
-        : bekkerEnglish(seg, t, from - reach, to + reach + 1)])) };
+      english: Object.fromEntries(index.translations.map(t => [t.id, t.slot !== 'english'
+        ? bekkerEnglish(seg, t, from - reach, to + reach + 1)
+        // English printed in another column is not widened: its neighbours there are other lines'.
+        : awayColumn(seg, from) ? unit.english[t.id]
+        : printedEnglish(seg, order, Math.min(...places) - reach, Math.max(...places) + reach + 1)])) };
   }
   const greek = seg.greek.filter(l => l.n >= from-reach && l.n <= to+reach);
   return { ...unit, greek: greek.map(l => ({n:l.n,sub:l.sub,from:0,to:l.text.length,text:l.text})),
@@ -373,10 +385,13 @@ export function unitPieces(index: PairIndex, seg: Segment, t: Ref): UnitPiece[] 
 }
 
 /** The unit of a section whose Greek holds line `line`, in a book with no
- * turn flow; the whole section where none does. */
+ * turn flow; the whole section where none does. FOREIGN + n is line n of the
+ * column whose lines this one's English prints. */
 export function unitAtLine(index: PairIndex, seg: Segment, line: number | undefined): PairUnit {
-  const units = index.bySection.get(seg.column) ?? [];
-  return units.find(u => u.greek.some(l => l.n === line)) ?? wholeSection(index, seg);
+  const foreign = line !== undefined && line > FOREIGN;
+  const units = index.bySection.get((foreign ? foreignColumn(seg) : undefined) ?? seg.column) ?? [];
+  const n = foreign ? line - FOREIGN : line;
+  return units.find(u => u.greek.some(l => l.n === n)) ?? wholeSection(index, seg);
 }
 
 /** The whole section as one unit (unitAtGreek's answer where no unit holds
@@ -392,7 +407,7 @@ export function unitAtEnglish(index: PairIndex, seg: Segment, t: Ref, wordPos: n
   if (!index.book.turnFlow) {
     const words = translationTexts(seg,t).flatMap(text => englishWords(text));
     const place = englishPlace(seg,t,[wordPos],[words[wordPos]?.word ?? '*'],false);
-    return unitAtLine(index, seg, place?.line);
+    return unitAtLine(index, seg, place ? tickLine({ n: place.line, column: place.column }) : undefined);
   }
   let n = wordPos;
   for (const piece of unitPieces(index, seg, t) ?? []) {
@@ -476,7 +491,7 @@ export function pairEnglishWindow(seg: Segment, t: Ref, unit: PairUnit, line: nu
     const lastPlace = order ? order.length - 1 : seg.greek.at(-1)?.n;
     line = place(line);
     for (const piece of pieces) {
-      const ticks = (piece.bekker ?? []).map(tick => ({ ...tick, n: place(tick.n) }));
+      const ticks = (piece.bekker ?? []).map(tick => ({ ...tick, n: place(tickLine(tick)) }));
       const before = [...ticks].reverse().find(tick => tick.n <= line);
       const after = ticks.find(tick => tick.n > line);
       if (!before) continue;

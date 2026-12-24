@@ -6,17 +6,31 @@ import type { GreekLine, Segment } from './data';
 
 type Lines = Pick<Segment, 'greek' | 'english'>;
 
+/** Added to the number of a line printed in another column's English, to keep
+ * it apart from that column's own lines (FOREIGN in pipeline refs.py). */
+export const FOREIGN = 1000;
+export const tickLine = (t: { n: number; column?: string }): number => t.n + (t.column ? FOREIGN : 0);
+/** The column the foreign lines in a segment's English belong to. */
+export const foreignColumn = (seg: Lines): string | undefined => seg.english?.moved?.find(r => r.column)?.column;
+/** Where a line of the segment is printed when that is another column. */
+export const awayColumn = (seg: Lines, line: number): string | undefined =>
+  seg.english?.away?.find(r => line >= r.from && line <= r.to)?.column;
+
 /** The column's line numbers in the order its primary translation prints them,
  * or null where nothing is moved and the numbers are the order. An empty
- * `moved` marks a column whose Greek is the side out of order. */
+ * `moved` marks a column whose Greek is the side out of order. Another
+ * column's lines are FOREIGN + n; lines printed elsewhere are left out. */
 export function printedOrder(seg: Lines): number[] | null {
   const runs = seg.english?.moved;
   if (!runs) return null;
-  let order = [...new Set(seg.greek.map(l => l.n))].sort((a, b) => a - b);
-  for (const { from, to, before } of runs) {
-    const rest = order.filter(n => n < from || n > to);
+  let order = [...new Set(seg.greek.map(l => l.n))].sort((a, b) => a - b)
+    .filter(n => !awayColumn(seg, n));
+  for (const { from, to, before, column } of runs) {
+    const own = (n: number) => !column && n >= from && n <= to;
+    const run = column ? Array.from({ length: to - from + 1 }, (_, i) => FOREIGN + from + i) : order.filter(own);
+    const rest = order.filter(n => !own(n));
     const at = rest.indexOf(before);
-    if (at >= 0) order = [...rest.slice(0, at), ...order.filter(n => n >= from && n <= to), ...rest.slice(at)];
+    if (at >= 0) order = [...rest.slice(0, at), ...run, ...rest.slice(at)];
   }
   return order;
 }
@@ -26,6 +40,19 @@ export function placeIn(order: number[] | null): (n: number) => number {
   if (!order) return n => n;
   const at = new Map(order.map((n, i) => [n, i]));
   return n => at.get(n) ?? order.length;
+}
+
+/** The ticks down a column's English by place in that order. Moved lines can
+ * leave a column no number at its head (1315a opens at line 2), or another
+ * column's number last (1456a10 in 1455b): the head and the end are places
+ * there too, so the words by them are not read as the nearest number's. */
+export function placedTicks(order: number[] | null, ticks: { n: number; offset: number; column?: string }[], length: number) {
+  const place = placeIn(order);
+  const placed = ticks.map(t => ({ n: place(tickLine(t)), offset: t.offset }));
+  if (!order || !ticks.length) return placed;
+  if (placed[0].n > 0 && placed[0].offset > 0) placed.unshift({ n: 0, offset: 0 });
+  if (ticks.at(-1)!.column) placed.push({ n: order.length, offset: length });
+  return placed;
 }
 
 /** The index of line `n` in a column's Greek as printed: the line itself

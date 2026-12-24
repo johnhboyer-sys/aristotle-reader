@@ -35,11 +35,16 @@ export interface EnglishChunk {
   markers: { kind: string; n: string; offset: number }[];
   // Bekker line ticks for the English gutter; `real` = a true TEI milestone
   // (column start / ~line 20), otherwise a proportional estimate.
-  bekker?: { n: number; offset: number; real: boolean }[];
+  // `column` is given where it is not the segment's own: a line printed here
+  // out of its column (lib/moved-lines.ts).
+  bekker?: { n: number; offset: number; real: boolean; column?: string }[];
   // [start, end) of each run the print sets in italics (lib/italics.ts).
   italics?: [number, number][];
   // Lines printed out of the order of their numbers (lib/moved-lines.ts).
-  moved?: { from: number; to: number; before: number }[];
+  // A run with a `column` is that column's; `away` is this column's own lines
+  // that the translation prints in another.
+  moved?: { from: number; to: number; before: number; column?: string }[];
+  away?: { from: number; to: number; column: string }[];
 }
 
 export interface ChapterStart {

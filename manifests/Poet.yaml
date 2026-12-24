@@ -33,6 +33,10 @@ english:
     books: 1
     chapter_marker: part
     anchors: "poet-fyfe/anchors.yaml"
+    # Lines Fyfe prints in another column (see manifests/Meta-public.yaml):
+    # 1456a7-10, on plot and denouement, come before the four kinds of tragedy.
+    moved_lines:
+      - { column: "1456a", from: 7, to: 10, into: "1455b", before: 33 }
   # Second translation: S. H. Butcher (Macmillan, 4th ed. 1907: the revised text
   # of 1902, not the 1895 first edition), public domain. Sourced
   # from the MIT Internet Classics Archive (poetics.mb.txt), one book of 26

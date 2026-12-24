@@ -8,12 +8,12 @@
 // a run of chapter slices, so a hit is placed in its own slice and the snippet
 // never runs across into the next chapter's text.
 import type { OverlayPiece, Segment } from './data';
-import { placeIn, printedOrder } from './moved-lines';
+import { FOREIGN, foreignColumn, placedTicks, printedOrder, tickLine } from './moved-lines';
 import { englishTermMatcher, englishWords, type EnglishWord } from './search';
 import { esc } from './text';
 import type { TranslationRef } from './works';
 
-type Tick = { n: number; offset: number; real: boolean };
+type Tick = { n: number; offset: number; real: boolean; column?: string };
 
 interface Piece {
   text: string;
@@ -45,6 +45,8 @@ export interface EnglishPlace {
   html: string;              // KWIC snippet, matched words in <mark>
   line: number;              // Bekker line to jump to: a line the column has
   sub?: string;
+  // The line's column, where the translation prints it in this one (1456a10 in 1455b).
+  column?: string;
   // The chapter the hit is in, when the text says so: an overlay slice names
   // its chapter, the primary marks chapter starts by offset. Null where the
   // primary's hit precedes every chapter start in the column, so it is in
@@ -90,7 +92,7 @@ export function englishPlace(
 /** The line englishPlace gives each word of a translation's text for a
  * segment, placed alone as the word it is: one pass for every word, where
  * englishPlace takes one call each (the row table, lib/row-table). Undefined
- * where englishPlace answers null. */
+ * where englishPlace answers null. Another column's line is FOREIGN + n. */
 export function englishWordLines(seg: Segment, t: Pick<TranslationRef, 'id' | 'slot'>): (number | undefined)[] {
   const pieces = piecesOf(seg, t);
   if (!pieces.some(p => p.text)) return [];
@@ -98,9 +100,10 @@ export function englishWordLines(seg: Segment, t: Pick<TranslationRef, 'id' | 's
   pieces.forEach((p, i) => { for (const w of englishWords(p.text)) words.push({ ...w, piece: i }); });
   const self = new Map<string, boolean>();
   const matches = (word: string) => self.get(word) ?? self.set(word, englishTermMatcher([word], false)(word)).get(word)!;
-  return words.map((w, i) => matches(w.word)
-    ? lineFor(seg, pieces[w.piece], w.start).line
-    : englishPlace(seg, t, [i], [w.word], false)?.line);
+  const line = (p: { line: number; column?: string } | null) => p ? tickLine({ n: p.line, column: p.column }) : undefined;
+  return words.map((w, i) => line(matches(w.word)
+    ? lineFor(seg, pieces[w.piece], w.start)
+    : englishPlace(seg, t, [i], [w.word], false)));
 }
 
 /** A translation's matched word positions in a segment, split by the chapter
@@ -217,22 +220,22 @@ function head(text: string): string {
 // milestone, an estimate otherwise); between two ticks the line is read off
 // proportionally. The answer is snapped to a line the column actually has,
 // so the jump lands on an anchor.
-function lineFor(seg: Segment, piece: Piece, offset: number): { line: number; sub?: string } {
+function lineFor(seg: Segment, piece: Piece, offset: number): { line: number; sub?: string; column?: string } {
   const lines = seg.greek;
   if (!lines.length) return { line: 1 };
   let estimate: number | null = null;
-  const ticks = piece.bekker ?? [];
+  const order = piece.chapter === null ? printedOrder(seg) : null;
+  const ticks = placedTicks(order, piece.bekker ?? [], piece.text.length);
   if (ticks.length) {
     let i = 0;
     while (i + 1 < ticks.length && ticks[i + 1].offset <= offset) i++;
-    const order = piece.chapter === null ? printedOrder(seg) : null;
-    const place = placeIn(order);
-    const a = { ...ticks[i], n: place(ticks[i].n) };
-    const b = ticks[i + 1] && { ...ticks[i + 1], n: place(ticks[i + 1].n) };
+    const a = ticks[i];
+    const b = ticks[i + 1];
     estimate = b && b.offset > a.offset && offset >= a.offset
       ? a.n + Math.floor(((offset - a.offset) * (b.n - a.n)) / (b.offset - a.offset))
       : a.n;
     if (order) estimate = order[estimate] ?? null;
+    if (estimate !== null && estimate > FOREIGN) return { line: estimate - FOREIGN, column: foreignColumn(seg) };
   } else if (piece.chapter === null) {
     estimate = lines[Math.min(lines.length - 1,
       Math.floor((offset / Math.max(1, piece.text.length)) * lines.length))].n;

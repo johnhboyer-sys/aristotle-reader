@@ -213,3 +213,83 @@ def test_the_metaphysics_undeclared_would_fail(meta):
 
 def test_known_back_holds_neither_moved_place():
     assert ("Meta", "7:1029b") not in KNOWN_BACK and ("Meta", "12:1070a") not in KNOWN_BACK
+
+
+# --- a run printed in another column -----------------------------------------
+
+TWO = ("<p>Part 1</p>\n<p>One opens it. Two here. Three here. Four here. Five here. "
+       "Six here. Seven here. Eight here. Nine here. Ten ends it.</p>\n")
+ACROSS = {"column": "1b", "from": 5, "to": 6, "into": "1a", "before": 8}
+AT = [("1a1", "One"), ("1a5", "Three"), ("1b5", "Four"), ("1a10", "Five"), ("1b1", "Six"), ("1b10", "Eight")]
+
+
+def _across(tmp_path, monkeypatch, moved=(ACROSS,), anchors=AT, cut="1b1"):
+    (tmp_path / "tst").mkdir()
+    (tmp_path / "tst" / "book-01.html").write_text(TWO, encoding="utf-8")
+    (tmp_path / "tst" / "anchors.yaml").write_text(yaml.safe_dump(
+        [{"bekker": b, "at": at, **({"cut": True} if b == cut else {})} for b, at in anchors]), encoding="utf-8")
+    monkeypatch.setattr(stage1_archive, "SOURCES_DIR", tmp_path)
+    spine = {"segments": [{"id": f"1:{c}", "book": 1, "column": c,
+                           "lines": [{"n": n, "text": "λόγος"} for n in range(1, 13)]} for c in ("1a", "1b")]}
+    cfg = {"id": "tst", "name": "Test", "dir": "tst", "books": 1, "chapter_marker": "part",
+           "anchors": "tst/anchors.yaml", "moved_lines": list(moved)}
+    eng = stage1_archive.build_english(SimpleNamespace(work_id="TST"), spine,
+                                       [{"book": 1, "chapter": "1", "column": "1a", "line": 1}], cfg)
+    return eng["chunks"]
+
+
+def test_a_run_crosses_into_another_column(tmp_path, monkeypatch):
+    a, b = _across(tmp_path, monkeypatch)
+    assert [(t["n"], t.get("column")) for t in a["bekker"]] == [(1, None), (5, None), (5, "1b"), (10, None)]
+    assert a["text"][a["bekker"][2]["offset"]:].startswith("Four here.")
+    assert a["moved"] == [{"from": 5, "to": 6, "before": 8, "column": "1b"}]
+    assert [t["n"] for t in b["bekker"]] == [1, 10] and b["text"].startswith("Six here.")
+    assert b["away"] == [{"from": 5, "to": 6, "column": "1a"}]
+    assert " ".join([a["text"], b["text"]]) == TWO.split("<p>")[2].removesuffix("</p>\n")
+
+
+@pytest.mark.parametrize("moved, says", [
+    ([{**ACROSS, "to": 15}], "no line"),
+    ([{**ACROSS, "before": 40}], "not in the column"),
+    ([{**ACROSS, "from": 1, "to": 1}], "no entry for"),   # 1b then opens on line 2, which has no anchor
+    ([{**ACROSS, "from": 7, "to": 8}], "no anchor"),
+])
+def test_a_crossing_the_text_does_not_bear_out_stops_the_build(tmp_path, monkeypatch, moved, says):
+    with pytest.raises(ValueError, match=says):
+        _across(tmp_path, monkeypatch, moved)
+
+
+def test_a_column_whose_first_line_left_opens_on_the_next(tmp_path, monkeypatch):
+    """Politics 1315a: line 1 is printed in 1314b, so the column's break is at line 2."""
+    moved = [{"column": "1b", "from": 1, "to": 1, "into": "1a", "before": 10}]
+    at = [("1a1", "One"), ("1a5", "Three"), ("1b1", "Four"), ("1a10", "Five"), ("1b2", "Six"), ("1b10", "Eight")]
+    a, b = _across(tmp_path, monkeypatch, moved, at, cut="1b2")
+    assert [(t["n"], t.get("column")) for t in a["bekker"]] == [(1, None), (5, None), (1, "1b"), (10, None)]
+    assert b["text"].startswith("Six here.")
+
+
+def _built(work, *columns):
+    manifest = Manifest.for_work(work, public=True)
+    spine = stage1_greek.parse_spine(stage1_greek.spine_source(manifest), manifest)
+    c = manifest.data["chapters"]
+    chapters = stage1_chapters.extract_chapters_grc(
+        spine, c["grc_tei"], c.get("chapter_subtype", "chapter"), c.get("book_subtype", "book"),
+        c.get("chapter_marker", "div"), c.get("grc_book"), c.get("extra"), c.get("skip"))
+    eng = stage1_archive.build_english(manifest, spine, chapters, manifest.data["english"]["primary"])
+    by_col = {k["column"]: k for k in eng["chunks"]}
+    return [[(f"{t.get('column', col)}{t['n']}", " ".join(by_col[col]["text"][t["offset"]:].split()[:4]))
+             for t in by_col[col]["bekker"]] for col in columns]
+
+
+def test_the_poetics_numbers_stand_in_fyfes_order():
+    host, home = _built("Poet", "1455b", "1456a")
+    assert host[-2][0] == "1455b30" and host[-1] == ("1456a10", "are bad at the")
+    assert home[0] == ("1456a1", "Ajax and Ixion; the") and home[1][0] == "1456a5"
+
+
+def test_the_politics_numbers_stand_in_jowetts_order():
+    b, host, home = _built("Pol", "1300b", "1314b", "1315a")
+    assert [r for r, _ in b][4:8] == ["1300b20", "1300b30", "1300b25", "1300b35"]
+    assert b[6][1] == "by the same or"
+    assert host[-2:] == [("1315a1", "if men think that"), ("1314b40", "they are less afraid")]
+    assert home[0][0] == "1315a5"

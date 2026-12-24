@@ -536,10 +536,8 @@ def build_chunks(spine: dict, chapters: list[dict],
             nxt_col, nxt_lns = segs[i + 1][1], segs[i + 1][2]
             # a column's start anchor is its line 1, or, where the column opens
             # lower, an anchors-file entry marked `cut: true` (Rh. Al. 1420b5)
-            a = anchors.get(f"{nxt_col}1")
-            if not a and nxt_lns:
-                low = anchors.get(f"{nxt_col}{nxt_lns[0]}")
-                a = low if low and low.get("cut") is True else None
+            a = next((x for c, x in anchors.items() if x.get("cut") is True
+                      and re.fullmatch(nxt_col + r"\d+", c)), None) or anchors.get(f"{nxt_col}1")
             cut = a["offset"] if a else None
             if cut is None or not (cuts[-1] < cut < len(text)):
                 cut = _snap(text, round(len(text) * cum / total), cuts[-1])

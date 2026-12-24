@@ -789,7 +789,6 @@ KNOWN_BACK = {
     ("Pol", "3:1277a"),
     ("Pol", "3:1287a"),
     ("Pol", "4:1298b"),
-    ("Pol", "4:1300b"),
     ("Top", "5:132b"),
     ("Top", "5:133a"),
     ("Top", "5:136a"),
@@ -807,7 +806,7 @@ def _validate_printed_order(manifest: WorkManifest, file_name: str, segment: dic
     seg_id = segment.get("id")
     try:
         back = runs_back(english.get("bekker") or [], [l["n"] for l in segment["greek"]],
-                         english.get("moved") or [])
+                         english.get("moved") or [], english.get("away") or [])
     except (KeyError, TypeError, ValueError) as exc:
         problems.append((manifest.work_id, file_name, f"{seg_id}: English numbers unreadable: {exc}"))
         return

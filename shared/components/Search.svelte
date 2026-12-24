@@ -3087,9 +3087,12 @@
             const n = exact ? words.reduce((sum, w) => sum + (places.eng(r, t.id, w).key === at.key ? counted.get(w) ?? 0 : 0), 0) : k ? 0 : engHitCount(hit);
             k++;
             const line = firstLine(unit);
-            const display = { ...pairContext(ix, seg, unit, textContext) };
+            // The unit's own section: a line its translator prints in another
+            // column (lib/moved-lines) shows the Greek of the column it is cited by.
+            const home = books.get(pair)!.turnFlow ? seg : books.get(pair)!.segments.find(s => s.column === unit.section) ?? seg;
+            const display = { ...pairContext(ix, home, unit, textContext) };
             const hitLine = englishPlace(seg, t, words, ctx.engUnits.flat(), ctx.engPhrase, ctx.engForms)?.line ?? line;
-            const greekWindow = books.get(pair)!.turnFlow ? display : pairGreekWindow(seg, display, hitLine, textContext);
+            const greekWindow = books.get(pair)!.turnFlow ? display : pairGreekWindow(home, display, hitLine, textContext);
             const spanText = plainEnglish(display.english[t.id] ?? bekkerEnglish(seg, t, display.greek[0]?.n ?? line, (display.greek.at(-1)?.n ?? line)+1));
             display.english = { ...display.english, [t.id]: spanText };
             const firstMark = englishMarked([spanText], [], ctx.engUnits, ctx.engPhrase, ctx.engForms)[0];
@@ -3123,7 +3126,7 @@
             const inUnit = engByUnit.get(unit) ?? engByUnit.set(unit, new Map()).get(unit)!;
             let inst = inUnit.get(at.key);
             if (!inst) {
-              inst = { lang: 'eng', work: r.work, book: r.meta.book, column: unit.section, line, ref: formatCite(r.work, unit.section, englishCiteLine(r.work, books.get(pair)!.turnFlow, line)), html: '', jumpUrl: '', rows: [], unit, at: unit.first, ch: at, pairGreek: books.get(pair)!.turnFlow ? undefined : pairGreekHtml(r.work, seg, greekWindow, true) };
+              inst = { lang: 'eng', work: r.work, book: r.meta.book, column: unit.section, line, ref: formatCite(r.work, unit.section, englishCiteLine(r.work, books.get(pair)!.turnFlow, line)), html: '', jumpUrl: '', rows: [], unit, at: unit.first, ch: at, pairGreek: books.get(pair)!.turnFlow ? undefined : pairGreekHtml(r.work, home, greekWindow, true) };
               inUnit.set(at.key, inst);
               made.push({ work: r.work, book: r.meta.book, inst });
             }

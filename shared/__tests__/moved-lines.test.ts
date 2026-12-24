@@ -3,7 +3,7 @@ import type { BookData, GreekLine, Segment } from '../lib/data';
 import { englishPlace } from '../lib/english-hit';
 import { englishWordLines } from '../lib/english-place';
 import { buildAnchors } from '../lib/level-columns';
-import { lineIndex, printedOrder, tailChapter } from '../lib/moved-lines';
+import { FOREIGN, lineIndex, printedOrder, tailChapter } from '../lib/moved-lines';
 import { bekkerEnglish, pairContext, pairEnglishWindow, pairGreekWindow, pairUnits, unitAtEnglish, unitAtGreek } from '../lib/paired-hit';
 import { resumePassage } from '../lib/resume-passage';
 import { rowGroups } from '../lib/row-groups';
@@ -125,4 +125,63 @@ it('levels the columns on the numbers that rise in both, and lets the moved one 
   // [English place, Greek place] of 10, 20, 15 and 25
   expect(buildAnchors([[100, 100], [120, 200], [150, 150], [250, 250]], 400, 400))
     .toEqual([[0, 0], [100, 100], [150, 150], [250, 250], [400, 400]]);
+});
+
+// Lines printed in another column: Fyfe's Poetics has 1456a7-10 before 1455b33,
+// and Jowett's Politics 1315a1 before 1314b40. The words carry their column's
+// letter here ("b30.", "a07.") for the two columns share their numbers.
+describe.each([
+  ['Poetics 1456a7-10', '1455b', '1456a', 34, 38, { from: 7, to: 10, before: 33 }, [25, 30], [1, 5, 15, 20], 10],
+  ['Politics 1315a1', '1314b', '1315a', 40, 41, { from: 1, to: 1, before: 40 }, [30, 35, 40], [5, 10, 15], 1],
+] as const)('%s', (_name, hostCol, homeCol, hostEnd, homeEnd, run, hostTicks, homeTicks, moved) => {
+  const word = (col: string, n: number) => `${col.slice(-1)}${pad(n)}`;
+  const greekOf = (col: string, to: number) => range(1, to).map(n => ({ n, text: `γ${word(col, n)}.`, tokens: [{ t: `γ${word(col, n)}`, o: 0, k: 'g' }] }));
+  const make = (col: string, end: number, english: string[], ticks: { n: number; column?: string }[], more: object): Segment => {
+    const text = english.map(w => `${w}.`).join(' ');
+    return { id: `1:${col}`, column: col, greek: greekOf(col, end), english: { text, notes: [], markers: [], ...more,
+      bekker: ticks.map(t => ({ ...t, real: true, offset: text.indexOf(word(t.column ?? col, t.n)) })).sort((x, y) => x.offset - y.offset) } };
+  };
+  const strays = range(run.from, run.to).map(n => word(homeCol, n));
+  const host = make(hostCol, hostEnd, [...range(1, run.before - 1).map(n => word(hostCol, n)), ...strays, ...range(run.before, hostEnd).map(n => word(hostCol, n))],
+    [{ n: 1 }, ...hostTicks.map(n => ({ n })), { n: moved, column: homeCol }], { moved: [{ ...run, column: homeCol }] });
+  const home = make(homeCol, homeEnd, range(1, homeEnd).filter(n => n < run.from || n > run.to).map(n => word(homeCol, n)),
+    homeTicks.map(n => ({ n })), { moved: [], away: [{ from: run.from, to: run.to, column: hostCol }] });
+  const both = book(host, home);
+  const ix = pairUnits(both, [ross]);
+
+  it('orders both columns, each number once', () => {
+    const foreign = range(run.from, run.to).map(n => FOREIGN + n);
+    expect(printedOrder(host)).toEqual([...range(1, run.before - 1), ...foreign, ...range(run.before, hostEnd)]);
+    expect(printedOrder(home)).toEqual(range(1, homeEnd).filter(n => n < run.from || n > run.to));
+  });
+
+  it('pairs every Greek line with its English, wherever that is printed', () => {
+    for (const s of [host, home]) s.greek.forEach((l, pos) => {
+      const unit = unitAtGreek(ix, s, pos);
+      expect(unit.section).toBe(s.column);
+      expect(unit.greek.map(g => g.n)).toContain(l.n);
+      for (const u of [unit, pairContext(ix, s, unit, '3'), pairContext(ix, s, unit, 's')]) expect(u.english.ross).toContain(word(s.column, l.n));
+      expect(pairEnglishWindow(s, ross, unit, l.n, 1)).toContain(word(s.column, l.n));
+    });
+  });
+
+  it('cites a moved English word by the line it translates', () => {
+    const words = host.english!.text.match(/[ab]\d\d/g)!;
+    for (const stray of strays) {
+      const i = words.indexOf(stray);
+      expect(englishPlace(host, ross, [i], [stray], false)).toMatchObject({ line: Number(stray.slice(1)), column: homeCol });
+      const unit = unitAtEnglish(ix, host, ross, i);
+      expect(unit.section).toBe(homeCol);
+      expect(unit.greek.map(g => g.n)).toContain(Number(stray.slice(1)));
+    }
+    const next = unitAtEnglish(ix, host, ross, words.indexOf(word(hostCol, run.before)));
+    expect([next.section, next.greek.some(g => g.n === run.before)]).toEqual([hostCol, true]);
+  });
+
+  it('encodes its search rows, and resumes on the line\'s own words', () => {
+    expect(() => encodeRowBook(both, [{ ...ross, name: 'Ross', short: 'Ross' }] as never)).not.toThrow();
+    for (const s of [host, home]) for (const l of s.greek) {
+      expect(resumePassage(both, work, `${s.column}${l.n}`)?.english, `${s.column}${l.n}`).toBe(`${word(s.column, l.n)}.`);
+    }
+  });
 });
