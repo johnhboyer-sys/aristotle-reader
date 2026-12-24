@@ -76,8 +76,12 @@ def _resolve_anchors(rel: str, chunks: list[dict],
                 column, n = r["column"], n + FOREIGN
                 break
         hit = None
-        for i in by_col.get(column, []):
-            off = _find_phrase(chunks[i]["text"], phrase)
+        # A column that ends one book and opens the next has a chunk for each, and
+        # a phrase cut short can stand in the wrong one: "Why is it that" (Problems).
+        own = by_col.get(column, [])
+        find = _find_phrase if len(own) == 1 else _find_whole
+        for i in own:
+            off = find(chunks[i]["text"], phrase)
             if off >= 0:
                 hit = (chunks[i]["id"], off)
                 break
@@ -140,6 +144,12 @@ def _pin_across_cut(chunks: list[dict], i: int, phrase: str, n: int) -> int | No
 
 
 _BEKKER = re.compile(r"^(\d{1,4}[ab])(\d{1,3})$")
+
+
+def _find_whole(text: str, phrase: str) -> int:
+    """Offset of the whole of `phrase` in `text`, across line ends, or -1."""
+    m = re.search(r"\s+".join(re.escape(w) for w in phrase.split()), text)
+    return m.start() if m else -1
 
 
 def _find_phrase(text: str, phrase: str) -> int:
