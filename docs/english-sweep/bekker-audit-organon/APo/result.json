@@ -11507,11 +11507,15 @@ true
 "i": 456,
 "half": 0,
 "rule": "R2",
-"how": "4 of 6",
-"why": "γίγνεται ταὐτά; own 5, earlier 5 (in that sense of identity): a tie, stays",
+"how": "unsettled",
+"why": "four readings stay, three move: own 3, earlier 7 by the end-check reader’s count",
 "rule_word": null,
 "reader_word": null,
-"other": null,
+"other": {
+"i": 466,
+"w": "Nor again can the contention",
+"why": "the new sentence"
+},
 "free": [
 false,
 false
@@ -12184,11 +12188,15 @@ false
 "i": 47,
 "half": 0,
 "rule": "R2",
-"how": "two",
-"why": "the line opens by finishing 'what is it' (ἐστιν); fewer than 8 words intervene, so R5 does not apply",
+"how": "unsettled",
+"why": "two readers stay; an end-check reader counts own 1 (is), earlier \"the nature of the thing\" (τί), and moves",
 "rule_word": null,
 "reader_word": null,
-"other": null,
+"other": {
+"i": 53,
+"w": "Thus when our question concerns",
+"why": "the new sentence"
+},
 "free": [
 false,
 false
