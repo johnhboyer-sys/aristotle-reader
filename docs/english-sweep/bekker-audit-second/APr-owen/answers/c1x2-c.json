@@ -1,0 +1,401 @@
+[
+ {
+  "n": "49b1",
+  "i": 60,
+  "w": "that it is being",
+  "rule": "R1",
+  "why": "ὅτι ὄν; 'let A be science' is the line before; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "49b15",
+  "i": 63,
+  "w": "with every individual with",
+  "rule": "R1",
+  "why": "τούτῳ παντί, the first ὑπάρχει coming late; own 3, earlier 3 (with which B): tie, stays",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "A is present with",
+   "why": "'A is present' is this line's τὸ Α ὑπάρχει and opens its English"
+  }
+ },
+ {
+  "n": "49b25",
+  "i": 76,
+  "w": "predicated of every individual",
+  "rule": "R5",
+  "why": "τούτου παντὸς λέγεσθαι, three words closing the sentence, R1 place 66; 8 words of the line before follow (72-79); sentence is 44-79: 44 + round(22/25 x 36) = 76",
+  "settled": true,
+  "better": {
+   "i": 80,
+   "w": "But if A is",
+   "why": "the fraction falls inside the line before's 'of which B is predicated of every individual'; the line's own English goes on here"
+  }
+ },
+ {
+  "n": "49b30",
+  "i": 83,
+  "w": "also and if B",
+  "rule": "R7",
+  "why": "opens on 'A' (80); own 1, earlier 2 (is predicated = λέγεσθαι): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "50a25",
+  "i": 70,
+  "w": "We must yet acknowledge",
+  "rule": "R2",
+  "why": "ὁμολογεῖν ἀναγκαῖον; own 2 (we must), earlier 1 (yet = καίτοι): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "52a10",
+  "i": 60,
+  "w": "for in short we",
+  "rule": "R1",
+  "why": "γὰρ τοῦ ὅλως: 'in short', with 'for' = γάρ of this line opening the clause; stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "52a30",
+  "i": 84,
+  "w": "it is true to",
+  "rule": "R1",
+  "why": "ἀληθὲς εἰπεῖν; the clause opens on 'Still' = ἀλλά of the line before, so no R6; most of the line follows, so no R4",
+  "settled": true,
+  "better": {
+   "i": 77,
+   "w": "there is the same",
+   "why": "'there is the same mode' is this line's ὁ αὐτὸς τρόπος, set first; the rule passes over it"
+  }
+ },
+ {
+  "n": "52b5",
+  "i": 73,
+  "w": "it appears from this",
+  "rule": "R6",
+  "why": "ἐνθένδε, 'from this', is among the first three; its clause opens on 'it appears' = φανερόν of this line; own 7, earlier 3 (that, to B): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "54b5",
+  "i": 60,
+  "w": "concurring with the whole",
+  "rule": "R1",
+  "why": "Γ ὅλῳ ὑπάρχειν: 'concurring' is the earliest; own 4 (concurring with the whole), earlier 3 (of B, and): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "54b20",
+  "i": 70,
+  "w": "but B C the",
+  "rule": "R7",
+  "why": "opens on 'the major' (63); own 2, earlier 3 (is partly false), 'A B' supplied: moves",
+  "settled": true,
+  "better": null,
+  "text": "Owen names the premises 'A B' and 'B C' and has 'wholly' (true), not in our Greek"
+ },
+ {
+  "n": "55b15",
+  "i": 60,
+  "w": "with every B but",
+  "rule": "R1",
+  "why": "παντί, back over 'with'; the clause opens on 'Likewise if' of the line before, so no R6; own 2, earlier 1 (B): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "55b40",
+  "i": 60,
+  "w": "concur with a certain",
+  "rule": "R1",
+  "why": "Γ τινὶ ὑπάρχειν: 'concur' is the earliest; own 3 (concur, a certain), earlier 3 (with, B, and): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "56a1",
+  "i": 60,
+  "w": "with something white and",
+  "rule": "R1",
+  "why": "λευκῷ τινί, back over 'with'; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "56a40",
+  "i": 60,
+  "w": "may not be present",
+  "rule": "R1",
+  "why": "τινὶ τῷ Γ μὴ: 'not', with its helping verb 'may'; 'B' is the line before; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "57a1",
+  "i": 60,
+  "w": "black swan inanimate Also",
+  "rule": "R1",
+  "why": "μέλαν; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "57a25",
+  "i": 69,
+  "w": "it is clear that",
+  "rule": "R7",
+  "why": "opens on 'may not be' (62); own 3, earlier 4 (with a certain B): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "57a35",
+  "i": 64,
+  "w": "the setting out of",
+  "rule": "R2",
+  "why": "τὴν τῶν ὅρων ἔκθεσιν; 'as far as regards' is πρός of the line before; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "57b1",
+  "i": 66,
+  "w": "that when two things",
+  "rule": "R1",
+  "why": "ὅτι ὅταν δύο; 'The reason of this however is' is αἴτιον δ' of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "58a1",
+  "i": 60,
+  "w": "the proposition A B",
+  "rule": "R2",
+  "why": "προτάσεως; own 2, earlier 2 (A B): tie, stays; no R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "58b1",
+  "i": 68,
+  "w": "when the proposition is",
+  "rule": "R7",
+  "why": "opens on 'syllogism' (64); own 1, earlier 3 (produced at all): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "58b25",
+  "i": 60,
+  "w": "B present with any",
+  "rule": "R2",
+  "why": "τῷ Α τὸ Β: 'B' is the earliest; own 1, earlier 1 (any = οὐδενί), the verb supplied: stays; no R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "59a35",
+  "i": 63,
+  "w": "the first but when",
+  "rule": "R2",
+  "why": "τοῦ πρώτου; 'through' is διά of the line before; own 2, earlier 0 before the next clause",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "60a1",
+  "i": 60,
+  "w": "can we subvert it",
+  "rule": "R2",
+  "why": "ἀναιρεῖν, with its helping verb; own 4, earlier 2 (at all = ὅλως): stays; no R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "60a35",
+  "i": 60,
+  "w": "if however the conclusion",
+  "rule": "R6",
+  "why": "ἀντικειμένως is 65; its clause opens on 'if however', δ' of this line, the rest being Owen's supplement to this line; no earlier words",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "60b1",
+  "i": 60,
+  "w": "wherefore A B is",
+  "rule": "R1",
+  "why": "ὥστ'; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "61a15",
+  "i": 60,
+  "w": "the major premise is",
+  "rule": "R1",
+  "why": "πρὸς τῷ μείζονι; 'and' is καί of the line before; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "61b40",
+  "i": 60,
+  "w": "it should be supposed",
+  "rule": "R1",
+  "why": "τινὶ ὑπάρχειν ὑποτεθῇ: 'supposed' is the earliest; own 5 (it should be supposed, present), earlier 4 (not, with every, but): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "62a5",
+  "i": 60,
+  "w": "the impossibile does not",
+  "rule": "R2",
+  "why": "συμβαίνει ἀδύνατον; own 4 (the impossibile, does, result), earlier 4 (not, from the hypothesis): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "62b10",
+  "i": 65,
+  "w": "but the proposition is",
+  "rule": "R6",
+  "why": "τὸ προτεθέν, its clause opening on 'but' = δέ of this line; own 3, earlier 3 (is not proved): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "63a1",
+  "i": 65,
+  "w": "in the first figure",
+  "rule": "R1",
+  "why": "ἐν τῷ πρώτῳ σχήματι; 'when the syllogism' is the line before; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "63b1",
+  "i": 85,
+  "w": "but C has been",
+  "rule": "R7",
+  "why": "opens on 'A is' (79), 'that' supplied; own 2, earlier 4 (not with every B): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "65b1",
+  "i": 60,
+  "w": "that which was demonstrated",
+  "rule": "R1",
+  "why": "τούτου ὃ ἐδείκνυτο; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "65b15",
+  "i": 68,
+  "w": "impossible does not conjoin",
+  "rule": "R4",
+  "why": "ἀπὸ τῶν μέσων 'by its media' comes after 'the syllogism leading to the impossible', most of the line; sentence is 47-84: 47 + round(19/34 x 38) = 68",
+  "settled": true,
+  "better": {
+   "i": 63,
+   "w": "the syllogism leading to",
+   "why": "the fraction falls on the last word of this line's own phrase; its English opens here"
+  }
+ },
+ {
+  "n": "65b40",
+  "i": 63,
+  "w": "are negative It appears",
+  "rule": "R2",
+  "why": "the line is ὄντων alone, 'are'; own 1, earlier 1 (negative): tie, stays; no R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "66b1",
+  "i": 60,
+  "w": "of the rest If",
+  "rule": "R2",
+  "why": "τὰ λοιπά; own 3, earlier 0; no R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "67a35",
+  "i": 63,
+  "w": "with C as he",
+  "rule": "R7",
+  "why": "opens on 'A' (60); own 1, earlier 2 (is not = μὴ ὑπάρχειν): moves; 'he who knows' is supplied",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "67b1",
+  "i": 72,
+  "w": "as existent apart from",
+  "rule": "R1",
+  "why": "ἔξω τῆς αἰσθήσεως γενόμενον; 'we know', ἴσμεν, is only the fourth word, in a clause opened by the line before; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "68b5",
+  "i": 60,
+  "w": "especially the cause of",
+  "rule": "R2",
+  "why": "μάλιστα τούτου; 'but if it is' is the line before; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "69a1",
+  "i": 72,
+  "w": "C the Athenians against",
+  "rule": "R7",
+  "why": "opens on 'war' (69); own 1, earlier 2 (upon neighbours): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "69b30",
+  "i": 77,
+  "w": "from these figures only",
+  "rule": "R1",
+  "why": "ἐκ μόνων τούτων; the clause opens on 'Wherefore' = διό of the line before, so no R6",
+  "settled": true,
+  "better": {
+   "i": 73,
+   "w": "we adduce then objections",
+   "why": "'we adduce' is this line's φέρομεν; all the sentence but 'Wherefore' is this line's"
+  }
+ },
+ {
+  "n": "70a25",
+  "i": 63,
+  "w": "but if the other",
+  "rule": "R7",
+  "why": "opens on 'only' (60); own 1, earlier 2 (a sign): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "70b30",
+  "i": 60,
+  "w": "they have not the",
+  "rule": "R6",
+  "why": "δὲ μή is 'not ... the other'; its clause opens here, the verb repeated by the translator; earlier 0: stays",
+  "settled": true,
+  "better": null
+ }
+]

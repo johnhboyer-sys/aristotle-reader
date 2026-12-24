@@ -1,0 +1,586 @@
+[
+ {
+  "n": "128b15",
+  "i": 9,
+  "w": "must be examined",
+  "rule": "R2",
+  "why": "the whole line is σκεπτέον; own 3, earlier 2 (through these): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "128b20",
+  "i": 68,
+  "w": "to be an immortal",
+  "rule": "R1",
+  "why": "ζῷον ἀθάνατον, stepping back over \"to be an\"",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "128b25",
+  "i": 119,
+  "w": "of man with",
+  "rule": "R1",
+  "why": "τὸ ἀνθρώπου; \"as\" is καθάπερ of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "128b30",
+  "i": 188,
+  "w": "that the former",
+  "rule": "R1",
+  "why": "ὅτι τὸ μὲν δίπουν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "128b35",
+  "i": 251,
+  "w": "and separates from",
+  "rule": "R1",
+  "why": "καὶ παντὸς χωρίζει",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129a1",
+  "i": 336,
+  "w": "at all times",
+  "rule": "R1",
+  "why": "κατὰ πάντα χρόνον; only \"true\" stands before it",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129a5",
+  "i": 379,
+  "w": "in the Forum",
+  "rule": "R2",
+  "why": "the whole line is ἐν ἀγορᾷ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129a10",
+  "i": 434,
+  "w": "every man is",
+  "rule": "R1",
+  "why": "πᾶς; \"and\" is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129a15",
+  "i": 494,
+  "w": "always governed but",
+  "rule": "R1",
+  "why": "ἀεὶ προστάττεται",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129a20",
+  "i": 540,
+  "w": "since either two",
+  "rule": "R1",
+  "why": "sentence opens",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129a25",
+  "i": 616,
+  "w": "separated as to",
+  "rule": "R1",
+  "why": "χωρίζεται is among the first three words; \"not\" is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129a30",
+  "i": 685,
+  "w": "but that is",
+  "rule": "R6",
+  "why": "clause opens with δέ; own 3, earlier 2 (a logical): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129a35",
+  "i": 742,
+  "w": "we must examine",
+  "rule": "R1",
+  "why": "θεωρητέον is among the line's first three words",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129b1",
+  "i": 749,
+  "w": "First it must",
+  "rule": "R1",
+  "why": "chapter opens",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129b5",
+  "i": 803,
+  "w": "things more known",
+  "rule": "R2",
+  "why": "γνωριμωτέρων closes the sentence before; \"through\" is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129b10",
+  "i": 888,
+  "w": "as the property",
+  "rule": "R1",
+  "why": "πυρὸς ἴδιον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129b15",
+  "i": 971,
+  "w": "also that it",
+  "rule": "R1",
+  "why": "καὶ ὅτι; \"but\" is ἀλλά of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129b20",
+  "i": 1056,
+  "w": "and if it",
+  "rule": "R7",
+  "why": "R1 on \"soul\"; own 1, earlier 4 (is inherent in this): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129b25",
+  "i": 1123,
+  "w": "any thing well",
+  "rule": "R7",
+  "why": "R1 on \"topics\"; own 1, earlier 3 (capable of confirming): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129b30",
+  "i": 1192,
+  "w": "In the next",
+  "rule": "R1",
+  "why": "sentence opens",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "129b35",
+  "i": 1249,
+  "w": "a natural aptitude",
+  "rule": "R6",
+  "why": "R1 on \"well\"; the clause opens with αἰσθάνεσθαι πεφυκός of this line, own 5, earlier 3 (would not be)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130a1",
+  "i": 1268,
+  "w": "we must neither",
+  "rule": "R1",
+  "why": "οὐ χρηστέον; \"On this account\" is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130a5",
+  "i": 1312,
+  "w": "property is assigned",
+  "rule": "R2",
+  "why": "ἴδιον; \"for\" is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130a10",
+  "i": 1377,
+  "w": "for in this",
+  "rule": "R6",
+  "why": "clause opens with this line's γάρ and κατὰ τοῦτο",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130a15",
+  "i": 1435,
+  "w": "In the next",
+  "rule": "R1",
+  "why": "sentence opens",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130a20",
+  "i": 1502,
+  "w": "this thing scientifically",
+  "rule": "R1",
+  "why": "τοῦτο; own 2, earlier 1 (scientifically): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130a25",
+  "i": 1565,
+  "w": "that of which",
+  "rule": "R1",
+  "why": "τοῦτο is among the first three words, though \"multifariously\" comes later",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130a30",
+  "i": 1635,
+  "w": "in the property",
+  "rule": "R7",
+  "why": "R1 on \"same thing\"; own 2, earlier 4 (has frequently been mentioned): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130a35",
+  "i": 1688,
+  "w": "that the same",
+  "rule": "R1",
+  "why": "\"that\" gives the article with the infinitive, τὸ πλεονάκις εἰπεῖν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130b1",
+  "i": 1746,
+  "w": "he should give",
+  "rule": "R1",
+  "why": "τις ἀποδοίη; \"as if\" is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130b5",
+  "i": 1801,
+  "w": "and neither of",
+  "rule": "R7",
+  "why": "R1 on \"repeat\"; own 1, earlier 3 (the word essence): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130b10",
+  "i": 1860,
+  "w": "the property of",
+  "rule": "R4",
+  "why": "\"well assigned\" follows the rest of the line; 1834 + round(19/25 x 34) = 1860",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130b15",
+  "i": 1912,
+  "w": "the property will",
+  "rule": "R2",
+  "why": "own 2, earlier 4 (will not be well), but only \"stated\" would follow in the sentence: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130b20",
+  "i": 1980,
+  "w": "in this respect",
+  "rule": "R2",
+  "why": "κατὰ τοῦτο; own 5, earlier 3 (would be well): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130b25",
+  "i": 2047,
+  "w": "the property will",
+  "rule": "R2",
+  "why": "own 2, earlier 4 (will not be well), but only \"placed\" would follow in the sentence: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130b30",
+  "i": 2125,
+  "w": "assigns many properties",
+  "rule": "R1",
+  "why": "πλείω ἀποδέδωκεν ἴδια",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "130b35",
+  "i": 2190,
+  "w": "he who says",
+  "rule": "R1",
+  "why": "ὁ εἴπας",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "131a1",
+  "i": 2252,
+  "w": "the property will",
+  "rule": "R2",
+  "why": "own 2, earlier 4 (will not be well), but only \"laid down\" would follow in the sentence: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "131a5",
+  "i": 2327,
+  "w": "is man uses",
+  "rule": "R1",
+  "why": "ἐστιν ἄνθρωπος",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "131a10",
+  "i": 2394,
+  "w": "the property of",
+  "rule": "R7",
+  "why": "R1 on \"uses\"; own 1, earlier 6 (it nor any of its subjects): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "131a15",
+  "i": 2445,
+  "w": "in nature or",
+  "rule": "R1",
+  "why": "φύσει with its \"in\"",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "131a20",
+  "i": 2508,
+  "w": "the property of",
+  "rule": "R2",
+  "why": "own 2, earlier 6 (of good would not be well), but only \"assigned\" would follow in the sentence: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "131a25",
+  "i": 2582,
+  "w": "what is posterior",
+  "rule": "R1",
+  "why": "ὑστέρῳ; \"nor\" is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "131a30",
+  "i": 2638,
+  "w": "be necessarily verified",
+  "rule": "R4",
+  "why": "\"its being inherent\" follows the rest of the line; 2632 + round(5/35 x 39) = 2638",
+  "free": false,
+  "text": "Owen has no English for the end of this Greek sentence (131a32a, ὥστ' οὐκ ἂν εἴη καλῶς κείμενον τὸ ἴδιον)",
+  "objection": {
+   "i": 2635,
+   "w": "the name even",
+   "why": "the line's own words (καὶ τοὔνομα) begin here; the fraction falls inside them"
+  }
+ },
+ {
+  "n": "131a35",
+  "i": 2706,
+  "w": "e g since",
+  "rule": "R7",
+  "why": "R1 on \"the property\"; own 2, earlier 4 (will not be clear), closing the sentence: moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "131b1",
+  "i": 2760,
+  "w": "in this respect",
+  "rule": "R2",
+  "why": "κατὰ is among the first three words; own 5, earlier 2 (would be): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "131b5",
+  "i": 2808,
+  "w": "In the next",
+  "rule": "R1",
+  "why": "sentence opens",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "131b10",
+  "i": 2874,
+  "w": "he is uncertain",
+  "rule": "R1",
+  "why": "ἄδηλός ἐστιν; \"secondly\" is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "131b15",
+  "i": 2946,
+  "w": "assigning what is",
+  "rule": "R1",
+  "why": "ἀποδιδούς; own 4, earlier 2 (at present): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "131b20",
+  "i": 3007,
+  "w": "which is in",
+  "rule": "R7",
+  "why": "R1 on \"property\"; own 1, earlier 2 (is assigned): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "131b25",
+  "i": 3073,
+  "w": "For example since",
+  "rule": "R1",
+  "why": "sentence opens",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "131b30",
+  "i": 3141,
+  "w": "then failing us",
+  "rule": "R2",
+  "why": "τότε ἀπολείπειν ἡμᾶς closes the sentence before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "131b35",
+  "i": 3203,
+  "w": "to be coloured",
+  "rule": "R1",
+  "why": "τῷ κεχρῶσθαι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "132a1",
+  "i": 3249,
+  "w": "to manifest the",
+  "rule": "R1",
+  "why": "δηλοῦν; \"ought not\" is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "132a5",
+  "i": 3300,
+  "w": "a property which",
+  "rule": "R1",
+  "why": "own 2, earlier 2 (which reciprocates): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "132a10",
+  "i": 3369,
+  "w": "Moreover it is",
+  "rule": "R1",
+  "why": "sentence opens",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "132a15",
+  "i": 3424,
+  "w": "since he who",
+  "rule": "R1",
+  "why": "ἐπεὶ ὁ εἴπας; \"thus\" is οἷον of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "132a20",
+  "i": 3494,
+  "w": "to be an animal",
+  "rule": "R1",
+  "why": "ζῷον, stepping back over \"to be an\"",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]

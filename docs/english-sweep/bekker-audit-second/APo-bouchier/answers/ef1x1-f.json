@@ -1,0 +1,83 @@
+[
+ {
+  "n": "77a5",
+  "i": 69,
+  "w": "that there must be Ideas",
+  "rule": "R1",
+  "why": "Εἴδη εἶναι is 'that there must be Ideas'; the clause starts after the comma closing the next line's 'if demonstration is to exist', so R6 goes no further back",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "It does not follow",
+   "why": "the line opens the chapter, and its οὐκ ἀνάγκη is the chapter's first English"
+  }
+ },
+ {
+  "n": "79a10",
+  "i": 66,
+  "w": "bears the same relation",
+  "rule": "R1",
+  "why": "ἔχει is 'bears'; 'there is a science which' answers to ἄλλη of the next line, so most words before are not this line's and R6 does not apply",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "Now there is a science",
+   "why": "the line opens the sentence, and 'Now' (δέ) is its own"
+  }
+ },
+ {
+  "n": "80a10",
+  "i": 60,
+  "w": "this may happen in",
+  "rule": "R1",
+  "why": "γίνεται is 'this may happen', followed by ἐν τῷ πρώτῳ; no earlier line's words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83a10",
+  "i": 64,
+  "w": "is white and that",
+  "rule": "R7",
+  "why": "R1 gives 'thing' (τι): own 1 (thing), earlier at least 2 (distinct from, still ἕτερον; 'stick' supplied): moves; 'is white' and the rest follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "85b1",
+  "i": 60,
+  "w": "is the universal of",
+  "rule": "R7",
+  "why": "'is the universal' stands loosely for παρὰ ταῦτά τι: own 3 (is the universal), earlier 2 (of analogy): stays",
+  "settled": true,
+  "better": null,
+  "text": "Bouchier has no close English for ἀλλὰ παρὰ ταῦτά τι, only 'is the universal of analogy'"
+ },
+ {
+  "n": "85b5",
+  "i": 60,
+  "w": "this last argument favourable",
+  "rule": "R7",
+  "why": "own 3 (this last argument), earlier 4 (rather to universal than), but only 'to particular' of the line's own follows ('demonstration' supplied), fewer than three: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "92a10",
+  "i": 63,
+  "w": "formal cause twice over",
+  "rule": "R1",
+  "why": "ἦν εἶναι is 'formal cause'; 'the notion of' goes with τὸ τί of the line before, so R6 does not apply; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "94a15",
+  "i": 63,
+  "w": "is demonstrable how far",
+  "rule": "R1",
+  "why": "ἐστιν ἀπόδειξις is 'is demonstrable'; 'a thing's essence' goes mostly with τοῦ τί of the line before",
+  "settled": true,
+  "better": null
+ }
+]

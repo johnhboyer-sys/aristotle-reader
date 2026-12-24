@@ -1,0 +1,408 @@
+[
+ {
+  "n": "24b10",
+  "i": 67,
+  "w": "and the dialectic proposition",
+  "rule": "R7",
+  "why": "opens on 'assumed' (61); own 2 (assumed, hypotheses), earlier 4 (through = διά, from the beginning = ἐξ ἀρχῆς): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "26a20",
+  "i": 63,
+  "w": "be a perfect syllogism",
+  "rule": "R1",
+  "why": "συλλογισμὸν εἶναι τέλειον; 'must necessarily' is ἀνάγκη of the line before; from 'be' all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "26a25",
+  "i": 63,
+  "w": "be present with some",
+  "rule": "R7",
+  "why": "opens on 'A' (60); own 1 (A), earlier 2 (must necessarily = ἀνάγκη): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "26b35",
+  "i": 63,
+  "w": "or is present to",
+  "rule": "R1",
+  "why": "ἢ ἑκατέρῳ παντί; the second 'is present' is repeated by the translator and counts for neither: own 1, earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "27b1",
+  "i": 63,
+  "w": "be present with every",
+  "rule": "R2",
+  "why": "παντὶ τῷ Ξ ὑπάρχειν; 'M must necessarily' is the line before; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "27b25",
+  "i": 60,
+  "w": "let M be present",
+  "rule": "R6",
+  "why": "παντί gives 'with every' (64); the clause after 'e. g.' opens on 'let ... be present' = ὑπαρχέτω of this line, 3 of the 4 words before the place; from 'let' own 5, earlier 2 (M, N): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "28b1",
+  "i": 60,
+  "w": "there will not be",
+  "rule": "R2",
+  "why": "ἔσται; own 2 (there will) and 'be', earlier 1 (not): stays; far fewer than 8 earlier words, so no R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "29b25",
+  "i": 63,
+  "w": "in the first figure",
+  "rule": "R1",
+  "why": "ἐν τῷ πρώτῳ σχήματι; only 'universal syllogisms', 2 of the line's 6 words, stands before it, so no R4; own 4, earlier 0",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "30a1",
+  "i": 60,
+  "w": "a difference in necessary",
+  "rule": "R4",
+  "why": "προσκεῖσθαι τοῖς ὅροις 'being added to the terms' comes after the other 7 of the line's 10 Greek words; sentence 'for the terms ... the terms' is 29-71: 29 + round(26/36 x 43) = 60",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "30b1",
+  "i": 60,
+  "w": "was of necessity present",
+  "rule": "R2",
+  "why": "ὑπῆρχεν ἐξ ἀνάγκης; own 4, earlier 3 (with every B): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "30b30",
+  "i": 60,
+  "w": "not be present with",
+  "rule": "R2",
+  "why": "τινὶ τῷ Α μὴ: 'not' is the earliest of the first three; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "30b35",
+  "i": 60,
+  "w": "let the propositions be",
+  "rule": "R2",
+  "why": "εἰλήφθωσαν = 'let ... be ... assumed'; own 2 (let, be), earlier 3 (the propositions, similarly), but only one own word would follow before the colon, so no move; no R5, too few earlier words",
+  "settled": true,
+  "better": {
+   "i": 65,
+   "w": "assumed for it is",
+   "why": "what stands between is the line before; the line's English is really 'assumed: for it is possible'"
+  }
+ },
+ {
+  "n": "33a1",
+  "i": 63,
+  "w": "the universal contingent to",
+  "rule": "R1",
+  "why": "ἐνδέχεσθαι παντὶ ὑπάρχειν; the clause opens on 'for', γάρ of the line before, so no R6; most of the line does not stand before it, so no R4",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "thus we stated the",
+   "why": "'thus we stated' is this line's οὕτως ἐλέγομεν and opens its English"
+  }
+ },
+ {
+  "n": "33a35",
+  "i": 63,
+  "w": "be taken as particular",
+  "rule": "R1",
+  "why": "ἐν μέρει ληφθῇ; 'the major proposition' is ἡ πρὸς τὸ μεῖζον of the line before, ἄκρον has no word of its own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "33b10",
+  "i": 76,
+  "w": "necessarily or contingently but",
+  "rule": "R1",
+  "why": "ἀνάγκης ἢ τοῦ ἐνδέχεσθαι; 'of that which exists' is the line before; 'every syllogism is' is less than most of the line, so no R4",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "34a1",
+  "i": 63,
+  "w": "that when a pure",
+  "rule": "R1",
+  "why": "ὅτι τοῦ ὑπάρχειν τιθεμένου; 'It appears' is φανερόν of the next line, so no R6",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "It appears then that",
+   "why": "the rule passes over the opening words of the paragraph and sentence"
+  }
+ },
+ {
+  "n": "34a15",
+  "i": 75,
+  "w": "other ways as the",
+  "rule": "R1",
+  "why": "ἄλλως; 'in as many' is ὁσαχῶς of the line before; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "34b5",
+  "i": 86,
+  "w": "B A will also",
+  "rule": "R7",
+  "why": "opens on 'contingent' (83); own 1 (contingent), earlier 2 (to every = παντὶ τῷ): moves, onto the line's first word Β",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "35b30",
+  "i": 61,
+  "w": "necessary the conclusion will",
+  "rule": "R2",
+  "why": "ἀναγκαῖον; 'is' is ᾖ of the line before; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "36b1",
+  "i": 60,
+  "w": "in an affirmative syllogism",
+  "rule": "R1",
+  "why": "τὸ ἐν τῷ κατηγορικῷ; 'the universal' is the line before; own 4, earlier 0",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "36b5",
+  "i": 60,
+  "w": "the major particular necessary",
+  "rule": "R1",
+  "why": "πρὸς τῷ μείζονι ἄκρῳ; own 2 (the major), earlier 2 (particular necessary): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "36b20",
+  "i": 60,
+  "w": "the terms are alike",
+  "rule": "R1",
+  "why": "ὅρων; own 2 (the terms), earlier 2 (are alike = ὁμοίως ἐχόντων): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "37a10",
+  "i": 63,
+  "w": "as if a man",
+  "rule": "R7",
+  "why": "opens on 'convertible' (60); own 1, earlier 2 (per impossibile = ἐκ τοῦ ἀδυνάτου): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "38b15",
+  "i": 60,
+  "w": "clearly not of the",
+  "rule": "R6",
+  "why": "ὑπάρχειν is in 'non-inesse' (64); its clause opens on 'clearly not' = φανερὸν ὅτι οὐκ of this line; from there own 3, earlier 2 at most (of the, for τοῦ μή): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "39a15",
+  "i": 64,
+  "w": "B be contingently present",
+  "rule": "R1",
+  "why": "Β is the line's first word; 'and let A and' is mostly the line before, so no R6; all own after",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "39b35",
+  "i": 64,
+  "w": "not to be with",
+  "rule": "R2",
+  "why": "τινὶ τῷ Β μὴ: 'not' is the earliest; 'A should happen' is the line before; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "40a10",
+  "i": 60,
+  "w": "There will not however",
+  "rule": "R6",
+  "why": "'not' = οὐκ, among the first three; the clause opens on 'There will', ἔσται of this line; own 6 (there will not be a syllogism), earlier 4 (however, of the necessary): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "40a30",
+  "i": 60,
+  "w": "the negative premise will",
+  "rule": "R2",
+  "why": "στερητικὴ πρότασις; own 3, earlier 3 (will be necessary): tie, stays; too few earlier words for R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "40b1",
+  "i": 89,
+  "w": "of the contingent and",
+  "rule": "R1",
+  "why": "τοῦ ἐνδέχεσθαι; the clause opens on 'for both being affirmative' of the line before, so no R6, and 'there will be a syllogism' is less than most of the line, so no R4",
+  "settled": true,
+  "better": {
+   "i": 84,
+   "w": "there will be a",
+   "why": "'there will be a syllogism' is this line's ἔσται συλλογισμός and opens its English"
+  }
+ },
+ {
+  "n": "41b40",
+  "i": 60,
+  "w": "there is nothing to",
+  "rule": "R2",
+  "why": "οὐδὲν εἶναι κωλύει, αὐτῶν alone comes late; own 5 (there is nothing to prevent), earlier 2 (many media): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "42a5",
+  "i": 64,
+  "w": "there are many conclusions",
+  "rule": "R1",
+  "why": "συμπεράσματα ἐστιν; own 2 (there are), earlier 1 (many): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "42b30",
+  "i": 66,
+  "w": "for that which is",
+  "rule": "R6",
+  "why": "ἐν πλείοσι is 'in many' (70); its clause opens on 'for' = γάρ and 'concluded' = περαινόμενον is own too; 'that which' is the article of περαινόμενον and goes with it: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "43a20",
+  "i": 64,
+  "w": "how we may always",
+  "rule": "R1",
+  "why": "πῶς; 'We must now describe' is λεκτέον of 43a22, so no R6",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "We must now describe",
+   "why": "the rule passes over the opening words of the chapter, which begins with this line"
+  }
+ },
+ {
+  "n": "45b1",
+  "i": 60,
+  "w": "that A will be",
+  "rule": "R1",
+  "why": "ὅτι οὐδενὶ τῷ Ε; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "45b30",
+  "i": 60,
+  "w": "and the syllogism both",
+  "rule": "R4",
+  "why": "διὰ τῶν αὐτῶν ὅρων 'through terms the same' comes after 'both of the contingent and ... will be', most of the line; sentence is 54-77: 54 + round(5/20 x 24) = 60",
+  "settled": true,
+  "better": {
+   "i": 63,
+   "w": "both of the contingent",
+   "why": "the fraction falls on 'and the syllogism', words of the lines before and after; this line's English opens at 'both'"
+  }
+ },
+ {
+  "n": "46a5",
+  "i": 65,
+  "w": "those things which are",
+  "rule": "R1",
+  "why": "τὰ ὑπάρχοντα; the clause opens on 'for we must' of the line before, so no R6; all own after",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "collect about each of",
+   "why": "'collect about each of them' is this line's περὶ ἑκάτερον ἀθρεῖν and opens its English"
+  }
+ },
+ {
+  "n": "46a10",
+  "i": 64,
+  "w": "probable propositions Now the",
+  "rule": "R2",
+  "why": "δόξαν προτάσεων; 'from' is ἐκ of the line before; own 2, earlier 0",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "47a5",
+  "i": 60,
+  "w": "figures our original design",
+  "rule": "R2",
+  "why": "σχήματα; 'the before-named' is the line before; own 1, earlier 0",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "47b5",
+  "i": 60,
+  "w": "but another is predicated",
+  "rule": "R6",
+  "why": "κατηγορῆται is 'is predicated' (62); its clause opens on 'but' = δέ of this line, with 'another' = τὸ δέ; stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "47b10",
+  "i": 66,
+  "w": "in each figure in",
+  "rule": "R1",
+  "why": "ἐν ἑκάστῳ σχήματι; 'of problem is deduced' is less than most of the line, so no R4; the clause opens on the line before, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "49a20",
+  "i": 60,
+  "w": "it will not be",
+  "rule": "R2",
+  "why": "ἔσται = 'it will ... be true'; own 2 before 'not', earlier 1: stays; no R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "49a35",
+  "i": 60,
+  "w": "a certain being therefore",
+  "rule": "R2",
+  "why": "τι = 'a certain'; own 2, earlier 1 (being = ὄν): stays; no R5",
+  "settled": true,
+  "better": null
+ }
+]
