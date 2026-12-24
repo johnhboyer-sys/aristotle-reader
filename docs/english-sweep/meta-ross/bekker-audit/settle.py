@@ -60,9 +60,9 @@ for t in T:
         elif e is None: bad.append(f'{n}: no second blind reading')
         else:      # a word that three readings stand within two words of carries it: the one most stand by, then the nearest to them
             V = [x['a'], x['b']] + [v for v in (y, *(G.get(k, {}).get(n) for k in 'abc' if n in again), d, e) if v]; near3 = lambda v: [w['i'] for w in V if near(w['i'], v['i'])]
-            v = min(V, key=lambda v: (-len(near3(v)), sum(abs(w - v['i']) for w in near3(v)), v['i'] != i)); top = len(near3(v)); rival = [w for w in V if len(near3(w)) == top and not near(w['i'], v['i'])]
+            v = min(V, key=lambda v: (-len(near3(v)), sum(abs(w - v['i']) for w in near3(v)), v['i'] != i)); top = len(near3(v)); rival = [w for w in V if len(near3(w)) >= min(3, top) and not near(w['i'], v['i']) and len([z for z in near3(w) if not near(z, v['i'])]) >= min(3, top)]
             if top >= 3 and not rival: i, rule, why, how = v['i'], v['rule'], v['why'], 'three readings' + ('' if near(v['i'], i) else ', moved')
-            else: how = card = 'split'; w = max((w for w in V if not near(w['i'], i)), key=lambda w: len(near3(w))); alt = dict(i=w['i'], w=w['w'], why=w['why'], by=len(near3(w)))
+            else: i, rule, why = v['i'], v['rule'], v['why']; how = card = 'split'; w = max((w for w in V if not near(w['i'], i)), key=lambda w: len(near3(w))); alt = dict(i=w['i'], w=w['w'], why=w['why'], by=len(near3(w)))
     if n in LATER: i, rule, how, why = LATER[n]; card = None
     rows.append(dict(n=n, chapter=t['chapter'], i=i, rule=rule, how=how, why=why, card=card, other=alt if card else None, r3_word=r3, readers=[x['a']['i'], x['b']['i']], script=t['rules'], script_rule=t['by'],
         script_dot=t['rules_dot'], script_dot_rule=t['by_dot'], live=t['now'], live_real=t['real'], on_site=t['on_site'], column=x['column'], sent=x['third'], greek=t['greek'], words=' '.join(C[t['chapter']]['words'][i:i + 6])))

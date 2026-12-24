@@ -12,18 +12,18 @@ Nothing live has changed. The proposal is `anchors-proposed.yaml`; `result.json`
 
 | Proposed place against | same word | 1-2 words | 3-5 | 6-11 | over 11 | furthest |
 |---|---|---|---|---|---|---|
-| the site (1,830 with a place in the same chapter) | 809 | 315 | 274 | 221 | 211 | 100 (1008a35) |
-| the script, every Greek stop (1,842) | 1,481 | 259 | 56 | 38 | 8 | 35 |
-| the script, full stop only (1,842) | 1,363 | 327 | 92 | 51 | 9 | 35 |
+| the site (1,830 with a place in the same chapter) | 809 | 315 | 273 | 222 | 211 | 100 (1008a35) |
+| the script, every Greek stop (1,842) | 1,476 | 259 | 57 | 41 | 9 | 35 |
+| the script, full stop only (1,842) | 1,359 | 326 | 92 | 55 | 10 | 35 |
 
 - 706 numbers move by more than two words. Of the column starts, 201 of 221 do: on the site a column's first word is an even-spacing estimate.
 - The first two readers were within two words of each other on 1,821 of 1,847 (1070a20 was read too). A third reader saw 139, 90 of them because the script stood elsewhere.
-- **22 numbers are for John**: two unsettled (986b5, 995a30), 13 where the readers think another word than the rules' is better, and 7 column starts where one
-  blind reader and the third agree on a better word than R3's. The file has the rules' word at all 22. The page adds two samples of the R5 pattern below, so it has 24 cards:
+- **23 numbers are for John**: one where the readings split (1060a25), two unsettled (986b5, 995a30), 13 where the readers think another word than the rules' is better, and 7 column starts where one
+  blind reader and the third agree on a better word than R3's. The file has the rules' word at the 22, and the word with most readings at 1060a25. The page adds two samples of the R5 pattern below, so it has 25 cards:
   https://claude.ai/artifact/KU2Gw9UgaGsAEUgs6YeWwu (answers in its db, `answers/`).
 
-By book, moved over two words from the site: I 84 of 189, II 13 of 28, III 57 of 120, IV 55 of 155, V 81 of 219, VI 10 of 42, VII 77 of 206, VIII 24 of 65, IX 42 of 110,
-X 39 of 118, XI 64 of 166, XII 40 of 114, XIII 80 of 189, XIV 40 of 109.
+By book, moved over two words from the site: I 84 of 189, II 13 of 28, III 57 of 120, IV 55 of 155, V 81 of 219, VI 10 of 42, VII 76 of 206, VIII 24 of 65, IX 42 of 110,
+X 39 of 118, XI 63 of 166, XII 40 of 114, XIII 80 of 189, XIV 42 of 109.
 
 ## End check
 
@@ -37,15 +37,27 @@ Fresh readers, no options shown, settled numbers at random.
 
 These readers had the counting rule too, so check 3 does not test the rule itself, only whether it is applied alike. The four of check 1 stand as they were.
 
+## The numbers that rested on one deciding reader
+
+The end checks drew few of these, and in the Meteorology audit such numbers were wrong far more often than those two readers agree on. There were 112. Twenty are on John's page and were
+left. The other 92 got one more blind reading, and the 17 where it was over two words from the settled place got a second. A word with three readings within two words of it stands; where two
+places both had three, it is a split.
+
+- 75 of 92 were confirmed at once. Of the 17, nine kept their place (within a word), seven moved, and one is a split for John (1060a25).
+- Moved: 987b30 (435 to 425), 993b10 (153 to 150), 995a20 (266 to 271), 1039b10 (309 to 297), 1046b30 (10 to 20), 1091b15 (400 to 409), 1091b25 (537 to 542). So the deciding reader alone was over two words out on 7 of 92, or 8%.
+- Four of the nine stand by three readings to two, both new readers being against: 1034a10, 1038a10, 1082b30, 1089a25. They are the weakest places in the file that are not on the page.
+
+The end check figures above were taken before this step.
+
 ## By rule: how often the script was overturned (over two words, script counting every stop)
 
 | R1 | R3 | R4 | R5 | R6 | R7 | all |
 |---|---|---|---|---|---|---|
-| 53 of 1,267 | 9 of 222 | 8 of 57 | 1 of 23 | 9 of 118 | 22 of 155 | 102 of 1,842 |
+| 53 of 1,267 | 9 of 222 | 11 of 57 | 1 of 23 | 10 of 118 | 23 of 155 | 107 of 1,842 |
 
 - **R3**: all nine are places where both blind readers objected and agreed within two words, so their word stands, as John ordered: 982a1, 986a1, 999b1, 1003b1, 1005b1, 1021b1,
   1030b1, 1051b1, 1069a1. In none did both object and differ. Seven more had one objector and the third with it; they are on the page. R3 drew no objection from the blind readers on the other 208 of the 224 column starts.
-- **R1** goes wrong mostly where R7 should have moved it (23 of 53). When **R7** is overturned, the number mostly goes back to the line's first words (all 22 were not looked into one by one).
+- **R1** goes wrong mostly where R7 should have moved it (over a third of the 53). When **R7** is overturned, the number mostly goes back to the line's first words (they were not looked into one by one).
 
 ## Every stop or only the full stop
 
@@ -80,9 +92,9 @@ Two numbers mark a chapter that opens inside their line, 1061b17 and 1077b17. Th
 ## Method notes
 
 - Ross's text writes many dashes as hyphens ("fevers-this is a matter"). The cutter takes such a pair as one word. `tok.py` parts them, so word numbers here are not the cutter's.
-- 1,575 numbers rest on the first two readings, 147 on the second pair, 112 on a deciding reader, nine on two R3 objections, one on the end check, and two are open (986b5, 995a30). The third readers chose against two agreeing readers on four.
+- 1,575 numbers rest on the first two readings, 147 on the second pair, 75 on a deciding reader and a blind reading that confirms it, 16 on three readings, nine on two R3 objections, one on the end check, 20 on a deciding reader alone (all on John's page), and three are open (986b5, 995a30, 1060a25). 
 
 ## Files
 
-`tok.py`, `prep.py` (places and links), `packets.py`, `check.py`, `BRIEF.md` (blind readers), `compare.py`, `third.py`, `THIRD.md`, `again.py`, `again3.py`, `R7-COUNT.md` (close counts), `sample.py` (end checks), `settle.py`
+`tok.py`, `prep.py` (places and links), `packets.py`, `check.py`, `BRIEF.md` (blind readers), `compare.py`, `third.py`, `THIRD.md`, `again.py`, `again3.py`, `R7-COUNT.md` (close counts), `lone.py` (numbers that rested on one reader), `sample.py` (end checks), `settle.py`
 (result and checks), `page.py`, `page-template.html`, `lookup.py` (John's page), `save.sh`, `data/` (all answers).
