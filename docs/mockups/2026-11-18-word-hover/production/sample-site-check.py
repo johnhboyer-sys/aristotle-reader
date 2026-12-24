@@ -1,17 +1,18 @@
 """John's check of the word links before release: a random sample of Greek units from chapters he has not corrected.
 
-  python3 -I production/sample-site-check.py <build/dist> <out.json>
+  python3 -I production/sample-site-check.py <build/dist> <out.json> [book]
 
-Seed 20261224. From each book, 6 units drawn with random.Random(seed).sample from every unit of every chapter except
-I.3-I.5, in file order. Nothing is filtered: units with no English are in, since a reader who taps one sees that.
+Seed 20261224 + the book's number. From one book, 40 units drawn with random.Random(seed).sample from every unit of every
+chapter except I.3-I.5, in file order; with no book named, 6 from each of the ten (seed 20261224). Nothing is filtered: units with no English are in, since a reader who taps one sees that.
 """
 import json, random, re, sys
 from pathlib import Path
-SEED, PER_BOOK = 20261224, 6
+ONLY = int(sys.argv[3]) if len(sys.argv) > 3 else None
+SEED, PER_BOOK = (20261224 + ONLY, 40) if ONLY else (20261224, 6)
 dist, out = Path(sys.argv[1]), Path(sys.argv[2])
 WORD = re.compile(r"[A-Za-z’'-]+"); MARK = re.compile(r"\[\^[^\]]+\]|\[\[[^\]]+\]\]"); ROMAN = "I II III IV V VI VII VIII IX X".split()
 rng = random.Random(SEED); items = []; frame = 0
-for b in range(1, 11):
+for b in ([ONLY] if ONLY else range(1, 11)):
     book = json.loads((dist / f"EN/book-{b:02d}.json").read_text()); links = json.loads((dist / f"EN/word-links/ostwald-{b:02d}.json").read_text())
     lines = [(s["column"] + str(l["n"]) + l.get("sub", ""), l) for s in book["segments"] for l in s["greek"]]
     toks, gaps = [], []                      # every Greek word of the book, and the text after it

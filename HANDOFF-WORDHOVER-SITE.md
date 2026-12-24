@@ -7,10 +7,11 @@ If it is not ready it goes out later.
 
 ## Where it stands (2026-12-24)
 
-- **Data: done.** All ten books: 91,103 links, all kept, none moved, none dropped. Ostwald's words have not changed since the
+- **Data: done.** All ten books: 91,358 links with Book I's corrections, 91,103 before them, all kept, none moved, none dropped. Ostwald's words have not changed since the
   alignments were made; 17 Greek words had a final sigma corrected and keep their links.
 - **Reader: done behind the switch**, tested in Chromium at 402x714, 714x402 and 1280x800. **Not tested in Safari or
   Firefox**, and John's phone is Safari.
+- **The whole site builds** with this branch: 7,562 pages, 422,079 links checked, 0 broken.
 - **Waiting for John:** the design choices, the sample check, a try of the preview, the explainer's wording, and an outside
   review (`docs/word-links/REVIEW-PROMPT.md`), which his process requires before this is called done.
 
@@ -18,7 +19,34 @@ If it is not ready it goes out later.
 |---|---|---|
 | Design path, five choices | https://claude.ai/artifact/M1kY5Nc6ayQV2XtKFbkX7w | db `rulings`, docs `a`-`e`, {choice} |
 | The real reader to try | https://claude.ai/artifact/WAYbSyneMc3i1QaMuHV2CF | none |
-| Sample check, 60 units, seed 20261224 | https://claude.ai/artifact/Hb3TAW8PrzkPpBfSSeKHYZ | db `checks`, {v, why} |
+| Sample check, Book I, 40 units, seed 20261225 | https://claude.ai/artifact/Hb3TAW8PrzkPpBfSSeKHYZ | db `checks`, {v, why} |
+
+## Reading the links book by book
+
+Asked for by John on 24 December, as the managing session relayed it: "Have the Ostwald session go book by book and let's make
+sure it's good." Books can be released separately. Doubtful cases go to him; his I.3-I.5 are never touched (the converter
+refuses it).
+
+| Book | Units read | Random 50 judged before any correction | Corrections | Ready? |
+|---|---|---|---|---|
+| I (without 3-5) | 3,781, all | 48 right, 2 with a word missing, 0 with a wrong word lit (4 in 100; 95% range 0.5 to 14) | 255 words in 206 units: 246 Literal, 8 Loose, 1 Supplied | Yes, once John has done his sample |
+| II-X | not read | - | - | Not yet |
+
+- **What was wrong in Book I was one thing.** A word that one model gave as Literal and the vote did not confirm was dropped
+  altogether, and stood linked to nothing ("the fact that", "important"). Each was read in place and put back. After that no
+  English word in Book I is unlinked. No wrong word was found lit. The reader who judged this is an AI model of the same family
+  as one of the aligners, so John's own sample is the check that counts.
+- **For John to decide:** 1094a13 κατὰ τὸν αὐτὸν … τρόπον: Ostwald has only "and"; it is Loose now, and may be better as no English.
+- **Corrections:** `pipeline/data/word-links/EN/ostwald-corrections.json`, one row a unit, each with a reason. The alignment
+  stays as it was. A row that stops fitting fails the build.
+- **To do a book:** put the cuts in `$WL_WORK/cuts` (see Learned), then from the repo root:
+  `python3 -I docs/word-links/tools/read_book.py sample 2 50` (judge these first), `... read_book.py t 2 1 2 3 …` (read each
+  chapter; « » marks what one model gave and the vote dropped), write the exceptions as in `book-01-exceptions.json`, then
+  `python3 docs/word-links/tools/correct_book.py 2 <exceptions>`. It puts back every dropped word unless an exception says
+  otherwise, so read first.
+- **John's sample is per book** (`sample-site-check.py <dist> <out> <book>`, 40 units, seed 20261224 + book). The page holds Book I.
+- **If only some books go out by Friday,** the switch must be hidden in the others: make `wordLinks` in `works.ts` a list of
+  books and test it in `linksOffered`. Not built yet.
 
 ## The choices on the design page, and what is built now
 

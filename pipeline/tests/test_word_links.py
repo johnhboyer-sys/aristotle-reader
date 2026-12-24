@@ -125,3 +125,37 @@ def test_the_checked_in_ethics_source():
         n = len(g["greek"].split(" "))
         assert sorted(t for u in g["units"] for t in u[0]) == list(range(n))
         assert len(g["words"]) % 4 == 0 and set(g) == {"book", "chapters", "by", "greek", "words", "units"}
+
+
+# --- corrections read by hand, kept apart from the alignment --------------------------------------------
+def fix(**over):
+    return {"book": 1, "chapters": ["1"], "greek": "1094b1.0", "to": "lit", "words": [[5, "action"]], "why": "test", **over}
+
+
+def corrected(*rows, source=SOURCE):
+    return wl.apply_corrections(source, {"v": 1, "work": "EN", "translation": "ostwald", "corrections": list(rows)})
+
+
+def test_a_correction_that_no_longer_fits_is_refused():
+    for bad, why in ((fix(words=[[5, "deed"]]), "is not"), (fix(words=[[60, "action"]]), "is not"), (fix(greek="1094b9.0"), "no unit"),
+                     (fix(chapters=["9"]), "no chapter"), (fix(why=""), "reason"), (fix(to="maybe"), "kind"),
+                     (fix(greek="1094a1.1", words=[[1, "art"]]), "changes nothing"), (fix(to="none"), "changes nothing")):
+        with pytest.raises(wl.WordLinkError, match=why):
+            corrected(bad)
+
+
+def test_a_correction_never_touches_johns_reading():
+    john = copy.deepcopy(SOURCE)
+    john["groups"][0]["by"] = "john"
+    with pytest.raises(wl.WordLinkError, match="John"):
+        corrected(fix(), source=john)
+
+
+def test_a_correction_adds_moves_and_removes_and_leaves_the_source_alone():
+    before = copy.deepcopy(SOURCE)
+    out = corrected(fix(), fix(greek="1094a1.1", to="sup", words=[[2, "or"]]), fix(greek="1094b1.1", to="none", words=[[4, "and"]]))
+    units = out["groups"][0]["units"]
+    assert units[2] == [[2], [4, 5], [], []]
+    assert units[1] == [[1], [1], [3], [2]]
+    assert units[3] == [[3], [5], [], []]
+    assert SOURCE == before

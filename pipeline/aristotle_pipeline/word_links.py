@@ -57,6 +57,47 @@ def greek_words(book: dict) -> list[tuple[str, int, str]]:
             for s in book["segments"] for line in s["greek"] for i, t in enumerate(line["tokens"])]
 
 
+def apply_corrections(source: dict, file: dict) -> dict:
+    """The source with the corrections read by hand laid over it (<translation>-corrections.json); the source
+    itself stays as the alignment left it. A row puts words into a list of one Greek unit, or takes them out:
+
+      {"book":1,"chapters":["2"],"greek":"1094a23.4","to":"loose","words":[[61,"important"]],"why":"…"}
+
+    `to` is lit, loose, sup or none; `greek` is any word of the unit; a word is its number in the alignment and
+    the word itself. A row that does not fit, or changes nothing, is an error, so none can go stale unseen."""
+    if (file["work"], file["translation"]) != (source["work"], source["translation"]):
+        raise WordLinkError("corrections for another text")
+    groups = {(g["book"], tuple(g["chapters"])): dict(g, units=[[list(x) for x in u] for u in g["units"]])
+              for g in source["groups"]}
+    for row in file["corrections"]:
+        where = f"correction {row['book']}.{'-'.join(row['chapters'])} {row['greek']}"
+        group = groups.get((row["book"], tuple(row["chapters"])))
+        if group is None:
+            raise WordLinkError(f"{where}: no chapter group like that")
+        if group["by"] == "john":
+            raise WordLinkError(f"{where}: this chapter is John's own reading")
+        if not row.get("why"):
+            raise WordLinkError(f"{where}: no reason given")
+        if row["to"] not in ("lit", "loose", "sup", "none"):
+            raise WordLinkError(f"{where}: no such kind as {row['to']}")
+        ids = [item.split("=", 1)[0] for item in group["greek"].split(" ")]
+        unit = next((u for u in group["units"] if any(ids[t] == row["greek"] for t in u[0])), None)
+        if unit is None:
+            raise WordLinkError(f"{where}: no unit holds that Greek word")
+        before = [list(x) for x in unit]
+        for n, word in row["words"]:
+            if n < 0 or group["words"][n * 4:n * 4 + 4] != word_hash(word):
+                raise WordLinkError(f"{where}: English word {n} is not “{word}”")
+            for k in (1, 2, 3):
+                unit[k] = [w for w in unit[k] if w != n]
+            if row["to"] != "none":
+                k = ("lit", "loose", "sup").index(row["to"]) + 1
+                unit[k] = sorted([*unit[k], n])
+        if unit == before:
+            raise WordLinkError(f"{where}: changes nothing")
+    return {**source, "groups": list(groups.values())}
+
+
 def _same(form: str) -> str:
     """A form with its sigmas levelled: a corrected final sigma is the same word."""
     return form.replace("ς", "σ")
@@ -190,10 +231,19 @@ def emit_word_links(*, work_id: str, out_dir: Path, source_dir: Path | None = No
     """Write <out_dir>/word-links/ for every cleared translation of the work, then check what was written."""
     reports = []
     for path in sorted(((source_dir or SOURCE_DIR) / work_id).glob("*.json")):
+        if path.stem.endswith("-corrections"):
+            if not path.with_name(path.name.replace("-corrections", "")).exists():
+                raise WordLinkError(f"{path.name}: corrections to nothing")
+            continue
         source = json.loads(path.read_text(encoding="utf-8"))
         if (source["work"], source["translation"]) != (work_id, path.stem) or (work_id, path.stem) not in CLEARED:
             raise WordLinkError(f"{path.name}: not cleared for word links")
         slot = CLEARED[(work_id, path.stem)]
+        fixes = path.with_name(f"{path.stem}-corrections.json")
+        rows = []
+        if fixes.exists():
+            file = json.loads(fixes.read_text(encoding="utf-8"))
+            rows, source = file["corrections"], apply_corrections(source, file)
         dest = out_dir / "word-links"
         dest.mkdir(exist_ok=True)
         for n in sorted({g["book"] for g in source["groups"]}):
@@ -206,7 +256,8 @@ def emit_word_links(*, work_id: str, out_dir: Path, source_dir: Path | None = No
             if rep["checked"] != rep["kept"]:
                 raise WordLinkError(f"{file.name}: {rep['checked']} links checked, {rep['kept']} written")
             reports.append(rep)
-            print(f"  word links {work_id} {path.stem} book {n}: {rep['kept']} of {rep['links']} links kept, "
+            rep["corrections"] = sum(r["book"] == n for r in rows)
+            print(f"  word links {work_id} {path.stem} book {n}: {rep['corrections']} corrections; {rep['kept']} of {rep['links']} links kept, "
                   f"{rep['moved']} of them moved, {rep['dropped']} dropped; {rep['checked']} checked"
                   + (f" ({'; '.join(rep['changed'])})" if rep["changed"] else ""))
     return reports
