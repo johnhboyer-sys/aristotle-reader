@@ -51,7 +51,7 @@ def test_1029b_opens_on_line_3_and_chapter_4_on_line_1(meta):
     assert _at(c, 5) == "to that which is more knowable;"
     assert _at(c, 10) == "nothing of reality. But yet one"
     assert _at(c, 1) == "Since at the start we distinguished"
-    assert _at(c, 15) == "For being you is not being"          # as before the move was declared
+    assert _at(c, 15) == "being musical, since you are not"
     [line1] = [t for t in c["bekker"] if t["n"] == 1]
     assert c["markers"] == [{"kind": "section", "n": "4", "offset": line1["offset"]}]
     assert meta.chunk["1029a"]["text"].endswith("so that we must look first among these.")
@@ -67,9 +67,10 @@ def test_1070a20_stands_between_10_and_15(meta):
 
 
 def test_no_english_word_is_lost_doubled_or_moved(meta):
-    built = " ".join(c["text"] for c in meta.english["chunks"]).split()
-    source = " ".join(meta.prose[k] for k in sorted(meta.prose)).split()
-    assert len(source) > 100_000
+    # Without spaces: a column may begin inside a pair joined by a hyphen that stands for a dash.
+    built = "".join("".join(c["text"].split()) for c in meta.english["chunks"])
+    source = "".join("".join(meta.prose[k].split()) for k in sorted(meta.prose))
+    assert len(source) > 400_000
     assert built == source
 
 
@@ -284,7 +285,7 @@ def _built(work, *columns):
 def test_the_poetics_numbers_stand_in_fyfes_order():
     host, home = _built("Poet", "1455b", "1456a")
     assert host[-2][0] == "1455b30" and host[-1] == ("1456a10", "are bad at the")
-    assert home[0] == ("1456a1", "Ajax and Ixion; the") and home[1][0] == "1456a5"
+    assert home[0] == ("1456a1", "stories of Ajax and") and home[1][0] == "1456a5"
 
 
 def test_the_politics_numbers_stand_in_jowetts_order():
@@ -299,7 +300,7 @@ def test_the_physics_numbers_stand_where_the_translation_has_them():
     """Greek and English both move 227a7-10, to different places."""
     host, home = _built("Phys", "226b", "227a")
     assert [r for r, _ in host][-3:] == ["226b30", "227a7", "226b35"]
-    assert host[-2][1] == "Now every change implies"
+    assert host[-2][1] == "(Now every change implies"
     assert home[:3] == [("227a1", "there is nothing of"), ("227a5", "for one is not"), ("227a10", "The 'continuous' is a")]
 
 

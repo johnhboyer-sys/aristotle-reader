@@ -8,7 +8,8 @@ belong to that line: `anchor_cuts` breaks the column there and the heading
 follows. In two (755b1, 673b1) the translator opens the chapter a column later
 than our Greek; the lines before his heading are declared `into` the column
 before, at its end. In the last (EE 1241a1) he opens the chapter on the
-column's first word: `cut: true` breaks it there. Nothing here is switched on in a manifest.
+column's first word: `cut: true` breaks it there. The manifests' own flags are
+set aside, so each case says for itself what it needs.
 """
 
 from __future__ import annotations
@@ -30,6 +31,7 @@ PA = [{"bekker": "673a32", "at": "The purposes, then, for which the viscera"},
       {"bekker": "673b4", "at": "The viscera are enclosed each in a membrane", **BREAK}]
 GA_MOVE = {"column": "755b", "from": 1, "to": 1, "into": "755a"}
 PA_MOVE = {"column": "673b", "from": 1, "to": 3, "into": "673a"}
+OFF = {"anchor_cuts": False, "moved_lines": []}
 
 
 def _load(work):
@@ -51,7 +53,7 @@ def _build(works, tmp_path, work, entries, **flags):
     manifest, spine, chapters = works[work]
     path = tmp_path / "anchors.yaml"
     path.write_text(yaml.safe_dump(entries), encoding="utf-8")
-    cfg = {**manifest.data["english"]["primary"], "anchors": str(path), **flags}
+    cfg = {**manifest.data["english"]["primary"], **OFF, "anchors": str(path), **flags}
     eng = stage1_archive.build_english(manifest, spine, chapters, cfg)
     prose = stage1_archive._load_prose(cfg)
     assert " ".join(c["text"] for c in eng["chunks"]).split() \
@@ -120,7 +122,7 @@ def test_such_a_break_undeclared_still_stops_the_build(works, tmp_path):
 
 def test_the_flag_off_changes_nothing(works, tmp_path):
     manifest, spine, chapters = works["GA"]
-    cfg = manifest.data["english"]["primary"]
+    cfg = {**manifest.data["english"]["primary"], **OFF}
     live = stage1_archive.build_english(manifest, spine, chapters, cfg)
     off = _build(works, tmp_path, "GA", GA)
     assert {c: k["text"] for c, k in off.items()} == {k["column"]: k["text"] for k in live["chunks"]}
