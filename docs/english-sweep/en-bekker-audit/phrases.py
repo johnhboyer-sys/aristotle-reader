@@ -11,6 +11,9 @@ if NAME == 'ostwald':
     prose, *_, titles = stage1_ostwald.parse_ostwald(Path('sources/ostwald/ostwald-ethics.md')); stage1_ostwald.renumber_by_book(prose, titles, {})
 elif NAME == 'peters':
     prose = stage1_archive._load_prose(next(c for c in Manifest.for_work('EN', public=True).data['english']['overlays'] if c['id'] == 'peters'))
+elif NAME == 'rackham':
+    from aristotle_pipeline import stage1_perseus
+    prose = stage1_perseus.chapter_prose(Path('sources') / Manifest.for_work('EN', public=True).data['work']['english_source'], 'section', 'book')
 else:
     from aristotle_pipeline.align.reference import default_target
     prose = default_target('EN')[1]

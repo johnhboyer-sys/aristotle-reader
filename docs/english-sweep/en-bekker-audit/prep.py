@@ -21,6 +21,14 @@ END0, END1 = END, re.compile("[\\s)\\]\"'\u201d\u2019\u00bb\u203a>]*[.\u00b7\u03
 PUNCT = re.compile(r"[.;:,?!—–\n(\"“‘]"); STRONG = re.compile(r"[.;:?!—–\n]")
 class O: pass
 cases, rows, chapters, STRAY = {}, [], {}, {}; dots = collections.Counter()
+SHIFT = {}
+if RAC:      # books V and VIII begin at line 3 of their column, and the site spaces their chapter 1 some 26 words into his first sentence: the text starts at his first word
+    import shutil
+    shutil.copytree(f'{a.dist}/EN', f'{a.out}/dist/EN', dirs_exist_ok=True); DIST = f'{a.out}/dist/'
+    for b in range(1, 11):
+        f = f'{DIST}EN/book-{b:02d}.json'; J_ = L(f); s0 = J_['segments'][0]; c0 = s0['chapterStarts'][0]; assert c0['chapter'] == '1'
+        if c0['engOffset']: SHIFT[b] = len(WRE.findall(s0['english']['text'][:c0['engOffset']])); c0['engOffset'] = 0; json.dump(J_, open(f, 'w', encoding='utf-8'), ensure_ascii=False)
+    print('chapter 1 moved to the first word, words put back:', SHIFT)
 def stems():
     for b in range(1, 11):
         if RAC:
@@ -36,9 +44,10 @@ def units_of(b, chs, n):
         out, base = [], 0
         for c in chs:
             f = f'{a.out}/_one.json'; subprocess.run([sys.executable, '-I', f'{PROD}/cut.py', f'{DIST}EN/book-{b:02d}.json', f, '--chapters', c, '--slot', 'english', '--translator', 'x'], check=True, capture_output=True); one = L(f); os.remove(f)
+            base += SHIFT.get(b, 0) if c == '1' else 0; back = SHIFT.get(b, 0) if c == '1' else 0
             for k in range(1, len(one['parts']) + 1):
                 for u in L(f'{PROD}/fable/out/EN-{b:02d}-{int(c):02d}-english-p{k}-opus.json')['units']: out.append(dict(u, **{x: [w + base for w in u[x]] for x in ('lit', 'loose', 'sup')}))
-            base += len(one['words'])
+            base += len(one['words']) - back
         return out
     if OST and b == 1 and chs[0] in '345':                      # I.3-5 were linked before the production run; ids carry the column's letter only
         pg = {'3': ('1095a', '1094b'), '4': ('1095a', '1095b'), '5': ('1096a', '1095b')}[chs[0]]; f = f'{WH}/test-i{chs[0]}/out6-i{chs[0]}-claude-opus-5-5.json'
