@@ -10,7 +10,7 @@ Nothing live has changed. Each work's folder has `anchors-proposed.yaml` (the pr
 ## What was left out, and what was kept
 
 - **The Constitution of Athens is left out.** Its 298 numbers are chapter and section numbers from Kenyon's margin, not Bekker lines, so there is no printed line for R1-R7 to work on.
-- **On Plants is kept.** Its Greek has Bekker's lines, and every line has word links. But Forster's English often departs from this Greek, and seems to follow the Latin. Its places are the least sure of the fourteen (see the end checks).
+- **On Plants is kept.** Its Greek has Bekker's lines, and every line has word links. But Forster's English often departs from this Greek, and seems to follow the Latin. **Its places are only a fair guess:** the English follows the Latin, not this Greek. It was left out of the second reading below.
 - Chapters 2, 10 and 12 of On Marvellous Things Heard are in Latin on the site. Their numbers stand on the Latin words.
 
 ## Result
@@ -36,21 +36,21 @@ Nothing live has changed. Each work's folder has `anchors-proposed.yaml` (the pr
 
 | Work | compared | same word | 1-2 words | 3-5 | 6-11 | over 11 | furthest |
 |---|---|---|---|---|---|---|---|
-| Problems | 1736 | 313 | 392 | 511 | 416 | 104 | 122 |
-| Rhetoric to Alexander | 470 | 48 | 94 | 149 | 136 | 43 | 35 |
+| Problems | 1736 | 313 | 393 | 511 | 415 | 104 | 122 |
+| Rhetoric to Alexander | 470 | 48 | 94 | 151 | 134 | 43 | 35 |
 | Economics | 171 | 77 | 25 | 22 | 9 | 38 | 115 |
-| Mechanics | 207 | 105 | 38 | 23 | 21 | 20 | 36 |
-| Physiognomonics | 150 | 67 | 28 | 21 | 11 | 23 | 132 |
-| On Marvellous Things Heard | 318 | 222 | 36 | 30 | 18 | 12 | 66 |
+| Mechanics | 207 | 105 | 38 | 23 | 22 | 19 | 36 |
+| Physiognomonics | 150 | 67 | 29 | 20 | 11 | 23 | 132 |
+| On Marvellous Things Heard | 318 | 221 | 36 | 31 | 18 | 12 | 66 |
 | On Plants | 266 | 27 | 63 | 67 | 69 | 40 | 91 |
 | On Virtues and Vices | 42 | 28 | 7 | 2 | 2 | 3 | 20 |
-| Melissus, Xenophanes, Gorgias | 106 | 49 | 17 | 19 | 9 | 12 | 40 |
-| On Colours | 121 | 56 | 21 | 17 | 10 | 17 | 113 |
+| Melissus, Xenophanes, Gorgias | 106 | 50 | 17 | 18 | 9 | 12 | 40 |
+| On Colours | 121 | 56 | 21 | 18 | 9 | 17 | 113 |
 | On Things Heard | 85 | 41 | 19 | 14 | 4 | 7 | 32 |
 | On Indivisible Lines | 112 | 12 | 17 | 15 | 30 | 38 | 34 |
 | On Breath | 80 | 11 | 13 | 20 | 28 | 8 | 17 |
 | The Winds | 12 | 4 | 3 | 3 | 2 | 0 | 8 |
-| **All** | 3876 | 1060 | 773 | 913 | 765 | 365 | 132 |
+| **All** | 3876 | 1060 | 775 | 915 | 762 | 364 | 132 |
 
 **Against the live site, column starts only**
 
@@ -96,24 +96,25 @@ Nothing live has changed. Each work's folder has `anchors-proposed.yaml` (the pr
 
 | Work | R1 | R3 | R4 | R5 | R6 | R7 |
 |---|---|---|---|---|---|---|
-| Problems | 59 of 1198 | 42 of 210 | 11 of 41 | 1 of 18 | 5 of 90 | 19 of 183 |
-| Rhetoric to Alexander | 27 of 261 | 17 of 53 | 11 of 31 | 2 of 12 | 4 of 40 | 6 of 73 |
+| Problems | 62 of 1198 | 42 of 210 | 11 of 41 | 1 of 18 | 6 of 90 | 23 of 183 |
+| Rhetoric to Alexander | 28 of 261 | 17 of 53 | 11 of 31 | 2 of 12 | 4 of 40 | 6 of 73 |
 | Economics | 4 of 118 | 1 of 22 | 1 of 4 | 0 of 1 | 2 of 9 | 3 of 18 |
-| Mechanics | 6 of 139 | 2 of 22 | 2 of 11 | 0 of 7 | 2 of 10 | 2 of 22 |
-| Physiognomonics | 6 of 101 | 4 of 20 | 1 of 3 | 0 of 2 | 3 of 12 | 1 of 13 |
-| On Marvellous Things Heard | 7 of 223 | 5 of 34 | 0 of 7 | 0 of 0 | 3 of 39 | 1 of 22 |
+| Mechanics | 6 of 139 | 2 of 22 | 2 of 11 | 0 of 7 | 3 of 10 | 2 of 22 |
+| Physiognomonics | 6 of 101 | 4 of 20 | 1 of 3 | 0 of 2 | 3 of 12 | 2 of 13 |
+| On Marvellous Things Heard | 8 of 223 | 5 of 34 | 0 of 7 | 0 of 0 | 3 of 39 | 1 of 22 |
 | On Plants | 5 of 199 | 5 of 30 | 0 of 2 | 0 of 0 | 0 of 8 | 4 of 25 |
 | On Virtues and Vices | 0 of 34 | 1 of 4 | 0 of 0 | 0 of 1 | 0 of 1 | 0 of 4 |
-| Melissus, Xenophanes, Gorgias | 5 of 69 | 1 of 13 | 1 of 4 | 0 of 3 | 0 of 4 | 5 of 12 |
-| On Colours | 13 of 75 | 9 of 18 | 3 of 8 | 1 of 3 | 0 of 11 | 3 of 12 |
+| Melissus, Xenophanes, Gorgias | 5 of 69 | 1 of 13 | 1 of 4 | 0 of 3 | 0 of 4 | 6 of 12 |
+| On Colours | 14 of 75 | 9 of 18 | 3 of 8 | 1 of 3 | 0 of 11 | 3 of 12 |
 | On Things Heard | 5 of 49 | 3 of 10 | 0 of 1 | 0 of 0 | 0 of 6 | 1 of 20 |
 | On Indivisible Lines | 3 of 66 | 3 of 9 | 0 of 2 | 0 of 2 | 5 of 12 | 4 of 19 |
 | On Breath | 1 of 50 | 1 of 12 | 1 of 3 | 1 of 3 | 0 of 6 | 0 of 6 |
 | The Winds | 0 of 8 | 0 of 2 | 0 of 0 | 0 of 0 | 0 of 1 | 0 of 1 |
-| **All** | 141 of 2590 (5%) | 94 of 459 (20%) | 31 of 117 (26%) | 5 of 52 (10%) | 24 of 249 (10%) | 49 of 430 (11%) |
+| **All** | 147 of 2590 (6%) | 94 of 459 (20%) | 31 of 117 (26%) | 5 of 52 (10%) | 26 of 249 (10%) | 55 of 430 (13%) |
 
+Each end check was drawn before the last extra readings of its work came in, and is scored against the places as they stood before the disputed numbers were read again. The two models were not given the same numbers.
 
-Each end check was drawn before the last extra readings of its work came in, and is scored against the final places. The two models were not given the same numbers.
+**The disputed numbers have since been read again by both models** (`../bekker-dispute-check-2/`): 22 of these works' numbers moved, and the files and the other tables here have them. In a fresh sample after that, the second model was apart on 0 of 60 in the Problems, 2 of 60 in the Rhetoric to Alexander and 2 of 60 over the short works.
 
 ## Why so many move
 
@@ -132,7 +133,7 @@ Each end check was drawn before the last extra readings of its work came in, and
 
 ## The rule's word and the readers' word
 
-`BOTH-WORDS.md` lists every number where a sentence or clause rule (R3, R4, R5, R6) and the readers' own sense of the line stand over two words apart: 111 for R3, 59 for R4, 16 for R5, 19 for R6. It says which of the
+`BOTH-WORDS.md` lists every number where a sentence or clause rule (R3, R4, R5, R6) and the readers' own sense of the line stand over two words apart: 111 for R3, 59 for R4, 16 for R5, 21 for R6. It says which of the
 two the file has. As with GA and HA, R3 gives way only where both blind readers turned it down and agreed on another word. No cards were made.
 
 Three columns open at a line other than 1: Rhetoric to Alexander 1420b5, Plants 815b10, Virtues and Vices 1249b26. The readers' packets did not mark them as column starts, so **R3 was not used there**; they are placed by the other rules.

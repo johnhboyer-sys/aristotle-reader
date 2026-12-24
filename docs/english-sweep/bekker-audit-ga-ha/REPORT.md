@@ -22,12 +22,14 @@ Nothing live has changed. The proposals are `GA/anchors-proposed.yaml` and `HA/a
 
 | | compared | same word | 1-2 words | 3-5 | 6-11 | over 11 | furthest |
 |---|---|---|---|---|---|---|---|
-| Generation of Animals | 1,193 | 589 | 200 | 144 | 99 | 161 | 444 |
+| Generation of Animals | 1,192 | 589 | 199 | 147 | 98 | 159 | 444 |
 | its column starts | 143 | 11 | 6 | 8 | 22 | 96 | 146 |
-| History of Animals | 2,233 | 1,198 | 323 | 250 | 218 | 244 | 101 |
+| History of Animals | 2,233 | 1,197 | 323 | 249 | 221 | 243 | 101 |
 | its column starts | 290 | 17 | 25 | 29 | 62 | 157 | 101 |
 
-404 numbers of the Generation and 712 of the History move by more than two words.
+404 numbers of the Generation and 713 of the History move by more than two words.
+
+**Since then the disputed numbers have been read again by both models** (`../bekker-dispute-check-2/`): 8 of the Generation's and 10 of the History's moved, and the files and the table above have them. The tables below are from before. In a fresh sample after that, the second model was apart on 2 of 60 in the Generation (both column starts) and 1 of 60 in the History.
 
 **Against the script** (R1-R7 on the word links, every Greek stop ending a sentence): Generation, 1,201 compared; the script is overturned by over two words as below. `script_full_stop_only` in `result.json` has the
 other count.
