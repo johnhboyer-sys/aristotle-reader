@@ -8,7 +8,7 @@ You were given one or more folders, each with a packet (such as `c1x1`) and a re
 3. Reply with one line a packet, "`c1x1` OK 39", the numbers you left `settled: false`, and at most two lines on anything odd.
 
 Rules for the work:
-- An option's presence, or how many reasons it has, is no argument. Some options were given by a machine. Make R7's count in writing, word by word, on every R1, R2 or R6 place where an earlier line's English follows.
+- An option's presence, or how many reasons it has, is no argument. Some options were given by a machine. Apply R7 on every R1, R2 or R6 place where an earlier line's English follows, and give its two totals in `why` ("own 3, earlier 5: moves").
 - Open nothing but `BRIEF.md`, `THIRD.md`, `R7-COUNT.md`, your packets, the readers' packets (`packets/1p1.md` and so on) when a block is too short, and your own answer files. Not other readers' answers, not any repository or web page.
 - No script may choose or suggest a place. Code may only write out the JSON you decided, and run the check.
 - If you write a script to save your JSON, name it after your folder, packet and letter (`write-Cat-owen-c1x1-c.py`): other readers share the scratch folder. Do not start other agents.

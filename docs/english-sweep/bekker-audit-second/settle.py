@@ -9,6 +9,7 @@ from state import load, status, tally, WORKS
 from check import low, agrees
 K, AU, RD, SRC = sys.argv[1:5]; w_ = WORKS[K]; T, BK, V, J = load(K, AU, RD); stage1_archive.SOURCES_DIR = Path(SRC)
 FIX = json.load(open(f'{H}/later.json')).get(K, {}) if os.path.exists(f'{H}/later.json') else {}       # {number: {i or words, rule, why, how}}: set by hand, each with its reason
+BREAKS = json.load(open(f'{H}/later.json')).get('_breaks', {}).get(K, {})          # a column that opens on a line without a number: its page break
 NOTE = re.compile(r"\[\^[^\]]+\]|\[\[[^\]]+\]\]|\[\s*\d+\s*\]"); WRE = re.compile(r"[A-Za-z’'-]+")
 prose = {f'{b}.{c}': t for (b, c), t in stage1_archive._load_prose({'dir': w_['dir'], 'books': w_['books'], 'chapter_marker': w_['marker']}).items()}; pos = {}
 for b, bk in BK.items():
@@ -46,7 +47,13 @@ for b, bk in BK.items():
     for l, x, *_ in bk['greek']: firsts.setdefault(col(l), l)
     for c_, l in list(firsts.items())[1:]:
         if not re.fullmatch(r'\d+[ab]1', l):
+            if l in BREAKS: continue
             r1 = next((r['n'] for r in rows if col(r['n']) == c_), None); print('  column opens below line 1:', c_, l, 'first number', r1); OPENS.add(r1)
+def phrase(k, o):
+    w = prose[k][o:].split()
+    for m in range(6, 90):
+        at = ' '.join(w[:m]); hits = [q for q, s in flat.items() for _ in range(s.count(at))]
+        if len(hits) == 1 or m >= len(w): return at, hits
 flat = {k: re.sub(r'\s+', ' ', t) for k, t in prose.items()}; out = []
 for r in rows:
     k = r['chapter']; t = prose[k]; o = pos[k][r['i']] + r['half']
@@ -62,6 +69,9 @@ for r in rows:
             if sum(s.count(at) for s in flat.values()) == 1: r['early'] = e; print('  phrase starts', e, 'early:', r['n'], at); break
         else: bad.append(f"{r['n']}: no phrase found once: {' '.join(w[:12])}")
     r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n' + ('  cut: true\n' if r['n'] in OPENS else ''))
+for n, x in BREAKS.items():
+    W = BK[x['book']]['words']; s = x['w'].split(); at = [i for i in range(len(W)) if W[i:i + len(s)] == s]; assert len(at) == 1, x; c = next(c for c in reversed(BK[x['book']]['base']) if BK[x['book']]['base'][c] <= at[0]); p_, h_ = phrase(f"{x['book']}.{c}", pos[f"{x['book']}.{c}"][at[0] - BK[x['book']]['base'][c]]); assert len(h_) == 1
+    q = next(i for i, r in enumerate(rows) if col(r['n']) == col(n)); assert ab(rows[q]) > at[0] > ab(rows[q - 1]); out.insert(q, f'- bekker: "{n}"\n  at: {json.dumps(p_, ensure_ascii=False)}\n  cut: true\n  number: false\n')
 os.makedirs(f'{H}/{K}', exist_ok=True); json.dump(rows, open(f'{H}/{K}/result.json', 'w'), ensure_ascii=False, indent=0)
 open(f'{H}/{K}/anchors-proposed.yaml', 'w').write(f"# PROPOSED places for the Bekker numbers of {w_['who']}'s {w_['title']} (audit of 2026-12-24, docs/english-sweep/bekker-audit-second). Nothing reads this file.\n" + ''.join(out))
 print(K, len(rows), 'numbers;', len(bad), 'faults'); [print('  FAULT', x) for x in bad]
