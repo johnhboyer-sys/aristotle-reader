@@ -93,7 +93,7 @@ def test_readings_settled_on_the_page_image():
 
 def test_anchors_are_forsters_margin_in_order():
     entries = yaml.safe_load((SRC / "anchors.yaml").read_text(encoding="utf-8"))
-    assert len(entries) == 266
+    assert len(entries) == 265
     text = _text()
     pos, last = -1, (0, "", 0)
     for e in entries:
@@ -104,12 +104,10 @@ def test_anchors_are_forsters_margin_in_order():
         last = cite
         hits = [h.start() for h in re.finditer(r"\s+".join(map(re.escape, e["at"].split())), text)]
         assert len(hits) == 1, e
-        if e["bekker"] == "827a10":     # Forster prints it before 827a3; the manifest declares the move
-            assert hits[0] < pos, e
-            continue
         assert hits[0] > pos, e
         pos = hits[0]
     cites = [e["bekker"] for e in entries]
-    assert "827a10" in cites
+    # Forster prints 827a10 before 827a3: it waits for claude/ross-moved-lines (docs/bekker-rehearsal/files.yaml).
+    assert "827a10" not in cites
     # Column labels stand as each column's first Berlin line: 815b opens at 10.
     assert cites[:7] == ["815a10", "815a15", "815a20", "815a25", "815a30", "815a35", "815b10"]

@@ -1,5 +1,4 @@
 import type { Segment } from './data';
-import { lineIndex } from './moved-lines';
 import type { TranslationRef } from './works';
 
 export interface ColumnRow {
@@ -27,7 +26,7 @@ export function rowGroups(segments: Segment[], shownIds: string[], translations:
       a.beforeLine - b.beforeLine || a.wordIndex - b.wordIndex);
     const first = starts[0];
     const continuation = !first || first.engOffset > 0 || first.wordIndex > 0 ||
-      lineIndex(seg.greek, first.beforeLine) > 0;
+      seg.greek.some(l => l.n < first.beforeLine);
     const rows = [...(continuation ? [null] : []), ...starts];
     for (const [blockIndex, start] of rows.entries()) {
       if (start) chapter = start.chapter;

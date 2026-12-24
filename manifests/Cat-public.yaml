@@ -62,8 +62,6 @@ english:
       name: "O. F. Owen (Bohn, 1853)"
       model: archive
       dir: "cat-owen"
-      anchors: "cat-owen/anchors.yaml"
-      anchor_cuts: true   # the anchors file places the column starts too
       books: 1
       chapter_marker: part
 

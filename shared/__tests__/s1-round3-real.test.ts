@@ -45,7 +45,7 @@ it.skipIf(!dataPresent)('renders real Bekker pairings and merges translation row
  page.unmount();
  page = await real('e=virtue&w=EN&ctx=1');
  const english = page.container.querySelector('a.inst-ref[href*="loc=1095b:25"]')!.closest('li')!;
- expect(english.querySelector('.inst-pair[lang="grc"]')?.textContent).toContain('ἀρετ'); // the Greek for the hit itself, now that Rackham's numbers stand on their lines
+ expect(english.querySelector('.inst-pair[lang="grc"]')?.textContent).toContain(seg.greek.find((l: any) => l.n === 28).text.split(' ')[0]);
  expect(english.querySelector('.inst-pair[lang="grc"]')?.textContent).not.toContain(seg.greek[0].text);
  // S4a (ruling 18): one translation's English at a time, a switch for each
  // translation with hits here; each, shown, holds its hit.

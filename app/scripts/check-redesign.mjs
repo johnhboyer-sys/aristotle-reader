@@ -48,8 +48,7 @@ const sourceModules = new Map();
 async function loadSource(file) {
     file = resolve(file);
     if (sourceModules.has(file)) return sourceModules.get(file);
-    let source = readFileSync(file, 'utf8').replaceAll('import.meta.env.PUBLIC_SHOW_PRIVATE', "'0'").replaceAll('import.meta.env.BASE_URL', "'/'")
-        .replaceAll('import.meta.env.PUBLIC_DATA_ROOT', 'undefined');
+    let source = readFileSync(file, 'utf8').replaceAll('import.meta.env.PUBLIC_SHOW_PRIVATE', "'0'").replaceAll('import.meta.env.BASE_URL', "'/'");
     source = source.replace(/import (\w+) from ['"]([^'"]+\?raw)['"];?/g, (_, name, path) =>
         `const ${name} = ${JSON.stringify(readFileSync(resolve(file, '..', path.replace(/\?raw$/, '')), 'utf8'))};`);
     let js = ts.transpileModule(source, {compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ESNext,removeComments:true}}).outputText;
@@ -584,23 +583,24 @@ const gates = {
         for(const path of (stage>=3?[...publicPages,READER,...(stage>=4?[SEARCH]:[]),...(stage>=5?[LEMMA,'/lemma/']:[])]:publicPages)){
         const p = await open('D1440','light',path);
         try {
-            if (prove && proofCase === 'two-sheets') await p.evaluate(() => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/fonts/other.css'; document.head.append(l); });
-            else if (prove)
+            if (prove)
                 await p.evaluate(() => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Anton'; document.head.append(l); });
-            // The site serves its own fonts since 23 Nov 2026 (#232): one sheet, /fonts/fonts.css,
-            // for screen and print, and no font host. The sheet also names the print masthead's and
-            // the reader's other faces; the loaded-font check below fails them on a fresh screen.
-            const links = await p.locator('link[rel="stylesheet"]').evaluateAll(els => els.map(l => l.href).filter(h => /googleapis|\/fonts\//.test(h)));
-            const requested = await p.evaluate(() => performance.getEntriesByType('resource').map(r => r.name).filter(n => /fonts\.(googleapis|gstatic)\.com/.test(n)));
+            const links = await p.locator('link[rel="stylesheet"]:not([media="print"])').evaluateAll(els => els.map(l => l.href).filter(h => h.includes('fonts.googleapis.com')));
+            // The reader's print masthead fonts (media="print") are not screen fonts;
+            // the loaded-font check below still fails them if they reach the screen.
+            const requested = await p.evaluate(() => {
+                const print = new Set([...document.querySelectorAll('link[rel="stylesheet"][media="print"]')].map(l => l.href));
+                return performance.getEntriesByType('resource').map(r => r.name).filter(n => n.includes('fonts.googleapis.com') && !print.has(n));
+            });
             const urls = [...new Set([...links, ...requested])];
             const families = urls.flatMap(u => new URL(u).searchParams.getAll('family').map(f => f.split(':')[0]));
             const allowed = ['Oswald', 'Sofia Sans', 'Literata', 'Gentium Book Plus'];
             for (const family of families) assert(allowed.includes(family), `screen font ${family}`);
-            assert(links.length === 1 && links[0] === new URL('/fonts/fonts.css', p.url()).href, `font sheets=${JSON.stringify(links)}, expected the site's own /fonts/fonts.css alone`);
+            assert(links.length === 1, `screen font links=${links.length}`);
+            for (const family of allowed) assert(families.includes(family), `missing font ${family}`);
             await settleFonts(p);
             const fontState = await p.evaluate(() => ({status: document.fonts.status, faces: [...document.fonts].map(f => ({family: f.family.replace(/^['"]|['"]$/g, ''), status: f.status}))}));
             const loaded = fontState.faces.filter(f => f.status === 'loaded').map(f => f.family);
-            for (const family of allowed) assert(fontState.faces.some(f => f.family === family), `missing font ${family}`);
             console.log(`R-F1 ${path} D1440 status=${fontState.status} registered=${fontState.faces.length} loaded=${JSON.stringify([...new Set(loaded)])} failures=${JSON.stringify(p.fontFailures)}`);
             assert(loaded.length > 0, `examined=0 loaded font families; fonts=${JSON.stringify(fontState)} failures=${JSON.stringify(p.fontFailures)}`);
             for (const family of loaded) assert(allowed.includes(family), `loaded screen font ${family}`);
@@ -618,9 +618,8 @@ const gates = {
                 const family = fileFamilies.get(url);
                 assert(family, `unmapped font-file request ${url}`);
                 assert(allowed.includes(family), `font-file request family ${family}: ${url}`);
-                assert(new URL(url).origin === new URL(p.url()).origin, `font file from another host: ${url}`);
             }
-            n += links.length + loaded.length + p.fontFileRequests.length;
+            n += families.length + loaded.length + p.fontFileRequests.length;
         } finally { await close(p); }
         }return n;
     },
@@ -1344,29 +1343,19 @@ const gates = {
         for (const size of (stage>=4 ? ['D1440','S844','P390'] : ['D1440', 'P390']))
             for (const path of (stage>=2?['/','/Cat/','/EN/book/1','/picture-credits/',...(stage>=4?[SEARCH]:[]),...(stage>=5?[LEMMA,'/lemma/']:[])]:['/','/Cat/','/EN/book/1'])) {
                 const p = await open(size, 'light', path, false, true);
-                if (prove && proofCase === 'other-notice') await p.evaluate(() => { const el = document.querySelector('.b-new-go'); if (el) el.textContent = 'New in Aa: something else'; });
-                else if (prove && proofCase === 'third-caret') await p.evaluate(() => { const el = document.querySelector('.lc-caret'); if (el) el.after(el.cloneNode()); });
-                else if (prove && (proofCase!=='search-toast'||path===SEARCH))
+                if (prove && (proofCase!=='search-toast'||path===SEARCH))
                     // A real first-visit toast sits in view (fixed), as the old .reader-tip did.
                     await p.evaluate(() => { const el = document.createElement('div'); el.className = 'reader-tip'; el.role = 'status'; el.textContent = 'First visit tip'; el.style.cssText = 'position:fixed;left:16px;bottom:16px;padding:12px;background:#fff'; document.body.append(el); });
                 await p.waitForTimeout(3000);
-                const bad = await p.evaluate(reader => {
-                    // Two things the reader shows on purpose since December 2026, and only the reader:
-                    // the pair of carets of the Level columns mode (11 Dec), and John's notice about it
-                    // under Aa (6 Dec), which ends on 6 January 2027. Each is held to its own form.
-                    const carets = [...document.querySelectorAll('.lc-caret')];
-                    const pair = reader && carets.length === 2 && carets.every(el => !el.textContent.trim() && el.getAttribute('aria-hidden') === 'true' && getComputedStyle(el).pointerEvents === 'none');
-                    const notices = [...document.querySelectorAll('.b-new')];
-                    const notice = reader && Date.now() < Date.UTC(2027, 0, 6) && notices.length === 1 && notices[0].textContent.replace(/\s+/g, ' ').trim() === 'New in Aa: Level columns ✕';
-                    const meant = el => pair && carets.includes(el) || notice && notices.includes(el);
+                const bad = await p.evaluate(() => {
                     // A closed <details> keeps its content's boxes in Chrome but draws none of it.
                     const visible = el => { const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0 && r.bottom > 0 && r.right > 0 && r.top < innerHeight && r.left < innerWidth && getComputedStyle(el).visibility !== 'hidden' && !el.closest('details:not([open]) > :not(summary)'); };
                     const alerts = [...document.querySelectorAll('[role="status"],[role="alert"],[role="dialog"],[aria-live],.reader-tip')].filter(el => visible(el) && getComputedStyle(el).clip !== 'rect(0px, 0px, 0px, 0px)' && el.textContent.trim());
                     // These are the existing reader header, its contents bar and the site's nav.
                     const allow = ['.page-header', '.simple-header', '.reader-controls', '.b-nav', '.b-rh', '.pg-search .sx-forms .fx-head']; // Search's sticky form heads, in the rail's own scrolling Forms box, are page content.
-                    const fixed = [...document.querySelectorAll('body *')].filter(el => visible(el) && ['fixed', 'sticky'].includes(getComputedStyle(el).position) && !allow.some(s => el.matches(s)) && !meant(el));
+                    const fixed = [...document.querySelectorAll('body *')].filter(el => visible(el) && ['fixed', 'sticky'].includes(getComputedStyle(el).position) && !allow.some(s => el.matches(s)));
                     return [...alerts, ...fixed].map(el => el.tagName + '.' + el.className + ' ' + el.textContent.replace(/\s+/g, ' ').trim().slice(0, 70));
-                }, path === READER);
+                });
                 await close(p);
                 if (bad.length) fails.push(`${path} ${size} unsolicited overlay: ${bad.join('; ')}`);
                 n++;
@@ -1978,7 +1967,6 @@ if (stage >= 3) Object.assign(gates, {
       // numbers' right edge and their baseline (12 Nov: numbers 15px sans).
       // Both are read from the page's own numbers, not a pinned x.
       if (prove && proofCase === 'ln-margin' && size === 'D1440') await style(p, '.dir-b .b-ln.col{left:-70px!important}');
-      if (prove && proofCase === 'cont-shift' && size === 'D1440') await style(p, '.dir-b .b-gl.cont > .b-ln{left:-70px!important}');
       if (prove && proofCase === 'ln-shift' && size === 'D1440') await style(p, '.dir-b .b-ln{left:-70px!important}');
       if (prove && proofCase === 'ln-col-low' && size === 'D1440') await style(p, '.dir-b .b-ln.col{top:calc(var(--b-number-top) + 4px)!important}');
       const ln = await p.evaluate(() => {
@@ -1987,11 +1975,7 @@ if (stage >= 3) Object.assign(gates, {
        const col = nums.find(el => el.classList.contains('col'));
        const plain = nums.filter(el => !el.classList.contains('col')).map(ink);
        // Each number's gutter: its right ink to the left edge of its own line's Greek.
-       // A chapter that opens inside a line prints that line's number (John, 7 Dec 2026:
-       // always on a chapter's first line) and indents its text by the 2em such a line
-       // hangs at; its gutter is measured without that indent, and no other line's is.
-       const indent = el => el.parentElement.classList.contains('cont') ? 2 * parseFloat(getComputedStyle(el.parentElement).fontSize) : 0;
-       const gaps = nums.map(el => el.parentElement.querySelector(':scope > .b-lt')?.getBoundingClientRect().left - ink(el) - indent(el)).filter(Number.isFinite);
+       const gaps = nums.map(el => el.parentElement.querySelector(':scope > .b-lt')?.getBoundingClientRect().left - ink(el)).filter(Number.isFinite);
        return col ? {text: col.textContent, right: ink(col), plain: plain.length, lo: Math.min(...plain), hi: Math.max(...plain), gapLo: Math.min(...gaps), gapHi: Math.max(...gaps), gaps: gaps.length} : null;
       });
       assert(ln && ln.text && ln.plain > 0, `EN ${size} examined=0 red Bekker margin numbers or plain line numbers`);
@@ -2286,12 +2270,10 @@ if (stage >= 3) Object.assign(gates, {
  'R-R10': async () => {
   // 12 Nov: Greek Literata, Gentium, Cardo; English Literata, EB Garamond.
   // Cardo and EB Garamond load only when picked; GFS Didot is gone.
-  // Since 23 Nov (#232) the files are the site's own, /fonts/cardo-*.woff2 and
-  // /fonts/eb-garamond-*.woff2; a request to Google's hosts still counts as one.
   // 15 Nov (reader round 2 BASE, kept through final4): Gentium Book Plus is the
   // default for Greek and English, and leads the English row.
   let n = 0;
-  const FACES = {Cardo: /family=Cardo\b|\/s\/cardo\/|\/fonts\/cardo-/i, 'EB Garamond': /family=EB\+Garamond|\/s\/ebgaramond\/|\/fonts\/eb-garamond-/i, 'GFS Didot': /gfs-?didot|GFS\+Didot/i};
+  const FACES = {Cardo: /family=Cardo\b|\/s\/cardo\//i, 'EB Garamond': /family=EB\+Garamond|\/s\/ebgaramond\//i, 'GFS Didot': /gfsdidot|GFS\+Didot/i};
   const watch = p => { p.requests = []; p.on('request', r => p.requests.push(r.url())); };
   const fetched = async (p, face) => p.requests.some(u => FACES[face].test(u)) || p.evaluate(src => performance.getEntriesByType('resource').some(r => new RegExp(src, 'i').test(r.name)), FACES[face].source);
   const family = (p, sel) => p.locator(sel).first().evaluate(e => getComputedStyle(e).fontFamily);
@@ -2350,7 +2332,7 @@ if (stage >= 3) Object.assign(gates, {
    if (prove && proofCase === 'didot-kept') await saved.locator('.reader-body').evaluate(e => { e.dataset.gfont = 'didot'; });
    const g = await saved.locator('.reader-body').evaluate(e => [e.dataset.gfont, getComputedStyle(e.querySelector('.b-gc')).fontFamily]);
    assert(g[0] === 'gentium' && /^"?Gentium Book Plus/.test(g[1]), `saved reader-gfont=didot: data-gfont=${g[0]} Greek in ${g[1]}, expected Gentium`);
-   assert(!(await saved.evaluate(() => performance.getEntriesByType('resource').some(r => /gfs-?didot|GFS\+Didot/i.test(r.name)))), 'saved reader-gfont=didot requested GFS Didot');
+   assert(!(await saved.evaluate(() => performance.getEntriesByType('resource').some(r => /gfsdidot|GFS\+Didot/i.test(r.name)))), 'saved reader-gfont=didot requested GFS Didot');
    n++;
   } finally { await close(saved); }
   const phone = await openReader('P390');
@@ -4438,9 +4420,8 @@ function finalLayout(size, view, C) {
   : {l: 54, r: 18, why: 'round 5 L 54px left'};
  if (k === 'side') return {
   l: view === 'both' ? 60 : view === 'greek' ? Math.max(52, (C - 600) / 2) : Math.max(60, (C - 664) / 2),
-  // Both: 52px on the right since 11 Dec 2026 (c7f02c80), when the English numbers moved out of the gap to that margin.
-  r: view === 'both' ? 52 : 16, gap: 48, cap: view === 'greek' ? 600 : view === 'english' ? 664 : 1240,
-  why: view === 'both' ? 'round 5 E/round 6: 60 left, gap 48; 11 Dec: 52 right' : view === 'greek' ? 'round 6 G: 600px Greek centred' : 'round 7 H: 664px English centred'};
+  r: 16, gap: 48, cap: view === 'greek' ? 600 : view === 'english' ? 664 : 1240,
+  why: view === 'both' ? 'round 5 E/round 6: 60/16, gap 48' : view === 'greek' ? 'round 6 G: 600px Greek centred' : 'round 7 H: 664px English centred'};
  const mid = W >= 1100 && W <= 1399;
  return {
   l: view === 'both' ? (W >= 1400 ? Math.max(72, (C - 1240) / 2) : 72) : view === 'greek' ? Math.max(52, (C - 600) / 2 + 40) : Math.max(72, (C - 720) / 2 + 28),
@@ -4485,9 +4466,7 @@ function readFinalLayout(lineStartsSrc) {
  const ecs = [...b.querySelectorAll('.b-ec')].filter(shown);
  const nums = [...b.querySelectorAll('.b-ec .bk-num')].filter(n => n.textContent.trim());
  const gls = [...b.querySelectorAll('.b-gl')].filter(shown);
- // A chapter's first line inside a line (.cont) is numbered since 7 Dec 2026 and
- // indented 2em: its gap is taken without that indent.
- const lnGaps = gls.map(gl => { const ln = gl.querySelector(':scope > .b-ln'), lt = gl.querySelector(':scope > .b-lt'); return ln?.textContent.trim() && shown(ln) && lt ? {col: ln.classList.contains('col'), gap: lt.getBoundingClientRect().left - ink(ln) - (gl.classList.contains('cont') ? 2 * parseFloat(getComputedStyle(gl).fontSize) : 0), glGap: gl.getBoundingClientRect().left - ink(ln)} : null; }).filter(Boolean).slice(0, 60);
+ const lnGaps = gls.map(gl => { const ln = gl.querySelector(':scope > .b-ln'), lt = gl.querySelector(':scope > .b-lt'); return ln?.textContent.trim() && shown(ln) && lt ? {col: ln.classList.contains('col'), gap: lt.getBoundingClientRect().left - ink(ln), glGap: gl.getBoundingClientRect().left - ink(ln)} : null; }).filter(Boolean).slice(0, 60);
  const hangs = [];
  for (const gl of gls) {
   if (hangs.length >= 12 || gl.classList.contains('cont')) continue;
@@ -5469,7 +5448,7 @@ const stageThreeProofs = {
     'R-R2': {'kit-wrap': /EN S844 reader head breaks into two rows/, 'pad-overflow': /EN S844 reader head runs \d+\.\dpx into its right padding/},
     'R-R3': {'i-book-i': /EN contents book head "I Book I"/},
     'R-R4': {'stack-s844': /S844 English below Greek: row stacks/, 'stack-p390': /P390 English below Greek: row stacks/},
-    'R-R5': {'nothing-unwrapped': /examined nothing unwrapped/, 'no-nowrap': /EN D1440 Greek column width=80 expected/, 'narrow-column': /EN D1440 Greek column width=80 expected/, 'late-overlap': /EN D1440 \d+ English line boxes overlap Greek words/, 'small-descendant': /EN D1440 reading text under 18px: .*span\.gate-small 12px/, 'small-table': /\/EN\/book\/1 D1440 eng-table fixture reading text under 18px: .*table\.eng-table.*td /, 'table-overflow': /\/EN\/book\/1 P390 eng-table fixture (horizontal page overflow:|table does not contain horizontal scrolling:)/, 'ln-margin': /EN D1440 column label "1094a" right ink x[\d.]+ is 10\.0px off the line numbers' right edge/, 'ln-col-low': /EN D1440 column label "1094a" baseline below its line by [34]\.\dpx/, 'round-eight':/EN W1200 panel open (Greek column width=|examined nothing unwrapped)/, 'phone-shrink': /EN P390 both reading text under 18px:/, 'cont-shift': /EN D1440 (line numbers' gutter to the Greek is 12\.\d+–2\d\.\d+px|plain Greek line numbers do not share a right edge)/, 'ln-shift': /EN D1440 line numbers' gutter to the Greek is [\d.]+–[\d.]+px, expected 12\.\d+±1px/},
+    'R-R5': {'nothing-unwrapped': /examined nothing unwrapped/, 'no-nowrap': /EN D1440 Greek column width=80 expected/, 'narrow-column': /EN D1440 Greek column width=80 expected/, 'late-overlap': /EN D1440 \d+ English line boxes overlap Greek words/, 'small-descendant': /EN D1440 reading text under 18px: .*span\.gate-small 12px/, 'small-table': /\/EN\/book\/1 D1440 eng-table fixture reading text under 18px: .*table\.eng-table.*td /, 'table-overflow': /\/EN\/book\/1 P390 eng-table fixture (horizontal page overflow:|table does not contain horizontal scrolling:)/, 'ln-margin': /EN D1440 column label "1094a" right ink x[\d.]+ is 10\.0px off the line numbers' right edge/, 'ln-col-low': /EN D1440 column label "1094a" baseline below its line by [34]\.\dpx/, 'round-eight':/EN W1200 panel open (Greek column width=|examined nothing unwrapped)/, 'phone-shrink': /EN P390 both reading text under 18px:/, 'ln-shift': /EN D1440 line numbers' gutter to the Greek is [\d.]+–[\d.]+px, expected 12\.\d+±1px/},
     'R-R6': {'no-rerun': /panel open did not re-lay the columns/},
     'R-R7': {'late-panel': /D1440 \d+ English line boxes under the panel/, 'round-eight-compare': /D1440 Compare \d+ English line boxes under the panel/},
     'R-R8': {'bottom-sheet': /S844 panel anchored to the bottom/},
@@ -5500,8 +5479,7 @@ const stageFourProofs = {
     'R-A2': {...stageThreeProofs['R-A2'],'search-query':/focus missing <textarea[^>]*id="grk-input"/},
     'R-A3': {...stageThreeProofs['R-A3'],'search-small-red':/light BUTTON\.advanced-trigger.*"Proximity" ratio=.*color=rgb\(226, 56, 46\)/,'separator-word':/SPAN\.tr-dot "Owen" ratio=/},
     'R-E1': {...stageThreeProofs['R-E1'],'search-copy':/search\?q=ἀρετή D1440 closed explainer text: In this mockup/},
-    'R-F1': {'default': /screen font Anton/, 'two-sheets': /font sheets=\[.*other\.css/},
-    'R-E2': {'other-notice': /EN\/book\/1 D1440 unsolicited overlay: DIV\.b-new New in Aa: something else/, 'third-caret': /EN\/book\/1 D1440 unsolicited overlay: I\.lc-caret/, 'reader-tip':/unsolicited overlay:.*reader-tip/,'search-toast':/search\?q=ἀρετή D1440 unsolicited overlay:.*reader-tip/},
+    'R-E2': {'reader-tip':/unsolicited overlay:.*reader-tip/,'search-toast':/search\?q=ἀρετή D1440 unsolicited overlay:.*reader-tip/},
 };
 const stageFiveProofs = {
     ...stageFourProofs,

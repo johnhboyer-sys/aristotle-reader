@@ -51,8 +51,6 @@ english:
     name: "E. S. Forster (Oxford, 1913)"
     model: archive
     dir: "plant-forster"
-    moved_lines:
-      - { column: "827a", from: 10, to: 11, before: 3 }
     books: 2
     chapter_marker: part
     anchors: "plant-forster/anchors.yaml"   # Forster's margin numbers, read from the scans

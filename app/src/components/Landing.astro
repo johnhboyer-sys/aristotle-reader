@@ -255,7 +255,6 @@ const breadcrumbLd = Astro.site
     import { initPosters } from '../lib/poster-fit';
     import { resumeFor } from '@shared/lib/resume';
     import { parseBekker } from '@shared/lib/data';
-    import { tailChapter } from '@shared/lib/moved-lines';
     initPosters();
     // Phone furniture lives in the client so desktop markup stays unchanged.
     const phoneBand = matchMedia('(max-width: 960px)');
@@ -343,8 +342,7 @@ const breadcrumbLd = Astro.site
       const book = Math.max(1,Math.min(labels.length,saved.book));
       const ref = saved.cite ? parseBekker(saved.cite) : null;
       const index = (column: string,line: number) => Number(column.slice(0,-1))*100000+(column.endsWith('b')?10000:0)+line;
-      const list = chapters[String(book)] || [];
-      const chapter = ref ? tailChapter<any>(list, ref.column, ref.line) ?? [...list].reverse().find(c => {
+      const chapter = ref ? [...(chapters[String(book)] || [])].reverse().find(c => {
         const endText = String(c.bekker).split(/[–—]/).pop()!.trim();
         const end = parseBekker(/^\d+[ab]\d/.test(endText) ? endText : `${c.column}${endText}`);
         return end && index(c.column,Number(c.line)) <= index(ref.column,ref.line) && index(ref.column,ref.line) <= index(end.column,end.line);

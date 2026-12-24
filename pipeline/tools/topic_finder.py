@@ -113,7 +113,7 @@ def build_book_units(work: str, book: int, book_doc: dict, chapters: list[dict],
         if t:
             seg_starts.append((base, col))
         for a in eng.get("bekker") or []:
-            anchors.append((base + a["offset"], a.get("column", col), a["n"], bool(a.get("real", True))))
+            anchors.append((base + a["offset"], col, a["n"], bool(a.get("real", True))))
         for m in eng.get("markers") or []:
             marker_cuts.add(base + m["offset"])
         text += t

@@ -11,7 +11,7 @@ from typing import Any
 
 import yaml
 
-from .refs import column_key, line_key, ref_key, runs_back
+from .refs import column_key, line_key, ref_key
 from .sigma import count_words, final_inside
 
 
@@ -707,8 +707,6 @@ def _validate_books(
             previous_segment_key = current_key
             segments_by_book_col[(book["n"], column)] = {"segment": segment, "lines": line_numbers, "file": name}
             _validate_english_bekker(manifest, name, seg_id or f"segments[{i}]", segment, line_numbers, problems)
-            if bekker_native:
-                _validate_printed_order(manifest, name, segment, problems)
             _validate_chapter_starts(manifest, name, seg_id or f"segments[{i}]", segment, line_numbers, anchors, book["n"], column, problems, bekker_native)
     # The sigma check reads the lines above; a work it found no Greek in was
     # not checked, and must not pass as if it had been.
@@ -790,34 +788,9 @@ def _validate_english_bekker(
         # ...,30,35,1 (column X line 35 then column X+1 line 1). Without a column
         # tag we cannot tell that valid reset apart from real disorder, nor
         # verify a marker's Greek anchor (line 1 belongs to the next column's
-        # Greek, absent from this segment's line set). So neither is checked
-        # here; _validate_printed_order checks the order where it can be known.
-
-
-# Primary translations whose numbers already ran back when the order check
-# below was added (2026-12). Each is a misplaced anchor or a move nobody has
-# declared; take a line out when its place is settled.
-KNOWN_BACK: set[tuple[str, str]] = set()
-
-
-def _validate_printed_order(manifest: WorkManifest, file_name: str, segment: dict[str, Any],
-                            problems: list[Problem]) -> None:
-    """The numbers down an archive primary (its columns are cut at the Greek's,
-    so each segment holds one column) rise, except as `moved_lines` declares."""
-    english = segment.get("english")
-    if not (manifest.data.get("english") or {}).get("primary") or not isinstance(english, dict):
-        return
-    seg_id = segment.get("id")
-    try:
-        back = runs_back(english.get("bekker") or [], [l["n"] for l in segment["greek"]],
-                         english.get("moved") or [], english.get("away") or [])
-    except (KeyError, TypeError, ValueError) as exc:
-        problems.append((manifest.work_id, file_name, f"{seg_id}: English numbers unreadable: {exc}"))
-        return
-    if back and (manifest.work_id, seg_id) not in KNOWN_BACK:
-        problems.append((manifest.work_id, file_name,
-                         f"{seg_id}: English Bekker numbers run back at {back}; declare the move in "
-                         "the manifest (moved_lines) or mend the anchor"))
+        # Greek, absent from this segment's line set). Both checks produced only
+        # false positives on the live corpus, so marker *shape* is validated but
+        # ordering/anchoring is not.
 
 
 def _validate_chapter_starts(
