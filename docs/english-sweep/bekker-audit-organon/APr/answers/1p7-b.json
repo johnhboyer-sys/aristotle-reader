@@ -1,0 +1,419 @@
+[
+ {
+  "n": "41b6",
+  "i": 0,
+  "w": "Further in every syllogism",
+  "rule": "R1",
+  "why": "opens the chapter: Eti te en hapanti",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b10",
+  "i": 57,
+  "w": "If one should claim",
+  "rule": "R1",
+  "why": "ei axioseien opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b15",
+  "i": 142,
+  "w": "Suppose the lines A",
+  "rule": "R7",
+  "why": "R1 is 'the angles at the base' (131); own 5 (the angles at the base), earlier 6 (of an isosceles triangle are equal): moves; R5 fails, only 6 earlier words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b20",
+  "i": 234,
+  "w": "the remainders E and F",
+  "rule": "R1",
+  "why": "isas einai tas loipas; the clause starts here",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b25",
+  "i": 308,
+  "w": "if the conclusion is",
+  "rule": "R1",
+  "why": "ean men; 'consequently' is hoste of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b30",
+  "i": 361,
+  "w": "being affirmative or negative",
+  "rule": "R1",
+  "why": "einai; 'in' is toi of the line before; R7 own 3, earlier 1: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b35",
+  "i": 423,
+  "w": "of the ways that",
+  "rule": "R1",
+  "why": "ton eiremenon tropon",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b36",
+  "i": 0,
+  "w": "It is clear too",
+  "rule": "R1",
+  "why": "delon de kai opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b40",
+  "i": 63,
+  "w": "nothing prevents there being",
+  "rule": "R1",
+  "why": "ouden is the earliest of the opening words; R7 own 5 (nothing prevents there being, same), earlier 4 (several middles for the): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a1",
+  "i": 80,
+  "w": "one but several syllogisms",
+  "rule": "R3",
+  "why": "sentence runs 73-83; 6/10 x 11 = 6.6, so 73+7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a5",
+  "i": 137,
+  "w": "the conclusions are many",
+  "rule": "R1",
+  "why": "ta sumperasmata; 'for' is gar of the line before; R7 own 3, earlier 1",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a10",
+  "i": 215,
+  "w": "as whole to part",
+  "rule": "R1",
+  "why": "to men hos holon",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a15",
+  "i": 290,
+  "w": "But if C and D",
+  "rule": "R7",
+  "why": "R1 is 'the syllogism' (279); own 4 (the syllogism will have), earlier 7 (A and B for its sole premisses): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a20",
+  "i": 372,
+  "w": "we saw to be",
+  "rule": "R5",
+  "why": "three words close the sentence, over 8 earlier words follow; sentence 333-376, 21/24 x 44 = 38.5, so 333+39",
+  "free": false,
+  "objection": {
+   "i": 377,
+   "w": "But if iii the",
+   "why": "the fraction falls inside 'in the sense which we saw to be possible', all of the line before; the line's next clause starts at 'But if'"
+  }
+ },
+ {
+  "n": "42a25",
+  "i": 449,
+  "w": "not E but some",
+  "rule": "R1",
+  "why": "me to E",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a30",
+  "i": 517,
+  "w": "the original proposition",
+  "rule": "R1",
+  "why": "tou ex arches; clause opens with 'and' of the line before, so no R6",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a35",
+  "i": 575,
+  "w": "to perfect the syllogisms",
+  "rule": "R1",
+  "why": "pros ten teleiosin",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a40",
+  "i": 628,
+  "w": "its thesis",
+  "rule": "R1",
+  "why": "thesin, the last word, with its article",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b1",
+  "i": 630,
+  "w": "If then syllogisms are",
+  "rule": "R3",
+  "why": "0/20: first word of the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b5",
+  "i": 676,
+  "w": "But whenever a conclusion",
+  "rule": "R6",
+  "why": "hotan is 'whenever'; the clause opens with 'But' (de), same line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b10",
+  "i": 747,
+  "w": "than the terms related",
+  "rule": "R1",
+  "why": "ton horon, genitive of comparison",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b15",
+  "i": 817,
+  "w": "the premisses were",
+  "rule": "R1",
+  "why": "hai men artiai; 'since' is epei of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b20",
+  "i": 875,
+  "w": "for the conclusion is",
+  "rule": "R6",
+  "why": "R1 is 'not' (880); 'for the conclusion is drawn' (gar, poiei sumperasma) is this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b25",
+  "i": 951,
+  "w": "Consequently the conclusions will",
+  "rule": "R7",
+  "why": "R1 is 'a syllogism' (945); own 2, earlier 4 (will not be constructed): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b27",
+  "i": 0,
+  "w": "Since we understand the",
+  "rule": "R1",
+  "why": "epei opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b30",
+  "i": 46,
+  "w": "For that which is",
+  "rule": "R6",
+  "why": "R1 is 'in many figures' (51); 'For', 'is concluded' before it are this line's (gar, perainomenon)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b35",
+  "i": 109,
+  "w": "through the first in",
+  "rule": "R1",
+  "why": "dia men tou protou",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b40",
+  "i": 162,
+  "w": "in the second",
+  "rule": "R4",
+  "why": "'in the third' comes after 'in two moods' and 'in three moods'; sentence 145-170, 21/32 x 26 = 17",
+  "free": false,
+  "objection": {
+   "i": 159,
+   "w": "in two moods in",
+   "why": "the fraction falls on 'in the second', of the line before; the line's own words begin at 'in two moods'"
+  }
+ },
+ {
+  "n": "43a1",
+  "i": 172,
+  "w": "is clear then that",
+  "rule": "R3",
+  "why": "sentence 171-187; 1/12 x 17 = 1.4, so 171+1",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43a5",
+  "i": 220,
+  "w": "all the figures",
+  "rule": "R1",
+  "why": "hapasi tois schemasi; 'in' is en of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43a10",
+  "i": 282,
+  "w": "for proof is possible",
+  "rule": "R6",
+  "why": "R1 is 'in more figures' (286); the clause opens with 'for' (gar), the rest supplied",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43a15",
+  "i": 360,
+  "w": "it is easier to",
+  "rule": "R1",
+  "why": "esti; R7 own 3 (it is easier), earlier 2 (to refute): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43a20",
+  "i": 4,
+  "w": "how we may ourselves",
+  "rule": "R1",
+  "why": "pos; 'We must now state' is lekteon, two lines later",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "We must now state",
+   "why": "the line opens the chapter, and the rule passes over its opening words"
+  }
+ },
+ {
+  "n": "43a25",
+  "i": 54,
+  "w": "Of all the things",
+  "rule": "R1",
+  "why": "hapanton opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43a30",
+  "i": 111,
+  "w": "nothing prior is predicated",
+  "rule": "R1",
+  "why": "alla proteron ou; 'but' is de of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43a35",
+  "i": 168,
+  "w": "for we sometimes say",
+  "rule": "R6",
+  "why": "phamen is 'we say'; the clause opens with 'for' (gar), same line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43a40",
+  "i": 238,
+  "w": "individuals be predicated",
+  "rule": "R1",
+  "why": "kath' hekasta; 'Neither' is oude of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b1",
+  "i": 287,
+  "w": "We must select the",
+  "rule": "R3",
+  "why": "0/40: first word of the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b5",
+  "i": 336,
+  "w": "cannot belong to it",
+  "rule": "R1",
+  "why": "endechetai autoi huparchein",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b10",
+  "i": 400,
+  "w": "the supply a man",
+  "rule": "R1",
+  "why": "euporei tis; R7 own 5 (the supply a man has), earlier 2 (of these): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b15",
+  "i": 475,
+  "w": "it is uncertain whether",
+  "rule": "R1",
+  "why": "adelon ei katholou",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b20",
+  "i": 548,
+  "w": "for the other statement",
+  "rule": "R1",
+  "why": "kai gar achreston thateron",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b25",
+  "i": 612,
+  "w": "the subordinate term",
+  "rule": "R1",
+  "why": "toutois; 'in dealing with' is en of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b30",
+  "i": 700,
+  "w": "e.g. take as subjects",
+  "rule": "R1",
+  "why": "hoion",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b35",
+  "i": 761,
+  "w": "from premisses which obtain",
+  "rule": "R1",
+  "why": "ek ton hos epi to polu protaseon",
+  "free": false,
+  "objection": null
+ }
+]

@@ -1,0 +1,424 @@
+[
+ {
+  "n": "41b6",
+  "i": 0,
+  "w": "Further in every syllogism",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b10",
+  "i": 57,
+  "w": "If one should claim",
+  "rule": "R1",
+  "why": "εἰ μὲν οὖν ἀξιώσειεν opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b15",
+  "i": 142,
+  "w": "Suppose the lines A",
+  "rule": "R7",
+  "why": "from 'the angles at the base' own 5, earlier 6 (of an isosceles triangle are equal): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b20",
+  "i": 234,
+  "w": "the remainders E and",
+  "rule": "R1",
+  "why": "ἴσας εἶναι τὰς λοιπάς, the remainders are equal",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b25",
+  "i": 308,
+  "w": "if the conclusion is",
+  "rule": "R1",
+  "why": "ἐὰν μὲν ᾖ τὸ συμπέρασμα; 'consequently' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b30",
+  "i": 360,
+  "w": "in being affirmative or",
+  "rule": "R1",
+  "why": "εἶναι = being, with its preposition; own 4, earlier 1 (affirmative)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b35",
+  "i": 423,
+  "w": "of the ways that",
+  "rule": "R2",
+  "why": "τῶν εἰρημένων τρόπων ends the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b36",
+  "i": 0,
+  "w": "It is clear too",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b40",
+  "i": 63,
+  "w": "nothing prevents there being",
+  "rule": "R2",
+  "why": "οὐδὲν εἶναι κωλύει ends the sentence; own 6, earlier 4: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a1",
+  "i": 80,
+  "w": "one but several syllogisms",
+  "rule": "R3",
+  "why": "6/10 of words 73 to 83",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a5",
+  "i": 137,
+  "w": "the conclusions are many",
+  "rule": "R1",
+  "why": "τὰ συμπεράσματα ἐστιν; own 3, earlier 1",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a10",
+  "i": 215,
+  "w": "as whole to part",
+  "rule": "R1",
+  "why": "ὡς ὅλον, ὡς μέρος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a15",
+  "i": 290,
+  "w": "But if C and",
+  "rule": "R7",
+  "why": "from 'the syllogism will have' own 4, earlier 7 (A and B for its sole premisses): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a20",
+  "i": 372,
+  "w": "we saw to be",
+  "rule": "R5",
+  "why": "three words close the sentence, 14 earlier words follow 'happens'; 21/24 of words 333 to 376",
+  "free": false,
+  "objection": {
+   "i": 377,
+   "w": "But if iii the",
+   "why": "the fraction falls inside the line before (ὡς ἐνεδέχετο); the line's next clause, εἰ δ' ἄλλο τι, begins here"
+  }
+ },
+ {
+  "n": "42a25",
+  "i": 449,
+  "w": "not E but some",
+  "rule": "R1",
+  "why": "μὴ τὸ Ε ἀλλ' ἄλλο τι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a30",
+  "i": 517,
+  "w": "the original proposition",
+  "rule": "R2",
+  "why": "τοῦ ἐξ ἀρχῆς ends the sentence; no earlier words after it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a35",
+  "i": 575,
+  "w": "to perfect the syllogisms",
+  "rule": "R2",
+  "why": "πρὸς τὴν τελείωσιν τῶν συλλογισμῶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42a40",
+  "i": 628,
+  "w": "its thesis",
+  "rule": "R2",
+  "why": "θέσιν is the whole line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b1",
+  "i": 630,
+  "w": "If then syllogisms are",
+  "rule": "R3",
+  "why": "0/20, the sentence's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b5",
+  "i": 676,
+  "w": "But whenever a conclusion",
+  "rule": "R1",
+  "why": "ὅταν δέ opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b10",
+  "i": 747,
+  "w": "than the terms related",
+  "rule": "R2",
+  "why": "τῶν ὅρων, genitive of comparison",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b15",
+  "i": 817,
+  "w": "the premisses were as",
+  "rule": "R1",
+  "why": "αἱ μὲν ἄρτιαι; 'Consequently since' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b20",
+  "i": 875,
+  "w": "for the conclusion is",
+  "rule": "R6",
+  "why": "R1 is 'not in relation'; the clause opens with γάρ and ποιεῖ συμπέρασμα, this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b25",
+  "i": 951,
+  "w": "Consequently the conclusions will",
+  "rule": "R7",
+  "why": "from 'a syllogism' own 2, earlier 4 (will not be constructed): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b27",
+  "i": 0,
+  "w": "Since we understand the",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b30",
+  "i": 46,
+  "w": "For that which is",
+  "rule": "R6",
+  "why": "R1 is 'in many figures'; clause opens with γάρ and περαινόμενον, this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b35",
+  "i": 109,
+  "w": "through the first in",
+  "rule": "R1",
+  "why": "διὰ μὲν τοῦ πρώτου μοναχῶς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b40",
+  "i": 162,
+  "w": "in the second in",
+  "rule": "R4",
+  "why": "'in the third' comes after 'in two moods' and 'in three moods'; 21/32 of words 145 to 170",
+  "free": false,
+  "objection": {
+   "i": 159,
+   "w": "in two moods in",
+   "why": "the fraction falls on ἐν τῷ μέσῳ of the line before; the line's own ἐν τῷ μὲν διχῶς begins here"
+  }
+ },
+ {
+  "n": "43a1",
+  "i": 172,
+  "w": "is clear then that",
+  "rule": "R3",
+  "why": "1/12 of words 171 to 187",
+  "free": false,
+  "objection": {
+   "i": 175,
+   "w": "that the universal affirmative",
+   "why": "the fraction falls inside 'It is clear' (φανερόν, the line before); ὅτι τὸ καθόλου begins here"
+  }
+ },
+ {
+  "n": "43a5",
+  "i": 219,
+  "w": "in all the figures",
+  "rule": "R1",
+  "why": "ἅπασι τοῖς σχήμασι with its preposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43a10",
+  "i": 282,
+  "w": "for proof is possible",
+  "rule": "R6",
+  "why": "R1 is 'in more figures'; clause opens with γάρ, this line's, then supplied words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43a15",
+  "i": 360,
+  "w": "it is easier to",
+  "rule": "R1",
+  "why": "ἐστί; own 3, earlier 2 (to refute): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43a20",
+  "i": 4,
+  "w": "how we may ourselves",
+  "rule": "R1",
+  "why": "πῶς δ' εὐπορήσομεν; the words before it are 43a22",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "We must now state",
+   "why": "the line opens the chapter, and the number would leave its first four words before it"
+  },
+  "moved": true
+ },
+ {
+  "n": "43a25",
+  "i": 54,
+  "w": "Of all the things",
+  "rule": "R1",
+  "why": "ἁπάντων δὴ τῶν ὄντων",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43a30",
+  "i": 111,
+  "w": "nothing prior is predicated",
+  "rule": "R1",
+  "why": "ἄλλα πρότερον οὐ; 'but' is δέ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43a35",
+  "i": 168,
+  "w": "for we sometimes say",
+  "rule": "R6",
+  "why": "φαμὲν γάρ ποτε, clause opens with this line's γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43a40",
+  "i": 238,
+  "w": "individuals be predicated of",
+  "rule": "R1",
+  "why": "καθ' ἕκαστα; 'Neither can' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b1",
+  "i": 287,
+  "w": "We must select the",
+  "rule": "R3",
+  "why": "0/40, the sentence's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b5",
+  "i": 336,
+  "w": "cannot belong to it",
+  "rule": "R2",
+  "why": "ἐνδέχεται αὐτῷ ὑπάρχειν ends the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b10",
+  "i": 400,
+  "w": "the supply a man",
+  "rule": "R1",
+  "why": "εὐπορῇ τις; own 5, earlier 2 (of these): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b15",
+  "i": 475,
+  "w": "it is uncertain whether",
+  "rule": "R1",
+  "why": "ἄδηλον εἰ καθόλου",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b20",
+  "i": 548,
+  "w": "for the other statement",
+  "rule": "R1",
+  "why": "καὶ γὰρ ἄχρηστον θάτερον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b25",
+  "i": 611,
+  "w": "with the subordinate term",
+  "rule": "R2",
+  "why": "τούτοις ends the clause, with its preposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b30",
+  "i": 700,
+  "w": "e.g. take as",
+  "rule": "R1",
+  "why": "οἷον ζῴῳ οἷς ἕπεται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "43b35",
+  "i": 761,
+  "w": "from premisses which obtain",
+  "rule": "R1",
+  "why": "ἐκ τῶν ὡς ἐπὶ τὸ πολὺ προτάσεων",
+  "free": false,
+  "objection": null
+ }
+]

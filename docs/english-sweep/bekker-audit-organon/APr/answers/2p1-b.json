@@ -1,0 +1,433 @@
+[
+ {
+  "n": "52b38",
+  "i": 4,
+  "w": "the number of the figures",
+  "rule": "R1",
+  "why": "ἐν πόσοις σχήμασι is 'the number of the figures'; the words before render διεληλύθαμεν, 53a3",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "We have already explained",
+   "why": "R1 passes over the chapter's opening words; the line opens the chapter"
+  }
+ },
+ {
+  "n": "52b40",
+  "i": 23,
+  "w": "further what we must",
+  "rule": "R1",
+  "why": "ἔτι δ' εἰς ποῖα opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53a1",
+  "i": 31,
+  "w": "and establishing propositions",
+  "rule": "R3",
+  "why": "25/47 of words 0-58 (59 words) gives 31",
+  "free": false,
+  "objection": {
+   "i": 34,
+   "w": "and how we should",
+   "why": "the fraction falls inside the line before; καὶ πῶς δεῖ ζητεῖν begins here"
+  }
+ },
+ {
+  "n": "53a5",
+  "i": 70,
+  "w": "give more than one",
+  "rule": "R7",
+  "why": "R1 is 'all' (66); own 1 (all), earlier 3 (the universal syllogisms): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53a10",
+  "i": 125,
+  "w": "e.g. if A has",
+  "rule": "R1",
+  "why": "οἷον εἰ τὸ Α",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53a15",
+  "i": 201,
+  "w": "This then is the",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53a20",
+  "i": 265,
+  "w": "the conclusion AB is",
+  "rule": "R1",
+  "why": "συμπέρασμα; own 2, earlier 1 (AB): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53a25",
+  "i": 338,
+  "w": "In the second figure",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53a30",
+  "i": 410,
+  "w": "And yet B does",
+  "rule": "R1",
+  "why": "καίτοι opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53a35",
+  "i": 471,
+  "w": "there will be no",
+  "rule": "R1",
+  "why": "οὐκ ἔσται comes first; own 5, earlier 4 (what is subordinate to): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53a40",
+  "i": 546,
+  "w": "but not through the",
+  "rule": "R1",
+  "why": "ἀλλ' οὐ διὰ τὸν προγεγενημένον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53b1",
+  "i": 569,
+  "w": "subordinate can be proved",
+  "rule": "R3",
+  "why": "8/30 of words 557-602 (46 words) gives 12",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53b4",
+  "i": 0,
+  "w": "It is possible for",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53b5",
+  "i": 6,
+  "w": "of the syllogism to",
+  "rule": "R1",
+  "why": "δι' ὧν ὁ συλλογισμός; own 3, earlier 3 (to be true): a tie stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53b10",
+  "i": 75,
+  "w": "why this is so",
+  "rule": "R1",
+  "why": "δι' ἣν δ' αἰτίαν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53b15",
+  "i": 144,
+  "w": "the same thing both",
+  "rule": "R1",
+  "why": "τὸ αὐτὸ ἅμα εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53b20",
+  "i": 215,
+  "w": "and two relations of",
+  "rule": "R6",
+  "why": "'two' is δύο; the clause opens with 'and' for this line's δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53b25",
+  "i": 297,
+  "w": "holds good of negative",
+  "rule": "R1",
+  "why": "ἔχει and στερητικῶν both in the first three; 'holds' comes first",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53b30",
+  "i": 361,
+  "w": "it does not matter",
+  "rule": "R2",
+  "why": "ὁποτερασοῦν finishes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53b35",
+  "i": 438,
+  "w": "for every man is",
+  "rule": "R6",
+  "why": "πᾶς is 'every'; the clause opens with 'for' for this line's γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "53b40",
+  "i": 499,
+  "w": "one term is taken",
+  "rule": "R1",
+  "why": "ᾧ μὲν … λάβῃ, 'one term is taken'; ὥστ' ἐάν is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54a1",
+  "i": 543,
+  "w": "A similar proof may",
+  "rule": "R3",
+  "why": "line opens the sentence, 0/10",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54a5",
+  "i": 599,
+  "w": "the contrary of the",
+  "rule": "R2",
+  "why": "ἐναντίαν finishes the clause before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54a10",
+  "i": 675,
+  "w": "belonged to none of",
+  "rule": "R1",
+  "why": "ὑπῆρχε; own 4, earlier 2 (to none): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54a15",
+  "i": 753,
+  "w": "since A belongs to",
+  "rule": "R1",
+  "why": "εἴπερ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54a20",
+  "i": 815,
+  "w": "to some B, and",
+  "rule": "R1",
+  "why": "Β τινί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54a25",
+  "i": 890,
+  "w": "to no C, and",
+  "rule": "R1",
+  "why": "τῷ δὲ Γ μηδενί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54a30",
+  "i": 963,
+  "w": "for nothing prevents A",
+  "rule": "R6",
+  "why": "οὐδέν is 'nothing'; the clause opens with 'for' for this line's γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54a35",
+  "i": 1033,
+  "w": "although the premiss BC",
+  "rule": "R6",
+  "why": "'is wholly false' is the opening; its clause is all this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54b1",
+  "i": 1097,
+  "w": "to the art of",
+  "rule": "R3",
+  "why": "9/12 of words 1081-1101 (21 words) gives 16",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54b5",
+  "i": 1147,
+  "w": "belonging to the whole",
+  "rule": "R1",
+  "why": "ὅλῳ ὑπάρχειν come first; own 4, earlier 3 (of B and): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54b10",
+  "i": 1221,
+  "w": "if the premiss AB",
+  "rule": "R1",
+  "why": "οὔσης τῆς Α Β προτάσεως",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54b15",
+  "i": 1294,
+  "w": "B, and B to",
+  "rule": "R2",
+  "why": "Β finishes the clause before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54b20",
+  "i": 1344,
+  "w": "and the other true",
+  "rule": "R7",
+  "why": "R1 is 'the first premiss' (1337); own 3, earlier 4 (is false in part): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54b25",
+  "i": 1406,
+  "w": "and animal as first",
+  "rule": "R6",
+  "why": "πρῶτον δὲ τὸ ζῷον; the clause opens with 'and' for this line's δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54b30",
+  "i": 1469,
+  "w": "B belongs to some",
+  "rule": "R1",
+  "why": "Β τινὶ τῷ Γ ὑπάρχειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "54b35",
+  "i": 1529,
+  "w": "If the premiss AB",
+  "rule": "R7",
+  "why": "R1 is 'the premiss' (1523); own 2, earlier 4 (AB is wholly false): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55a1",
+  "i": 1590,
+  "w": "C, the premiss AB",
+  "rule": "R3",
+  "why": "14/32 of words 1576-1607 (32 words) gives 14",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55a5",
+  "i": 1635,
+  "w": "is true, and the",
+  "rule": "R1",
+  "why": "ἀληθής",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55a10",
+  "i": 1703,
+  "w": "the conclusion will be",
+  "rule": "R1",
+  "why": "ἔσται τὸ συμπέρασμα; own 4, earlier 1 (true): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55a15",
+  "i": 1763,
+  "w": "belongs to no number",
+  "rule": "R1",
+  "why": "ἀριθμῷ οὐδενὶ ὑπάρχει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55a20",
+  "i": 1832,
+  "w": "and the premiss BC",
+  "rule": "R6",
+  "why": "the clause ψευδὴς δὲ καὶ ἡ Β Γ is all this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55a25",
+  "i": 1898,
+  "w": "If then it is",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55a30",
+  "i": 1959,
+  "w": "to no B and",
+  "rule": "R1",
+  "why": "Β μηδενί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55a35",
+  "i": 2024,
+  "w": "the conclusion will be",
+  "rule": "R1",
+  "why": "μὲν συμπέρασμα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55a40",
+  "i": 2084,
+  "w": "it is assumed that",
+  "rule": "R1",
+  "why": "ληφθείη",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55b1",
+  "i": 2101,
+  "w": "not belong to some",
+  "rule": "R3",
+  "why": "17/21 of words 2082-2105 (24 words) gives 19",
+  "free": false,
+  "objection": null
+ }
+]

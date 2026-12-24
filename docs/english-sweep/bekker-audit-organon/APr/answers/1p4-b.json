@@ -1,0 +1,486 @@
+[
+ {
+  "n": "32b38",
+  "i": 0,
+  "w": "Whenever A may possibly",
+  "rule": "R1",
+  "why": "line and chapter open together on Whenever",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32b40",
+  "i": 29,
+  "w": "This is clear from",
+  "rule": "R7",
+  "why": "opens on 'belong', but own 1 (belong), earlier 3 (to all C): moves to the next sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "33a1",
+  "i": 41,
+  "w": "that we explained 'to",
+  "rule": "R3",
+  "why": "column's first line: 35 + round(2/7 x 21) = 41",
+  "free": false,
+  "objection": {
+   "i": 44,
+   "w": "'to be possible for",
+   "why": "falls just short of the quoted phrase that renders the line's own opening (to be possible to belong to all)"
+  }
+ },
+ {
+  "n": "33a5",
+  "i": 113,
+  "w": "of those things which",
+  "rule": "R2",
+  "why": "opens by finishing the sentence: 'of those things which fall under B'; own 11, earlier 5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "33a10",
+  "i": 184,
+  "w": "it is possible also",
+  "rule": "R1",
+  "why": "'it is possible also' renders the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "33a15",
+  "i": 246,
+  "w": "B to none of",
+  "rule": "R1",
+  "why": "'B to none of the Cs'; 'and' belongs to the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "33a20",
+  "i": 297,
+  "w": "it is not perfect",
+  "rule": "R2",
+  "why": "'it is not perfect' finishes the previous clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "33a25",
+  "i": 355,
+  "w": "the definition of being",
+  "rule": "R2",
+  "why": "'the definition of being possible' finishes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "33a30",
+  "i": 427,
+  "w": "B may possibly not",
+  "rule": "R1",
+  "why": "'B may possibly not belong to some C'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "33a35",
+  "i": 487,
+  "w": "is particular the minor",
+  "rule": "R1",
+  "why": "'is particular' renders the opening; major belongs to the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "33a40",
+  "i": 533,
+  "w": "Let C be that",
+  "rule": "R6",
+  "why": "B stands at 539, but the clause opens with this line's 'Let C be'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "33b1",
+  "i": 549,
+  "w": "that A should belong-either",
+  "rule": "R3",
+  "why": "column's first line: 543 + round(4/31 x 45) = 549",
+  "free": false,
+  "objection": {
+   "i": 555,
+   "w": "or to none or",
+   "why": "the fraction falls in the English of the line before (possible that A should belong either to all); the line itself opens on 'or to none'"
+  }
+ },
+ {
+  "n": "33b5",
+  "i": 606,
+  "w": "is both possible for",
+  "rule": "R1",
+  "why": "'is both possible for none of the minor'; 'the major term' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "33b10",
+  "i": 680,
+  "w": "necessarily or possibly It",
+  "rule": "R1",
+  "why": "'necessarily or possibly' renders the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "33b15",
+  "i": 745,
+  "w": "to all the minor",
+  "rule": "R1",
+  "why": "'to all the minor' renders the opening words; as much of the line follows as precedes",
+  "free": false,
+  "objection": {
+   "i": 736,
+   "w": "it is both necessary",
+   "why": "the words from 'it is both necessary that the major' are already this line's (the major, necessary); the R1 word passes over them"
+  }
+ },
+ {
+  "n": "33b20",
+  "i": 796,
+  "w": "figure whether they are",
+  "rule": "R2",
+  "why": "'figure' finishes the phrase begun in the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "33b25",
+  "i": 0,
+  "w": "If one premiss is",
+  "rule": "R1",
+  "why": "line and chapter open together",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "33b30",
+  "i": 50,
+  "w": "not possibility according to",
+  "rule": "R1",
+  "why": "'not possibility according to the definition'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "33b35",
+  "i": 111,
+  "w": "and A is possible",
+  "rule": "R7",
+  "why": "opens on C, but own 1 (C), earlier 3 (falls under B): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "33b40",
+  "i": 160,
+  "w": "belongs to no C",
+  "rule": "R2",
+  "why": "'belongs to no C' closes the sentence; nothing of the line follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34a1",
+  "i": 164,
+  "w": "It is clear that",
+  "rule": "R3",
+  "why": "column's first line, opening its sentence: fraction 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34a5",
+  "i": 214,
+  "w": "the premisses assumed First",
+  "rule": "R2",
+  "why": "'the premisses' finishes the previous sentence; own 2, earlier 1",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34a10",
+  "i": 278,
+  "w": "could not happen and",
+  "rule": "R1",
+  "why": "'could not happen' renders the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34a15",
+  "i": 348,
+  "w": "other spheres in which",
+  "rule": "R2",
+  "why": "'other' renders the first word; the words after it are the line's own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34a20",
+  "i": 426,
+  "w": "C is predicated of",
+  "rule": "R1",
+  "why": "'C is predicated of D'; 'For if' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34a25",
+  "i": 491,
+  "w": "Since this is proved",
+  "rule": "R1",
+  "why": "'Since this is proved' opens the paragraph",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34a30",
+  "i": 553,
+  "w": "B's being is the",
+  "rule": "R1",
+  "why": "'B's being is the consequence of A's being' renders the opening words; 'if' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34a35",
+  "i": 610,
+  "w": "and B be possible",
+  "rule": "R1",
+  "why": "'and B be possible for all C'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34a40",
+  "i": 673,
+  "w": "for a syllogism is",
+  "rule": "R1",
+  "why": "'for a syllogism' renders the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34b1",
+  "i": 702,
+  "w": "possible for all C",
+  "rule": "R3",
+  "why": "column's first line: 695 + round(5/8 x 11) = 702",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34b5",
+  "i": 750,
+  "w": "is possible for all",
+  "rule": "R1",
+  "why": "'is possible ... B'; own 3, earlier 2 (for all): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34b10",
+  "i": 818,
+  "w": "since if the premiss",
+  "rule": "R1",
+  "why": "'since' renders the first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34b15",
+  "i": 881,
+  "w": "the minor 'man' The",
+  "rule": "R1",
+  "why": "'the minor man' renders the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34b20",
+  "i": 929,
+  "w": "assume that A belongs",
+  "rule": "R1",
+  "why": "'assume' renders the first word; 'and' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34b25",
+  "i": 987,
+  "w": "the third figure but",
+  "rule": "R2",
+  "why": "'the third figure' finishes the previous clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34b30",
+  "i": 1060,
+  "w": "that A necessarily belongs",
+  "rule": "R1",
+  "why": "'that A ... belongs to some C' renders the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34b35",
+  "i": 1112,
+  "w": "intelligent thing is a",
+  "rule": "R2",
+  "why": "'intelligent' renders the first word; 'for no' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "34b40",
+  "i": 1166,
+  "w": "but B is possible",
+  "rule": "R1",
+  "why": "'but B is possible for all C'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "35a1",
+  "i": 1194,
+  "w": "necessary that any man",
+  "rule": "R3",
+  "why": "column's first line: 1180 + round(7/10 x 20) = 1194",
+  "free": false,
+  "objection": {
+   "i": 1191,
+   "w": "it is not necessary",
+   "why": "the fraction falls inside the phrase 'it is not necessary', which is the line's own opening"
+  }
+ },
+ {
+  "n": "35a5",
+  "i": 1239,
+  "w": "there can be no",
+  "rule": "R1",
+  "why": "'there can be no syllogism' renders the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "35a10",
+  "i": 1299,
+  "w": "a syllogism results as",
+  "rule": "R1",
+  "why": "'a syllogism results as before'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "35a15",
+  "i": 1356,
+  "w": "but if the problematic",
+  "rule": "R6",
+  "why": "'the problematic premiss' at 1358; the clause opens with this line's 'but'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "35a20",
+  "i": 1411,
+  "w": "we shall again have",
+  "rule": "R2",
+  "why": "'we shall again have the same syllogism'; only 'again' is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "35a25",
+  "i": 1472,
+  "w": "Clearly then if the",
+  "rule": "R1",
+  "why": "'Clearly then' opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "35a30",
+  "i": 1525,
+  "w": "and the reason why",
+  "rule": "R2",
+  "why": "'and the reason why' renders the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "35a35",
+  "i": 1569,
+  "w": "the terms are universal",
+  "rule": "R2",
+  "why": "'the terms are universal' finishes the sentence; own 3, earlier 1",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "35a40",
+  "i": 1618,
+  "w": "an imperfect syllogism Only",
+  "rule": "R2",
+  "why": "'an imperfect' finishes the sentence; own 2, earlier 1",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "35b1",
+  "i": 1629,
+  "w": "impossibile others by the",
+  "rule": "R3",
+  "why": "column's first line: 1621 + round(7/20 x 22) = 1629",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "35b5",
+  "i": 1671,
+  "w": "problematic e g if",
+  "rule": "R1",
+  "why": "'problematic' renders the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "35b10",
+  "i": 1732,
+  "w": "white-animal-snow of the negative",
+  "rule": "R1",
+  "why": "the terms white-animal-snow open the line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "35b15",
+  "i": 1782,
+  "w": "when the premisses are",
+  "rule": "R1",
+  "why": "'when the premisses are particular'; 'Nor' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "35b20",
+  "i": 1828,
+  "w": "It is evident then",
+  "rule": "R1",
+  "why": "'It is evident then' opens the sentence",
+  "free": false,
+  "objection": null
+ }
+]

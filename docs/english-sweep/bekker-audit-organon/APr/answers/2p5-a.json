@@ -1,0 +1,529 @@
+[
+ {
+  "n": "64b28",
+  "i": 0,
+  "w": "To beg and assume",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64b30",
+  "i": 19,
+  "w": "happens in many ways",
+  "rule": "R1",
+  "why": "συμβαίνει = happens; 'this' renders τοῦτο of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64b35",
+  "i": 85,
+  "w": "and other things by",
+  "rule": "R7",
+  "why": "line opens on 'we get to know' (own 4), then 'some things naturally through themselves' (earlier 5): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64b40",
+  "i": 146,
+  "w": "to other things which",
+  "rule": "R1",
+  "why": "ἄλλα ἄττα = other things, with its preposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65a1",
+  "i": 155,
+  "w": "the thesis proposed, and",
+  "rule": "R3",
+  "why": "126 + round(25/52 x 61) = 155",
+  "free": false,
+  "objection": {
+   "i": 158,
+   "w": "and demonstrate it through",
+   "why": "the fraction falls inside 'the thesis proposed', the line before; ἀποδεικνύναι is 'and demonstrate'"
+  }
+ },
+ {
+  "n": "65a5",
+  "i": 209,
+  "w": "who suppose that they",
+  "rule": "R1",
+  "why": "οἰόμενοι γράφειν = who suppose that they are constructing; own 6, earlier 3: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65a10",
+  "i": 267,
+  "w": "If then it is",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65a15",
+  "i": 347,
+  "w": "they are plainly convertible",
+  "rule": "R1",
+  "why": "δῆλον ὅτι ἀντιστρέφουσιν; 'or if' belongs to the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65a20",
+  "i": 432,
+  "w": "he should assume that",
+  "rule": "R1",
+  "why": "λαμβάνοι ὑπάρχειν; own 5, earlier 3: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65a25",
+  "i": 503,
+  "w": "that which is not",
+  "rule": "R2",
+  "why": "τὸ μὴ δι' αὑτοῦ δῆλον; own 5, earlier 4: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65a30",
+  "i": 582,
+  "w": "in the middle and",
+  "rule": "R1",
+  "why": "τῷ μέσῳ σχήματι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65a35",
+  "i": 645,
+  "w": "the terms in negative",
+  "rule": "R2",
+  "why": "τοὺς ὅρους; own 5, earlier 3: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65a38",
+  "i": 0,
+  "w": "The objection that 'this",
+  "rule": "R6",
+  "why": "chapter opening, back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65a40",
+  "i": 22,
+  "w": "in the case of",
+  "rule": "R1",
+  "why": "(ἐν) τοῖς εἰς τὸ ἀδύνατον συλλογισμοῖς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65b1",
+  "i": 33,
+  "w": "proposition which was being",
+  "rule": "R3",
+  "why": "0 + round(28/35 x 41) = 33",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65b5",
+  "i": 104,
+  "w": "it cannot be objected",
+  "rule": "R1",
+  "why": "ἔστιν εἰπεῖν, at the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65b10",
+  "i": 170,
+  "w": "expression 'false cause' can",
+  "rule": "R4",
+  "why": "'reductio ad impossibile' comes after most of the line: 164 + round(5/36 x 45) = 170",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65b15",
+  "i": 230,
+  "w": "from middle terms to",
+  "rule": "R1",
+  "why": "ἀπὸ τῶν μέσων; own 8, earlier 4: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65b20",
+  "i": 300,
+  "w": "for Zeno's false theorem",
+  "rule": "R6",
+  "why": "'has no connexion' moves back to the clause start: for (γάρ), false theorem (τὸ ψεῦδος) are the line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65b25",
+  "i": 354,
+  "w": "B to C, and",
+  "rule": "R1",
+  "why": "τὸ δὲ Β τῷ Γ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65b30",
+  "i": 414,
+  "w": "E to A and",
+  "rule": "R1",
+  "why": "Α τὸ Ε",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65b35",
+  "i": 479,
+  "w": "with that term which",
+  "rule": "R1",
+  "why": "πρὸς τὸν κατηγορούμενον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65b40",
+  "i": 556,
+  "w": "are negative. It is",
+  "rule": "R2",
+  "why": "ὄντων = are; own 1, earlier 1: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66a1",
+  "i": 558,
+  "w": "It is clear then",
+  "rule": "R3",
+  "why": "0/19: the sentence's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66a5",
+  "i": 614,
+  "w": "and C to D",
+  "rule": "R1",
+  "why": "καὶ τοῦτο τῷ Δ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66a10",
+  "i": 683,
+  "w": "the impossibility would result",
+  "rule": "R2",
+  "why": "ἀδύνατον; own 2, earlier 2: a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66a15",
+  "i": 750,
+  "w": "two right angles",
+  "rule": "R2",
+  "why": "δυεῖν = two",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66a16",
+  "i": 0,
+  "w": "A false argument depends",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66a20",
+  "i": 52,
+  "w": "But if the premisses",
+  "rule": "R7",
+  "why": "opens on 'syllogism' (own 1), then 'cannot be drawn from true premisses' (earlier 6): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66a25",
+  "i": 0,
+  "w": "In order to avoid",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66a30",
+  "i": 75,
+  "w": "is evident from our",
+  "rule": "R7",
+  "why": "opens on 'the middle' (own 2), then 'in reference to each conclusion' (earlier 5): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66a35",
+  "i": 123,
+  "w": "will be possible first",
+  "rule": "R1",
+  "why": "ἔσται πρῶτον; 'This' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66a40",
+  "i": 208,
+  "w": "whether D belongs to",
+  "rule": "R1",
+  "why": "εἰ τὸ Δ τῷ Ε, set before 'whether B belongs to C' of the line before; own 7, earlier 4: stays",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "66b1",
+  "i": 232,
+  "w": "so on. If the",
+  "rule": "R3",
+  "why": "196 + round(30/32 x 38) = 232",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66b4",
+  "i": 0,
+  "w": "Since we know when",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66b5",
+  "i": 16,
+  "w": "it is clear when",
+  "rule": "R7",
+  "why": "opens on 'a syllogism' (own 2), then 'can be formed and how its terms must be related' (earlier 10): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66b10",
+  "i": 74,
+  "w": "what is laid down",
+  "rule": "R1",
+  "why": "(τὸ) κείμενον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66b15",
+  "i": 137,
+  "w": "although if a syllogism",
+  "rule": "R6",
+  "why": "συλλογισμοῦ δ' ὄντος, back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66b18",
+  "i": 0,
+  "w": "It sometimes happens that",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66b20",
+  "i": 24,
+  "w": "e.g. if it",
+  "rule": "R1",
+  "why": "οἷον εἰ ἐνδέχεται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66b25",
+  "i": 102,
+  "w": "to no C, and",
+  "rule": "R1",
+  "why": "μηδενί = to no; own 2, earlier 1: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66b30",
+  "i": 180,
+  "w": "think that it does",
+  "rule": "R2",
+  "why": "οὐχ ὑπολήψεται ὑπάρχειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66b35",
+  "i": 246,
+  "w": "where the middle term",
+  "rule": "R1",
+  "why": "εἰ μὴ ... τὸ μέσον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "66b40",
+  "i": 321,
+  "w": "For if he thinks",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "67a1",
+  "i": 333,
+  "w": "belongs, and he knows",
+  "rule": "R3",
+  "why": "321 + round(10/24 x 29) = 333",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "67a5",
+  "i": 410,
+  "w": "are wholly or partially",
+  "rule": "R2",
+  "why": "ἁπλῶς ἢ ἐπί τι ἐναντίον ἐστίν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "67a10",
+  "i": 482,
+  "w": "A belongs to all",
+  "rule": "R1",
+  "why": "παντὶ τὸ Α ὑπάρχει; own 4, earlier 1: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "67a15",
+  "i": 548,
+  "w": "A man might think",
+  "rule": "R1",
+  "why": "ἄν τις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "67a20",
+  "i": 628,
+  "w": "but not with a",
+  "rule": "R6",
+  "why": "ὡς δὲ ... οὐκ οἶδεν, back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "67a25",
+  "i": 710,
+  "w": "e.g. that the",
+  "rule": "R7",
+  "why": "opens on 'we know' (own 2), then 'some things directly' (earlier 3): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "67a30",
+  "i": 801,
+  "w": "in apprehending the particular",
+  "rule": "R2",
+  "why": "τὴν κατὰ μέρος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "67a35",
+  "i": 875,
+  "w": "to C, e.g",
+  "rule": "R7",
+  "why": "opens on 'A' (own 1), then 'does not belong' (earlier 3): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "67b1",
+  "i": 959,
+  "w": "it has passed beyond",
+  "rule": "R3",
+  "why": "952 + round(4/29 x 50) = 959",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "67b5",
+  "i": 1030,
+  "w": "or to exercise such",
+  "rule": "R1",
+  "why": "ἢ ὡς τῷ ἐνεργεῖν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "67b10",
+  "i": 1114,
+  "w": "nor on the other",
+  "rule": "R1",
+  "why": "οὐδ' αὖ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "67b15",
+  "i": 1187,
+  "w": "and again C for",
+  "rule": "R6",
+  "why": "'for the essence of good' moves back to the clause start: and (δέ), C (Γ) own 2, again earlier 1",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "67b20",
+  "i": 1255,
+  "w": "with the word",
+  "rule": "R2",
+  "why": "ἐπὶ τοῦ ὑπολαμβάνειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "67b25",
+  "i": 1323,
+  "w": "save incidentally. For it",
+  "rule": "R2",
+  "why": "εἰ μὴ κατὰ συμβεβηκός",
+  "free": false,
+  "objection": null
+ }
+]

@@ -9,7 +9,7 @@ assert [x['n'] for x in out] == list(T), 'not every number once, in order'
 for x in out:
     t, a, b = T[x['n']], x['a'], x['b']; d = abs(a['i'] - b['i']); why = []; oa, ob = a.get('objection'), b.get('objection'); x['r3'] = None
     first = re.search(r'[ab]1$', x['n'])
-    if first and oa and ob and abs(oa['i'] - ob['i']) <= 2 and not (a['free'] or b['free']): x['r3'] = oa['i'] if abs(oa['i'] - t['rules']) <= abs(ob['i'] - t['rules']) else ob['i']      # both object, and agree
+    if first and oa and ob and abs(oa['i'] - ob['i']) <= 2 and not (a['free'] or b['free']): x['r3'] = oa['i'] if t['rules'] is None or abs(oa['i'] - t['rules']) <= abs(ob['i'] - t['rules']) else ob['i']      # both object, and agree
     else:
         if d > 2: why.append('differ')
         if a['free'] or b['free']: why.append('free')
@@ -23,4 +23,4 @@ print('third reader:', sum(bool(x['third']) for x in out), dict(collections.Coun
 ok = [x for x in out if x['gap'] <= 2 and x['rules'] is not None]; j = [x for x in out if x['john']]
 print(f"John's lines ({len(j)}): reader a within 2 of him {sum(min(abs(x['a']['i'] - q) for q in x['john']) <= 2 for x in j)}, reader b {sum(min(abs(x['b']['i'] - q) for q in x['john']) <= 2 for x in j)}, script {sum(x['rules'] is not None and min(abs(x['rules'] - q) for q in x['john']) <= 2 for x in j)}"); m = [x['n'] for x in out if x['a'].get('moved') or x['b'].get('moved')]; print('marked as moved:', m)
 for k in ('rules', 'now'): e = [min(abs(x[k] - x['a']['i']), abs(x[k] - x['b']['i'])) for x in ok]; print(f'where they agree ({len(ok)}): {k} within 2 of them {sum(v <= 2 for v in e)}, over 5 {sum(v > 5 for v in e)}')
-for r in sorted({x['by'] for x in ok}): v = [x for x in ok if x['by'] == r]; print(f"  script {r}: {len(v)}, readers elsewhere (over 2) {sum(min(abs(x['rules'] - x['a']['i']), abs(x['rules'] - x['b']['i'])) > 2 for x in v)}; their rule {dict(collections.Counter(x['a']['rule'] for x in v).most_common(5))}")
+for r in sorted({x["by"] for x in ok if x["by"]}): v = [x for x in ok if x['by'] == r]; print(f"  script {r}: {len(v)}, readers elsewhere (over 2) {sum(min(abs(x['rules'] - x['a']['i']), abs(x['rules'] - x['b']['i'])) > 2 for x in v)}; their rule {dict(collections.Counter(x['a']['rule'] for x in v).most_common(5))}")

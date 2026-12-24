@@ -1,0 +1,447 @@
+[
+ {
+  "n": "39a4",
+  "i": 0,
+  "w": "In the last figure",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "39a5",
+  "i": 10,
+  "w": "or only one of",
+  "rule": "R1",
+  "why": "καὶ τῆς ἑτέρας; own 4 (or only one of), earlier 3 (premisses is problematic): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "39a10",
+  "i": 55,
+  "w": "nor assertoric but if",
+  "rule": "R2",
+  "why": "οὔθ' ὑπάρχον finishes the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "39a15",
+  "i": 103,
+  "w": "B may possibly belong",
+  "rule": "R1",
+  "why": "Β παντὶ τῷ Γ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "39a20",
+  "i": 172,
+  "w": "if A may possibly",
+  "rule": "R1",
+  "why": "εἰ τὸ μὲν Α; 'And' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "39a25",
+  "i": 237,
+  "w": "there will be a syllogism",
+  "rule": "R7",
+  "why": "R6 place 'but if the premisses': own 3 (but, the premisses), earlier 6 (are converted into their corresponding affirmatives, all for ἀντιστραφεισῶν): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "39a30",
+  "i": 290,
+  "w": "under the arrangement of",
+  "rule": "R1",
+  "why": "ἐχόντων τῶν ὅρων",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "39a35",
+  "i": 347,
+  "w": "is possible for some",
+  "rule": "R2",
+  "why": "ἐνδέχεται is the earliest of the line's first words; own 4 (is possible, the Bs), earlier 3: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "39b1",
+  "i": 405,
+  "w": "as they are put",
+  "rule": "R3",
+  "why": "384 + round(17/27 x 34) = 405",
+  "free": false,
+  "objection": {
+   "i": 409,
+   "w": "it will follow if",
+   "why": "the fraction falls inside δι' αὐτῶν τῶν εἰλημμένων, the line before; this line's own clause resumes at 'it will follow if they are converted'"
+  }
+ },
+ {
+  "n": "39b5",
+  "i": 452,
+  "w": "animal-man-white to illustrate",
+  "rule": "R1",
+  "why": "ζῷον—ἄνθρωπος—λευκόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "39b7",
+  "i": 0,
+  "w": "If one premiss is",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "39b10",
+  "i": 24,
+  "w": "arrangement of the terms",
+  "rule": "R1",
+  "why": "ἐχόντων τῶν ὅρων; 'the same' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "39b15",
+  "i": 79,
+  "w": "of the premisses in",
+  "rule": "R1",
+  "why": "προτάσεων, stepping back over 'of the'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "39b20",
+  "i": 129,
+  "w": "the first figure is",
+  "rule": "R1",
+  "why": "πάλιν τὸ πρῶτον σχῆμα; own 5, earlier 2 (is obtained): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "39b25",
+  "i": 187,
+  "w": "a syllogism is obtained",
+  "rule": "R1",
+  "why": "ἔσται with its supplied subject; 'if they are converted' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "39b30",
+  "i": 232,
+  "w": "the first figure So",
+  "rule": "R2",
+  "why": "πρώτου σχήματος finishes the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "39b35",
+  "i": 291,
+  "w": "not belong to some",
+  "rule": "R2",
+  "why": "τινὶ τῷ Β μὴ ὑπάρχειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40a1",
+  "i": 343,
+  "w": "Whenever both premisses are",
+  "rule": "R3",
+  "why": "sentence opens with the column, k = 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40a4",
+  "i": 0,
+  "w": "If one of the",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40a5",
+  "i": 10,
+  "w": "when the premisses are",
+  "rule": "R1",
+  "why": "κατηγορικῶν μὲν ὄντων τῶν ὅρων",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40a10",
+  "i": 62,
+  "w": "negative conclusion will not",
+  "rule": "R1",
+  "why": "μὴ ὑπάρχειν; 'necessary' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40a15",
+  "i": 118,
+  "w": "may not does belong",
+  "rule": "R1",
+  "why": "ἐνδεχόμενον is the earliest of the line's first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40a20",
+  "i": 168,
+  "w": "belong to no C",
+  "rule": "R2",
+  "why": "τῷ Γ ὑπάρχειν; own 3, earlier 1 (no): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40a25",
+  "i": 217,
+  "w": "problematic But if the",
+  "rule": "R2",
+  "why": "ἐνδεχόμενον finishes the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40a30",
+  "i": 281,
+  "w": "the negative premiss is",
+  "rule": "R2",
+  "why": "στερητικὴ πρότασις; own 3, earlier 2 (is necessary): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40a35",
+  "i": 348,
+  "w": "as before but if",
+  "rule": "R1",
+  "why": "καθάπερ ἐν τοῖς πρότερον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40a40",
+  "i": 406,
+  "w": "to the middle the",
+  "rule": "R1",
+  "why": "πρὸς is the earliest rendered of the first three words; own 3 (to the middle), earlier 2 (the other): stays",
+  "free": false,
+  "objection": {
+   "i": 411,
+   "w": "in part If both",
+   "why": "ἐν μέρει, the line's actual opening, stands here; 406 comes in before 'the other' of the line before"
+  }
+ },
+ {
+  "n": "40b1",
+  "i": 418,
+  "w": "the conclusion will be",
+  "rule": "R3",
+  "why": "413 + round(5/26 x 26) = 418",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40b5",
+  "i": 456,
+  "w": "the same kind of",
+  "rule": "R1",
+  "why": "αὐτὸς τρόπος, stepping back over 'the'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40b10",
+  "i": 512,
+  "w": "a syllogism can be",
+  "rule": "R1",
+  "why": "ἔσται συλλογισμὸς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40b15",
+  "i": 578,
+  "w": "It is evident also",
+  "rule": "R1",
+  "why": "δῆλον δὲ opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40b17",
+  "i": 8,
+  "w": "that the syllogisms in",
+  "rule": "R1",
+  "why": "Ὅτι οἱ συλλογισμοὶ; 'It is clear from what has been said' is 40b19",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "It is clear from",
+   "why": "the line opens the chapter, and R1 passes over the chapter's first eight words"
+  },
+  "moved": true
+ },
+ {
+  "n": "40b20",
+  "i": 31,
+  "w": "That every syllogism without",
+  "rule": "R1",
+  "why": "ὅτι δ' ἁπλῶς πᾶς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40b25",
+  "i": 85,
+  "w": "or in part and",
+  "rule": "R1",
+  "why": "ἢ κατὰ μέρος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40b30",
+  "i": 139,
+  "w": "If then one wants",
+  "rule": "R1",
+  "why": "Εἰ δὴ δέοι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40b35",
+  "i": 216,
+  "w": "For nothing necessarily follows",
+  "rule": "R7",
+  "why": "R2 place 'syllogism': own 1 (syllogism), earlier 3 (will be possible): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "40b40",
+  "i": 277,
+  "w": "Nor when C belongs",
+  "rule": "R1",
+  "why": "οὐδ' ὅταν τὸ Γ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41a1",
+  "i": 293,
+  "w": "connexion however being made",
+  "rule": "R3",
+  "why": "277 + round(11/23 x 34) = 293",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41a5",
+  "i": 344,
+  "w": "For the syllogism in",
+  "rule": "R6",
+  "why": "γὰρ συλλογισμὸς ἁπλῶς; back over 'For', this line's γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41a10",
+  "i": 413,
+  "w": "if we take nothing",
+  "rule": "R6",
+  "why": "κοινὸν λαμβάνοντας; the clause opens with the participle's 'if we'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41a15",
+  "i": 477,
+  "w": "of B or C",
+  "rule": "R7",
+  "why": "R1 place 'by predicating': own 2, earlier 5 (A of C and C): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41a20",
+  "i": 545,
+  "w": "many It is clear",
+  "rule": "R2",
+  "why": "ἐπὶ τῶν πολλῶν finishes the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41a25",
+  "i": 595,
+  "w": "hypothetically when something impossible",
+  "rule": "R7",
+  "why": "R1 place 'prove': own 1, earlier 3 (the original conclusion): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41a30",
+  "i": 653,
+  "w": "since a falsehood results",
+  "rule": "R1",
+  "why": "ἐπεὶ ψεῦδος συμβαίνει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41a35",
+  "i": 704,
+  "w": "we have already stated",
+  "rule": "R1",
+  "why": "πρότερον εἴπομεν comes earliest of the first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41a40",
+  "i": 756,
+  "w": "but the original thesis",
+  "rule": "R6",
+  "why": "ἐξ ἀρχῆς; back over 'but', this line's δ'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b1",
+  "i": 771,
+  "w": "But if this is",
+  "rule": "R3",
+  "why": "sentence opens with the column, k = 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41b5",
+  "i": 815,
+  "w": "to the universal syllogisms",
+  "rule": "R1",
+  "why": "εἰς τοὺς καθόλου συλλογισμούς",
+  "free": false,
+  "objection": null
+ }
+]

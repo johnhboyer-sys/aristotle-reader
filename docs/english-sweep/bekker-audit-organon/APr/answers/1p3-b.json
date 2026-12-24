@@ -1,0 +1,406 @@
+[
+ {
+  "n": "30b7",
+  "i": 0,
+  "w": "In the second figure",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30b10",
+  "i": 27,
+  "w": "necessary; let A be",
+  "rule": "R1",
+  "why": "ἀναγκαία; 'let the negative be' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30b15",
+  "i": 85,
+  "w": "A is possible of",
+  "rule": "R1",
+  "why": "'for if' (εἰ γάρ) is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30b20",
+  "i": 148,
+  "w": "Let A belong to",
+  "rule": "R1",
+  "why": "ὑπαρχέτω opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30b25",
+  "i": 207,
+  "w": "if the conclusion is",
+  "rule": "R1",
+  "why": "εἰ τὸ συμπέρασμα; 'Further' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30b30",
+  "i": 268,
+  "w": "does not belong to",
+  "rule": "R1",
+  "why": "μὴ ὑπάρχειν; five closing words, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30b35",
+  "i": 343,
+  "w": "it is possible that",
+  "rule": "R7",
+  "why": "opens on 'be assumed': own 2, earlier 7 (to correspond to what we had before); under 8, so not R5: moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31a1",
+  "i": 400,
+  "w": "Similar results will obtain",
+  "rule": "R3",
+  "why": "fraction 0/9",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31a5",
+  "i": 434,
+  "w": "the conclusion will not",
+  "rule": "R1",
+  "why": "συμπέρασμα, at the clause start; own 4, earlier 2: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31a10",
+  "i": 508,
+  "w": "Again let the affirmative",
+  "rule": "R7",
+  "why": "opens on 'B': own 4 (B, does not belong), earlier 6 (necessarily, to some of the Cs): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31a15",
+  "i": 565,
+  "w": "which were used in",
+  "rule": "R1",
+  "why": "οἵπερ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31a18",
+  "i": 0,
+  "w": "In the last figure",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31a20",
+  "i": 18,
+  "w": "if one of the",
+  "rule": "R1",
+  "why": "ἐὰν ὁποτερονοῦν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31a25",
+  "i": 69,
+  "w": "and let A and",
+  "rule": "R1",
+  "why": "καὶ τὸ Α",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31a30",
+  "i": 130,
+  "w": "For B is under",
+  "rule": "R7",
+  "why": "opens on 'A': own 1, earlier 6 (should belong to some B also): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31a35",
+  "i": 182,
+  "w": "and let the negative",
+  "rule": "R6",
+  "why": "'the negative' goes back to the clause start; 'and' is this line's δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31a40",
+  "i": 244,
+  "w": "Since then the affirmative",
+  "rule": "R1",
+  "why": "ἐπεὶ οὖν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31b1",
+  "i": 270,
+  "w": "to some of the",
+  "rule": "R3",
+  "why": "244 + round(23/35 x 40) = 270",
+  "free": false,
+  "objection": {
+   "i": 267,
+   "w": "while C belongs to",
+   "why": "the fraction falls inside the phrase; the line's own clause (δὲ Γ τινὶ τῷ Β) begins at 'while'"
+  }
+ },
+ {
+  "n": "31b5",
+  "i": 325,
+  "w": "the term A be",
+  "rule": "R1",
+  "why": "τὸ μὲν Α; 'Let' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31b10",
+  "i": 406,
+  "w": "animal can accept these",
+  "rule": "R1",
+  "why": "ζῷον; 'every' is the line before, and 'for' alone is not most of the words before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31b15",
+  "i": 450,
+  "w": "The demonstration is the",
+  "rule": "R1",
+  "why": "ἀπόδειξις opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31b20",
+  "i": 513,
+  "w": "AC should be necessary",
+  "rule": "R1",
+  "why": "Γ of the term pair AC, then εἴη ἀναγκαῖον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31b25",
+  "i": 570,
+  "w": "premiss is not necessary",
+  "rule": "R1",
+  "why": "πρότασις; 'the universal' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31b30",
+  "i": 630,
+  "w": "it is possible for",
+  "rule": "R1",
+  "why": "ἐνδέχεται; own 3, earlier 2 (for A), 'to belong' supplied: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31b35",
+  "i": 700,
+  "w": "the conclusion also will",
+  "rule": "R1",
+  "why": "συμπέρασμα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "31b40",
+  "i": 769,
+  "w": "before; but if terms",
+  "rule": "R1",
+  "why": "πρότερον; 'the same as' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32a1",
+  "i": 788,
+  "w": "and when the affirmative",
+  "rule": "R3",
+  "why": "758 + round(25/35 x 42) = 788",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32a5",
+  "i": 840,
+  "w": "being particular is necessary",
+  "rule": "R1",
+  "why": "ὄν; own 1, earlier 1 (particular): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32a6",
+  "i": 0,
+  "w": "It is clear then",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32a10",
+  "i": 42,
+  "w": "it is necessary that",
+  "rule": "R7",
+  "why": "opens on 'the syllogisms': own 2, earlier 4 (are affirmative or negative): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32a15",
+  "i": 5,
+  "w": "about the proof of",
+  "rule": "R1",
+  "why": "περὶ τοῦ ἀναγκαίου; the words before render 32a16",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "Perhaps enough has been",
+   "why": "R1 passes over the opening words of the chapter, which render the next line in this same sentence"
+  }
+ },
+ {
+  "n": "32a20",
+  "i": 63,
+  "w": "results in nothing impossible",
+  "rule": "R1",
+  "why": "διὰ τοῦτο is in 'results in'; own 3, earlier 1: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32a25",
+  "i": 132,
+  "w": "their opposites also",
+  "rule": "R1",
+  "why": "τὰ ἀντικείμενα; 'consequently' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32a30",
+  "i": 194,
+  "w": "all premisses in the",
+  "rule": "R1",
+  "why": "πάσας; 'It results that' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32a35",
+  "i": 275,
+  "w": "'it is possible for",
+  "rule": "R1",
+  "why": "τὸ τινί; 'and' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32a40",
+  "i": 374,
+  "w": "The same holds good",
+  "rule": "R1",
+  "why": "ὁμοίως opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32b1",
+  "i": 388,
+  "w": "identical. And such premisses",
+  "rule": "R3",
+  "why": "384 + round(3/4 x 5) = 388",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32b5",
+  "i": 427,
+  "w": "is used in two",
+  "rule": "R1",
+  "why": "λέγεται, among the first three words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32b10",
+  "i": 486,
+  "w": "necessarily or generally",
+  "rule": "R1",
+  "why": "ἀνάγκης; 'either' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32b15",
+  "i": 556,
+  "w": "not however in the",
+  "rule": "R7",
+  "why": "opens on 'That which is possible': own 4, earlier 11 (in each of its two senses is convertible into its opposite): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32b20",
+  "i": 621,
+  "w": "but they are concerned",
+  "rule": "R6",
+  "why": "clause start; 'but' is this line's δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32b25",
+  "i": 692,
+  "w": "possible premisses. The expression",
+  "rule": "R1",
+  "why": "ἐνδεχομένων; 'from' (ἐκ τῶν) is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32b30",
+  "i": 776,
+  "w": "or all B admits",
+  "rule": "R7",
+  "why": "opens on 'is possible': own 2, earlier 5 (of the subject of B): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "32b35",
+  "i": 840,
+  "w": "in the mode of",
+  "rule": "R1",
+  "why": "κατὰ τὸ ἐνδέχεσθαι",
+  "free": false,
+  "objection": null
+ }
+]

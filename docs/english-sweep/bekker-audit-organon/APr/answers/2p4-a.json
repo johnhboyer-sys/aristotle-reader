@@ -1,0 +1,447 @@
+[
+ {
+  "n": "62a20",
+  "i": 0,
+  "w": "It is clear then",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62a25",
+  "i": 52,
+  "w": "If then A belongs",
+  "rule": "R1",
+  "why": "οὐκοῦν εἰ opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62a30",
+  "i": 120,
+  "w": "the problem in hand",
+  "rule": "R1",
+  "why": "προτεθέν; own 4 (the problem in hand), earlier 3 (is not proved): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62a35",
+  "i": 207,
+  "w": "B. Consequently, if this",
+  "rule": "R2",
+  "why": "τῷ Β closes the previous sentence; 'no' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62a40",
+  "i": 278,
+  "w": "the hypothesis is false",
+  "rule": "R1",
+  "why": "'consequently' is ὥστε of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62b1",
+  "i": 304,
+  "w": "and to no C",
+  "rule": "R3",
+  "why": "289 + round(12/15 x 19) = 304",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62b5",
+  "i": 0,
+  "w": "Similarly they can all",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62b10",
+  "i": 82,
+  "w": "but the problem in",
+  "rule": "R6",
+  "why": "'but' is this line's δέ; own 5, earlier 3 (is not proved): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62b15",
+  "i": 156,
+  "w": "suppose A belongs to",
+  "rule": "R7",
+  "why": "opens on 'A' (151), but own 1 (A), earlier 4 (belongs to no B): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62b20",
+  "i": 232,
+  "w": "A belongs not to",
+  "rule": "R5",
+  "why": "four closing words, 12 words of the line before intervene; 204 + round(19/23 x 34) = 232",
+  "free": false,
+  "objection": {
+   "i": 238,
+   "w": "For if A belongs",
+   "why": "the fraction falls inside the English of 62b19 (prove that A belongs not to all B); this line's own run begins at the next sentence"
+  }
+ },
+ {
+  "n": "62b25",
+  "i": 307,
+  "w": "It is clear then",
+  "rule": "R1",
+  "why": "opens the paragraph",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62b29",
+  "i": 0,
+  "w": "Demonstration per impossibile differs",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62b30",
+  "i": 7,
+  "w": "in that it posits",
+  "rule": "R1",
+  "why": "τῷ τιθέναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62b35",
+  "i": 65,
+  "w": "Also in the ostensive",
+  "rule": "R1",
+  "why": "καὶ ἔνθα μὲν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62b40",
+  "i": 135,
+  "w": "and that which is",
+  "rule": "R1",
+  "why": "καὶ τὸ διὰ τοῦ ἀδυνάτου",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63a1",
+  "i": 155,
+  "w": "in the first figure",
+  "rule": "R3",
+  "why": "150 + round(5/31 x 31) = 155",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63a5",
+  "i": 199,
+  "w": "the problem may be",
+  "rule": "R2",
+  "why": "προβλημάτων closes the sentence; 'whatever' is πάντων of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63a10",
+  "i": 265,
+  "w": "and the original premisses",
+  "rule": "R6",
+  "why": "'and' is this line's δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63a15",
+  "i": 331,
+  "w": "For the hypothesis is",
+  "rule": "R6",
+  "why": "'For' is this line's γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63a20",
+  "i": 397,
+  "w": "the original premisses that",
+  "rule": "R1",
+  "why": "ἐλαμβάνετο; 'and' is δέ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63a25",
+  "i": 466,
+  "w": "Again suppose it has",
+  "rule": "R1",
+  "why": "opens the paragraph",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63a30",
+  "i": 536,
+  "w": "if it has been",
+  "rule": "R1",
+  "why": "'Similarly' is ὁμοίως of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63a35",
+  "i": 610,
+  "w": "figure results. If the",
+  "rule": "R2",
+  "why": "own 1 (figure), earlier 1 (results): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63a40",
+  "i": 669,
+  "w": "Again suppose it has",
+  "rule": "R1",
+  "why": "opens the paragraph",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63b1",
+  "i": 697,
+  "w": "B, and the original",
+  "rule": "R3",
+  "why": "685 + round(10/25 x 29) = 697",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63b5",
+  "i": 755,
+  "w": "C belongs to some",
+  "rule": "R1",
+  "why": "Γ τινὶ τῷ Β",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63b10",
+  "i": 819,
+  "w": "the premisses that C",
+  "rule": "R1",
+  "why": "εἴληπται δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63b15",
+  "i": 868,
+  "w": "to reduce them ad",
+  "rule": "R1",
+  "why": "ἀδύνατον ἀπάγειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63b20",
+  "i": 936,
+  "w": "i.e. per impossibile and",
+  "rule": "R1",
+  "why": "διά τε τοῦ ἀδυνάτου, with the opening 'i.e.'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63b22",
+  "i": 0,
+  "w": "In what figure it",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63b25",
+  "i": 37,
+  "w": "viz. universal affirmative to",
+  "rule": "R1",
+  "why": "οἷον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63b30",
+  "i": 101,
+  "w": "'no science is good'",
+  "rule": "R2",
+  "why": "μηδεμίαν εἶναι σπουδαίαν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63b35",
+  "i": 144,
+  "w": "the other negative: no",
+  "rule": "R2",
+  "why": "ἀπόφασις, back over 'the other'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "63b40",
+  "i": 198,
+  "w": "In the middle figure",
+  "rule": "R1",
+  "why": "opens the paragraph",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64a1",
+  "i": 215,
+  "w": "stand for good, let",
+  "rule": "R3",
+  "why": "213 + round(2/14 x 12) = 215",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64a5",
+  "i": 263,
+  "w": "after taking 'every science",
+  "rule": "R1",
+  "why": "λαβών; own 2 (after taking), earlier 2 (every science): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64a10",
+  "i": 337,
+  "w": "a particular science is",
+  "rule": "R2",
+  "why": "τινὰ εἶναι ὑπόληψιν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64a15",
+  "i": 392,
+  "w": "Consequently it is possible",
+  "rule": "R7",
+  "why": "opens on 'affirmatively' (388), but own 1, earlier 3 (of the other): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64a20",
+  "i": 446,
+  "w": "In the third figure",
+  "rule": "R1",
+  "why": "opens the paragraph",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64a25",
+  "i": 495,
+  "w": "then one should assume",
+  "rule": "R1",
+  "why": "οὖν λάβοι; 'If' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64a30",
+  "i": 558,
+  "w": "some science is not",
+  "rule": "R2",
+  "why": "τινὰ μὴ εἶναι; own 1 (some), earlier 1 (science): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64a35",
+  "i": 598,
+  "w": "is good' and 'no",
+  "rule": "R2",
+  "why": "εἶναι; own 1 (is), earlier 1 (good): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64a40",
+  "i": 674,
+  "w": "and particular negative, or",
+  "rule": "R1",
+  "why": "καὶ μὴ παντί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64b1",
+  "i": 684,
+  "w": "the relations between the",
+  "rule": "R3",
+  "why": "642 + round(29/64 x 92) = 684",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64b5",
+  "i": 747,
+  "w": "and in what figures",
+  "rule": "R1",
+  "why": "καὶ ἐν ποίοις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64b10",
+  "i": 800,
+  "w": "to the fact, e.g.",
+  "rule": "R2",
+  "why": "πράγματι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64b15",
+  "i": 871,
+  "w": "it is not odd",
+  "rule": "R2",
+  "why": "μὴ εἶναι περιττόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64b20",
+  "i": 931,
+  "w": "unless a self-contradictory premiss",
+  "rule": "R1",
+  "why": "ἐὰν μή",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "64b25",
+  "i": 995,
+  "w": "or we must argue",
+  "rule": "R2",
+  "why": "ἢ ἐκ δύο συλλογισμῶν; none of the line before intervenes",
+  "free": false,
+  "objection": null
+ }
+]

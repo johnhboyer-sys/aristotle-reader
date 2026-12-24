@@ -1,0 +1,557 @@
+[
+ {
+  "n": "46b40",
+  "i": 6,
+  "w": "how we can reduce",
+  "rule": "R1",
+  "why": "the line opens on 'how we reduce'; the words before it render 47a1",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "Our next business is",
+   "why": "the line opens the chapter and R1 passes over its opening words"
+  }
+ },
+ {
+  "n": "47a1",
+  "i": 6,
+  "w": "how we can reduce",
+  "rule": "R3",
+  "why": "0 + round(6/14 x 15) = 6",
+  "free": false,
+  "objection": {
+   "i": 12,
+   "w": "the aforementioned figures",
+   "why": "the line's own first words are 'the aforementioned figures', and 'how we can reduce' is 46b40"
+  }
+ },
+ {
+  "n": "47a5",
+  "i": 51,
+  "w": "figures, our original problem",
+  "rule": "R1",
+  "why": "σχήματα is 'figures'; 'aforementioned' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47a10",
+  "i": 101,
+  "w": "First then we must",
+  "rule": "R1",
+  "why": "Πρῶτον οὖν opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47a15",
+  "i": 168,
+  "w": "For sometimes men put",
+  "rule": "R6",
+  "why": "R1 is 'put forward'; the clause opens on 'For' (γάρ), and only 'sometimes' is the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47a20",
+  "i": 243,
+  "w": "take away the other",
+  "rule": "R1",
+  "why": "τὸ δ' ἀφαιρετέον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47a25",
+  "i": 319,
+  "w": "and that if the",
+  "rule": "R7",
+  "why": "opens on 'substance is not annihilated', own 4, earlier 8 (by the annihilation of what is not substance): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47a30",
+  "i": 394,
+  "w": "it is necessary that",
+  "rule": "R1",
+  "why": "ἀνάγκη οὐσίαν εἶναι; R7 own 8, earlier 2: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47a35",
+  "i": 459,
+  "w": "but not everything which",
+  "rule": "R6",
+  "why": "clause start; 'but' is this line's δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47a40",
+  "i": 519,
+  "w": "should be found in",
+  "rule": "R1",
+  "why": "ὑπάρχειν; R7 own 3 (should be found), earlier 3 (in both premisses): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47b1",
+  "i": 534,
+  "w": "is a predicate and",
+  "rule": "R3",
+  "why": "529 + round(3/20 x 32) = 534",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47b5",
+  "i": 586,
+  "w": "the other predicated",
+  "rule": "R1",
+  "why": "δὲ κατηγορῆται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47b10",
+  "i": 663,
+  "w": "of thesis is established",
+  "rule": "R4",
+  "why": "'in each figure' comes after 'of thesis is established': 658 + round(4/35 x 44) = 663",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47b15",
+  "i": 0,
+  "w": "Men are frequently deceived",
+  "rule": "R6",
+  "why": "R1 is 'frequently'; goes back to the clause start, the chapter's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47b20",
+  "i": 62,
+  "w": "but nothing necessary results",
+  "rule": "R7",
+  "why": "opens on 'a syllogism', own 2, earlier 7 (is possible since the terms stand thus): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47b25",
+  "i": 119,
+  "w": "But A does not",
+  "rule": "R7",
+  "why": "opens on the second 'Aristomenes', own 1, earlier 5 (as an object of thought): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47b30",
+  "i": 170,
+  "w": "let C stand for",
+  "rule": "R1",
+  "why": "ἔστω; 'Again' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47b35",
+  "i": 223,
+  "w": "is identical with the",
+  "rule": "R1",
+  "why": "ταὐτόν ἐστι; 'This argument' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "47b40",
+  "i": 0,
+  "w": "Men will frequently fall",
+  "rule": "R6",
+  "why": "R1 is 'frequently'; goes back to the clause start, the chapter's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48a1",
+  "i": 3,
+  "w": "fall into fallacies through",
+  "rule": "R3",
+  "why": "0 + round(3/32 x 27) = 3",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48a5",
+  "i": 39,
+  "w": "for health belongs to",
+  "rule": "R6",
+  "why": "clause start; 'for' is this line's γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48a10",
+  "i": 99,
+  "w": "no syllogism can be",
+  "rule": "R1",
+  "why": "οὐκ ἔσται συλλογισμός",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48a15",
+  "i": 158,
+  "w": "health should belong to",
+  "rule": "R1",
+  "why": "ὑπάρχειν ὑγίειαν; R7 earlier 1 (no): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48a20",
+  "i": 228,
+  "w": "and ignorance, and in",
+  "rule": "R1",
+  "why": "καὶ ἄγνοιαν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48a25",
+  "i": 289,
+  "w": "the setting out of",
+  "rule": "R1",
+  "why": "τὴν τῶν ὅρων ἔκθεσιν; 'from' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48a29",
+  "i": 0,
+  "w": "We must not always",
+  "rule": "R1",
+  "why": "Οὐ δεῖ opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48a30",
+  "i": 14,
+  "w": "for we shall often",
+  "rule": "R6",
+  "why": "πολλάκις ἔσονται; the clause opens on this line's γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48a35",
+  "i": 81,
+  "w": "because of B",
+  "rule": "R7",
+  "why": "opens on 'A', own 1, earlier 4 (then belongs to C): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48a40",
+  "i": 0,
+  "w": "That the first term",
+  "rule": "R1",
+  "why": "Τὸ ὑπάρχειν τὸ πρῶτον opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48b1",
+  "i": 34,
+  "w": "term will be predicated",
+  "rule": "R3",
+  "why": "0 + round(18/29 x 54) = 34",
+  "free": false,
+  "objection": {
+   "i": 30,
+   "w": "or that the first",
+   "why": "the fraction falls inside 'the first term'; the line opens on 'or that the first term'"
+  }
+ },
+ {
+  "n": "48b5",
+  "i": 107,
+  "w": "there is a single",
+  "rule": "R1",
+  "why": "ἔστι is the earliest rendered of the first words; 'of contraries' follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48b10",
+  "i": 176,
+  "w": "It happens sometimes that",
+  "rule": "R1",
+  "why": "Συμβαίνει opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48b15",
+  "i": 231,
+  "w": "the middle term is",
+  "rule": "R1",
+  "why": "μέσον; 'Sometimes' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48b20",
+  "i": 311,
+  "w": "Sometimes neither the first",
+  "rule": "R1",
+  "why": "ἔστι δὲ μήτε τὸ πρῶτον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48b25",
+  "i": 388,
+  "w": "is a genus, and",
+  "rule": "R7",
+  "why": "opens at the earliest on 'that' (τοῦτο), own 1, earlier 6 (of which there is a science): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48b30",
+  "i": 454,
+  "w": "sometimes that 'this is",
+  "rule": "R1",
+  "why": "ἐνίοτε; 'but' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48b35",
+  "i": 538,
+  "w": "is asserted in a",
+  "rule": "R1",
+  "why": "λέγεσθαί πως",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "48b40",
+  "i": 600,
+  "w": "we state this universally",
+  "rule": "R1",
+  "why": "λέγομεν; R7 own 3 (we state universally), earlier 3 (this, without qualification): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49a1",
+  "i": 630,
+  "w": "of good, of contraries",
+  "rule": "R3",
+  "why": "599 + round(23/37 x 50) = 630",
+  "free": false,
+  "objection": {
+   "i": 622,
+   "w": "not in oblique cases",
+   "why": "the line opens on οὐκ ἀνθρώπου, 'not in oblique cases, e.g. of man'; the fraction falls inside the examples"
+  }
+ },
+ {
+  "n": "49a5",
+  "i": 685,
+  "w": "in whatever other way",
+  "rule": "R1",
+  "why": "εἴ πως ἄλλως; 'or' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49a6",
+  "i": 0,
+  "w": "The expressions 'this belongs",
+  "rule": "R1",
+  "why": "Τὸ ὑπάρχειν τόδε opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49a10",
+  "i": 53,
+  "w": "these points and define",
+  "rule": "R1",
+  "why": "ταῦτα καὶ διοριστέον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49a11",
+  "i": 0,
+  "w": "A term which is",
+  "rule": "R1",
+  "why": "Τὸ ἐπαναδιπλούμενον opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49a15",
+  "i": 58,
+  "w": "Let A stand for",
+  "rule": "R1",
+  "why": "ἔστω τὸ Α",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49a20",
+  "i": 131,
+  "w": "the conclusion will not",
+  "rule": "R6",
+  "why": "ἔσται is 'will follow'; its clause opens with its subject; R7 earlier 1 (not): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49a25",
+  "i": 197,
+  "w": "an object of sense",
+  "rule": "R1",
+  "why": "αἰσθητόν; 'qua' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49a30",
+  "i": 274,
+  "w": "If it has been",
+  "rule": "R1",
+  "why": "εἰ μὲν ἁπλῶς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49a35",
+  "i": 369,
+  "w": "something. Consequently A is",
+  "rule": "R2",
+  "why": "τι closes the previous sentence; no earlier words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49b1",
+  "i": 444,
+  "w": "stand for knowledge that",
+  "rule": "R3",
+  "why": "399 + round(38/48 x 57) = 444",
+  "free": false,
+  "objection": {
+   "i": 447,
+   "w": "that it is, B",
+   "why": "the line opens on ὅτι ὄν, 'that it is'; 'stand for knowledge' is the line before"
+  }
+ },
+ {
+  "n": "49b3",
+  "i": 0,
+  "w": "We ought also to",
+  "rule": "R1",
+  "why": "Δεῖ δὲ καὶ opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49b5",
+  "i": 21,
+  "w": "phrase, and always take",
+  "rule": "R1",
+  "why": "λόγον; 'word and' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49b10",
+  "i": 0,
+  "w": "Since the expressions 'pleasure",
+  "rule": "R1",
+  "why": "Ἐπεὶ opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49b14",
+  "i": 0,
+  "w": "It is not the",
+  "rule": "R1",
+  "why": "Οὐκ ἔστι ταὐτὸν opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49b15",
+  "i": 11,
+  "w": "that A belongs to",
+  "rule": "R6",
+  "why": "R1 is 'to all of that'; 'A belongs' before it is this line's too; R7 earlier 3 (to which B): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49b20",
+  "i": 87,
+  "w": "If then A belongs",
+  "rule": "R7",
+  "why": "opens on 'perhaps', own 1, earlier 5 (to everything that is white): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49b25",
+  "i": 152,
+  "w": "can be said of",
+  "rule": "R1",
+  "why": "λέγεσθαι; R7 own 7 (can be said of all of that), earlier 7 (of all of which B is said): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49b30",
+  "i": 233,
+  "w": "which B is",
+  "rule": "R5",
+  "why": "three closing words (καὶ τὸ Α), 11 earlier words between: 201 + round(26/29 x 36) = 233",
+  "free": false,
+  "objection": {
+   "i": 237,
+   "w": "And if B is",
+   "why": "the fraction falls inside the line before's English; the new sentence is this line's own"
+  }
+ },
+ {
+  "n": "49b35",
+  "i": 302,
+  "w": "imitate the geometrician who",
+  "rule": "R1",
+  "why": "ὥσπερ ὁ γεωμέτρης; 'but' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "50a1",
+  "i": 370,
+  "w": "formed. We (I mean",
+  "rule": "R3",
+  "why": "341 + round(27/28 x 30) = 370",
+  "free": false,
+  "objection": null
+ }
+]

@@ -1,0 +1,564 @@
+[
+ {
+  "n": "26b34",
+  "i": 0,
+  "w": "Whenever the same thing",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "26b35",
+  "i": 15,
+  "w": "or to all of",
+  "rule": "R1",
+  "why": "ἢ ἑκατέρῳ παντί = or to all of each",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27a1",
+  "i": 87,
+  "w": "A syllogism cannot be",
+  "rule": "R3",
+  "why": "fraction 0/22: sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27a5",
+  "i": 140,
+  "w": "has the negative relation",
+  "rule": "R2",
+  "why": "ᾖ τὸ στερητικόν = has the negative relation",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27a10",
+  "i": 205,
+  "w": "then N will belong",
+  "rule": "R1",
+  "why": "the apodosis opens the line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27a15",
+  "i": 277,
+  "w": "these results also by",
+  "rule": "R2",
+  "why": "ταῦτα = these results; 'to prove' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27a20",
+  "i": 347,
+  "w": "a negative relation, substance",
+  "rule": "R1",
+  "why": "τοῦ μὴ ὑπάρχειν = a negative relation",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27a25",
+  "i": 417,
+  "w": "for if they are",
+  "rule": "R6",
+  "why": "ἄλλως γὰρ ἐχόντων; back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27a30",
+  "i": 487,
+  "w": "the particular is affirmative",
+  "rule": "R2",
+  "why": "ἐν μέρει καταφατικόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27a35",
+  "i": 537,
+  "w": "was admitted to belong",
+  "rule": "R2",
+  "why": "ὑπέκειτο; 'but M' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27b1",
+  "i": 603,
+  "w": "belong to all O",
+  "rule": "R3",
+  "why": "586 + round(15/19 x 21) = 603",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27b5",
+  "i": 662,
+  "w": "there will be no",
+  "rule": "R2",
+  "why": "οὐκ ἔσται συλλογισμός",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27b10",
+  "i": 722,
+  "w": "we have stated when",
+  "rule": "R1",
+  "why": "εἴρηται = we have stated",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27b15",
+  "i": 781,
+  "w": "It is possible then",
+  "rule": "R1",
+  "why": "ἐνδέχεται opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27b20",
+  "i": 865,
+  "w": "In this way then",
+  "rule": "R1",
+  "why": "οὕτω opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27b25",
+  "i": 954,
+  "w": "to all N and",
+  "rule": "R2",
+  "why": "παντί = to all; own 2, earlier 1 (N): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27b30",
+  "i": 1031,
+  "w": "and not to some",
+  "rule": "R6",
+  "why": "τῷ δὲ Ν τινὶ μή; the clause starts at 'and'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27b35",
+  "i": 1091,
+  "w": "the premisses are similar",
+  "rule": "R1",
+  "why": "ὦσιν αἱ προτάσεις; own 3, earlier 3 (similar in form): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28a1",
+  "i": 1171,
+  "w": "It is clear then",
+  "rule": "R3",
+  "why": "fraction 0/29: sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28a5",
+  "i": 1224,
+  "w": "for all are made",
+  "rule": "R7",
+  "why": "line opens on 'the syllogisms' (own 2), then earlier 5 (in this figure are imperfect): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28a10",
+  "i": 0,
+  "w": "But if one term",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28a15",
+  "i": 77,
+  "w": "outside the extremes, and",
+  "rule": "R2",
+  "why": "ἔξω τῶν ἄκρων",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28a20",
+  "i": 136,
+  "w": "the affirmative statement is",
+  "rule": "R1",
+  "why": "τὸ κατηγορικόν; own 3, earlier 2 (is convertible): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28a25",
+  "i": 206,
+  "w": "both P and R",
+  "rule": "R7",
+  "why": "line opens on 'N' (own 1), then earlier 2 (be taken): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28a30",
+  "i": 270,
+  "w": "impossibile, as in the",
+  "rule": "R2",
+  "why": "ἀδυνάτου; 'per' is διά of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28a35",
+  "i": 330,
+  "w": "inanimate; for the negative",
+  "rule": "R2",
+  "why": "ἄψυχον closes the list",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28b1",
+  "i": 397,
+  "w": "possible. But when one",
+  "rule": "R3",
+  "why": "365 + round(21/22 x 33) = 397",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28b5",
+  "i": 444,
+  "w": "If one term is",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28b10",
+  "i": 502,
+  "w": "to some P: consequently",
+  "rule": "R2",
+  "why": "τινὶ τῷ Π = to some P",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28b15",
+  "i": 573,
+  "w": "as in the former",
+  "rule": "R2",
+  "why": "καθάπερ ἐπὶ τῶν πρότερον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28b20",
+  "i": 645,
+  "w": "will belong to all",
+  "rule": "R2",
+  "why": "τῷ Σ ὑπάρξει; 'then P' is the line before; only 'all' is earlier: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28b25",
+  "i": 720,
+  "w": "it is not possible",
+  "rule": "R1",
+  "why": "οὐκ ἔστι λαβεῖν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28b30",
+  "i": 799,
+  "w": "But if R belongs",
+  "rule": "R5",
+  "why": "one closing word, ὑπάρχειν ('it'), with 11 earlier-line words after it: goes to the next clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "28b35",
+  "i": 864,
+  "w": "we shall have the",
+  "rule": "R1",
+  "why": "ἔσται = we shall have; 'for' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29a1",
+  "i": 931,
+  "w": "the minor is related",
+  "rule": "R3",
+  "why": "930 + round(1/15 x 18) = 931",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29a5",
+  "i": 988,
+  "w": "For if P belongs",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29a10",
+  "i": 1088,
+  "w": "man, white: animal, inanimate",
+  "rule": "R2",
+  "why": "ἄνθρωπος, second term of the list",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29a15",
+  "i": 1142,
+  "w": "syllogisms in this figure",
+  "rule": "R4",
+  "why": "ἀτελεῖς εἰσίν comes after the line's other English; 1135 + round(5/33 x 43) = 1142",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29a19",
+  "i": 0,
+  "w": "It is evident also",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29a20",
+  "i": 16,
+  "w": "if both the terms",
+  "rule": "R7",
+  "why": "line opens on 'a syllogism' (own 2), then earlier 3 (does not result): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29a25",
+  "i": 71,
+  "w": "for if the premisses",
+  "rule": "R6",
+  "why": "γὰρ τῶν προτάσεων; own 3, earlier 2 (are converted): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29a30",
+  "i": 125,
+  "w": "It is clear too",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29a35",
+  "i": 189,
+  "w": "if they are proved",
+  "rule": "R1",
+  "why": "διὰ τοῦ ἀδυνάτου δεικνυμένων, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29b1",
+  "i": 268,
+  "w": "It is possible also",
+  "rule": "R3",
+  "why": "fraction 0/15: sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29b5",
+  "i": 313,
+  "w": "each of the particular",
+  "rule": "R1",
+  "why": "τῶν ἐν μέρει ἑκάτερος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29b10",
+  "i": 380,
+  "w": "and belongs to all",
+  "rule": "R6",
+  "why": "δὲ Β παντί; the clause starts at 'and'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29b15",
+  "i": 458,
+  "w": "the middle figure. Consequently",
+  "rule": "R2",
+  "why": "μέσον σχῆμα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29b20",
+  "i": 513,
+  "w": "in the third figure",
+  "rule": "R1",
+  "why": "ἐν τῷ τρίτῳ; 'Syllogisms' is οἱ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29b25",
+  "i": 592,
+  "w": "in the first figure",
+  "rule": "R2",
+  "why": "ἐν τῷ πρώτῳ σχήματι; only two of the line's words stand before it, so not R4",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29b29",
+  "i": 0,
+  "w": "Since there is a",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "29b30",
+  "i": 11,
+  "w": "or may belong to",
+  "rule": "R1",
+  "why": "καὶ ἐνδέχεσθαι ὑπάρχειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30a1",
+  "i": 129,
+  "w": "the only difference being",
+  "rule": "R3",
+  "why": "95 + round(26/36 x 47) = 129",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30a5",
+  "i": 202,
+  "w": "as in the case",
+  "rule": "R7",
+  "why": "line opens on 'the conclusion'; own 5 (the conclusion, to be necessary), earlier 11 (will be proved, by means of conversion, in the same manner): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30a10",
+  "i": 269,
+  "w": "does not belong, to",
+  "rule": "R2",
+  "why": "μὴ ὑπάρχει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30a15",
+  "i": 0,
+  "w": "It happens sometimes also",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30a20",
+  "i": 59,
+  "w": "A will necessarily belong",
+  "rule": "R7",
+  "why": "line opens on 'the premisses' (own 2), then earlier 5 (are taken in this way): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30a25",
+  "i": 125,
+  "w": "For if it were",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30a30",
+  "i": 189,
+  "w": "B animal, C man",
+  "rule": "R1",
+  "why": "τὸ δὲ Β ζῷον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30a35",
+  "i": 234,
+  "w": "will be necessary; but",
+  "rule": "R2",
+  "why": "ἔσται ἀναγκαῖον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30a40",
+  "i": 287,
+  "w": "necessarily: for C falls",
+  "rule": "R2",
+  "why": "ἀνάγκης closes the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "30b1",
+  "i": 300,
+  "w": "to all B. Similarly",
+  "rule": "R3",
+  "why": "288 + round(11/22 x 23) = 300",
+  "free": false,
+  "objection": {
+   "i": 295,
+   "w": "was assumed to belong",
+   "why": "the fraction falls on 'to all B', the line before's παντὶ τῷ Β; the line opens on ὑπῆρχεν = was assumed to belong"
+  }
+ },
+ {
+  "n": "30b5",
+  "i": 350,
+  "w": "syllogisms. The same is",
+  "rule": "R2",
+  "why": "συλλογισμοῖς closes the sentence",
+  "free": false,
+  "objection": null
+ }
+]

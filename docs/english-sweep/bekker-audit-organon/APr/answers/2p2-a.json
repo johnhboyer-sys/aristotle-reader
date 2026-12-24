@@ -1,0 +1,595 @@
+[
+ {
+  "n": "55b3",
+  "i": 0,
+  "w": "In the middle figure",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55b5",
+  "i": 29,
+  "w": "are wholly false when",
+  "rule": "R1",
+  "why": "ὅλων ψευδῶν = wholly false, stepping back over the helping verb",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55b10",
+  "i": 80,
+  "w": "For if A belongs",
+  "rule": "R5",
+  "why": "one word (συλλογισμῶν) closes the sentence and its English is pulled far back; goes to the next clause, εἰ γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55b15",
+  "i": 138,
+  "w": "to all B and",
+  "rule": "R1",
+  "why": "παντί = to all",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55b20",
+  "i": 195,
+  "w": "and man and no",
+  "rule": "R1",
+  "why": "καὶ ἀνθρώπῳ = and man",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55b25",
+  "i": 261,
+  "w": "should belong to some",
+  "rule": "R1",
+  "why": "τινὶ ὑπάρχειν = should belong to some",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55b30",
+  "i": 325,
+  "w": "Similarly if the negative",
+  "rule": "R6",
+  "why": "clause opens on ὡσαύτως of the same line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55b35",
+  "i": 389,
+  "w": "but to no pitch",
+  "rule": "R6",
+  "why": "δ' οὐδεμιᾷ = but to no pitch, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "55b40",
+  "i": 452,
+  "w": "should belong to some",
+  "rule": "R1",
+  "why": "Γ τινὶ ὑπάρχειν; own 4 (should belong to some), earlier 2 (B and): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56a1",
+  "i": 472,
+  "w": "things and to some",
+  "rule": "R3",
+  "why": "446 + round(21/31 x 38) = 472",
+  "free": false,
+  "objection": {
+   "i": 469,
+   "w": "to some white things",
+   "why": "the line opens on λευκῷ τινί, to some white things; the fraction splits that phrase"
+  }
+ },
+ {
+  "n": "56a5",
+  "i": 527,
+  "w": "It is clear also",
+  "rule": "R1",
+  "why": "Φανερόν opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56a10",
+  "i": 593,
+  "w": "the universal premiss is",
+  "rule": "R7",
+  "why": "from belongs (585): own 1 (belongs), earlier 7 (to no B and to some C): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56a15",
+  "i": 651,
+  "w": "to some white things",
+  "rule": "R1",
+  "why": "τινί = to some",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56a20",
+  "i": 718,
+  "w": "prevents A following neither",
+  "rule": "R1",
+  "why": "κωλύει = prevents",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56a25",
+  "i": 782,
+  "w": "false Similarly if the",
+  "rule": "R2",
+  "why": "ψευδής closes the sentence before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56a30",
+  "i": 853,
+  "w": "belongs to the whole",
+  "rule": "R1",
+  "why": "Β ὅλῳ ὑπάρχειν, earliest word belongs",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56a35",
+  "i": 917,
+  "w": "For if it is",
+  "rule": "R7",
+  "why": "from follow (914): own 1 (follow), earlier 2 (some C): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56a40",
+  "i": 968,
+  "w": "does not belong to",
+  "rule": "R1",
+  "why": "τινὶ τῷ Γ μὴ ὑπάρχειν, earliest does not",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56b1",
+  "i": 990,
+  "w": "If then A is",
+  "rule": "R3",
+  "why": "0/24, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56b4",
+  "i": 0,
+  "w": "In the last figure",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56b5",
+  "i": 13,
+  "w": "alike when both premisses",
+  "rule": "R7",
+  "why": "from a true conclusion (4): own 3, earlier 6 (may come through what is false): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56b10",
+  "i": 68,
+  "w": "from belonging to any",
+  "rule": "R1",
+  "why": "ὑπάρχειν = from belonging",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56b15",
+  "i": 127,
+  "w": "For it is possible",
+  "rule": "R7",
+  "why": "from is (122): own 1 (is), earlier 4 (negative, the other affirmative): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56b20",
+  "i": 195,
+  "w": "is true though the",
+  "rule": "R2",
+  "why": "ἀληθές = is true",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56b25",
+  "i": 255,
+  "w": "B belong to all",
+  "rule": "R1",
+  "why": "Β παντὶ τῷ Γ ὑπάρχειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56b30",
+  "i": 311,
+  "w": "belongs to some animals",
+  "rule": "R1",
+  "why": "τινὶ ὑπάρχει = belongs to some",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56b35",
+  "i": 372,
+  "w": "should follow all C",
+  "rule": "R1",
+  "why": "παντὶ τῷ Γ ἕπεσθαι = should follow all C",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "56b40",
+  "i": 438,
+  "w": "the conclusion true Similarly",
+  "rule": "R2",
+  "why": "τὸ συμπέρασμα ἀληθές",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57a1",
+  "i": 463,
+  "w": "the proof Also if",
+  "rule": "R3",
+  "why": "457 + round(7/10 x 8) = 463; the bracketed terms are not translated",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57a5",
+  "i": 509,
+  "w": "to no swan and",
+  "rule": "R1",
+  "why": "οὐδενὶ κύκνῳ = to no swan",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57a10",
+  "i": 573,
+  "w": "the other partly false",
+  "rule": "R7",
+  "why": "from is (570): own 1 (is), earlier 2 (wholly true): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57a15",
+  "i": 643,
+  "w": "the premiss AC partly",
+  "rule": "R1",
+  "why": "Α Γ ἐπί τι ψευδής, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57a20",
+  "i": 711,
+  "w": "to some C and",
+  "rule": "R2",
+  "why": "τινί = to some",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57a25",
+  "i": 784,
+  "w": "should not belong to",
+  "rule": "R2",
+  "why": "μὴ ὑπάρχειν; own 3 (should not belong), earlier 3 (to some C): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57a30",
+  "i": 859,
+  "w": "may come through what",
+  "rule": "R1",
+  "why": "ἔσται διὰ ψευδῶν = may come through what is false; own 6, earlier 4: stays",
+  "free": false,
+  "objection": {
+   "i": 856,
+   "w": "a true conclusion may",
+   "why": "a true conclusion renders ἀληθές of this same line and stands just before"
+  }
+ },
+ {
+  "n": "57a35",
+  "i": 919,
+  "w": "what belongs to some",
+  "rule": "R5",
+  "why": "four words close the sentence, pulled back to 900; 894 + round(15/19 x 32) = 919",
+  "free": false,
+  "objection": {
+   "i": 926,
+   "w": "The same applies to",
+   "why": "the fraction falls inside the English of 57a34; the line's next own words are ὁμοίως δέ"
+  }
+ },
+ {
+  "n": "57a40",
+  "i": 991,
+  "w": "may none the less",
+  "rule": "R1",
+  "why": "ὁμοίως εἶναι = may none the less be",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57b1",
+  "i": 1005,
+  "w": "that when two things",
+  "rule": "R3",
+  "why": "1002 + round(2/29 x 48) = 1005",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57b5",
+  "i": 1077,
+  "w": "it is impossible that",
+  "rule": "R4",
+  "why": "since A is white comes after B should necessarily be great; 1072 + round(4/25 x 30) = 1077",
+  "free": false,
+  "objection": {
+   "i": 1080,
+   "w": "that B should necessarily",
+   "why": "it is impossible has no Greek here; the line's own English begins at that B should"
+  }
+ },
+ {
+  "n": "57b10",
+  "i": 1154,
+  "w": "that the other should",
+  "rule": "R7",
+  "why": "from it is necessary (1145): own 3, earlier 6 (since one of two things is): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57b15",
+  "i": 1223,
+  "w": "A will necessarily not",
+  "rule": "R1",
+  "why": "τὸ Α οὐκ ἔσται λευκόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57b18",
+  "i": 0,
+  "w": "Circular and reciprocal proof",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57b20",
+  "i": 15,
+  "w": "one of the premisses",
+  "rule": "R1",
+  "why": "ἑτέραν πρότασιν = one of the premisses",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57b25",
+  "i": 87,
+  "w": "was assumed viz that",
+  "rule": "R2",
+  "why": "ἔλαβε = was assumed",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57b30",
+  "i": 164,
+  "w": "for neither of the",
+  "rule": "R1",
+  "why": "οὐδὲν γάρ opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57b35",
+  "i": 254,
+  "w": "or the middle to",
+  "rule": "R7",
+  "why": "from belongs (250): own 1 (belongs), earlier 3 (to the middle): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57b40",
+  "i": 312,
+  "w": "the proposition BC through",
+  "rule": "R1",
+  "why": "τὸ Β Γ; similarly is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58a1",
+  "i": 321,
+  "w": "AB converted But it",
+  "rule": "R3",
+  "why": "285 + round(39/41 x 38) = 321",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58a5",
+  "i": 372,
+  "w": "if it is assumed",
+  "rule": "R1",
+  "why": "ἐὰν ληφθῇ; Again is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58a10",
+  "i": 432,
+  "w": "it is assumed that",
+  "rule": "R1",
+  "why": "ληφθῇ, after the postpositive οὖν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58a15",
+  "i": 486,
+  "w": "we said above But",
+  "rule": "R2",
+  "why": "εἴπομεν = we said; own 2, earlier 1 (above): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58a25",
+  "i": 595,
+  "w": "A must belong to",
+  "rule": "R1",
+  "why": "ἔστω τὸ μὲν Α μηδενί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58a30",
+  "i": 668,
+  "w": "Let A belong to",
+  "rule": "R5",
+  "why": "one word (ὑπάρχειν, belongs 657) closes the sentence, 10 words of the line before follow; goes to ἔστω",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58a35",
+  "i": 728,
+  "w": "the converse of one",
+  "rule": "R1",
+  "why": "ἀνάπαλιν = the converse",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58a40",
+  "i": 784,
+  "w": "the conclusion is not",
+  "rule": "R1",
+  "why": "συμπέρασμα, stepping back over the article",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58b1",
+  "i": 808,
+  "w": "all if the other",
+  "rule": "R3",
+  "why": "801 + round(4/8 x 14) = 808",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58b5",
+  "i": 859,
+  "w": "will belong to some",
+  "rule": "R2",
+  "why": "τῷ Γ ὑπάρξει = will belong to C; own 4, earlier 1: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58b10",
+  "i": 916,
+  "w": "'B belongs to some",
+  "rule": "R6",
+  "why": "does not belong comes late; the quoted clause opens on τὸ Β τινὶ ὑπάρχειν of the same line, set before the English of 58b9",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "58b13",
+  "i": 0,
+  "w": "In the second figure",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58b15",
+  "i": 23,
+  "w": "An affirmative proposition is",
+  "rule": "R1",
+  "why": "κατηγορικόν = an affirmative proposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58b20",
+  "i": 82,
+  "w": "C If then it",
+  "rule": "R2",
+  "why": "τῷ Γ = C; no is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58b25",
+  "i": 143,
+  "w": "B belongs to no",
+  "rule": "R2",
+  "why": "τῷ Α τὸ Β, earliest word B",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58b30",
+  "i": 204,
+  "w": "can be proved whenever",
+  "rule": "R2",
+  "why": "δείκνυται = can be proved",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58b35",
+  "i": 273,
+  "w": "for it turns out",
+  "rule": "R1",
+  "why": "συμβαίνει γάρ opens the clause",
+  "free": false,
+  "objection": null
+ }
+]

@@ -1,0 +1,564 @@
+[
+ {
+  "n": "58b39",
+  "i": 0,
+  "w": "In the third figure",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "58b40",
+  "i": 6,
+  "w": "premisses are taken universally",
+  "rule": "R1",
+  "why": "line opens on 'premisses taken universally'; 'when both' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59a1",
+  "i": 30,
+  "w": "but the conclusion in",
+  "rule": "R3",
+  "why": "18 + round(9/30 x 41) = 30",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59a5",
+  "i": 82,
+  "w": "assumed are affirmative",
+  "rule": "R1",
+  "why": "earliest word for κατηγορικαὶ ληφθῶσι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59a10",
+  "i": 153,
+  "w": "And yet it is",
+  "rule": "R1",
+  "why": "καίτοι opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59a15",
+  "i": 223,
+  "w": "But if B belongs",
+  "rule": "R1",
+  "why": "εἰ δὲ opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59a20",
+  "i": 298,
+  "w": "the other premiss can",
+  "rule": "R1",
+  "why": "δειχθήσεται ἡ ἑτέρα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59a25",
+  "i": 366,
+  "w": "except as before",
+  "rule": "R1",
+  "why": "εἰ μὴ ὥσπερ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59a30",
+  "i": 445,
+  "w": "In no other way",
+  "rule": "R1",
+  "why": "οὐκ is in 'no'; own no, is it possible outweigh earlier 'other way'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59a35",
+  "i": 498,
+  "w": "the first; if the",
+  "rule": "R1",
+  "why": "τοῦ πρώτου; 'through' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59a40",
+  "i": 568,
+  "w": "that in the third",
+  "rule": "R1",
+  "why": "ὅτι ἐν τῷ τρίτῳ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59b1",
+  "i": 0,
+  "w": "To convert a syllogism",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59b5",
+  "i": 51,
+  "w": "the other premiss should",
+  "rule": "R2",
+  "why": "τὴν λοιπήν; R7 count own 3, earlier 3 (should be destroyed): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59b10",
+  "i": 124,
+  "w": "by contrary opposition I",
+  "rule": "R1",
+  "why": "ἐναντίως δὲ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59b15",
+  "i": 195,
+  "w": "not to no B",
+  "rule": "R1",
+  "why": "οὐχ ἁπλῶς οὐδενί; own 6, earlier 4 or 5 (not to all B): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59b20",
+  "i": 261,
+  "w": "Similarly if the syllogism",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59b25",
+  "i": 328,
+  "w": "If the conclusion is",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59b30",
+  "i": 376,
+  "w": "C, but to all",
+  "rule": "R1",
+  "why": "τῷ Γ; 'not to all' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59b35",
+  "i": 446,
+  "w": "and B to all",
+  "rule": "R6",
+  "why": "τὸ δὲ Β παντί, from the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "59b40",
+  "i": 487,
+  "w": "the result is no",
+  "rule": "R1",
+  "why": "συμβαίνει; own 3, earlier 2 (no longer): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60a1",
+  "i": 512,
+  "w": "all. Suppose that A",
+  "rule": "R3",
+  "why": "486 + round(18/19 x 27) = 512",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60a5",
+  "i": 567,
+  "w": "But neither can be",
+  "rule": "R6",
+  "why": "the if-clause comes second; clause opens with this line's δέ and οὐδετέρα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60a10",
+  "i": 641,
+  "w": "A does not belong",
+  "rule": "R1",
+  "why": "Α τινὶ μὴ ὑπάρχει; 'for if' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60a15",
+  "i": 0,
+  "w": "In the second figure",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60a20",
+  "i": 72,
+  "w": "if the conclusion of",
+  "rule": "R1",
+  "why": "τὸ ὁμοίως has no English here; εἰ μὲν ἐναντίως",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60a25",
+  "i": 149,
+  "w": "to all C, and",
+  "rule": "R1",
+  "why": "παντὶ τῷ Γ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60a30",
+  "i": 224,
+  "w": "B, A will belong",
+  "rule": "R1",
+  "why": "τῷ Β closes the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60a35",
+  "i": 284,
+  "w": "but if the conclusion",
+  "rule": "R6",
+  "why": "ἀντικειμένως δέ; clause opens with this line's δέ and its understood words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60a40",
+  "i": 366,
+  "w": "Again if B belongs",
+  "rule": "R5",
+  "why": "ὑπάρχειν closes the sentence; 9 words of the line before follow 'belong'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60b1",
+  "i": 391,
+  "w": "Consequently the proposition AB",
+  "rule": "R3",
+  "why": "fraction 0: sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60b5",
+  "i": 457,
+  "w": "The same proof can",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60b6",
+  "i": 0,
+  "w": "In the third figure",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60b10",
+  "i": 54,
+  "w": "C being taken as",
+  "rule": "R7",
+  "why": "own 1 (belongs), earlier 3 (to some B): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60b15",
+  "i": 116,
+  "w": "proof can be given",
+  "rule": "R1",
+  "why": "δειχθήσεται; 'similar' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60b20",
+  "i": 181,
+  "w": "For if A belongs",
+  "rule": "R7",
+  "why": "own 1 (both), earlier 5 (the premisses can be refuted): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60b25",
+  "i": 247,
+  "w": "to no B, and",
+  "rule": "R1",
+  "why": "τῷ Β μηδενί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60b30",
+  "i": 314,
+  "w": "For if A belongs",
+  "rule": "R7",
+  "why": "own 2 (a syllogism), earlier 4 (will not be possible): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60b35",
+  "i": 385,
+  "w": "A belongs to all",
+  "rule": "R1",
+  "why": "Α παντὶ τῷ Γ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60b40",
+  "i": 455,
+  "w": "B, and B to",
+  "rule": "R1",
+  "why": "τῷ Β",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61a1",
+  "i": 489,
+  "w": "then B belongs to",
+  "rule": "R3",
+  "why": "478 + round(10/16 x 17) = 489",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61a5",
+  "i": 545,
+  "w": "From what has been",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61a10",
+  "i": 608,
+  "w": "extreme is always refuted",
+  "rule": "R1",
+  "why": "ἄκρῳ ἀεὶ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61a15",
+  "i": 680,
+  "w": "which concerns the major",
+  "rule": "R1",
+  "why": "πρὸς τῷ μείζονι; 'the premiss' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61a17",
+  "i": 0,
+  "w": "It is clear then",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61a20",
+  "i": 27,
+  "w": "of the conclusion is",
+  "rule": "R1",
+  "why": "τεθῇ τοῦ συμπεράσματος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61a25",
+  "i": 85,
+  "w": "already, but because it",
+  "rule": "R7",
+  "why": "own 2 (the contradictory), earlier 4 (has been agreed to): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61a30",
+  "i": 156,
+  "w": "to no B or",
+  "rule": "R1",
+  "why": "Β ἢ μηδενὶ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61a35",
+  "i": 203,
+  "w": "impossibile in all the",
+  "rule": "R1",
+  "why": "τοῦ ἀδυνάτου; 'per' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61a40",
+  "i": 261,
+  "w": "D; thus we get",
+  "rule": "R2",
+  "why": "τῷ Δ closes the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61b1",
+  "i": 288,
+  "w": "premiss concerns; but if",
+  "rule": "R3",
+  "why": "268 + round(14/37 x 53) = 288",
+  "free": false,
+  "objection": {
+   "i": 284,
+   "w": "whichever term the assumed",
+   "why": "the line opens on ὁποτερωθενοῦν, 'whichever'; the fraction falls inside that phrase"
+  }
+ },
+ {
+  "n": "61b5",
+  "i": 339,
+  "w": "Let this be impossible",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61b10",
+  "i": 411,
+  "w": "per impossibile. But the",
+  "rule": "R2",
+  "why": "διὰ τοῦ ἀδυνάτου closes the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61b15",
+  "i": 482,
+  "w": "consequently if this is",
+  "rule": "R1",
+  "why": "ὥστ' εἰ τοῦτο",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61b20",
+  "i": 557,
+  "w": "C belongs to all",
+  "rule": "R1",
+  "why": "τὸ Γ παντὶ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61b25",
+  "i": 629,
+  "w": "we shall have a",
+  "rule": "R1",
+  "why": "συλλογισμὸς ἔσται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61b30",
+  "i": 715,
+  "w": "Similarly if the other",
+  "rule": "R5",
+  "why": "two closing words; 8 words of the line before (if it does not belong to all B) follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61b35",
+  "i": 775,
+  "w": "and C to all",
+  "rule": "R1",
+  "why": "καὶ τὸ Γ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "61b40",
+  "i": 832,
+  "w": "the hypothesis is that",
+  "rule": "R1",
+  "why": "ὑποτεθῇ comes first; own 6, earlier 4 (not to all but): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62a1",
+  "i": 877,
+  "w": "will belong to some",
+  "rule": "R3",
+  "why": "863 + round(14/19 x 19) = 877",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62a5",
+  "i": 936,
+  "w": "the impossible does not",
+  "rule": "R1",
+  "why": "τὸ ἀδύνατον; own 4, earlier 4 (not, from the hypothesis): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62a10",
+  "i": 1015,
+  "w": "'to belong not to",
+  "rule": "R1",
+  "why": "μὴ παντὶ ὑπάρχειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "62a15",
+  "i": 1094,
+  "w": "the affirmation must be",
+  "rule": "R1",
+  "why": "ἀνάγκη τὴν κατάφασιν",
+  "free": false,
+  "objection": null
+ }
+]
