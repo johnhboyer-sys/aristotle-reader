@@ -200,15 +200,13 @@ def chooser(path):
         while again:
             again = False
             for j in list(changed):
-                lo = next((place[x] for x in range(j - 1, -1, -1) if place[x]), None)
-                hi = next((place[x] for x in range(j + 1, len(rows)) if place[x]), None)
-                old_lo = next((before[x] for x in range(j - 1, -1, -1) if before[x]), None)
-                old_hi = next((before[x] for x in range(j + 1, len(rows)) if before[x]), None)
-                bad = (lo and old_lo and old_lo < before[j] and not lo < place[j]) or (hi and old_hi and before[j] < old_hi and not place[j] < hi)
+                # the nearest numbers on either side, three deep: a moved line stands before the one it follows in the file
+                near = [x for x in range(max(0, j - 3), min(len(rows), j + 4)) if x != j and place[x] and before[x]]
+                bad = any((before[x] < before[j]) != (place[x] < place[j]) or place[x] == place[j] != before[x] for x in near)
                 if bad:
                     n, rule, take = changed.pop(j)
                     place[j], again = before[j], True
-                    notes.append(f"  {n}: KEPT, the {take}'s word ({rule}) would stand at or past the next number")
+                    notes.append(f"  {n}: KEPT, the {take}'s word ({rule}) would stand at or past a neighbour's")
         for j, (n, rule, take) in changed.items():
             p, early = A.phrase_at(prose, *place[j], first)
             if p is None:
