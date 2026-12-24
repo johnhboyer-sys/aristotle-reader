@@ -1,6 +1,6 @@
 # The Organon: numbers for John (no page yet; waiting on his rule answers)
 
-Place numbers are words of the chapter. **File** is what `anchors-proposed.yaml` holds.
+Place numbers are words of the chapter. **File** is what `anchors-proposed.yaml` holds. The readings listed are those before the last round; REPORT.md has the final tallies.
 
 ## Prior Analytics, Jenkinson
 
@@ -57,18 +57,13 @@ Place numbers are words of the chapter. **File** is what `anchors-proposed.yaml`
 
 ## Posterior Analytics, Mure
 
-### Not settled: 10
+### Not settled: 5
 
 | Number | Rule | File | The other place | Readings |
 |---|---|---|---|---|
-| 80a5 | R1 | “It is of course equally the” (302) | “if A-C is not atomic Error” (309) | 302, 302, 302, 309 |
-| 80a30 | R1 | “and universally denied of the other” (588) | “but premisses in which the middle” (594) | 594, 588, 594, 594, 588, 594, 588, 594 |
-| 83b10 | R6 | “for this would equate a genus” (676) | “a genus with one of its” (680) | 676, 676, 676, 676, 676, 680 |
-| 85b20 | R1 | “particulars-any more than we need make” (682) | “in the other cases of unequivocal” (691) | 682, 682, 682, 682, 691, 682 |
-| 86a25 | R1 | “knowledge-a potential grasp-of the posterior as” (1386) | “For example if one knows that” (1393) | 1386, 1386, 1386, 1386, 1386, 1393 |
-| 87b25 | R1 | “general if the premisses are general” (62) | “are general Consequently if chance conjunctions” (66) | 62, 67, 67, 62, 62, 62, 67, 62, 66 |
+| 80a5 | R1 | “It is of course equally the” (302) | “equally the case if A-C is” (306) | 302, 302, 302, 309 |
+| 87b25 | R1 | “general if the premisses are general” (62) | “general Consequently if chance conjunctions are” (67) | 62, 67, 67, 62, 62, 62, 67, 62, 66 |
 | 88b15 | R2 | “can be identified with everything in” (456) | “Nor again can the contention that” (466) | 466, 456, 456, 456, 466, 456 |
-| 89b25 | R2 | “is the nature of the thing” (47) | “Thus when our question concerns a” (53) | 47, 47 |
 | 93a10 | R4 | “examined of proving it through another” (152) | “the method just examined of proving” (149) | 152, 152, 152, 149, 149, 149, 152 |
 | 98a30 | R1 | “the 'middle' of the one is” (105) | “Other connexions that require proof only” (96) | 105, 96, 96, 96, 105, 105 |
 
@@ -117,13 +112,11 @@ Place numbers are words of the chapter. **File** is what `anchors-proposed.yaml`
 
 ## De interpretatione, Edghill
 
-### Not settled: 3
+### Not settled: 1
 
 | Number | Rule | File | The other place | Readings |
 |---|---|---|---|---|
 | 16b25 | R4 | “conception apart from the things coupled” (280) | “we cannot form a conception apart” (276) | 280, 276, 280, 276, 280, 280, 276 |
-| 20b35 | R1 | “'white' as separate predicates or unite” (350) | “or unite them into one Yet” (354) | 350, 350, 350, 350, 354, 350 |
-| 22a10 | R1 | “in making these terms into affirmations” (781) | “combine them with 'that it should” (791) | 781, 781, 791, 781 |
 
 ### The rule’s word and the readers’: 12
 
@@ -144,12 +137,13 @@ Place numbers are words of the chapter. **File** is what `anchors-proposed.yaml`
 
 ## Categories, Edghill
 
-### Not settled: 2
+### Not settled: 3
 
 | Number | Rule | File | The other place | Readings |
 |---|---|---|---|---|
-| 12b35 | R7 | “something intermediate between these contraries may” (1281) | “may very well be present in” (1286) | 1281, 1286, 1281, 1281, 1281, 1286, 1281, 1286 |
+| 5b25 | R7 | “and a theatre few though those” (1023) | “many in it and a theatre” (1020) | 1023, 1020, 1020, 1020, 1020, 1020 |
 | 12b40 | R2 | “one or the other should be” (1355) | “for fire cannot be cold or” (1365) | 1355, 1355, 1355, 1355, 1355, 1355 |
+| 13a30 | R6 | “it will change him completely and” (1874) | “in the contrary state provided he” (1882) | 1882, 1874, 1874, 1874, 1874, 1882 |
 
 ### The rule’s word and the readers’: 15
 

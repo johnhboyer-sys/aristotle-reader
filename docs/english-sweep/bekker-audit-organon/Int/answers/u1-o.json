@@ -1,0 +1,216 @@
+[
+ {
+  "n": "17a35",
+  "i": 107,
+  "w": "which have the same",
+  "rule": "R1",
+  "why": "τὴν τοῦ αὐτοῦ κατὰ τοῦ αὐτοῦ = 'which have the same subject and predicate'; the words before render λέγω δὲ ἀντικεῖσθαι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17b15",
+  "i": 217,
+  "w": "under such circumstances be",
+  "rule": "R2",
+  "why": "the line's relative clause is condensed to 'under such circumstances'; R7: own 3, earlier 2 (be true): stays",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "18a30",
+  "i": 31,
+  "w": "either when the subject",
+  "rule": "R6",
+  "why": "τῶν καθόλου = 'when the subject is universal'; the clause opens at 'either'; no earlier words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18b5",
+  "i": 326,
+  "w": "nothing is or takes",
+  "rule": "R1",
+  "why": "οὐδὲν ... οὔτε ἔστιν; ἄρα is skipped",
+  "free": false,
+  "objection": {
+   "i": 321,
+   "w": "Now if this be",
+   "why": "'Now if this be so' renders this line's own ἄρα and opens the sentence"
+  }
+ },
+ {
+  "n": "18b20",
+  "i": 608,
+  "w": "the opposite would still",
+  "rule": "R1",
+  "why": "two Greek clauses are condensed; τὴν κατάφασιν συμβαίνει μὴ ἀληθῆ εἶναι = 'the opposite would still be untrue'; R7: earlier 0 that are not also own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18b35",
+  "i": 832,
+  "w": "the moment in",
+  "rule": "R4",
+  "why": "ἐξ ἀνάγκης ἔσεσθαι ('will of necessity take place') comes after all the line's other English; 809 + round(15/25 x 38) = 832",
+  "free": false,
+  "objection": {
+   "i": 826,
+   "w": "that which was truly",
+   "why": "the fraction falls inside the next line's 'at the moment'; the line's clause opens at 'that which was truly'"
+  }
+ },
+ {
+  "n": "19b1",
+  "i": 1493,
+  "w": "plain that it is",
+  "rule": "R3",
+  "why": "column start: 1490 + round(2/18 x 24) = 1493",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b20",
+  "i": 107,
+  "w": "of an affirmation nor",
+  "rule": "R1",
+  "why": "καταφήσῃ = 'of an affirmation'; 'nor if they' is the next line's; R7: own 3, earlier 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b35",
+  "i": 350,
+  "w": "'white' as separate",
+  "rule": "R2",
+  "why": "opens on λευκόν; five closing words, so no R5; R7: 'as separate predicates' is supplied, own 1, earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b40",
+  "i": 466,
+  "w": "a white white man",
+  "rule": "R2",
+  "why": "λευκὸς λευκός; R7: own 3, earlier 1 (man): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a5",
+  "i": 532,
+  "w": "that if a man",
+  "rule": "R1",
+  "why": "ὅτι, εἴ τις; 'it is manifest' renders δῆλον of the next line, so R6 does not carry back",
+  "free": false,
+  "objection": {
+   "i": 528,
+   "w": "Thus it is manifest",
+   "why": "the sentence opens at 'Thus' (οὖν), and the Greek line opens the sentence"
+  }
+ },
+ {
+  "n": "21a25",
+  "i": 889,
+  "w": "possible but when they",
+  "rule": "R2",
+  "why": "ἀληθές = 'possible'; 'never' is the line before; no sentence end, so no R5; R7: earlier 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a35",
+  "i": 9,
+  "w": "the mutual relation of",
+  "rule": "R1",
+  "why": "πρὸς ἀλλήλας = 'mutual', ahead of καταφάσεις; R7: to 'denials' own 6, earlier 2: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a10",
+  "i": 781,
+  "w": "in making these terms",
+  "rule": "R1",
+  "why": "ταῦτα ποιοῦντα; R7: own 4 (in making these terms), earlier 4 (into affirmations and denials): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a35",
+  "i": 312,
+  "w": "The negative of the",
+  "rule": "R1",
+  "why": "ἡ ἀπόφασις τοῦ ἀδυνάτου; R7: own 8, earlier 8 (is consequent upon the proposition 'it may be'): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22b5",
+  "i": 483,
+  "w": "with a contrary subject",
+  "rule": "R5",
+  "why": "four words close the sentence, with 10 words of the line before after 'is equivalent'; 450 + round(14/18 x 43) = 483",
+  "free": false,
+  "objection": {
+   "i": 493,
+   "w": "For when it is",
+   "why": "the fraction falls in the line before's ἐναντίως; the line's own next sentence starts at 'For when' (R7 would give it too: own 4, earlier 10)"
+  }
+ },
+ {
+  "n": "22b30",
+  "i": 928,
+  "w": "If not the contradictory",
+  "rule": "R5",
+  "why": "two words (εἶναι ἕπεται) close the sentence, with 10 words of the line before still to come: next clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b10",
+  "i": 379,
+  "w": "we must nevertheless refuse",
+  "rule": "R1",
+  "why": "θετέον = 'we must ... treat as the contraries'; R7: own 3 (we must, treat with to), earlier 2 (nevertheless refuse): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b25",
+  "i": 653,
+  "w": "the latter it seems",
+  "rule": "R2",
+  "why": "αὕτη = 'the latter'; four closing words but only 'it seems' of the line before follows, so no R5; R7: own more: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b35",
+  "i": 815,
+  "w": "good parallel with the",
+  "rule": "R2",
+  "why": "ἀγαθόν ends 'is not good'; more than four closing words, so no R5; R7: earlier 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "24a5",
+  "i": 1007,
+  "w": "will form the contrary",
+  "rule": "R2",
+  "why": "ἔσται = 'will form'; no sentence end follows, so no R5; R7: own 2, earlier 2 (the contrary): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "24b5",
+  "i": 1140,
+  "w": "the propositions 'nothing good",
+  "rule": "R7",
+  "why": "opens on 'is good' (1134); own 2 (is good), earlier 4 (have for their contraries, ἐναντία): moves",
+  "free": false,
+  "objection": null
+ }
+]

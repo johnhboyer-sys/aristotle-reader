@@ -1,0 +1,380 @@
+[
+ {
+  "n": "71a5",
+  "i": 39,
+  "w": "and so are the",
+  "rule": "R6",
+  "why": "ὁμοίως is 'so'; the clause opens one word back on 'and' (δὲ καί), all this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b15",
+  "i": 94,
+  "w": "are also actually",
+  "rule": "R2",
+  "why": "καὶ ἔχουσιν = 'are also actually, in the condition described'; no earlier-line words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a1",
+  "i": 398,
+  "w": "and what is prior",
+  "rule": "R3",
+  "why": "for (381) to man (406), 26 words; 10/15 x 26 = 17",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b1",
+  "i": 1011,
+  "w": "being demonstrated more than",
+  "rule": "R3",
+  "why": "Moreover (972) to unshakable (1055), 84 words; 23/50 x 84 = 39",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b35",
+  "i": 447,
+  "w": "an easy way of",
+  "rule": "R2",
+  "why": "ῥᾴδιον δεῖξαι = 'an easy way of proving'; R5 fails (1 earlier word); R7 own 4, earlier 1 (anything): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b20",
+  "i": 640,
+  "w": "in line must be",
+  "rule": "R1",
+  "why": "γραμμῇ = 'in line'; all that follows is this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b40",
+  "i": 966,
+  "w": "can be shown to",
+  "rule": "R1",
+  "why": "δείκνυται is the earliest of the first words; R7 own 18, earlier 6 (in any random instance of itself): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a10",
+  "i": 88,
+  "w": "of a larger whole",
+  "rule": "R5",
+  "why": "three words (ἐφ' ᾧ δείκνυται) close the sentence at 'the subject which the demonstrator takes', 12 earlier words follow; We (34) to whole (91), 58 words, 36/39 = 54",
+  "free": false,
+  "objection": {
+   "i": 92,
+   "w": "for then the demonstration",
+   "why": "the fraction falls inside the earlier line's phrase; the line's next sentence opens at 'for then'"
+  }
+ },
+ {
+  "n": "74b1",
+  "i": 650,
+  "w": "and the attribute remains",
+  "rule": "R3",
+  "why": "Thus (631) to remains (653), 23 words; 14/17 x 23 = 19",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74b15",
+  "i": 139,
+  "w": "and then infer that",
+  "rule": "R7",
+  "why": "ἔχειν is 'be' (134): own 1, earlier 4 (other than it is): moves to the line's next sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "75b30",
+  "i": 120,
+  "w": "only be that a",
+  "rule": "R1",
+  "why": "ἀλλ' ὅτι νῦν = 'only be that a fact is true at the moment' comes before καθόλου; no earlier-line words before the dash",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "75b40",
+  "i": 35,
+  "w": "does not constitute knowledge",
+  "rule": "R5",
+  "why": "three words (δειχθῇ καὶ ἀμέσων) close the sentence, 8 earlier words follow 'a proof' (even from true, indemonstrable; does not constitute knowledge); words 0-38, 30/33 x 39 = 35",
+  "free": false,
+  "objection": {
+   "i": 39,
+   "w": "Such proofs are like",
+   "why": "the fraction falls on the earlier line's οὐκ ἔστι τὸ ἐπίστασθαι; the line's next sentence opens at 'Such proofs'"
+  }
+ },
+ {
+  "n": "76a35",
+  "i": 70,
+  "w": "straight and triangular but",
+  "rule": "R1",
+  "why": "τὸ εὐθύ = 'straight'; 'the meaning' and 'unity' are the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "76a40",
+  "i": 145,
+  "w": "Peculiar truths are",
+  "rule": "R5",
+  "why": "one word (γένει) closes the sentence and 8 earlier words follow it (constituting ... in question): next clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "77a25",
+  "i": 320,
+  "w": "to which the man",
+  "rule": "R1",
+  "why": "(περὶ) ὃ γένος = 'to which'; 'the genus, I mean' is the line before's; only the ὥσπερ clause stands earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "77b35",
+  "i": 565,
+  "w": "For since every premiss",
+  "rule": "R5",
+  "why": "one word (ἐπακτική) closes the sentence and 10 earlier words follow it: next clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "77b40",
+  "i": 644,
+  "w": "arguments formally illogical do",
+  "rule": "R6",
+  "why": "ἀσυλλογίστως is 'formally illogical'; clause starts at 'arguments' (λέγειν)",
+  "free": false,
+  "objection": {
+   "i": 640,
+   "w": "On the other hand",
+   "why": "these words render the line's own δέ and open the sentence, as the Greek line does"
+  }
+ },
+ {
+  "n": "78a40",
+  "i": 229,
+  "w": "the demonstration will be",
+  "rule": "R1",
+  "why": "ἡ ἀπόδειξις comes first; R7 own 2 (the demonstration), earlier 2 (will be): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "78b10",
+  "i": 357,
+  "w": "waxes in such a",
+  "rule": "R2",
+  "why": "τὰς αὐξήσεις τοιαύτας; R5 fails (4 earlier words); R7 own 5, earlier 4 (because it is spherical): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "78b15",
+  "i": 421,
+  "w": "strict cause is not",
+  "rule": "R5",
+  "why": "three words (λέγεται τὸ αἴτιον) close the sentence, 13 earlier words follow (and so the demonstration ... reasoned fact); the (420) to given (425), 6 words, 1/5 = 1",
+  "free": false,
+  "objection": {
+   "i": 439,
+   "w": "For example the question",
+   "why": "the fraction splits 'the strict cause' and leaves the earlier line's whole clause after the number; the line's next sentence opens at 'For example'"
+  },
+  "moved": true
+ },
+ {
+  "n": "78b20",
+  "i": 529,
+  "w": "their proportion is the",
+  "rule": "R1",
+  "why": "σύμμετρα εἶναι = 'their proportion'; also the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "78b40",
+  "i": 757,
+  "w": "e.g. mathematical and nautical",
+  "rule": "R7",
+  "why": "opens on 'Some of these sciences': own 4, earlier 5 (bear almost the same name): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "79a30",
+  "i": 153,
+  "w": "has no need of",
+  "rule": "R1",
+  "why": "οὐδὲν προσδεῖται; R7 own 3 (has no need), earlier 3 (of the others): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "80a5",
+  "i": 306,
+  "w": "equally the case if",
+  "rule": "R1",
+  "why": "οὐδέν (διαφέρει) = 'equally the case'; clause start after 'of course'; R7 own 1, earlier at most 0-1: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "80b20",
+  "i": 28,
+  "w": "only the major and",
+  "rule": "R1",
+  "why": "ἀλλὰ μόνον; R7 own 4 (only the major, premisses), earlier 5 (not both, can be false), but only 'I mean' of this line follows in the next sentence: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81a15",
+  "i": 459,
+  "w": "in cases where the",
+  "rule": "R1",
+  "why": "ἐὰν ... στερητικὸς ᾖ = 'in cases where the erroneous conclusion is negative', set after the next line's 'We have stated'",
+  "free": false,
+  "objection": {
+   "i": 446,
+   "w": "We have stated when",
+   "why": "the Greek line opens the paragraph and sentence; the number falls near the end of its English sentence"
+  },
+  "moved": true
+ },
+ {
+  "n": "81a20",
+  "i": 516,
+  "w": "will always be false",
+  "rule": "R2",
+  "why": "ἀεὶ ἔσται ψευδής; no earlier-line words follow",
+  "free": false,
+  "objection": {
+   "i": 510,
+   "w": "the quality of which",
+   "why": "the line before ends at 'A-C'; 'the quality of which is changed' is this line's αὕτη ... ἀντιστρεφομένη"
+  }
+ },
+ {
+  "n": "81b15",
+  "i": 59,
+  "w": "these are the fundamentals",
+  "rule": "R1",
+  "why": "αὗταί εἰσι comes first; R5 fails (4 earlier words); R7 own 2, earlier 4 (the fundamentals and so-called), but fewer than three own words would follow in the sentence: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81b20",
+  "i": 131,
+  "w": "is based on premisses",
+  "rule": "R1",
+  "why": "γίνεται is the earliest of the first three words; R7 own 2 (is based), earlier 2 (on premisses): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82a36",
+  "i": 11,
+  "w": "clearly it will terminate",
+  "rule": "R1",
+  "why": "φανερόν = 'clearly', set after the next line's 'if' clause",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "Further if in affirmative",
+   "why": "the line opens the chapter; the number passes over its first eleven words"
+  },
+  "moved": true
+ },
+ {
+  "n": "82b1",
+  "i": 46,
+  "w": "itself attributable to a",
+  "rule": "R3",
+  "why": "Let (19) to subject (82), 64 words; 21/49 x 64 = 27",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82b5",
+  "i": 109,
+  "w": "In the first figure",
+  "rule": "R7",
+  "why": "ὑπάρχον is 'conclusion' (101): own 1, earlier 7 (can be proved in all three figures): moves to the next sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82b35",
+  "i": 547,
+  "w": "That in fact the",
+  "rule": "R5",
+  "why": "two words (ἵσταται, δῆλον) close the sentence, pulled back to 'it is plain', with over 8 earlier words after: next clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "83b5",
+  "i": 615,
+  "w": "of a further",
+  "rule": "R1",
+  "why": "κατ' ἄλλου; R7 own 11, earlier 2 (is infinite): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "83b25",
+  "i": 935,
+  "w": "nor the descending series",
+  "rule": "R4",
+  "why": "ἓν καθ' ἑνός comes after 'nor the descending series of predication'; Subject (927) to infinite (953), 27 words, 4/14 = 8",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "84b15",
+  "i": 215,
+  "w": "within one subject genus",
+  "rule": "R1",
+  "why": "(ἐν) τῷ αὐτῷ γένει; the next line's 'if' clause stands before it",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "84b20",
+  "i": 259,
+  "w": "there is a middle",
+  "rule": "R4",
+  "why": "ἔστι τι μέσον comes after 'this can be demonstrated'; It (244) to terms (288), 45 words, 11/33 = 15",
+  "free": false,
+  "objection": {
+   "i": 254,
+   "w": "this can be demonstrated",
+   "why": "the whole clause is this line's (ἔστι δεῖξαι ὅτι τὸ Α τῷ Β ὑπάρχει); the line before ends at 'B'"
+  }
+ },
+ {
+  "n": "85a1",
+  "i": 569,
+  "w": "and in the knowledge",
+  "rule": "R3",
+  "why": "And (531) to intuition (579), 49 words; 31/40 x 49 = 38",
+  "free": false,
+  "objection": null
+ }
+]

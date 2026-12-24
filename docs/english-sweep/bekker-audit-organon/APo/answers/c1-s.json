@@ -1,0 +1,56 @@
+[
+ {
+  "n": "73a30",
+  "i": 125,
+  "w": "of every instance of man",
+  "rule": "R7",
+  "why": "R1 is 'animal' (121); own 1 (animal), earlier 2 (is predicable, for kata of 73a29; 'of' goes with 'every instance', 'truly' supplied): moves after 'predicable'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "79a40",
+  "i": 93,
+  "w": "have a genus which is",
+  "rule": "R7",
+  "why": "R1 is 'A' (90); own 1 (A), earlier 2 (may well, for enchorei of 79a39): moves, and the line's 'have a genus ...' follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "80a30",
+  "i": 594,
+  "w": "but premisses in which the",
+  "rule": "R7",
+  "why": "R1 is 'universally' (589, 'and' being the postpositive de); own 2 (universally denied), earlier 3 (of the other, thateroi of 80a29): moves; own 'but premisses ... necessary condition' follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "88b15",
+  "i": 466,
+  "w": "Nor again can the contention",
+  "rule": "R7",
+  "why": "R1 is 'can' (456), R5 fails for want of 8 earlier words; own 3 (can be identified), earlier 7 (with everything in that sense of identity, panta houtos of 88b14): moves to the sentence beginning after 'identity'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "89b25",
+  "i": 47,
+  "w": "is the nature of the",
+  "rule": "R2",
+  "why": "the line opens by finishing 'ti estin' ('What' belongs to 89b24); R5 fails (no 8 earlier words) and R7 has no earlier word after 'is' (own 'is the nature of the thing', earlier 0): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "97a10",
+  "i": 971,
+  "w": "since everything is identical with",
+  "rule": "R7",
+  "why": "R1 is 'know' (964), R5 fails (only 4 earlier words); own 3 (know each thing), earlier 4 (without knowing its differentiae): moves",
+  "settled": true,
+  "better": null
+ }
+]

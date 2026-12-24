@@ -1,0 +1,168 @@
+[
+ {
+  "n": "1b1",
+  "i": 153,
+  "w": "of a subject and",
+  "rule": "R3",
+  "why": "column start: sentence English 147-174 (28 words), 147+round(5/25*28)=153",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1b5",
+  "i": 200,
+  "w": "the individual horse But",
+  "rule": "R1",
+  "why": "the parenthesis of 1b5 has no English of its own; put just before 'But', which opens 1b6",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "3a30",
+  "i": 1205,
+  "w": "to be present in",
+  "rule": "R1",
+  "why": "'to be present in the whole' renders ὄντα τοῖς ὅλοις; R7 own 6 (to be present in the whole), earlier 4 (as in a subject): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "6a1",
+  "i": 1229,
+  "w": "that nothing admits contrary",
+  "rule": "R3",
+  "why": "column start: sentence English 1220-1239 (20 words), 1220+round(3/7*20)=1229",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "6a20",
+  "i": 1471,
+  "w": "variation of degree One",
+  "rule": "R1",
+  "why": "ἧττον is rendered jointly with μᾶλλον by 'variation of degree'; R7 earlier 0 after the place (shared words count as own): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "7a20",
+  "i": 825,
+  "w": "and apply it to",
+  "rule": "R6",
+  "why": "'and apply it' is this line's τιθείη, so back from 'to that with which' to the clause start; R7 earlier 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "7a35",
+  "i": 1035,
+  "w": "of 'the slave' is",
+  "rule": "R1",
+  "why": "'of the slave' renders δοῦλος; the clause opens on 'If', which is 7a34, so no R6; R7 earlier 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "8a1",
+  "i": 1655,
+  "w": "follows that the body",
+  "rule": "R3",
+  "why": "column start: sentence English 1632-1692 (61 words), 1632+round(13/35*61)=1655",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "8b10",
+  "i": 2292,
+  "w": "know indefinitely that it",
+  "rule": "R1",
+  "why": "'know' renders εἴσεται; R7 own 1 (know), earlier 1 (indefinitely): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a25",
+  "i": 484,
+  "w": "Hardness is predicated of",
+  "rule": "R1",
+  "why": "ἔχει has no separate English, so the line starts at 'Hardness'; R5 fails (under 8 earlier words)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b1",
+  "i": 1491,
+  "w": "of any quality for",
+  "rule": "R3",
+  "why": "column start: sentence English 1466-1493 (28 words), 14/16*28=24.5, rounded to 25",
+  "free": false,
+  "objection": {
+   "i": 1488,
+   "w": "derived from that of",
+   "why": "the fraction falls in 'of any quality' (10a35); 'derived' renders the line's παρωνύμως λέγεται"
+  }
+ },
+ {
+  "n": "11b5",
+  "i": 34,
+  "w": "They also admit of",
+  "rule": "R6",
+  "why": "'They also admit of' belongs with this line's τὸ μᾶλλον καὶ τὸ ἧττον (δὲ 'also'), so back to clause start; R7 earlier 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b40",
+  "i": 1365,
+  "w": "for fire cannot be",
+  "rule": "R7",
+  "why": "from 'one or the other': own 4, earlier 6 (should be present in the subject): moves; R5 fails with only 6 earlier words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a20",
+  "i": 1734,
+  "w": "one of the contraries",
+  "rule": "R1",
+  "why": "'one' renders τὸ ἕν; 'unless indeed' is 13a18; R7 earlier 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b1",
+  "i": 1967,
+  "w": "manifestly to a class",
+  "rule": "R3",
+  "why": "column start: sentence English 1960-1973 (14 words), 1960+round(8/15*14)=1967",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14b35",
+  "i": 163,
+  "w": "those species which are",
+  "rule": "R1",
+  "why": "'those ... which' renders τὰ; R7 own 2 (those which), earlier 2 (are distinguished): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15a15",
+  "i": 23,
+  "w": "that all these sorts",
+  "rule": "R7",
+  "why": "from 'It is evident': own 3, earlier 5 (in all but one case): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15b10",
+  "i": 376,
+  "w": "just as we defined",
+  "rule": "R1",
+  "why": "'just as' renders καθάπερ; 'we defined the contrary' is supplied, so R7 earlier 0",
+  "free": false,
+  "objection": null
+ }
+]

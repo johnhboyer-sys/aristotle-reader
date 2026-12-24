@@ -2562,11 +2562,15 @@ false
 "i": 1023,
 "half": 0,
 "rule": "R7",
-"how": "end check",
-"why": "own 1 (many), earlier 2 (in it, ἐν τῇ οἰκίᾳ understood from 5b24): goes after them; the end-check reader and the decider",
+"how": "unsettled",
+"why": "own 1 (many), earlier 2 (in it, ἐν τῇ οἰκίᾳ of 5b24): 4 of 10 readings, and the two counts split",
 "rule_word": null,
 "reader_word": null,
-"other": null,
+"other": {
+"i": 1020,
+"w": "many in it and a",
+"why": "\"in it\" taken as supplied: own 1, earlier 0; 6 of 10 readings"
+},
 "free": [
 false,
 false
@@ -6605,16 +6609,12 @@ false
 "chapter": "1.10",
 "i": 1281,
 "half": 0,
-"rule": "R7",
-"how": "unsettled",
-"why": "ἀνὰ μέσον τι; own 3 (something intermediate between), earlier 2 (these contraries = τούτων): stays",
+"rule": "R1",
+"how": "both models",
+"why": "own 3 (something intermediate between, ἀνὰ μέσον τι), earlier 2 (these contraries): 6 of 10 readings stay",
 "rule_word": null,
 "reader_word": null,
-"other": {
-"i": 1286,
-"w": "may very well be",
-"why": "own 2 (something intermediate), earlier 3 (between these contraries = τούτων): moves; the line's οὐδὲν κωλύει ὑπάρχειν follows"
-},
+"other": null,
 "free": [
 false,
 false
@@ -6653,13 +6653,13 @@ false
 "half": 0,
 "rule": "R2",
 "how": "unsettled",
-"why": "own 4 (one or the other, ὁπότερον ἔτυχεν); earlier 3 or 6 as \"in the subject\" is supplied or not: four readers and one count stay, an end-check reader and a decider move",
+"why": "own 4 (one or the other); earlier 3 or 6, as \"in the subject\" is supplied or not: 6 of 12 readings, and the four counts split two and two",
 "rule_word": null,
 "reader_word": null,
 "other": {
 "i": 1365,
-"w": "for fire cannot be",
-"why": "the new clause"
+"w": "for fire cannot be cold",
+"why": "the new clause; 6 of 12 readings"
 },
 "free": [
 false,
@@ -6916,11 +6916,15 @@ false
 "i": 1874,
 "half": 0,
 "rule": "R6",
-"how": "4 of 6",
-"why": "R1 place 'in the contrary'; the clause before it is mostly this line's apokathistesin (will change him, establish him)",
+"how": "unsettled",
+"why": "the clause renders ἀποκαθίστησιν: 4 of 7 readings",
 "rule_word": null,
 "reader_word": null,
-"other": null,
+"other": {
+"i": 1882,
+"w": "in the contrary state provided",
+"why": "εἰς τὴν ἐναντίαν ἕξιν; 3 of 7 readings"
+},
 "free": [
 false,
 false

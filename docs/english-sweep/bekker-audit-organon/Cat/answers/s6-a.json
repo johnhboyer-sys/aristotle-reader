@@ -1,0 +1,550 @@
+[
+ {
+  "n": "1a5",
+  "i": 65,
+  "w": "any one define in",
+  "rule": "R1",
+  "why": "'any one define' renders the opening ἀποδιδῷ τις; 'should' belongs to ἐὰν of 1a4",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1a10",
+  "i": 137,
+  "w": "is the same in",
+  "rule": "R1",
+  "why": "'is the same' renders ὁ αὐτός; only 6 words to the next sentence, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1b15",
+  "i": 46,
+  "w": "for the individual man",
+  "rule": "R1",
+  "why": "'for the individual man' renders ὁ γὰρ τὶς ἄνθρωπος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1b25",
+  "i": 0,
+  "w": "Expressions which are in",
+  "rule": "R1",
+  "why": "chapter and line open together",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2a5",
+  "i": 101,
+  "w": "of these terms in",
+  "rule": "R1",
+  "why": "'of these terms' renders τῶν εἰρημένων; 'No one' is only half this line's, so no R6",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2a10",
+  "i": 146,
+  "w": "such as 'man' 'white'",
+  "rule": "R1",
+  "why": "'such as' renders οἷον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2b15",
+  "i": 540,
+  "w": "Moreover primary substances are",
+  "rule": "R1",
+  "why": "'Moreover' renders ἔτι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2b35",
+  "i": 801,
+  "w": "we state such as",
+  "rule": "R1",
+  "why": "'we state' renders ἀποδιδῷ τις; 'All other things that' belongs to 2b34",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3a5",
+  "i": 912,
+  "w": "the predicate is applicable",
+  "rule": "R6",
+  "why": "the clause 'the predicate is applicable also' renders this line from its start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3a10",
+  "i": 971,
+  "w": "it is clear from",
+  "rule": "R1",
+  "why": "'it is clear' renders φανερόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3a20",
+  "i": 1096,
+  "w": "Thus substance cannot be",
+  "rule": "R7",
+  "why": "own 5 (and that of the genus), earlier 6 (with reference to the individual man): moves to 'Thus'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3a35",
+  "i": 1280,
+  "w": "propositions have for their",
+  "rule": "R1",
+  "why": "'propositions' renders κατηγορίαι; 'For all such' belongs to 3a34",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3b10",
+  "i": 1446,
+  "w": "All substance appears to",
+  "rule": "R1",
+  "why": "'All substance' renders πᾶσα οὐσία",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3b20",
+  "i": 1568,
+  "w": "species and genus determine",
+  "rule": "R1",
+  "why": "'species and genus' renders εἶδος καὶ τὸ γένος; 'but' is τὸ δὲ of 3b19",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4a1",
+  "i": 1819,
+  "w": "or less white than",
+  "rule": "R3",
+  "why": "8/20 of the sentence, words 1803-1843",
+  "free": false,
+  "objection": {
+   "i": 1812,
+   "w": "that which is white",
+   "why": "the fraction falls inside 'more or less'; τὸ λευκόν begins at 'that which is white'"
+  }
+ },
+ {
+  "n": "4a5",
+  "i": 1884,
+  "w": "warmer or less warm",
+  "rule": "R1",
+  "why": "'warmer or less warm' renders θερμὸν καὶ ἧττον; fewer than 8 words of 4a4 follow, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4a30",
+  "i": 2170,
+  "w": "It is by themselves",
+  "rule": "R6",
+  "why": "'It is by' is only the frame of 'themselves changing', so the number goes to the sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4a35",
+  "i": 2240,
+  "w": "opinions themselves remain unaltered",
+  "rule": "R1",
+  "why": "'opinions' renders δόξα; 'But statements and' belongs to 4a34",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4b5",
+  "i": 2345,
+  "w": "statements and opinions are",
+  "rule": "R1",
+  "why": "'statements and opinions' renders δόξαν καὶ τὸν λόγον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4b10",
+  "i": 2396,
+  "w": "not on any power",
+  "rule": "R1",
+  "why": "'not on any power' renders οὐ τῷ; not stepping back over the supplied 'and'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4b15",
+  "i": 2481,
+  "w": "whiteness or blackness It",
+  "rule": "R7",
+  "why": "own 'admits within itself' at most 3, earlier 4 (either disease or health): moves to 'whiteness'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4b25",
+  "i": 55,
+  "w": "In the case of",
+  "rule": "R1",
+  "why": "'In the case of the parts of a number' renders the line's opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "5a1",
+  "i": 197,
+  "w": "A line on the",
+  "rule": "R3",
+  "why": "0/5, so the sentence's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "5a15",
+  "i": 364,
+  "w": "Quantities consist either of",
+  "rule": "R1",
+  "why": "'Quantities consist' opens the sentence that renders ἔτι τὰ μέν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "5a30",
+  "i": 551,
+  "w": "to another Similarly with",
+  "rule": "R1",
+  "why": "'to another' renders τὸ δ' ὕστερον; only 2 words to the next sentence, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "5b15",
+  "i": 881,
+  "w": "A man might indeed",
+  "rule": "R1",
+  "why": "'A man might' renders φαίη τις; own words outnumber 'much', 'little', 'indeed', so no R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "5b20",
+  "i": 952,
+  "w": "Thus there is a",
+  "rule": "R1",
+  "why": "τῶν ὁμογενῶν has no English of its own ('of its kind' is 5b19's), so 'Thus' for οὐκοῦν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "6b10",
+  "i": 200,
+  "w": "and all other such",
+  "rule": "R7",
+  "why": "own 'must be' 2, earlier 4 (similar to something else): moves to 'and all other'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "6b15",
+  "i": 249,
+  "w": "It is possible for",
+  "rule": "R1",
+  "why": "'It is possible' renders ὑπάρχει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "6b20",
+  "i": 299,
+  "w": "can admit of variation",
+  "rule": "R1",
+  "why": "'can admit of' renders ἐπιδέχεσθαι; no earlier-line words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "6b25",
+  "i": 350,
+  "w": "admits of variation of",
+  "rule": "R1",
+  "why": "'admits' renders ἐπιδέχεται; 'not every relative term' belongs to 6b23",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "7b1",
+  "i": 1097,
+  "w": "On the other hand",
+  "rule": "R3",
+  "why": "0/25, so the sentence's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "7b20",
+  "i": 1359,
+  "w": "double it follows that",
+  "rule": "R1",
+  "why": "'double' renders διπλασίου; 'if there is no' belongs to 7b19",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "8a25",
+  "i": 1965,
+  "w": "substance is not relative",
+  "rule": "R7",
+  "why": "own 'that' 1, earlier 4 (in the cases mentioned): moves to 'substance is not relative'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "8a30",
+  "i": 2027,
+  "w": "it is very difficult",
+  "rule": "R6",
+  "why": "'it is' renders ἐστί, most of the words before 'difficult'; R7 own 2, earlier 1 (very): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "8b20",
+  "i": 2433,
+  "w": "and this being the",
+  "rule": "R6",
+  "why": "'and' renders δέ, so back to the clause start before 'this being the case'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "8b25",
+  "i": 0,
+  "w": "By 'quality' I mean",
+  "rule": "R1",
+  "why": "chapter and line open together",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "8b30",
+  "i": 69,
+  "w": "is it is agreed",
+  "rule": "R1",
+  "why": "'is, it is agreed, abiding' renders δοκεῖ ... εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "8b35",
+  "i": 117,
+  "w": "By a disposition on",
+  "rule": "R1",
+  "why": "'By a disposition' renders διαθέσεις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a15",
+  "i": 366,
+  "w": "or healthy or sickly",
+  "rule": "R1",
+  "why": "'or healthy' renders ἢ ὑγιεινοὺς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a20",
+  "i": 426,
+  "w": "not in virtue of",
+  "rule": "R1",
+  "why": "'not in virtue of' renders οὐ τῷ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a35",
+  "i": 602,
+  "w": "and so in all",
+  "rule": "R6",
+  "why": "'and so' renders δὲ ὡσαύτως from the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b35",
+  "i": 1030,
+  "w": "That temper with which",
+  "rule": "R1",
+  "why": "'That temper' opens the sentence rendering ὅσα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a1",
+  "i": 1052,
+  "w": "mean such conditions as",
+  "rule": "R3",
+  "why": "17/24 of the sentence, words 1030-1060",
+  "free": false,
+  "objection": {
+   "i": 1056,
+   "w": "insanity irascibility and so",
+   "why": "the fraction falls in 'I mean such conditions', which is supplied; ἔκστασις is 'insanity'"
+  }
+ },
+ {
+  "n": "10b35",
+  "i": 1952,
+  "w": "but that people vary",
+  "rule": "R6",
+  "why": "'but' renders μέντοι and the whole clause is this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b1",
+  "i": 0,
+  "w": "Action and affection both",
+  "rule": "R3",
+  "why": "0/14, column and chapter start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a35",
+  "i": 788,
+  "w": "To be without some",
+  "rule": "R1",
+  "why": "'To be without' renders τὸ ἐστερῆσθαι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b1",
+  "i": 878,
+  "w": "by no means said",
+  "rule": "R3",
+  "why": "7/12 of the sentence, words 867-884",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b20",
+  "i": 1105,
+  "w": "said to be blindness",
+  "rule": "R1",
+  "why": "'said to be' renders λέγοιτ' ἄν; 'not' belongs to οὐδέ of 12b19",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a15",
+  "i": 1677,
+  "w": "and that in a",
+  "rule": "R1",
+  "why": "'and that in a determinate sense' renders καὶ τούτοις ἀφωρισμένως",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a35",
+  "i": 1930,
+  "w": "does not regain his",
+  "rule": "R7",
+  "why": "own 'The man' 2, earlier 4 (who has become blind): moves to 'does not regain'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b20",
+  "i": 2209,
+  "w": "In the case of",
+  "rule": "R1",
+  "why": "'In the case of' renders ἐπὶ δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b25",
+  "i": 2295,
+  "w": "able to acquire the",
+  "rule": "R1",
+  "why": "'able to acquire' renders πέφυκεν ἔχειν; 'not yet' is μήπω of 13b24",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14a1",
+  "i": 19,
+  "w": "of courage cowardice and",
+  "rule": "R3",
+  "why": "20/40 of the sentence, words 0-37",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14a15",
+  "i": 202,
+  "w": "It is plain that",
+  "rule": "R1",
+  "why": "'It is plain' renders δῆλον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14b25",
+  "i": 20,
+  "w": "simultaneous with that of",
+  "rule": "R1",
+  "why": "'simultaneous with' renders ἐν τῷ αὐτῷ χρόνῳ; only 6 words to the next clause, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14b30",
+  "i": 99,
+  "w": "since if there is",
+  "rule": "R7",
+  "why": "from 'for': own 2 (for these), earlier 3 (are reciprocally dependent): moves to 'since'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15a20",
+  "i": 68,
+  "w": "the other five sorts",
+  "rule": "R1",
+  "why": "'the other five' renders λοιπῶν; no 8 words of 15a18 follow, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15b5",
+  "i": 307,
+  "w": "thus motion upwards is",
+  "rule": "R7",
+  "why": "own 2 (change, direction), earlier about 11 (in the reverse ... its contrary): moves to 'thus'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15b25",
+  "i": 143,
+  "w": "a jar is said",
+  "rule": "R1",
+  "why": "'a jar is said' renders τὸ κεράμιον λέγεται; R7 own 6, earlier 1 (wine): stays",
+  "free": false,
+  "objection": null
+ }
+]

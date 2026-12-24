@@ -422,21 +422,13 @@ false
 "half": 0,
 "rule": "R4",
 "how": "unsettled",
-"why": "'the things coupled' comes after the rest of the line; 12/16 of the 23 words from 263 = 17",
-"rule_word": {
-"i": 280,
-"w": "conception apart from the",
-"why": "συγκειμένων, 'the things coupled', comes after all the rest of the line; 12/16 of words 263-285 (23) = 17"
-},
-"reader_word": {
-"i": 276,
-"w": "we cannot form a",
-"why": "the fraction falls inside 'form a conception'; the line's own English, οὐκ ἔστι νοῆσαι, starts here"
-},
+"why": "the fraction (R4): 4 of 7 readings, and all four offered \"we cannot\" as the better word",
+"rule_word": null,
+"reader_word": null,
 "other": {
 "i": 276,
-"w": "we cannot form a",
-"why": "οὐκ ἔστι νοῆσαι; only συγκειμένων comes late; own 5, earlier 2 (apart from): stays"
+"w": "we cannot form a conception",
+"why": "the line's own οὐκ ἔστι νοῆσαι; 3 of 7 readings"
 },
 "free": [
 false,
@@ -2871,15 +2863,11 @@ false
 "i": 350,
 "half": 0,
 "rule": "R1",
-"how": "unsettled",
-"why": "λευκόν; 'as separate predicates' is supplied with no Greek in this clause, so own 'white' and 'or unite them into one', earlier 0: stays (five closing words, no R5)",
+"how": "both models",
+"why": "8 of 9 readings",
 "rule_word": null,
 "reader_word": null,
-"other": {
-"i": 354,
-"w": "or unite them into one",
-"why": "from 350 'white': own 1 ('white'), earlier 3 (as separate predicates, χωρίς carried on from 20b33-34): moves. If that phrase is taken as the translator's supply, own 1, earlier 0, and it stays at 350; the places are 350 and 354"
-},
+"other": null,
 "free": [
 false,
 false
@@ -3599,15 +3587,11 @@ false
 "i": 781,
 "half": 0,
 "rule": "R1",
-"how": "unsettled",
-"why": "ταῦτα ποιοῦντα; own 4 (in making these terms), earlier 4 (into affirmations and denials), 'we must' goes with the line's συνάπτειν: tie, stays",
+"how": "both models",
+"why": "6 of 7 readings",
 "rule_word": null,
 "reader_word": null,
-"other": {
-"i": 791,
-"w": "combine them with 'that",
-"why": "from 781 'in making': own 4 (in making these terms), earlier 6 (into affirmations and denials; we must, δεῖ of 22a9): moves. If 'we must' goes as a helping verb with 'combine', own 4, earlier 4, a tie, and it stays at 781; the places are 781 and 791"
-},
+"other": null,
 "free": [
 false,
 false
@@ -4537,11 +4521,11 @@ false
 {
 "n": "23b15",
 "chapter": "1.14",
-"i": 471,
+"i": 476,
 "half": 0,
-"rule": "R2",
-"how": "two",
-"why": "ἀπάται = 'error'; R7 own 1, earlier 1 (like = καί), the rest supplied: stays",
+"rule": "R7",
+"how": "counted",
+"why": "own 1 (error, ἀπάται), earlier 3 or 4 (a like transition, said again from 23b14): both counters and the end-check reader move it",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -4565,8 +4549,8 @@ false
 "now": 478,
 "stored": true,
 "greek": "ἀπάται), εἰ οὖν τὸ ἀγαθὸν καὶ ἀγαθὸν καὶ οὐ κακόν ἐστιν, καὶ",
-"words": "error is a like transition Now",
-"at": "error is a like transition. Now that which"
+"words": "Now that which is good is",
+"at": "Now that which is good is both good"
 },
 {
 "n": "23b20",

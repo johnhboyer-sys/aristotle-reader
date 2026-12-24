@@ -1,21 +1,45 @@
 {
  "5b25": {
   "i": 1023,
-  "w": "and a theatre few",
+  "w": "and a theatre few though",
   "rule": "R7",
-  "how": "end check",
-  "why": "own 1 (many), earlier 2 (in it, ἐν τῇ οἰκίᾳ understood from 5b24): goes after them; the end-check reader and the decider"
+  "how": "unsettled",
+  "why": "own 1 (many), earlier 2 (in it, ἐν τῇ οἰκίᾳ of 5b24): 4 of 10 readings, and the two counts split",
+  "other": {
+   "i": 1020,
+   "w": "many in it and a",
+   "why": "\"in it\" taken as supplied: own 1, earlier 0; 6 of 10 readings"
+  }
  },
  "12b40": {
   "i": 1355,
-  "w": "one or the other",
+  "w": "one or the other should",
   "rule": "R2",
   "how": "unsettled",
-  "why": "own 4 (one or the other, ὁπότερον ἔτυχεν); earlier 3 or 6 as \"in the subject\" is supplied or not: four readers and one count stay, an end-check reader and a decider move",
+  "why": "own 4 (one or the other); earlier 3 or 6, as \"in the subject\" is supplied or not: 6 of 12 readings, and the four counts split two and two",
   "other": {
    "i": 1365,
-   "w": "for fire cannot be",
-   "why": "the new clause"
+   "w": "for fire cannot be cold",
+   "why": "the new clause; 6 of 12 readings"
+  }
+ },
+ "12b35": {
+  "i": 1281,
+  "w": "something intermediate between these contraries",
+  "rule": "R1",
+  "how": "both models",
+  "why": "own 3 (something intermediate between, ἀνὰ μέσον τι), earlier 2 (these contraries): 6 of 10 readings stay"
+ },
+ "13a30": {
+  "i": 1874,
+  "w": "it will change him completely",
+  "rule": "R6",
+  "how": "unsettled",
+  "why": "the clause renders ἀποκαθίστησιν: 4 of 7 readings",
+  "other": {
+   "i": 1882,
+   "w": "in the contrary state provided",
+   "why": "εἰς τὴν ἐναντίαν ἕξιν; 3 of 7 readings"
   }
  }
 }

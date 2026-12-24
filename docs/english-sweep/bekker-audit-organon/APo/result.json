@@ -5868,13 +5868,13 @@ false
 "half": 0,
 "rule": "R1",
 "how": "unsettled",
-"why": "'It is equally the case' renders διαφέρει δ' οὐδέν as one phrase across the break; own 5 (it is equally the case), earlier 0, 'of course' supplied: stays",
+"why": "\"It is, of course, equally the case\" is one phrase for διαφέρει δ' οὐδέν: 4 of 8 readings, 3 for \"equally\", 1 for \"if A-C\"",
 "rule_word": null,
 "reader_word": null,
 "other": {
-"i": 309,
-"w": "if A-C is not",
-"why": "R1 'equally' = οὐδέν; own 1 (equally), earlier 2 (the case, standing for διαφέρει): moves to 'if A-C is not atomic'"
+"i": 306,
+"w": "equally the case if A-C",
+"why": "οὐδέν is \"equally the case\"; 3 of 8 readings"
 },
 "free": [
 false,
@@ -6040,18 +6040,14 @@ false
 {
 "n": "80a30",
 "chapter": "1.16",
-"i": 588,
+"i": 594,
 "half": 0,
-"rule": "R1",
-"how": "unsettled",
-"why": "δ' οὐδενὶ ὑπάρξει; own 3 (and universally denied), earlier 3 (of the other, θατέρῳ): tie, stays; too few earlier words for R5",
+"rule": "R7",
+"how": "counted",
+"why": "R1 is \"universally denied\" (δ' is passed over, and \"and\" is not stepped back over): own 2, earlier 3 (of the other, θατέρῳ): moves. 6 of 10 readings",
 "rule_word": null,
 "reader_word": null,
-"other": {
-"i": 594,
-"w": "but premisses in which",
-"why": "R1 'universally denied' (not stepping back over 'and'); own 2 (universally denied), earlier 3 (of the other = θατέρῳ): moves past the colon"
-},
+"other": null,
 "free": [
 false,
 false
@@ -6080,8 +6076,8 @@ false
 "now": 594,
 "stored": true,
 "greek": "δ' οὐδενὶ ὑπάρξει· δεῖ δ' οὕτω λαμβάνειν τὰς προτάσεις",
-"words": "and universally denied of the other",
-"at": "and universally denied of the other: but premisses"
+"words": "but premisses in which the middle",
+"at": "but premisses in which the middle is affirmed"
 },
 {
 "n": "80a35",
@@ -8247,15 +8243,11 @@ false
 "i": 676,
 "half": 0,
 "rule": "R6",
-"how": "unsettled",
-"why": "γὰρ ... ὅπερ; own 2 (for, equate), earlier 1 (would, ἔσται), 'this' supplied: stays",
+"how": "both models",
+"why": "6 of 8 readings",
 "rule_word": null,
 "reader_word": null,
-"other": {
-"i": 680,
-"w": "a genus with one",
-"why": "αὐτὸ ὅπερ αὐτό τι starts at 'a genus', 'for this would equate' being mostly ἔσται of line 9; earlier 0 after it: stays"
-},
+"other": null,
 "free": [
 false,
 false
@@ -9551,17 +9543,13 @@ false
 "n": "85b20",
 "chapter": "1.24",
 "i": 682,
-"half": 12,
+"half": 0,
 "rule": "R1",
-"how": "unsettled",
-"why": "οὐδὲν μᾶλλον ἤ = 'any more than'; own 3, 'we need make a similar supposition' is supplied for the ellipsis so earlier 0: stays",
+"how": "both models",
+"why": "7 of 8 readings",
 "rule_word": null,
 "reader_word": null,
-"other": {
-"i": 691,
-"w": "in the other cases",
-"why": "R1 place is 682 'any more than'; own 3 (any more than), earlier 5 (we need make a supposition, ἀνάγκη ὑπολαμβάνειν of 85b19 said again), 'similar' supplied: moves"
-},
+"other": null,
 "free": [
 false,
 false
@@ -9589,7 +9577,7 @@ false
 "stored": true,
 "greek": "οὐδὲν μᾶλλον ἢ ἐπὶ τῶν ἄλλων ὅσα μὴ τὶ σημαίνει",
 "words": "particulars-any more than we need make",
-"at": "any more than we need make a similar"
+"at": "particulars-any more than we need make a similar"
 },
 {
 "n": "85b25",
@@ -9879,17 +9867,13 @@ false
 "n": "86a25",
 "chapter": "1.24",
 "i": 1386,
-"half": 10,
+"half": 0,
 "rule": "R1",
-"how": "unsettled",
-"why": "δυνάμει; own 2 (a potential), earlier 1 (grasp, ἔχομεν) up to the dash, which ends the count: stays; too few earlier words for R5",
+"how": "both models",
+"why": "7 of 8 readings",
 "rule_word": null,
 "reader_word": null,
-"other": {
-"i": 1393,
-"w": "For example if one",
-"why": "R1 δυνάμει = 'a potential grasp'; own 3 (a potential grasp), earlier 4 (the posterior as well): moves to 'For example'"
-},
+"other": null,
 "free": [
 false,
 false
@@ -9917,7 +9901,7 @@ false
 "stored": true,
 "greek": "δυνάμει, οἷον εἴ τις οἶδεν ὅτι πᾶν τρίγωνον δυσὶν ὀρθαῖς,",
 "words": "knowledge-a potential grasp-of the posterior as",
-"at": "a potential grasp-of the posterior as well. For"
+"at": "knowledge-a potential grasp-of the posterior as well. For"
 },
 {
 "n": "86a30",
@@ -10901,13 +10885,13 @@ false
 "half": 0,
 "rule": "R1",
 "how": "unsettled",
-"why": "62 'general' is the line's first English but renders τοιοῦτον, while ἐπὶ τὸ πολύ itself is 66 'are general': 62 or 66. From 62 own 1 (general), earlier 3 (if the premisses), but only 2 own words (are general) would follow: no move by R7",
+"why": "5 of 9 readings",
 "rule_word": null,
 "reader_word": null,
 "other": {
-"i": 66,
-"w": "are general Consequently if",
-"why": "ὡς ἐπὶ τὸ πολύ is the second 'are general' (the first 'general' is τοιοῦτον); earlier 0 after it: stays"
+"i": 67,
+"w": "general Consequently if chance conjunctions",
+"why": "\"Consequently\"; 4 of 9 readings"
 },
 "free": [
 false,
@@ -11508,13 +11492,13 @@ true
 "half": 0,
 "rule": "R2",
 "how": "unsettled",
-"why": "four readings stay, three move: own 3, earlier 7 by the end-check reader’s count",
+"why": "\"with everything\" and \"of identity\" counted as own, earlier or supplied: 5 of 9 readings stay, and the two counts split",
 "rule_word": null,
 "reader_word": null,
 "other": {
 "i": 466,
 "w": "Nor again can the contention",
-"why": "the new sentence"
+"why": "the new sentence; 4 of 9 readings"
 },
 "free": [
 false,
@@ -12188,15 +12172,11 @@ false
 "i": 47,
 "half": 0,
 "rule": "R2",
-"how": "unsettled",
-"why": "two readers stay; an end-check reader counts own 1 (is), earlier \"the nature of the thing\" (τί), and moves",
+"how": "counted",
+"why": "own 1 (is, ἐστιν), earlier 0 (\"What\" is τί; the rest is the translator's filling out): both counters say it stays",
 "rule_word": null,
 "reader_word": null,
-"other": {
-"i": 53,
-"w": "Thus when our question concerns",
-"why": "the new sentence"
-},
+"other": null,
 "free": [
 false,
 false
@@ -14261,21 +14241,13 @@ false
 "half": 0,
 "rule": "R4",
 "how": "unsettled",
-"why": "τρόπος ἂν εἴη, 'would be one way', follows most of the line: 148 + round(3/16 x 20) = 152",
-"rule_word": {
-"i": 152,
-"w": "examined of proving it through",
-"why": "tropos an eie ('would be one way') follows most of the line; 148 + round(3/16 x 20) = 152"
-},
-"reader_word": {
-"i": 149,
-"w": "the method just examined of",
-"why": "the fraction splits the phrase ho nun exetasmenos, all this line's, which begins here"
-},
+"why": "the fraction (R4): 4 of 8 readings, and three of the four offered \"the method\" as the better word",
+"rule_word": null,
+"reader_word": null,
 "other": {
 "i": 149,
-"w": "the method just examined",
-"why": "τρόπος ὁ νῦν ἐξητασμένος; 'So' is δή of the line before"
+"w": "the method just examined of",
+"why": "the line's own phrase, ὁ νῦν ἐξητασμένος; 4 of 8 readings"
 },
 "free": [
 false,
@@ -17451,13 +17423,13 @@ false
 "half": 0,
 "rule": "R1",
 "how": "unsettled",
-"why": "μέσον, back over 'the'; clause opens with 'Other', the line before, and most of the line does not precede",
+"why": "4 of 7 readings",
 "rule_word": null,
 "reader_word": null,
 "other": {
 "i": 96,
-"w": "Other connexions that require",
-"why": "μέσον = 'middle' at 106, but 'connexions that require proof only differ' before it is this line's (διαφέρει τῶν προβλημάτων)"
+"w": "Other connexions that require proof",
+"why": "\"connexions that require proof only differ\" is this line's too; 3 of 7 readings"
 },
 "free": [
 false,

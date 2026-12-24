@@ -1,0 +1,392 @@
+[
+ {
+  "n": "16a1",
+  "i": 0,
+  "w": "First we must define",
+  "rule": "R3",
+  "why": "column and chapter open the sentence, k=0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16a10",
+  "i": 111,
+  "w": "thoughts which do not",
+  "rule": "R1",
+  "why": "ὁτὲ μὲν νόημα is 'thoughts'; 'As there are in the mind' is 16a9",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16a20",
+  "i": 10,
+  "w": "which has no reference",
+  "rule": "R1",
+  "why": "ἄνευ χρόνου is 'which has no reference to time'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16a25",
+  "i": 70,
+  "w": "in the latter it",
+  "rule": "R1",
+  "why": "ἐν δὲ τούτοις is 'in the latter'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16b5",
+  "i": 275,
+  "w": "or a false proposition",
+  "rule": "R1",
+  "why": "οὔτε ψεύδεται; fewer than 8 words stand before the next sentence, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16b15",
+  "i": 147,
+  "w": "since they apply equally",
+  "rule": "R1",
+  "why": "ὅτι ὁμοίως is 'since they apply equally'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16b20",
+  "i": 209,
+  "w": "are substantival and have",
+  "rule": "R1",
+  "why": "ἐστι is 'are'; R7 count own 1 (are), earlier 1 (substantival): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17a1",
+  "i": 135,
+  "w": "natural means by which",
+  "rule": "R3",
+  "why": "k/n 5/15 of words 127-150",
+  "free": false,
+  "objection": {
+   "i": 129,
+   "w": "has meaning, not as",
+   "why": "σημαντικός is 'has meaning'; the fraction passes over it and splits 'the natural means'"
+  }
+ },
+ {
+  "n": "17b1",
+  "i": 28,
+  "w": "that which is not",
+  "rule": "R3",
+  "why": "k/n 29/54 of words 0-52",
+  "free": false,
+  "objection": {
+   "i": 36,
+   "w": "is a universal, 'Callias'",
+   "why": "τῶν καθόλου is 'is a universal'; the fraction falls in the previous line's definition"
+  }
+ },
+ {
+  "n": "18a1",
+  "i": 609,
+  "w": "particular character of the",
+  "rule": "R3",
+  "why": "k/n 19/32 of words 583-625",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a5",
+  "i": 991,
+  "w": "it will be, cannot",
+  "rule": "R1",
+  "why": "ἔσται is 'it will be'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a20",
+  "i": 1180,
+  "w": "the affirmation is no",
+  "rule": "R1",
+  "why": "ἡ κατάφασις is 'the affirmation'; R7 count own 5 (the affirmation is, true, false), earlier 4 (no more, no more): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a25",
+  "i": 1257,
+  "w": "For there is a",
+  "rule": "R7",
+  "why": "after 'non-existence', own 1, earlier 5 (is the outcome of necessity): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a30",
+  "i": 1341,
+  "w": "illustrate. A sea-fight must",
+  "rule": "R1",
+  "why": "οἷον is 'illustrate'; 'Let me' is λέγω of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b25",
+  "i": 328,
+  "w": "is added either to",
+  "rule": "R1",
+  "why": "προσκείσεται 'is added' opens the line's English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b30",
+  "i": 391,
+  "w": "'is not' are added",
+  "rule": "R1",
+  "why": "τὸ οὐκ ἔστιν is 'is not'; 'and' belongs to 19b29",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b35",
+  "i": 459,
+  "w": "Yet here it is",
+  "rule": "R7",
+  "why": "οὐ δίκαιος closes 'Not every man is not-just' (454); after it own 1, earlier 5 (Every man is not-just): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a5",
+  "i": 610,
+  "w": "which applied when the",
+  "rule": "R6",
+  "why": "ὡς ἂν εἰ; 'that scheme applies' completes τὸ αὐτὸ ποιεῖ of 20a4",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a10",
+  "i": 684,
+  "w": "This is plain from",
+  "rule": "R1",
+  "why": "δῆλον δὲ ἐκ τοῦδε",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a25",
+  "i": 903,
+  "w": "a certain positive proposition",
+  "rule": "R1",
+  "why": "ὅτι καὶ καταφῆσαι ἀληθές",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a30",
+  "i": 988,
+  "w": "is correct. This last",
+  "rule": "R1",
+  "why": "ἀληθές is 'is correct'; no 8 words of the earlier line follow, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b1",
+  "i": 1127,
+  "w": "The conversion of the",
+  "rule": "R3",
+  "why": "column opens the sentence, k=0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b5",
+  "i": 1193,
+  "w": "the appropriate contradictory is",
+  "rule": "R1",
+  "why": "ἀπόφασις is 'the appropriate contradictory'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b10",
+  "i": 1250,
+  "w": "the proposition 'man is",
+  "rule": "R1",
+  "why": "ἔστι λευκὸς ἄνθρωπος is 'the proposition man is white'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a1",
+  "i": 478,
+  "w": "combine the predicates",
+  "rule": "R3",
+  "why": "k/n 2/9 of words 474-491",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a15",
+  "i": 683,
+  "w": "simply that he is",
+  "rule": "R1",
+  "why": "ἁπλῶς is 'simply'; R7 count own 3 (simply, is, good), earlier 3 (he, a shoemaker): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a20",
+  "i": 804,
+  "w": "man is a man",
+  "rule": "R1",
+  "why": "ἄνθρωπον ἄνθρωπον is 'man is a man'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a30",
+  "i": 964,
+  "w": "the nouns are expanded",
+  "rule": "R1",
+  "why": "ἀντ' ὀνομάτων λέγωνται; R7 count own 4 (the nouns are expanded), earlier 2 (into definitions): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b35",
+  "i": 554,
+  "w": "Thus the propositions 'it",
+  "rule": "R1",
+  "why": "διὸ opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a1",
+  "i": 599,
+  "w": "never be true of",
+  "rule": "R3",
+  "why": "k/n 5/10 of words 588-609",
+  "free": false,
+  "objection": {
+   "i": 595,
+   "w": "'it cannot be' can",
+   "why": "μὴ δυνατὸν εἶναι is 'it cannot be', which the fraction passes over"
+  }
+ },
+ {
+  "n": "22a20",
+  "i": 98,
+  "w": "it should not be",
+  "rule": "R1",
+  "why": "μὴ εἶναι is 'it should not be'; 'that' not crossed",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a30",
+  "i": 232,
+  "w": "It is not impossible",
+  "rule": "R1",
+  "why": "table entry οὐκ ἀδύνατον μὴ εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22b35",
+  "i": 1000,
+  "w": "thus it would follow",
+  "rule": "R1",
+  "why": "ὥστε is 'thus'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a1",
+  "i": 1084,
+  "w": "which involve a rational",
+  "rule": "R3",
+  "why": "k/n 21/48 of words 1048-1130",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a5",
+  "i": 1145,
+  "w": "thus much has been",
+  "rule": "R1",
+  "why": "τοῦτο is 'thus much'; 'However' is ἀλλά of 23a4",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a15",
+  "i": 1337,
+  "w": "but while we cannot",
+  "rule": "R6",
+  "why": "the clause opens the line's new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a25",
+  "i": 1483,
+  "w": "prior to their potentiality",
+  "rule": "R1",
+  "why": "πρότερα is 'prior'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a30",
+  "i": 34,
+  "w": "in the proposition 'every",
+  "rule": "R1",
+  "why": "τῷ πᾶς ἄνθρωπος ἄδικος; 'or' is ἤ of 23a29 and the first 'every man is just' is not repeated",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b5",
+  "i": 291,
+  "w": "a bad thing, that",
+  "rule": "R1",
+  "why": "κακοῦ is 'a bad thing'; 'and that concerning' is καὶ τοῦ of 23b4",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b15",
+  "i": 476,
+  "w": "Now that which is",
+  "rule": "R7",
+  "why": "after 'error', own 1, earlier 4 (is a like transition): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b40",
+  "i": 920,
+  "w": "since both qualities might",
+  "rule": "R1",
+  "why": "ἅμα γὰρ καὶ ταῦτα; 'for this too might be true' is 23b39",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "24b1",
+  "i": 1087,
+  "w": "not good. If therefore",
+  "rule": "R3",
+  "why": "k/n 6/7 of words 1077-1088; no R5, too few words follow",
+  "free": false,
+  "objection": null
+ }
+]
