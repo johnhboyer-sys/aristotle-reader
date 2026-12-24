@@ -8,34 +8,36 @@ GROUND RULES
 
 THE PACKET
 Public repository, no sign-in needed. Use exactly this commit. The files are batch-01.txt to batch-17.txt, 20 numbers in each:
-https://raw.githubusercontent.com/johnhboyer-sys/aristotle-reader/0d2cea01e2732b74a18f551df644610673c6e7f8/docs/english-sweep/outside-check/read/batch-01.txt
+https://raw.githubusercontent.com/johnhboyer-sys/aristotle-reader/6be753ee04c2d84a098938a095a7b6c1d76160ff/docs/english-sweep/outside-check/read/batch-01.txt
 and so on up to
-https://raw.githubusercontent.com/johnhboyer-sys/aristotle-reader/0d2cea01e2732b74a18f551df644610673c6e7f8/docs/english-sweep/outside-check/read/batch-17.txt
+https://raw.githubusercontent.com/johnhboyer-sys/aristotle-reader/6be753ee04c2d84a098938a095a7b6c1d76160ff/docs/english-sweep/outside-check/read/batch-17.txt
 
 Each number in a file has:
 - its own number (001 to 340), the work, the translator and the Bekker line;
 - seven Greek lines or fewer. The line marked > is the one to place. The others are there so that you can tell its English from its neighbours';
 - where the marked line begins in its Greek sentence, for example "number 12, counting from 0, of the 31 words". A Greek sentence ends at a full stop, a raised dot or a Greek question mark;
-- the English. ‹40› is not part of the text: it stands before word 40 of the passage, to help you count. A word is a run of letters, apostrophes and hyphens; a dash parts two words.
+- the English. ‹40› is not part of the text: it stands before word 40 of the passage, to help you count. A word is a run of letters, apostrophes and hyphens. So "i.e." is two words, and two words joined by a hyphen are one, even where the hyphen stands for a dash. Trust the marks.
 
 THE RULES
 Each rule names the English word that gets the number. "Own words" are English words that render the marked line. "Earlier words" render the Greek of the lines before it, "later words" that of the lines after. A word the translator adds, with nothing in the Greek behind it, is neither. "The", "a", "of", "to", "in" or a helping verb goes with the word it belongs to.
 
-Rule 1, line start. Take the marked line's first three Greek words that have any English (leave out the small particles δέ, γάρ, μέν, οὖν, τε, δή, ἄρα, ἄν). The number goes on the earliest English word that renders one of them. If up to three short words such as "with", "the" or "for" open that phrase, go back to the first of them. Do not go back over a conjunction or over a word that clearly renders the line before.
+Rule 1, line start. Take the marked line's first three Greek words that have any English (leave out the small particles δέ, γάρ, μέν, οὖν, τε, δή, ἄρα, ἄν). The number goes on the earliest English word that renders one of them. If up to three short words such as "with", "the" or "for" open that phrase, go back to the first of them. Do not go back over a conjunction or over a word that clearly renders the line before; this comes first where the two clash.
 
 Rule 2, no skipping. If the line opens by finishing the sentence or clause before, the number stays on those finishing words. It does not skip to the new sentence. (Rules 5 and 7 are the only ways it can move on.)
 
-Rule 3, column starts. For a line marked COLUMN START, do not use rule 1. Find the English that renders the whole Greek sentence, from its first word A to its last word B. If the line begins at Greek word k of n, the number goes on word A + (k ÷ n) × (B − A + 1), rounded to the nearest word, a half going up.
+Rule 3, column starts. For a line marked COLUMN START, do not use rule 1. Find the English that renders the whole Greek sentence, from its first word A to its last word B. If the line begins at Greek word k of n, the number goes on word A + (k ÷ n) × (B − A + 1), rounded to the nearest word, a half going up. The word may fall inside a phrase, or in the English of a neighbouring line. Give it all the same.
 
-Rule 4, opening moved later. If the English of the line's opening phrase, as a whole, comes after more than half of the line's other English, use the fraction of rule 3 instead of rule 1. One late word is not enough.
+Rule 4, opening moved later. The opening phrase is the first group of words that belong together in the Greek of the line, usually two to four. If its English, as a whole, comes after more than half of the line's other English, use the fraction of rule 3 instead of rule 1. One late word, Greek or English, is not enough.
 
-Rule 5, a short ending. If the line opens with one to four words (particles not counted) that finish a sentence, and at least 8 words of English rendering the line before still stand between the place by rule 1 and the English of the new sentence, then: with one or two such words, the number goes to the start of the English of the new sentence; with three or four, use the fraction of rule 3.
+Rule 5, a short ending. If the line opens with one to four words (particles not counted) that finish a Greek sentence, as defined above, and at least 8 words of English rendering the line before still stand between the place by rule 1 and the English of the new sentence, then: with one or two such words, the number goes to the start of the English of the new sentence; with three or four, use the fraction of rule 3.
 
-Rule 6, clause start. If the place by rule 1 or 2 is inside an English clause that opens with own words, and most of the words between the clause's start and the place are own words, go back to the start of the clause, but not more than 15 words. A clause starts after any punctuation mark, a comma included. An English "but", "for", "now" or "then" that renders one of the line's own particles is an own word.
+Rule 6, clause start. If the place by rule 1 or 2 is inside an English clause that opens with own words, and most of the words between the clause's start and the place are own words, go back to the start of the clause, but not more than 15 words. A clause starts after any punctuation mark, a comma included. An English "and", "but", "for", "now", "then", "whereas" or the like that renders one of the line's own particles is an own word.
 
 Rule 7, after the earlier line's English. Test this every time you have a place by rule 1, 2 or 6. Look from the place to the end of the English sentence (. ; : ? ! or a dash) or to the first later word, whichever comes first. Find the last earlier word in that stretch. If there is none, the number stays. If there is one, count from the place up to and including it: own words against earlier words.
 - More earlier than own: the number goes to the word just after that last earlier word, but only if at least three own words follow in the sentence it would then stand in. If that last earlier word ends a sentence, that means the sentence which begins right after it.
 - A tie, or fewer earlier than own: the number stays.
+
+Where the rules are silent, for instance on whether a linking "is" or a pronoun the English needs belongs to a phrase, or whether a word is added, use your own judgement.
 
 Order: rule 5 if it applies; otherwise rule 3 for a column start, or rule 4; otherwise rule 1 or 2, then 6, then 7.
 
@@ -52,7 +54,7 @@ One line for each number: the number, a space, a bar, a space, and the first thr
 342 | a noble thing
 
 HOW TO WORK
-- One file at a time. Read it, decide its 20 numbers one by one, save those 20 lines, check that there are 20, and only then open the next. Do not read ahead, and do not leave a batch part done.
+- One file at a time. If your tool cuts a file off, read it in parts, and make sure that you have seen all 20 numbers. Read it, decide its 20 numbers one by one, save those 20 lines, check that there are 20, and only then open the next. Do not read ahead, and do not leave a batch part done.
 - Save to a plain text file in your user's home folder, outside every repository: bekker-outside-check/answers-YOURNAME.txt, where YOURNAME is grok or codex or whatever you are called. Create the folder if it is not there, and add each batch to the end of the file.
 - If you cannot write files, put the answers in your reply instead, all in one block at the end.
 - When all 17 are done, count: 340 lines, 001 to 340, each once. Fill any gap by going back to the passage. Do not go back and change answers for any other reason.
