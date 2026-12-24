@@ -2,7 +2,7 @@
 Contested: every settled number that the first two readers did not simply agree on (a deciding reader, a reread or a further reading settled it)."""
 import json, os, random, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); A = sys.argv[1:7]; import lone
-O, RD, PX, H, NAME, N = A; N = int(N); L = lambda p: json.load(open(p)); R = L(f'{H}/result-{NAME}.json'); C = L(f'{O}/chapters.json'); G = lone.readings(O, RD, PX); g = random.Random(11); f = f'{RD}/answers/{PX}s2-e.json'; had = {y['n'] for y in L(f)} if os.path.exists(f) and PX != 'p' else set()
+O, RD, PX, H, NAME, N = A; N = int(N); L = lambda p: json.load(open(p)); R = L(f'{H}/result-{NAME}.json'); C = L(f'{O}/chapters.json'); G = lone.readings(O, RD, PX); g = random.Random(11); f = f'{RD}/answers/{PX}s2-e.json'; had = {y['n'] for y in L(f)} if os.path.exists(f) else set()
 pick = [r for r in R if r['how'] not in ('John', 'no English', 'phrase', 'two', 'both left R3', 'unsettled') and not r['free'] and r['n'] in G and r['n'] not in had]; print(NAME, len(pick), 'contested, not yet read by the second model')
 for k in range(N):
     part = pick[k * len(pick) // N:(k + 1) * len(pick) // N]; out, name = [], f'{PX}n{k + 1}'
