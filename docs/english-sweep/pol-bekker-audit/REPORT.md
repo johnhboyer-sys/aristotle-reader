@@ -1,17 +1,17 @@
 # The Bekker numbers of the English Politics: audit, 2026-12-24
 
 Jowett (dist slot `english`, 1,609 numbers) and Ellis (slot `ross`, 1,603). Every number was placed by at least two readers working apart, by R1-R7, blind to today's
-place and to the script's. **All readers are one model family.** Nothing live was changed. The proposals are `jowett/anchors-proposed.yaml` and `ellis/anchors-proposed.yaml`; every
+place and to the script's. Those readers are one model. The numbers in dispute were then read by a second, smaller model of the same family and by a fresh reader. Nothing live was changed. The proposals are `jowett/anchors-proposed.yaml` and `ellis/anchors-proposed.yaml`; every
 number, with its place, rule, reason and readings, is in the `result.json` beside each. The page with the open questions: https://claude.ai/artifact/RoGjY85SQ33kfkLSbBUuMA (answers in its db, `answers/`, ids `J-<number>` and `E-<number>`).
 
 ## Result
 
 | Proposed place against | same word | 1-2 words | 3-5 | 6-11 | over 11 | furthest |
 |---|---|---|---|---|---|---|
-| Jowett, today | 855 | 302 | 152 | 148 | 145 | 437 |
-| Jowett, the script | 1155 | 215 | 137 | 66 | 25 | 26 |
-| Ellis, today | 57 | 107 | 166 | 261 | 998 | 245 |
-| Ellis, the script | 1152 | 213 | 134 | 73 | 16 | 29 |
+| Jowett, today | 853 | 305 | 151 | 149 | 144 | 437 |
+| Jowett, the script | 1157 | 216 | 134 | 67 | 24 | 26 |
+| Ellis, today | 56 | 108 | 168 | 258 | 999 | 245 |
+| Ellis, the script | 1159 | 213 | 129 | 70 | 17 | 29 |
 
 - Ellis has no anchors today: his numbers are spread evenly within each chapter. That is why nearly all of them move.
 - Numbers the site lacks today: Jowett 1257b1, 1322a1; Ellis 1280a1, 1280a5, 1336a1.
@@ -28,6 +28,8 @@ A fresh reader, 60 settled numbers at random, no options shown. Over two words a
 | Jowett | 4 (7%) | 1 (2%): 1263a35 |
 | Ellis | 6 (10%) | 1 (2%): 1314b20 |
 
+Ellis had a third check of 60 more after the second model’s reading (below): 58 on the same word, 1 apart (2%), 1263b40. There the fresh reader took R4 and gave the settled word as the better one. Jowett had no check after his nine moves.
+
 Both first checks failed the 4% limit. Eight of the ten misses turn on **R7**, and in six of them the settled reading had passed it over: a line opens by closing the last sentence, a few earlier words follow, and the reader stops at R1. One was R4 against R1,
 and one was Ellis 1256a1, which opens its chapter and its column and is now on the chapter's first word. What was reread (`pattern.py`, `votes.py`):
 
@@ -37,12 +39,27 @@ and one was Ellis 1256a1, which opens its chapter and its column and is now on t
 
 The second checks came after Jowett's pattern rereading but before his 51; for Ellis, after everything.
 
+## The disputed numbers, read by a second model
+
+A number counts as disputed if the first two readers were over two words apart or it went to a deciding reader. Column starts, open numbers and numbers set by hand are left out. A number holds if either new reader gives the settled word. Where neither does: with R7 in play the count of
+own and earlier words decides, a tie leaving the number on the line's first words; with R4 or R5 in play both words are recorded; otherwise it moves only if all the readings together outvote its place. The counts were made by one reader who could see both words. They are written out in `after-check.json`.
+
+| | read | hold | move | recorded for R4 or R5 | stay |
+|---|---|---|---|---|---|
+| Jowett (by the session on `claude/bekker-audit-pa-parva`, `bekker-second-model-check/`) | 163 | 142 | 9 | 7 | 5 |
+| Ellis (`second.py`, `BRIEF-second.md`) | 224 | 197 | 12 | 8 | 7 |
+
+- **Jowett:** 1253a30, 1277b20, 1278a25, 1300a15, 1302b30, 1303a20, 1303b20, 1319b35, 1333a10. Each count was checked again here and all nine agreed with. 1319b35 is close: it holds only because R7 stops at the semicolon.
+- **Ellis:** 1254a25, 1262b30, 1267a25, 1268a5, 1268b40, 1274a30, 1277b15, 1297b20, 1307b40, 1310b20, 1316a40, 1330a25. Eleven by the R7 count, 1267a25 by the readings (4 to 3). 1277b15 is close.
+- Of these 21, fifteen undo an R7 move that the count does not support: the earlier readers had moved on at a tie, or with too few of the line's own words to follow.
+- Recorded for Ellis: `r4-waiting-ellis.json`, eight numbers that turn on R4. Jowett's seven are in the other session's `moves/Pol.json`.
+
 ## By rule: how often the script was overturned (over two words)
 
 | | R1 | R3 | R4 | R5 | R6 | R7 | could not place |
 |---|---|---|---|---|---|---|---|
-| Jowett | 77 of 1005 | 53 of 180 | 49 of 108 | 1 of 20 | 19 of 100 | 31 of 188 | 8 |
-| Ellis | 88 of 1021 | 50 of 180 | 29 of 76 | 8 of 23 | 13 of 91 | 37 of 201 | 11 |
+| Jowett | 74 of 1005 | 53 of 180 | 49 of 108 | 1 of 20 | 18 of 100 | 32 of 188 | 8 |
+| Ellis | 81 of 1021 | 50 of 180 | 30 of 76 | 8 of 23 | 13 of 91 | 36 of 201 | 11 |
 
 - **R3.** The script counts it right (over two words off on 3 and 1). Nearly all its overturns are the readers' better word: 56 of Jowett's 182 column starts and 50 of Ellis's stand where the line's own English begins, because both blind
   readers objected and agreed, or three readings did. `r3` in `result.json` keeps the rule's word.
@@ -83,5 +100,5 @@ VII.17 (1336b1) "five" for "live"; VIII.1 no stop after "constitution"; VIII.3 "
 
 ## Files
 
-`prep.py` (places and links), `packets.py`, `compare.py`, `third.py`, `cross.py`, `pattern.py`, `again.py`, `votes.py`, `blind.py`, `sample.py` (packets and checks), `settle.py` (result and checks; for Ellis with `--partial`), `trial.py`, `cards.py`, `page.py` (the page), the briefs
-(`BRIEF.md`, `BRIEF-ellis.md` with the two slips added after his book 2, `THIRD.md`, `AGAIN.md`), and per translation `after-check.json` (hand decisions, each with its reason) and `data/` (all answers). The packets are remade by the scripts. `BRIEF.md` names R2 in R7, as R7.md does.
+`prep.py` (places and links), `packets.py`, `compare.py`, `third.py`, `cross.py`, `pattern.py`, `again.py`, `votes.py`, `blind.py`, `sample.py`, `second.py` (packets and checks), `settle.py` (result and checks; for Ellis with `--partial`), `trial.py`, `cards.py`, `page.py` (the page), the briefs
+(`BRIEF.md`, `BRIEF-second.md`, `BRIEF-ellis.md` with the two slips added after his book 2, `THIRD.md`, `AGAIN.md`), and per translation `after-check.json` (hand decisions, each with its reason) and `data/` (all answers). The packets are remade by the scripts. `BRIEF.md` names R2 in R7, as R7.md does.
