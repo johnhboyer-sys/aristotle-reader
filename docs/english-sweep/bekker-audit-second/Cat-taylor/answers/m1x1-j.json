@@ -1,0 +1,60 @@
+[
+ {
+  "n": "6b10",
+  "i": 67,
+  "w": "and other things of",
+  "rule": "R7",
+  "why": "own 2 (is said), earlier 5 (to be similar to something = ὅμοιον τινί): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "8b10",
+  "i": 60,
+  "w": "But he will not",
+  "rule": "R6",
+  "why": "'But he will ... know' is δὲ εἴσεται; own 3 (But he will), earlier 2 (not indefinitely): clause start, and stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "10a20",
+  "i": 64,
+  "w": "appears to manifest a",
+  "rule": "R1",
+  "why": "first words φαίνεται τῶν μορίων; 'since' clause opens on the earlier line; own 3 (appears to manifest), earlier 3 (a certain position): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "10b10",
+  "i": 60,
+  "w": "Those things therefore are",
+  "rule": "R1",
+  "why": "'Those things' renders τὰ of this line; own 4 (Those things are called), earlier 2 (therefore, qualia): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "12b35",
+  "i": 64,
+  "w": "a certain medium between",
+  "rule": "R1",
+  "why": "first words ἀνὰ μέσον τι are 'a certain medium between'; the clause opens on 'since' (γάρ, 12b34); own 4, earlier 1 (these): stays",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "nothing prevents there being",
+   "why": "'nothing prevents there being a certain medium between' is all this line's Greek"
+  }
+ },
+ {
+  "n": "13b35",
+  "i": 60,
+  "w": "are opposed as affirmation",
+  "rule": "R1",
+  "why": "ἀντίκειται is 'are opposed'; no next sentence on the line, so no R5; fewer than three own words follow, so no R7 move",
+  "settled": true,
+  "better": null
+ }
+]

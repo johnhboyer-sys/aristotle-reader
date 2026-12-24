@@ -819,7 +819,7 @@ false
 "i": 56,
 "half": 0,
 "rule": "R6",
-"how": "3 of 4",
+"how": "5 of 7",
 "why": "R1 on 'times' (χρόνους); 'in like manner' (ὡσαύτως) before it is this line's: clause start; own 4, earlier 3, stays",
 "rule_word": null,
 "reader_word": null,
@@ -831,9 +831,15 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -843,17 +849,24 @@ false
 "a": 56,
 "b": 61,
 "c": 56,
-"d": 56
+"d": 56,
+"i": 56,
+"j": 56,
+"s": 61
 },
 "rules_said": {
 "a": "R6",
 "b": "R7",
 "c": "R6",
-"d": "R6"
+"d": "R6",
+"i": "R6",
+"j": "R6",
+"s": "R1"
 },
 "john": null,
 "sent": [
-"differ"
+"differ",
+"missed"
 ],
 "script": 62,
 "script_rule": "R1",

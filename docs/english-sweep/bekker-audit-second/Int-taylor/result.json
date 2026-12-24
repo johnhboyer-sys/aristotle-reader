@@ -2001,22 +2001,25 @@ false
 "book": 1,
 "chapter": "1.9",
 "greek_chapter": "1.9",
-"i": 804,
+"i": 809,
 "half": 0,
-"rule": "R1",
-"how": "5 of 8",
-"why": "μᾶλλον 'more', third of the opening words, comes first; 'be or not be' is supplied; R7 count own 4, earlier 1 (for): stays",
+"rule": "R7",
+"how": "open",
+"why": "from 'more' (μᾶλλον): own 1, earlier 4 (be or not be): moves",
 "rule_word": null,
 "reader_word": null,
-"reader_votes": 4,
-"better": {
-"i": 809,
-"w": "for ten thousand years than",
-"why": "the line's opening words μυριοστὸν ἔτος stand here, after supplied words"
+"reader_votes": null,
+"better": null,
+"other": {
+"i": 804,
+"w": "more be or not be",
+"why": "μᾶλλον 'more', third of the opening words, comes first; 'be or not be' is supplied; R7 count own 4, earlier 1 (for): stays"
 },
-"other": null,
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -2034,6 +2037,9 @@ false,
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
@@ -2044,7 +2050,10 @@ false
 "e": 804,
 "f": 804,
 "g": 809,
-"h": 809
+"h": 809,
+"i": 809,
+"j": 809,
+"s": 810
 },
 "rules_said": {
 "a": "R1",
@@ -2054,18 +2063,21 @@ false
 "e": "R1",
 "f": "R1",
 "g": "R7",
-"h": "R7"
+"h": "R7",
+"i": "R7",
+"j": "R7",
+"s": "R1"
 },
 "john": null,
 "sent": [
 "differ",
-"reread"
+"missed"
 ],
 "script": 809,
 "script_rule": "R1",
 "now": 801,
-"words": "more be or not be for",
-"at": "more be or not be for"
+"words": "for ten thousand years than for",
+"at": "for ten thousand years, than for"
 },
 {
 "n": "19a5",
@@ -4255,26 +4267,39 @@ false
 "i": 83,
 "half": 0,
 "rule": "R1",
-"how": "3 of 4",
+"how": "open",
 "why": "μὴ εἶναι; the line's words are set before the earlier 'follow that, it is not possible to be' (own 9, earlier 13), so kept on its true words",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
 "better": null,
-"other": null,
+"other": {
+"i": 106,
+"w": "But this it is necessary",
+"why": "after \"not to be\": own 9, earlier 13 (that it is not possible ... happen to be): moves"
+},
 "text": [
 "Taylor prints 'it is possible to be' where our Greek has τὸ ἀδύνατον εἶναι",
 "Owen prints \"it is possible to be\" where our Greek has τὸ ἀδύνατον εἶναι (impossible).",
 "Taylor has 'it is possible to be' where our Greek has τὸ ἀδύνατον εἶναι",
-"Taylor has 'it is possible to be' where our Greek has τὸ ἀδύνατον εἶναι"
+"Taylor has 'it is possible to be' where our Greek has τὸ ἀδύνατον εἶναι",
+"Taylor prints 'it is possible to be' where the Greek has τὸ ἀδύνατον εἶναι",
+"Taylor has 'it is possible to be' where our Greek has τὸ ἀδύνατον εἶναι",
+"Taylor reads 'it is possible to be' where our Greek has τὸ ἀδύνατον εἶναι"
 ],
 "moved": [
 true,
 false,
 true,
-true
+true,
+false,
+true,
+false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -4284,18 +4309,25 @@ false
 "a": 83,
 "b": 106,
 "c": 83,
-"d": 83
+"d": 83,
+"i": 106,
+"j": 83,
+"s": 106
 },
 "rules_said": {
 "a": "R1",
 "b": "R7",
 "c": "R1",
-"d": "R1"
+"d": "R1",
+"i": "R7",
+"j": "R1",
+"s": "R7"
 },
 "john": null,
 "sent": [
 "differ",
-"objection"
+"objection",
+"missed"
 ],
 "script": 106,
 "script_rule": "R7",
@@ -4396,7 +4428,7 @@ false
 "i": 271,
 "half": 0,
 "rule": "R1",
-"how": "3 of 4",
+"how": "5 of 7",
 "why": "ἡ ἀπόφασις τοῦ ἀδυνάτου, set before the earlier 'it is possible to be'; R7 count own 12, earlier 5: stays",
 "rule_word": null,
 "reader_word": null,
@@ -4408,9 +4440,15 @@ false
 true,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -4420,17 +4458,23 @@ false
 "a": 271,
 "b": 271,
 "g": 271,
-"h": 291
+"h": 291,
+"i": 271,
+"j": 271,
+"s": 291
 },
 "rules_said": {
 "a": "R1",
 "b": "R7",
 "g": "R1",
-"h": "R7"
+"h": "R7",
+"i": "R1",
+"j": "R7",
+"s": "R7"
 },
 "john": null,
 "sent": [
-"reread"
+"missed"
 ],
 "script": 271,
 "script_rule": "R1",
@@ -4443,26 +4487,25 @@ false
 "book": 1,
 "chapter": "1.13",
 "greek_chapter": "1.13",
-"i": 361,
+"i": 367,
 "half": 0,
-"rule": "R4",
-"how": "3 of 4",
-"why": "'the negation of it is necessary' comes after 'it is not necessary to be'; sentence 2212-2231, 3/12 of 20 is 5",
-"rule_word": {
+"rule": "R1",
+"how": "open",
+"why": "ἀπόφασις τοῦ ἀνάγκη",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": {
 "i": 361,
 "w": "not necessary to be is",
 "why": "'the negation of it is necessary' comes after 'it is not necessary to be'; sentence 2212-2231, 3/12 of 20 is 5"
 },
-"reader_word": {
-"i": 357,
-"w": "the enunciation it is not",
-"why": "the fraction falls inside the phrase; the line's own English begins here"
-},
-"reader_votes": 3,
-"better": null,
-"other": null,
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -4472,30 +4515,40 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
 "a": 361,
 "b": 367,
 "c": 361,
-"d": 361
+"d": 361,
+"i": 367,
+"j": 367,
+"s": 367
 },
 "rules_said": {
 "a": "R4",
 "b": "R1",
 "c": "R4",
-"d": "R4"
+"d": "R4",
+"i": "R1",
+"j": "R1",
+"s": "R1"
 },
 "john": null,
 "sent": [
 "differ",
-"objection"
+"objection",
+"missed"
 ],
 "script": 366,
 "script_rule": "R1",
 "now": 356,
-"words": "not necessary to be is not",
-"at": "not necessary to be, is not"
+"words": "the negation of it is necessary",
+"at": "the negation of it is necessary"
 },
 {
 "n": "22b5",
@@ -5719,7 +5772,7 @@ false
 "i": 1087,
 "half": 0,
 "rule": "R1",
-"how": "3 of 4",
+"how": "5 of 7",
 "why": "ἀγαθός",
 "rule_word": null,
 "reader_word": null,
@@ -5731,9 +5784,15 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -5743,17 +5802,23 @@ false
 "a": 1087,
 "b": 1087,
 "g": 1087,
-"h": 1093
+"h": 1093,
+"i": 1087,
+"j": 1087,
+"s": 1093
 },
 "rules_said": {
 "a": "R1",
 "b": "R1",
 "g": "R1",
-"h": "R7"
+"h": "R7",
+"i": "R2",
+"j": "R7",
+"s": "R7"
 },
 "john": null,
 "sent": [
-"reread"
+"missed"
 ],
 "script": 1088,
 "script_rule": "R1",

@@ -1354,11 +1354,11 @@ false
 "book": 1,
 "chapter": "1.5",
 "greek_chapter": "1.5",
-"i": 35,
+"i": 36,
 "half": 0,
 "rule": "R1",
-"how": "4 of 4",
-"why": "τι; R7 own 2, earlier 1 (defect): stays",
+"how": "7 of 7",
+"why": "τι; R7 own 1, earlier 1 (defect): tie, stays",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
@@ -1369,9 +1369,15 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -1381,23 +1387,29 @@ false
 "a": 35,
 "b": 36,
 "g": 35,
-"h": 36
+"h": 36,
+"i": 35,
+"j": 36,
+"s": 38
 },
 "rules_said": {
 "a": "R1",
 "b": "R1",
 "g": "R1",
-"h": "R1"
+"h": "R1",
+"i": "R1",
+"j": "R7",
+"s": "R1"
 },
 "john": null,
 "sent": [
-"reread"
+"missed"
 ],
 "script": 36,
 "script_rule": "R1",
 "now": 49,
-"words": "in some defect or ugliness which",
-"at": "in some defect or ugliness which"
+"words": "some defect or ugliness which is",
+"at": "some defect or ugliness which is"
 },
 {
 "n": "1449b1",
@@ -1489,15 +1501,24 @@ false
 "i": 189,
 "half": 0,
 "rule": "R1",
-"how": "3 of 4",
+"how": "open",
 "why": "μετὰ μέτρου λόγῳ",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
 "better": null,
-"other": null,
-"text": null,
+"other": {
+"i": 185,
+"w": "it is an imitation in",
+"why": "μίμησις εἶναι, with μετὰ μέτρου just after; the clause opens on ἡ ἐποποιία of the line before"
+},
+"text": [
+"Butcher has no English for λόγῳ, apparently not in his text"
+],
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -1507,23 +1528,32 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
 "a": 189,
 "b": 189,
 "g": 185,
-"h": 189
+"h": 189,
+"i": 185,
+"j": 189,
+"s": 185
 },
 "rules_said": {
 "a": "R1",
 "b": "R1",
 "g": "R1",
-"h": "R1"
+"h": "R1",
+"i": "R1",
+"j": "R1",
+"s": "R1"
 },
 "john": null,
 "sent": [
-"reread"
+"missed"
 ],
 "script": 187,
 "script_rule": "R1",
@@ -2575,11 +2605,11 @@ false
 "book": 1,
 "chapter": "1.7",
 "greek_chapter": "1.7",
-"i": 400,
+"i": 402,
 "half": 0,
 "rule": "R2",
-"how": "3 of 3",
-"why": "ὅρος ἐστὶν τοῦ μεγέθους; earlier lines follow to the sentence end, but none of the line's words are left (no R7), and it has no next sentence (no R5)",
+"how": "5 of 6",
+"why": "the line's words stand early in the sentence; no next sentence on the line, so R5 not applied",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
@@ -2589,9 +2619,15 @@ false
 "moved": [
 true,
 true,
+false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false,
 false
@@ -2599,22 +2635,29 @@ false
 "readers": {
 "a": 400,
 "b": 402,
-"c": 400
+"c": 400,
+"i": 402,
+"j": 402,
+"s": 431
 },
 "rules_said": {
 "a": "R2",
 "b": "R1",
-"c": "R2"
+"c": "R2",
+"i": "R2",
+"j": "R1",
+"s": "R5"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"missed"
 ],
 "script": 431,
 "script_rule": "R4",
 "now": 436,
-"words": "the proper magnitude is comprised within",
-"at": "the proper magnitude is comprised within"
+"words": "magnitude is comprised within such limits",
+"at": "magnitude is comprised within such limits,"
 },
 {
 "n": "1451a20",
@@ -6926,7 +6969,7 @@ false
 "i": 126,
 "half": 0,
 "rule": "R6",
-"how": "4 of 4",
+"how": "6 of 7",
 "why": "κύριον εἶναι δυνατόν; clause opens with τὸ αὐτό of this line; own 5, earlier 1-2 (strange): stays",
 "rule_word": null,
 "reader_word": null,
@@ -6938,9 +6981,15 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -6950,17 +6999,23 @@ false
 "a": 126,
 "b": 126,
 "g": 126,
-"h": 126
+"h": 126,
+"i": 126,
+"j": 126,
+"s": 134
 },
 "rules_said": {
 "a": "R6",
 "b": "R6",
 "g": "R6",
-"h": "R6"
+"h": "R6",
+"i": "R6",
+"j": "R6",
+"s": "R1"
 },
 "john": null,
 "sent": [
-"reread"
+"missed"
 ],
 "script": 126,
 "script_rule": "R6",
@@ -7225,18 +7280,23 @@ false
 "book": 1,
 "chapter": "1.21",
 "greek_chapter": "1.21",
-"i": 576,
+"i": 578,
 "half": 0,
 "rule": "R6",
-"how": "4 of 4",
-"why": "ἐστιν 'is'; clause opens with τὸ μέν 'A word'; own 3, earlier 1 (lengthened): stays",
+"how": "7 of 7",
+"why": "ἐστιν; R7 own 1 (is), earlier 1 (lengthened): stays",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
 "better": null,
 "other": null,
-"text": null,
+"text": [
+"Butcher has no English here for ἢ ἀφῃρημένον"
+],
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -7246,29 +7306,38 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
 "a": 576,
 "b": 578,
 "g": 578,
-"h": 576
+"h": 576,
+"i": 576,
+"j": 578,
+"s": 580
 },
 "rules_said": {
 "a": "R6",
 "b": "R1",
 "g": "R1",
-"h": "R6"
+"h": "R6",
+"i": "R6",
+"j": "R7",
+"s": "R7"
 },
 "john": null,
 "sent": [
-"reread"
+"missed"
 ],
 "script": 578,
 "script_rule": "R1",
 "now": 555,
-"words": "A word is lengthened when its",
-"at": "A word is lengthened when its"
+"words": "is lengthened when its own vowel",
+"at": "is lengthened when its own vowel"
 },
 {
 "n": "1458a5",
@@ -8786,7 +8855,7 @@ false
 "i": 874,
 "half": 0,
 "rule": "R1",
-"how": "5 of 5",
+"how": "7 of 8",
 "why": "εὐλογωτέρως; 'an air' is φαίνηται",
 "rule_word": null,
 "reader_word": null,
@@ -8795,9 +8864,13 @@ false
 "other": null,
 "text": [
 "Obelized line: Butcher's 'we must accept it' follows another reading than our ἐνδέχεσθαι.",
-"obelized line; Butcher's 'we must accept it' follows another reading than our ἐνδέχεσθαι"
+"obelized line; Butcher's 'we must accept it' follows another reading than our ἐνδέχεσθαι",
+"obelized passage; Butcher's 'we must accept it' follows another reading of ἐνδέχεσθαι"
 ],
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -8809,6 +8882,9 @@ false,
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
@@ -8816,19 +8892,25 @@ false
 "b": 874,
 "c": 874,
 "g": 874,
-"h": 874
+"h": 874,
+"i": 874,
+"j": 874,
+"s": 879
 },
 "rules_said": {
 "a": "R2",
 "b": "R1",
 "c": "R2",
 "g": "R1",
-"h": "R1"
+"h": "R1",
+"i": "R1",
+"j": "R7",
+"s": "R7"
 },
 "john": null,
 "sent": [
 "script elsewhere",
-"reread"
+"missed"
 ],
 "script": 879,
 "script_rule": "R7",

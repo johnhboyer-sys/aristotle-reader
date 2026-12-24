@@ -6103,22 +6103,21 @@ false
 "book": 1,
 "chapter": "1.14",
 "greek_chapter": "1.14",
-"i": 36,
+"i": 35,
 "half": 0,
 "rule": "R1",
-"how": "3 of 3",
-"why": "renders ἐνδέχεσθαι παντὶ ὑπάρχειν",
+"how": "6 of 6",
+"why": "opening 'the universal contingent' comes after 'thus we stated'; 2/7 of words 1042-1050",
 "rule_word": null,
 "reader_word": null,
-"reader_votes": 2,
-"better": {
-"i": 33,
-"w": "thus we stated the universal",
-"why": "'thus we stated' is this line's οὕτως ἐλέγομεν and opens its English"
-},
+"reader_votes": null,
+"better": null,
 "other": null,
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false
@@ -6126,28 +6125,38 @@ false
 "free": [
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
 "a": 35,
 "b": 36,
-"c": 36
+"c": 36,
+"i": 33,
+"j": 36,
+"s": 33
 },
 "rules_said": {
 "a": "R4",
 "b": "R1",
-"c": "R1"
+"c": "R1",
+"i": "R6",
+"j": "R1",
+"s": "R6"
 },
 "john": null,
 "sent": [
 "objection",
-"script elsewhere"
+"script elsewhere",
+"missed"
 ],
 "script": 41,
 "script_rule": "R1",
 "now": 41,
-"words": "the universal contingent to imply So",
-"at": "the universal contingent (to imply). So"
+"words": "stated the universal contingent to imply",
+"at": "stated the universal contingent (to imply)."
 },
 {
 "n": "33a5",
@@ -14844,40 +14853,58 @@ false
 "book": 1,
 "chapter": "1.28",
 "greek_chapter": "1.28",
-"i": 624,
+"i": 629,
 "half": 0,
-"rule": "R1",
-"how": "two readers",
-"why": "Ε, with its 'of'",
+"rule": "R7",
+"how": "open",
+"why": "from 'of E': own 2 (of E), earlier 3 (we must look, δεῖ βλέπειν): moves to μᾶλλον",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
 "better": null,
-"other": null,
+"other": {
+"i": 624,
+"w": "of E we must look",
+"why": "Ε, with its 'of'"
+},
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false
 ],
 "free": [
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
 "a": 624,
-"b": 625
+"b": 625,
+"i": 629,
+"j": 629,
+"s": 629
 },
 "rules_said": {
 "a": "R1",
-"b": "R1"
+"b": "R1",
+"i": "R7",
+"j": "R7",
+"s": "R7"
 },
 "john": null,
-"sent": [],
+"sent": [
+"missed"
+],
 "script": null,
 "script_rule": null,
 "now": 573,
-"words": "of E we must look more",
-"at": "of E we must look more"
+"words": "more to K F than only",
+"at": "more to K F than only"
 },
 {
 "n": "44b1",
@@ -22356,7 +22383,7 @@ false
 "i": 1086,
 "half": 0,
 "rule": "R1",
-"how": "3 of 4",
+"how": "5 of 7",
 "why": "ὑπάρχειν and ὅλῳ; own 4 (concurring with the whole), earlier 3 (of B and): stays",
 "rule_word": null,
 "reader_word": null,
@@ -22368,9 +22395,15 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -22380,17 +22413,24 @@ false
 "a": 1086,
 "b": 1093,
 "c": 1086,
-"d": 1086
+"d": 1086,
+"i": 1086,
+"j": 1086,
+"s": 1093
 },
 "rules_said": {
 "a": "R1",
 "b": "R1",
 "c": "R1",
-"d": "R1"
+"d": "R1",
+"i": "R1",
+"j": "R1",
+"s": "R7"
 },
 "john": null,
 "sent": [
-"differ"
+"differ",
+"missed"
 ],
 "script": 1093,
 "script_rule": "R7",

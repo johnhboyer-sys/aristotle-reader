@@ -8073,7 +8073,7 @@ false
 "i": 1174,
 "half": 0,
 "rule": "R7",
-"how": "two readers",
+"how": "4 of 5",
 "why": "opens on 'we admit'; own 2, earlier 3 (secretly perceiving them): moves",
 "rule_word": null,
 "reader_word": null,
@@ -8083,22 +8083,36 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 1174,
-"b": 1174
+"b": 1174,
+"i": 1174,
+"j": 1174,
+"s": 1169
 },
 "rules_said": {
 "a": "R7",
-"b": "R7"
+"b": "R7",
+"i": "R7",
+"j": "R7",
+"s": "R1"
 },
 "john": null,
-"sent": [],
+"sent": [
+"missed"
+],
 "script": 1174,
 "script_rule": "R7",
 "now": 1203,

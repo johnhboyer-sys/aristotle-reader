@@ -1,0 +1,58 @@
+[
+ {
+  "n": "1449a35",
+  "i": 60,
+  "w": "in some defect or ugliness",
+  "rule": "R1",
+  "why": "τι is 'some', stepping back over 'in'; own 2 (in some), earlier 1 (defect): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1449b10",
+  "i": 60,
+  "w": "it is an imitation in",
+  "rule": "R1",
+  "why": "μετὰ μέτρου μίμησις εἶναι: 'it is an imitation in verse' is all this line's; earlier 0: stays",
+  "settled": true,
+  "better": null,
+  "text": "Butcher has no English for λόγῳ, apparently not in his text"
+ },
+ {
+  "n": "1451a15",
+  "i": 62,
+  "w": "magnitude is comprised within such",
+  "rule": "R2",
+  "why": "ὅρος ἐστὶν τοῦ μεγέθους; 'proper' is ἱκανός of the line before; none of the line's own words follow the earlier ones, so R7 does not move it; the line has no next sentence, so R5 does not apply",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1457b5",
+  "i": 60,
+  "w": "the same word may be",
+  "rule": "R6",
+  "why": "'and current' comes later, but the clause opens with this line's τὸ αὐτό, δυνατόν, εἶναι; own 7 (the same word may be at once), earlier 1 (strange): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1458a1",
+  "i": 60,
+  "w": "A word is lengthened when",
+  "rule": "R6",
+  "why": "ἐστιν is 'is', and the sentence opens two words before; own 1 (is), earlier 1 (lengthened), 'A word' supplied: tie, stays",
+  "settled": true,
+  "better": null,
+  "text": "Butcher has no English here for ἢ ἀφῃρημένον"
+ },
+ {
+  "n": "1460a35",
+  "i": 60,
+  "w": "of likelihood imparted to it",
+  "rule": "R1",
+  "why": "εὐλογωτέρως; φαίνηται is 'an air', before the place, and 'imparted to it' is supplied; own 2, earlier 0: stays",
+  "settled": true,
+  "better": null
+ }
+]

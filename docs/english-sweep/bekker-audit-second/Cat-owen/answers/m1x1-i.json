@@ -1,0 +1,74 @@
+[
+ {
+  "n": "4a10",
+  "i": 60,
+  "w": "It appears however to be",
+  "rule": "R6",
+  "why": "R1 falls on 'especially'; 'It appears however, to be' renders this line's δοκεῖ εἶναι and opens the sentence, so it goes back to the sentence start; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "10a5",
+  "i": 63,
+  "w": "for men are called quales",
+  "rule": "R7",
+  "why": "from 'such' (τὰ τοιαῦτα): own 1 (such), earlier 2 (are qualities, ποιότητες): moves to ποιοὶ γάρ",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "10b35",
+  "i": 60,
+  "w": "but they say that one",
+  "rule": "R1",
+  "why": "'but' is μέντοι and 'they say' φασι, both this line's; earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "12a10",
+  "i": 60,
+  "w": "contraries again have something intermediate",
+  "rule": "R4",
+  "why": "μὴ ἀναγκαῖον θάτερον comes after τούτων ἔστι τι ἀνὰ μέσον; fraction 1/12 of words 59 to 73 gives 60",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "12a30",
+  "i": 68,
+  "w": "when it is not in",
+  "rule": "R7",
+  "why": "from 'capable': own 3 (capable of receiving), earlier 5 (habit, is deprived of it): moves to ὅταν",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "12b35",
+  "i": 60,
+  "w": "there is no prevention to",
+  "rule": "R6",
+  "why": "ἀνὰ μέσον is 'an intermediate', but the clause opens after 'since' with this line's οὐδὲν κωλύει; own 4, earlier 0 before it: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "13b25",
+  "i": 63,
+  "w": "naturally fitted to possess them",
+  "rule": "R1",
+  "why": "πέφυκεν ἔχειν; 'for when he is not' is ὅτε γὰρ μήπω of the line before; earlier 0 after it: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "13b35",
+  "i": 64,
+  "w": "opposed will it be the",
+  "rule": "R2",
+  "why": "the line is the one word ἀντίκειται, 'opposed'; earlier words follow but none of the line's own after them, so R7 does not move it; the line has no next sentence, so R5 does not apply",
+  "settled": true,
+  "better": null
+ }
+]

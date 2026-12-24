@@ -1,0 +1,78 @@
+[
+ {
+  "n": "4a10",
+  "i": 60,
+  "w": "It appears however",
+  "rule": "R6",
+  "why": "'It appears ... to be' renders δοκεῖ εἶναι and 'especially' μάλιστα, all this line's, so the line stands on the clause and sentence opening",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "10a5",
+  "i": 60,
+  "w": "such are qualities",
+  "rule": "R7",
+  "why": "'such' renders τὰ τοιαῦτα; R5 fails as fewer than 8 words of the earlier line stand before the next sentence; own 1 (such), earlier 1 (qualities; 'are' supplied): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "10b35",
+  "i": 60,
+  "w": "but they say",
+  "rule": "R1",
+  "why": "'but they say' renders μέντοι φασι of this line, after 'nor health than health'; no earlier English follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "12a10",
+  "i": 67,
+  "w": "one of them need",
+  "rule": "R1",
+  "why": "first words μὴ ἀναγκαῖον θάτερον are 'one of them need not'; 'in which' is ὧν of 12a9; not most of the line stands before, so no fraction; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "12a30",
+  "i": 68,
+  "w": "when it is not",
+  "rule": "R7",
+  "why": "own 3 (capable of receiving), earlier 5 (habit; is deprived of it = ἐστερῆσθαι, 12a29): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "12b35",
+  "i": 64,
+  "w": "to an intermediate being",
+  "rule": "R1",
+  "why": "first words ἀνὰ μέσον τι are 'an intermediate ... between', 'to' opening the phrase; the clause opens on 'since' (γάρ, 12b34), so R6 does not apply; own 4, earlier 1 (them): stays",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "there is no prevention",
+   "why": "the whole of 'there is no prevention to an intermediate being between' is this line's Greek"
+  }
+ },
+ {
+  "n": "13b25",
+  "i": 63,
+  "w": "naturally fitted to possess",
+  "rule": "R1",
+  "why": "πέφυκεν ἔχειν is 'naturally fitted to possess'; 'he is not' renders μήπω of 13b24",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "13b35",
+  "i": 64,
+  "w": "opposed will it be",
+  "rule": "R1",
+  "why": "ἀντίκειται is 'opposed'; the line has no next sentence and 13b34 has fewer than 8 words after it, so R5 does not apply; fewer than three own words follow, so no R7 move",
+  "settled": true,
+  "better": null
+ }
+]

@@ -696,7 +696,7 @@ false
 "i": 423,
 "half": 0,
 "rule": "R6",
-"how": "4 of 6",
+"how": "6 of 9",
 "why": "'those ... which are singular' is τὰ καθ' ἕκαστα, 'and' is δέ; own 2, earlier 1 (nearest): stays at the clause start",
 "rule_word": null,
 "reader_word": null,
@@ -710,9 +710,15 @@ false,
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -726,7 +732,10 @@ false
 "c": 423,
 "d": 423,
 "e": 423,
-"f": 423
+"f": 423,
+"i": 423,
+"j": 423,
+"s": 426
 },
 "rules_said": {
 "a": "R1",
@@ -734,11 +743,15 @@ false
 "c": "R6",
 "d": "R6",
 "e": "R6",
-"f": "R6"
+"f": "R6",
+"i": "R6",
+"j": "R6",
+"s": "R2"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"missed"
 ],
 "script": 423,
 "script_rule": "R6",

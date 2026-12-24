@@ -1,0 +1,52 @@
+[
+ {
+  "n": "19a1",
+  "i": 65,
+  "w": "for ten thousand years than",
+  "rule": "R7",
+  "why": "from 'more' (μᾶλλον): own 1 (more), earlier 4 (be or not be): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "22a20",
+  "i": 83,
+  "w": "But this it is necessary",
+  "rule": "R7",
+  "why": "from 'not to be': own 9 (not to be and it is possible to be), earlier 14 (follow that it is not possible to be and does not happen to be): moves to the next sentence, which has τῷ δὲ μὴ δυνατῷ μή",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "not to be and it",
+   "why": "nine words together here are the line's opening, μὴ εἶναι καὶ τὸ ἀδύνατον εἶναι, while the new sentence begins with the next line's τὸ ἀναγκαῖον εἶναι"
+  },
+  "text": "Taylor prints 'it is possible to be' where the Greek has τὸ ἀδύνατον εἶναι"
+ },
+ {
+  "n": "22a35",
+  "i": 60,
+  "w": "the negation of the impossible",
+  "rule": "R1",
+  "why": "ἡ ἀπόφασις τοῦ ἀδυνάτου; own 5 and the 'viz.' clause that repeats it (it is not impossible to be, 6), earlier 6 to 8 (follows the enunciation it is possible to be): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "22b1",
+  "i": 66,
+  "w": "the negation of it is",
+  "rule": "R1",
+  "why": "ἀπόφασις τοῦ ἀνάγκη μὴ εἶναι; only τὸ οὐκ ἀνάγκη εἶναι stands before it, not most of the line, so not R4; its clause opens with the earlier 'is not'; earlier 0 after it: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "24b5",
+  "i": 60,
+  "w": "is good this negation is",
+  "rule": "R2",
+  "why": "ἀγαθός; own 3 (is good, this), earlier 3 (negation, is contrary): tie, stays",
+  "settled": true,
+  "better": null
+ }
+]

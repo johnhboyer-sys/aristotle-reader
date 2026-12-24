@@ -574,11 +574,11 @@ false
 "book": 1,
 "chapter": "1.2",
 "greek_chapter": "1.2",
-"i": 210,
+"i": 208,
 "half": 0,
 "rule": "R2",
-"how": "4 of 4",
-"why": "καλοῦσι; 'sometimes' is τινες of the line before",
+"how": "7 of 7",
+"why": "καλοῦσι = 'is ... called'; own 1, earlier 1 (sometimes): stays",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
@@ -589,9 +589,15 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -601,23 +607,29 @@ false
 "a": 210,
 "b": 210,
 "g": 208,
-"h": 210
+"h": 210,
+"i": 210,
+"j": 210,
+"s": 206
 },
 "rules_said": {
 "a": "R2",
 "b": "R1",
 "g": "R2",
-"h": "R1"
+"h": "R1",
+"i": "R2",
+"j": "R1",
+"s": "R6"
 },
 "john": null,
 "sent": [
-"reread"
+"missed"
 ],
 "script": 208,
 "script_rule": "R1",
 "now": 232,
-"words": "called it will form the diameter",
-"at": "called), it will form the diameter"
+"words": "is sometimes called it will form",
+"at": "is sometimes called), it will form"
 },
 {
 "n": "392a5",
@@ -1955,7 +1967,7 @@ false
 "i": 1019,
 "half": 0,
 "rule": "R1",
-"how": "3 of 3",
+"how": "5 of 6",
 "why": "φύσιν; own 3 (of the nature), earlier 3 (of land and): tie, stays",
 "rule_word": null,
 "reader_word": null,
@@ -1966,9 +1978,15 @@ false
 "moved": [
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false,
 false
@@ -1976,16 +1994,23 @@ false
 "readers": {
 "a": 1019,
 "b": 1019,
-"c": 1019
+"c": 1019,
+"i": 1019,
+"j": 1019,
+"s": 1025
 },
 "rules_said": {
 "a": "R1",
 "b": "R7",
-"c": "R1"
+"c": "R1",
+"i": "R1",
+"j": "R7",
+"s": "R7"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"missed"
 ],
 "script": 1025,
 "script_rule": "R7",
@@ -2306,7 +2331,7 @@ false
 "i": 358,
 "half": 0,
 "rule": "R1",
-"how": "4 of 6",
+"how": "6 of 9",
 "why": "αὕτη with its participle; own 2, earlier 1 (violent): stays",
 "rule_word": null,
 "reader_word": null,
@@ -2320,9 +2345,15 @@ false,
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -2336,7 +2367,10 @@ false
 "c": 358,
 "d": 358,
 "g": 358,
-"h": 362
+"h": 362,
+"i": 358,
+"j": 358,
+"s": 362
 },
 "rules_said": {
 "a": "R1",
@@ -2344,12 +2378,15 @@ false
 "c": "R1",
 "d": "R7",
 "g": "R6",
-"h": "R7"
+"h": "R7",
+"i": "R1",
+"j": "R7",
+"s": "R7"
 },
 "john": null,
 "sent": [
 "differ",
-"reread"
+"missed"
 ],
 "script": 358,
 "script_rule": "R1",
@@ -5842,18 +5879,25 @@ false
 "book": 1,
 "chapter": "1.6",
 "greek_chapter": "1.6",
-"i": 1594,
+"i": 1601,
 "half": 0,
-"rule": "R1",
-"how": "3 of 4",
-"why": "own 3 (and again hiding), earlier 2 (diverse manners; 'of things' supplied): stays",
+"rule": "R7",
+"how": "open",
+"why": "opens on 'and again hiding' (own 3), then earlier 4 (diverse manners of things): moves",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
 "better": null,
-"other": null,
+"other": {
+"i": 1594,
+"w": "and again hiding diverse manners",
+"why": "own 3 (and again hiding), earlier 2 (diverse manners; 'of things' supplied): stays"
+},
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -5863,29 +5907,39 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
 "a": 1601,
 "b": 1594,
 "c": 1594,
-"d": 1594
+"d": 1594,
+"i": 1601,
+"j": 1601,
+"s": 1601
 },
 "rules_said": {
 "a": "R7",
 "b": "R1",
 "c": "R1",
-"d": "R7"
+"d": "R7",
+"i": "R7",
+"j": "R7",
+"s": "R7"
 },
 "john": null,
 "sent": [
-"differ"
+"differ",
+"missed"
 ],
 "script": 1601,
 "script_rule": "R7",
 "now": 1594,
-"words": "and again hiding diverse manners of",
-"at": "and again hiding diverse manners of"
+"words": "from one and the same cause",
+"at": "from one and the same cause."
 },
 {
 "n": "399b1",
@@ -6182,18 +6236,25 @@ false
 "book": 1,
 "chapter": "1.6",
 "greek_chapter": "1.6",
-"i": 2015,
+"i": 2024,
 "half": 0,
-"rule": "R6",
-"how": "3 of 4",
-"why": "R1 'his own'; ἐντυπώσασθαι opens the clause; R7 count own 5 (represented his own features, of), earlier 4 (in the centre, her): stays",
+"rule": "R7",
+"how": "open",
+"why": "own 4 (represented his own features), earlier 5 (in the centre of her): moves",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
 "better": null,
-"other": null,
+"other": {
+"i": 2015,
+"w": "represented his own features in",
+"why": "R1 'his own'; ἐντυπώσασθαι opens the clause; R7 count own 5 (represented his own features, of), earlier 4 (in the centre, her): stays"
+},
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -6203,29 +6264,39 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
 "a": 2015,
 "b": 2024,
 "c": 2015,
-"d": 2015
+"d": 2015,
+"i": 2024,
+"j": 2024,
+"s": 2024
 },
 "rules_said": {
 "a": "R6",
 "b": "R7",
 "c": "R6",
-"d": "R7"
+"d": "R7",
+"i": "R7",
+"j": "R7",
+"s": "R7"
 },
 "john": null,
 "sent": [
-"differ"
+"differ",
+"missed"
 ],
 "script": 2015,
 "script_rule": "R6",
 "now": 1998,
-"words": "represented his own features in the",
-"at": "represented his own features in the"
+"words": "shield and so attached it to",
+"at": "shield, and so attached it to"
 },
 {
 "n": "400a1",
@@ -7314,15 +7385,22 @@ false
 "i": 496,
 "half": 0,
 "rule": "R1",
-"how": "5 of 7",
+"how": "open",
 "why": "Λάχεσις stands before μέλλον",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
 "better": null,
-"other": null,
+"other": {
+"i": 499,
+"w": "with the future for cessation",
+"why": "from 'Lachesis': own 1, earlier 2 (is concerned, for κατά): moves"
+},
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -7338,6 +7416,9 @@ false,
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
@@ -7347,7 +7428,10 @@ false
 "e": 496,
 "f": 496,
 "g": 499,
-"h": 499
+"h": 499,
+"i": 499,
+"j": 500,
+"s": 500
 },
 "rules_said": {
 "a": "R1",
@@ -7356,12 +7440,15 @@ false
 "e": "R1",
 "f": "R1",
 "g": "R7",
-"h": "R7"
+"h": "R7",
+"i": "R7",
+"j": "R7",
+"s": "R7"
 },
 "john": null,
 "sent": [
 "script elsewhere",
-"reread"
+"missed"
 ],
 "script": 499,
 "script_rule": "R7",

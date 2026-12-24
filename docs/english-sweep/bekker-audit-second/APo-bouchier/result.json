@@ -6675,7 +6675,7 @@ false
 "i": 744,
 "half": 0,
 "rule": "R7",
-"how": "3 of 4",
+"how": "open",
 "why": "opens on 'some' (τινί); own 4 (some, of B are), earlier 5 (of A and also, C): moves",
 "rule_word": null,
 "reader_word": null,
@@ -6685,9 +6685,16 @@ false
 "w": "of B are C while",
 "why": "τῷ Β is 'of B'; only τινί was drawn forward as 'some'"
 },
-"other": null,
+"other": {
+"i": 740,
+"w": "of B are C while",
+"why": "own 1 (some), earlier 4 (of A and also): moves"
+},
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -6697,24 +6704,34 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
 "a": 744,
 "b": 740,
 "c": 744,
-"d": 744
+"d": 744,
+"i": 744,
+"j": 740,
+"s": 740
 },
 "rules_said": {
 "a": "R7",
 "b": "R7",
 "c": "R7",
-"d": "R7"
+"d": "R7",
+"i": "R7",
+"j": "R7",
+"s": "R2"
 },
 "john": null,
 "sent": [
 "differ",
-"objection"
+"objection",
+"missed"
 ],
 "script": 744,
 "script_rule": "R7",

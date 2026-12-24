@@ -1958,7 +1958,7 @@ false
 "i": 1771,
 "half": 0,
 "rule": "R6",
-"how": "5 of 6",
+"how": "open",
 "why": "clause opens on 'to be', the line's own",
 "rule_word": {
 "i": 1771,
@@ -1972,9 +1972,16 @@ false
 },
 "reader_votes": 5,
 "better": null,
-"other": null,
+"other": {
+"i": 1768,
+"w": "It appears however to be",
+"why": "opens the sentence"
+},
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -1988,6 +1995,9 @@ false,
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
@@ -1996,7 +2006,10 @@ false
 "c": 1771,
 "d": 1771,
 "g": 1771,
-"h": 1771
+"h": 1771,
+"i": 1768,
+"j": 1768,
+"s": 1768
 },
 "rules_said": {
 "a": "R1",
@@ -2004,13 +2017,16 @@ false
 "c": "R6",
 "d": "R6",
 "g": "R1",
-"h": "R6"
+"h": "R6",
+"i": "R6",
+"j": "R6",
+"s": "R1"
 },
 "john": null,
 "sent": [
 "differ",
 "objection",
-"reread"
+"missed"
 ],
 "script": 1771,
 "script_rule": "R6",
@@ -5981,15 +5997,22 @@ false
 "i": 975,
 "half": 0,
 "rule": "R2",
-"how": "4 of 6",
+"how": "open",
 "why": "τὰ τοιαῦτα = such; R7 own 1, earlier 1 (qualities; 'are' supplied): tie, stays",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
 "better": null,
-"other": null,
+"other": {
+"i": 978,
+"w": "for men are called quales",
+"why": "own 1 (such), earlier 2 (are qualities): moves"
+},
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -6003,6 +6026,9 @@ false,
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
@@ -6011,7 +6037,10 @@ false
 "c": 975,
 "d": 975,
 "g": 975,
-"h": 978
+"h": 978,
+"i": 978,
+"j": 975,
+"s": 978
 },
 "rules_said": {
 "a": "R2",
@@ -6019,12 +6048,15 @@ false
 "c": "R2",
 "d": "R2",
 "g": "R7",
-"h": "R7"
+"h": "R7",
+"i": "R7",
+"j": "R7",
+"s": "R7"
 },
 "john": null,
 "sent": [
 "differ",
-"reread"
+"missed"
 ],
 "script": 974,
 "script_rule": "R4",
@@ -6546,7 +6578,7 @@ false
 "i": 1691,
 "half": 0,
 "rule": "R6",
-"how": "3 of 3",
+"how": "open",
 "why": "ἧττον ἔχειν ἕτερον = one man has less; clause start",
 "rule_word": {
 "i": 1691,
@@ -6560,9 +6592,16 @@ false
 },
 "reader_votes": 2,
 "better": null,
-"other": null,
+"other": {
+"i": 1688,
+"w": "but they say that one",
+"why": "'but' is μέντοι and 'they say' φασι, both this line's; earlier 0: stays"
+},
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false
@@ -6570,21 +6609,31 @@ false
 "free": [
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
 "a": 1691,
 "b": 1691,
-"c": 1691
+"c": 1691,
+"i": 1688,
+"j": 1688,
+"s": 1688
 },
 "rules_said": {
 "a": "R6",
 "b": "R6",
-"c": "R6"
+"c": "R6",
+"i": "R1",
+"j": "R1",
+"s": "R6"
 },
 "john": null,
 "sent": [
-"objection"
+"objection",
+"missed"
 ],
 "script": 1691,
 "script_rule": "R1",
@@ -7376,15 +7425,22 @@ false
 "i": 411,
 "half": 0,
 "rule": "R4",
-"how": "3 of 4",
+"how": "open",
 "why": "'one of them need not' comes after τούτων ἔστι τι ἀνὰ; 480 + round(1/12 x 15) = 481",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
 "better": null,
-"other": null,
+"other": {
+"i": 418,
+"w": "one of them need not",
+"why": "μὴ ἀναγκαῖον θάτερον"
+},
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -7394,23 +7450,33 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
 "a": 411,
 "b": 418,
 "c": 411,
-"d": 411
+"d": 411,
+"i": 411,
+"j": 418,
+"s": 418
 },
 "rules_said": {
 "a": "R4",
 "b": "R1",
 "c": "R4",
-"d": "R4"
+"d": "R4",
+"i": "R4",
+"j": "R1",
+"s": "R1"
 },
 "john": null,
 "sent": [
-"differ"
+"differ",
+"missed"
 ],
 "script": 411,
 "script_rule": "R4",
@@ -7543,18 +7609,25 @@ false
 "book": 1,
 "chapter": "1.10",
 "greek_chapter": "1.10",
-"i": 629,
+"i": 637,
 "half": 0,
-"rule": "R1",
-"how": "3 of 4",
-"why": "own 3 (capable of receiving), earlier 3 (habit is deprived): tie, stays",
+"rule": "R7",
+"how": "open",
+"why": "from 'capable of receiving' own 3, earlier 5 (habit is deprived of it): moves",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
 "better": null,
-"other": null,
+"other": {
+"i": 629,
+"w": "capable of receiving habit is",
+"why": "own 3 (capable of receiving), earlier 3 (habit is deprived): tie, stays"
+},
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -7564,29 +7637,39 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
 "a": 637,
 "b": 629,
 "c": 629,
-"d": 629
+"d": 629,
+"i": 637,
+"j": 637,
+"s": 637
 },
 "rules_said": {
 "a": "R7",
 "b": "R1",
 "c": "R1",
-"d": "R1"
+"d": "R1",
+"i": "R7",
+"j": "R7",
+"s": "R7"
 },
 "john": null,
 "sent": [
-"differ"
+"differ",
+"missed"
 ],
 "script": 637,
 "script_rule": "R7",
 "now": 648,
-"words": "capable of receiving habit is deprived",
-"at": "capable of receiving habit is deprived"
+"words": "when it is not in that",
+"at": "when it is not in that,"
 },
 {
 "n": "12a35",
@@ -7974,11 +8057,11 @@ false
 "i": 1168,
 "half": 0,
 "rule": "R1",
-"how": "5 of 7",
+"how": "6 of 10",
 "why": "ἀνὰ μέσον τι; the clause opens on 'since', the line before, so no R6",
 "rule_word": null,
 "reader_word": null,
-"reader_votes": 3,
+"reader_votes": 4,
 "better": {
 "i": 1164,
 "w": "there is no prevention to",
@@ -7987,6 +8070,9 @@ false
 "other": null,
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -8002,6 +8088,9 @@ false,
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
@@ -8011,7 +8100,10 @@ false
 "e": 1168,
 "f": 1168,
 "g": 1164,
-"h": 1164
+"h": 1164,
+"i": 1164,
+"j": 1168,
+"s": 1164
 },
 "rules_said": {
 "a": "R1",
@@ -8020,12 +8112,15 @@ false
 "e": "R1",
 "f": "R1",
 "g": "R6",
-"h": "R1"
+"h": "R1",
+"i": "R6",
+"j": "R1",
+"s": "R1"
 },
 "john": null,
 "sent": [
 "objection",
-"reread"
+"missed"
 ],
 "script": 1168,
 "script_rule": "R1",
@@ -8620,18 +8715,25 @@ false
 "book": 1,
 "chapter": "1.10",
 "greek_chapter": "1.10",
-"i": 1973,
+"i": 1976,
 "half": 0,
 "rule": "R1",
-"how": "4 of 6",
-"why": "πέφυκεν is 'he is ... naturally fitted'; own 2 (he is), earlier 1 (not, μήπω): stays",
+"how": "open",
+"why": "πέφυκεν ἔχειν; 'not' is the line before",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
 "better": null,
-"other": null,
+"other": {
+"i": 1973,
+"w": "he is not naturally fitted",
+"why": "πέφυκεν is 'he is ... naturally fitted'; own 2 (he is), earlier 1 (not, μήπω): stays"
+},
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -8645,6 +8747,9 @@ false,
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
@@ -8653,7 +8758,10 @@ false
 "e": 1973,
 "f": 1973,
 "g": 1973,
-"h": 1973
+"h": 1973,
+"i": 1976,
+"j": 1976,
+"s": 1976
 },
 "rules_said": {
 "a": "R1",
@@ -8661,17 +8769,20 @@ false
 "e": "R1",
 "f": "R1",
 "g": "R7",
-"h": "R1"
+"h": "R1",
+"i": "R1",
+"j": "R1",
+"s": "R1"
 },
 "john": null,
 "sent": [
-"reread"
+"missed"
 ],
 "script": 1974,
 "script_rule": "R1",
 "now": 1979,
-"words": "he is not naturally fitted to",
-"at": "he is not naturally fitted to"
+"words": "naturally fitted to possess them both",
+"at": "naturally fitted to possess them, both"
 },
 {
 "n": "13b30",
@@ -8727,7 +8838,7 @@ false
 "i": 2094,
 "half": 0,
 "rule": "R2",
-"how": "4 of 5",
+"how": "6 of 8",
 "why": "ἀντίκειται; all after it is earlier, but the line has no words left to follow, so no R7",
 "rule_word": null,
 "reader_word": null,
@@ -8740,9 +8851,15 @@ true,
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -8754,19 +8871,25 @@ false
 "b": 2094,
 "c": 2094,
 "g": 2090,
-"h": 2094
+"h": 2094,
+"i": 2094,
+"j": 2094,
+"s": 2109
 },
 "rules_said": {
 "a": "R2",
 "b": "R2",
 "c": "R2",
 "g": "R1",
-"h": "R1"
+"h": "R1",
+"i": "R2",
+"j": "R1",
+"s": "R5"
 },
 "john": null,
 "sent": [
 "script elsewhere",
-"reread"
+"missed"
 ],
 "script": 2090,
 "script_rule": "R1",

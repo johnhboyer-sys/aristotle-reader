@@ -6,16 +6,18 @@ import collections, glob, json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
 from works import W as WORKS
 def load(k, AU, RD):
-    O, R = f'{AU}/{k}', f'{RD}/{k}'; T = json.load(open(f'{O}/ticks.json')); BK = json.load(open(f'{O}/book.json')); where = json.load(open(f'{O}/where.json')); V = collections.defaultdict(list)
+    O, R = f'{AU}/{k}', f'{RD}/{k}'; T = json.load(open(f'{O}/ticks.json')); BK = json.load(open(f'{O}/book.json')); where = json.load(open(f'{O}/where.json')); V = collections.defaultdict(list); S = collections.defaultdict(list)
     J = {(x['book'], x['n']): x for x in json.load(open(f'{H}/johns-taps.json')) if x['key'] == k}; starts = {}
     for f in glob.glob(f'{O}/starts-*.json'): starts.update(json.load(open(f)))
     for f in sorted(glob.glob(f'{R}/answers/*.json'), key=lambda f: f.rsplit('-', 1)[1]):
         p, r = os.path.basename(f)[:-5].rsplit('-', 1)
-        if p[0] == 's': continue                                  # the end check: scored by sample.py, never a vote here
+        U = S if p[0] == 's' else V                              # the end check is scored by sample.py; it votes only on a number it missed, once i and j have read that too
         for x in json.load(open(f)):
             b, lo = where[p] if p in where else (None, None)
             if b is None: b, lo = starts[p][x['n']]
-            y = dict(x, i=x['i'] + lo, reader=r); q = x.get('objection') or x.get('better'); y['other'] = dict(q, i=q['i'] + lo) if q else None; V[int(b), x['n']].append(y)
+            y = dict(x, i=x['i'] + lo, reader=r); q = x.get('objection') or x.get('better'); y['other'] = dict(q, i=q['i'] + lo) if q else None; U[int(b), x['n']].append(y)
+    for q, vs in S.items():
+        if {'i', 'j'} <= {v['reader'] for v in V[q]}: V[q] += vs[:1]
     return T, BK, V, J
 def tally(vs):
     """(best reading, its votes, the strongest rival, its votes)"""
