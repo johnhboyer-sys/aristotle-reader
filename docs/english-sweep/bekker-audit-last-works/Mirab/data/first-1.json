@@ -1,0 +1,9596 @@
+[
+{
+"n": "830a5",
+"a": {
+"n": "830a5",
+"i": 0,
+"w": "MEN say that in",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "830a5",
+"i": 0,
+"w": "MEN say that in",
+"rule": "R1",
+"why": "chapter and sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 3,
+"now": 0
+},
+{
+"n": "830a10",
+"a": {
+"n": "830a10",
+"i": 63,
+"w": "by its mane",
+"rule": "R2",
+"why": "τῇ χαίτῃ = by its mane; only three words before the next sentence, so no R5",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "830a10",
+"i": 63,
+"w": "by its mane; for",
+"rule": "R1",
+"why": "τῇ χαίτῃ = by its mane",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 63,
+"by": "R1",
+"rules_dot": 63,
+"links": 63,
+"now": 66
+},
+{
+"n": "830a15",
+"a": {
+"n": "830a15",
+"i": 121,
+"w": "are very black",
+"rule": "R1",
+"why": "σφόδρα εἶναι = are very; 'and' is the καὶ of the line before; own 2 (are very), earlier 1 (black): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "830a15",
+"i": 121,
+"w": "are very black, and",
+"rule": "R1",
+"why": "σφόδρα εἶναι = are very; own 2 (are very), earlier 1 (black): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 121,
+"by": "R1",
+"rules_dot": 121,
+"links": 121,
+"now": 124
+},
+{
+"n": "830a20",
+"a": {
+"n": "830a20",
+"i": 192,
+"w": "kind of defence",
+"rule": "R1",
+"why": "τῷ εἴδει = kind; 'this' is τούτῳ of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "830a20",
+"i": 192,
+"w": "kind of defence, and",
+"rule": "R1",
+"why": "τῷ εἴδει = kind of defence; \"this\" is τούτῳ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 192,
+"by": "R1",
+"rules_dot": 192,
+"links": 192,
+"now": 195
+},
+{
+"n": "830a25",
+"a": {
+"n": "830a25",
+"i": 264,
+"w": "the animal discharges a",
+"rule": "R1",
+"why": "τὸ θηρίον = the animal; only περιττώματος comes late; own 3, earlier 5 (a large quantity of this), but one own word follows: stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "830a25",
+"i": 267,
+"w": "a large quantity of",
+"rule": "R4",
+"why": "τοῦ περιττώματος comes last; fraction 4/9 of 263-271",
+"free": false,
+"objection": {
+"i": 264,
+"w": "the animal discharges a",
+"why": "267 is inside the line before's πολύ τι; the line's own English begins at \"the animal discharges\""
+}
+},
+"gap": 3,
+"third": [
+"differ",
+"objection"
+],
+"stand": null,
+"rules": 264,
+"by": "R1",
+"rules_dot": 264,
+"links": 264,
+"now": 264
+},
+{
+"n": "830b5",
+"a": {
+"n": "830b5",
+"i": 0,
+"w": "In Arabia aiunt camelos",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "830b5",
+"i": 0,
+"w": "In Arabia aiunt camelos",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "830b10",
+"a": {
+"n": "830b10",
+"i": 36,
+"w": "necavit",
+"rule": "R2",
+"why": "ἀπέκτεινεν = necavit",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "830b10",
+"i": 36,
+"w": "necavit",
+"rule": "R1",
+"why": "ἀπέκτεινεν = necavit",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 36,
+"by": "R1",
+"rules_dot": 36,
+"links": 36,
+"now": 31
+},
+{
+"n": "830b11",
+"a": {
+"n": "830b11",
+"i": 0,
+"w": "Men say that the",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "830b11",
+"i": 0,
+"w": "Men say that the",
+"rule": "R1",
+"why": "sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 1,
+"now": 0
+},
+{
+"n": "830b15",
+"a": {
+"n": "830b15",
+"i": 48,
+"w": "it expels its companions",
+"rule": "R6",
+"why": "μεθ' ὧν ἂν οὗτος συνῇ = its companions; clause opens with this line's 'it expels'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "830b15",
+"i": 48,
+"w": "it expels its companions",
+"rule": "R1",
+"why": "οὗτος = it; also the clause start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 48,
+"by": "R6",
+"rules_dot": 48,
+"links": 50,
+"now": 48
+},
+{
+"n": "830b20",
+"a": {
+"n": "830b20",
+"i": 0,
+"w": "The she-goats in Crete",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "830b20",
+"i": 0,
+"w": "The she-goats in Crete",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "830b23",
+"a": {
+"n": "830b23",
+"i": 0,
+"w": "Men say that some",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "830b23",
+"i": 0,
+"w": "Men say that some",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 1,
+"now": 0
+},
+{
+"n": "830b25",
+"a": {
+"n": "830b25",
+"i": 25,
+"w": "be easily found",
+"rule": "R2",
+"why": "εὑρεθῆναι = be found; own 1 (be), earlier 1 (easily): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "830b25",
+"i": 25,
+"w": "be easily found; and",
+"rule": "R1",
+"why": "εὑρεθῆναι = be found; own 1, earlier 1 (easily): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 25,
+"by": "R1",
+"rules_dot": 25,
+"links": 25,
+"now": 28
+},
+{
+"n": "831a1",
+"a": {
+"n": "831a1",
+"i": 42,
+"w": "and also because the",
+"rule": "R3",
+"why": "28 + round(9/19 × 29) = 42; also where καὶ διὰ stands",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831a1",
+"i": 42,
+"w": "and also because the",
+"rule": "R3",
+"why": "28 + round(9/19 × 29) = 42, which is also καὶ διὰ τό",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 42,
+"by": "R3",
+"rules_dot": 42,
+"links": 42,
+"now": null
+},
+{
+"n": "831a4",
+"a": {
+"n": "831a4",
+"i": 0,
+"w": "Men say that in",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831a4",
+"i": 0,
+"w": "Men say that in",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 2,
+"now": 0
+},
+{
+"n": "831a5",
+"a": {
+"n": "831a5",
+"i": 12,
+"w": "leopard’s bane So",
+"rule": "R2",
+"why": "παρδάλειον = leopard's bane",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831a5",
+"i": 12,
+"w": "leopard’s bane. So, when",
+"rule": "R1",
+"why": "παρδάλειον = leopard's bane",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 12,
+"by": "R1",
+"rules_dot": 12,
+"links": 12,
+"now": 14
+},
+{
+"n": "831a10",
+"a": {
+"n": "831a10",
+"i": 77,
+"w": "fall into their power",
+"rule": "R2",
+"why": "γένηται = fall; own 1, earlier 3 (into their power), but nothing follows: stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831a10",
+"i": 77,
+"w": "fall into their power",
+"rule": "R1",
+"why": "γένηται = fall; earlier words follow (into their power) but no own words after them: stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 77,
+"by": "R1",
+"rules_dot": 77,
+"links": 77,
+"now": 77
+},
+{
+"n": "831a15",
+"a": {
+"n": "831a15",
+"i": 0,
+"w": "Men say that the",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831a15",
+"i": 0,
+"w": "Men say that the",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 2,
+"now": 0
+},
+{
+"n": "831a19",
+"a": {
+"n": "831a19",
+"i": 0,
+"w": "The she-goats in Cephallenia",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831a19",
+"i": 0,
+"w": "The she-goats in Cephallenia",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "831a20",
+"a": {
+"n": "831a20",
+"i": 11,
+"w": "other quadrupeds but daily",
+"rule": "R1",
+"why": "τἆλλα τετράποδα = other quadrupeds; 'like' is ὥσπερ of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831a20",
+"i": 11,
+"w": "other quadrupeds; but daily",
+"rule": "R1",
+"why": "τἆλλα τετράποδα; \"like\" is ὥσπερ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 11,
+"by": "R1",
+"rules_dot": 11,
+"links": 11,
+"now": 13
+},
+{
+"n": "831a22",
+"a": {
+"n": "831a22",
+"i": 0,
+"w": "In Syria inquiunt inter",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831a22",
+"i": 0,
+"w": "In Syria inquiunt inter",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "831a25",
+"a": {
+"n": "831a25",
+"i": 20,
+"w": "tantisper persequi dum comprehendat",
+"rule": "R1",
+"why": "(ἕως) τούτου = tantisper; own 1, earlier 1 (persequi): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831a25",
+"i": 20,
+"w": "tantisper persequi, dum comprehendat",
+"rule": "R1",
+"why": "(ἕως) τούτου = tantisper; own 1, earlier 1 (persequi): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 20,
+"by": "R1",
+"rules_dot": 20,
+"links": 20,
+"now": 24
+},
+{
+"n": "831a27",
+"a": {
+"n": "831a27",
+"i": 0,
+"w": "Men say that tortoises",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831a27",
+"i": 0,
+"w": "Men say that tortoises",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 1,
+"now": 0
+},
+{
+"n": "831a30",
+"a": {
+"n": "831a30",
+"i": 42,
+"w": "they see it acting",
+"rule": "R1",
+"why": "ἵδωσιν = they see; 'whenever' is ὅταν of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831a30",
+"i": 42,
+"w": "they see it acting",
+"rule": "R1",
+"why": "ἴδωσιν = they see; \"whenever\" is ὅταν of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 42,
+"by": "R1",
+"rules_dot": 42,
+"links": 42,
+"now": 41
+},
+{
+"n": "831b1",
+"a": {
+"n": "831b1",
+"i": 0,
+"w": "Viverrae aiunt genitalia esse",
+"rule": "R3",
+"why": "0/24: the sentence's first word",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831b1",
+"i": 0,
+"w": "Viverrae aiunt genitalia esse",
+"rule": "R3",
+"why": "fraction 0; sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R3",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "831b5",
+"a": {
+"n": "831b5",
+"i": 0,
+"w": "Men say that the",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831b5",
+"i": 0,
+"w": "Men say that the",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 1,
+"now": 0
+},
+{
+"n": "831b10",
+"a": {
+"n": "831b10",
+"i": 0,
+"w": "Men say that the",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831b10",
+"i": 0,
+"w": "Men say that the",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 1,
+"now": 0
+},
+{
+"n": "831b14",
+"a": {
+"n": "831b14",
+"i": 0,
+"w": "Men say that in",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831b14",
+"i": 0,
+"w": "Men say that in",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 1,
+"now": 0
+},
+{
+"n": "831b15",
+"a": {
+"n": "831b15",
+"i": 9,
+"w": "are born white which",
+"rule": "R1",
+"why": "γίνεσθαι = are born; own 2, earlier 1 (white): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831b15",
+"i": 9,
+"w": "are born white, which",
+"rule": "R1",
+"why": "γίνεσθαι = are born; own 2, earlier 1 (white): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 12,
+"by": "R7",
+"rules_dot": 12,
+"links": 2,
+"now": 12
+},
+{
+"n": "831b20",
+"a": {
+"n": "831b20",
+"i": 30,
+"w": "and that in it",
+"rule": "R1",
+"why": "ἐν τούτῳ δὲ = and that in it",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831b20",
+"i": 30,
+"w": "and that in it",
+"rule": "R6",
+"why": "ἐν τούτῳ δέ = and in it; clause opens with this line",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 30,
+"by": "R1",
+"rules_dot": 30,
+"links": 30,
+"now": 37
+},
+{
+"n": "831b25",
+"a": {
+"n": "831b25",
+"i": 32,
+"w": "while it completely cures",
+"rule": "R6",
+"why": "τελέως = completely, δ' = while; ἐπιλήπτους comes late but the line opens here",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831b25",
+"i": 29,
+"w": "sound in mind, while",
+"rule": "R4",
+"why": "τοὺς ἐπιλήπτους comes last; 16 + round(7/13 × 25) = 29",
+"free": false,
+"objection": {
+"i": 32,
+"w": "while it completely cures",
+"why": "29 is inside the line before's τοὺς ὑγιαίνοντας; this line's English begins at \"while\" (δέ)"
+}
+},
+"gap": 3,
+"third": [
+"differ",
+"objection"
+],
+"stand": null,
+"rules": 32,
+"by": "R1",
+"rules_dot": 32,
+"links": 32,
+"now": 41
+},
+{
+"n": "831b30",
+"a": {
+"n": "831b30",
+"i": 48,
+"w": "but as it were",
+"rule": "R2",
+"why": "ἀλλ' ὡσανεὶ = but as it were",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "831b30",
+"i": 48,
+"w": "but as it were",
+"rule": "R1",
+"why": "ἀλλ' ὡσανεί = but as it were",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 48,
+"by": "R1",
+"rules_dot": 48,
+"links": 48,
+"now": 56
+},
+{
+"n": "832a1",
+"a": {
+"n": "832a1",
+"i": 0,
+"w": "The grass of Chalcis",
+"rule": "R3",
+"why": "0/11: the sentence's first word",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832a1",
+"i": 0,
+"w": "The grass of Chalcis",
+"rule": "R3",
+"why": "fraction 0; sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R3",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "832a5",
+"a": {
+"n": "832a5",
+"i": 23,
+"w": "sting those who have",
+"rule": "R2",
+"why": "τύπτειν = sting; own 1, earlier 5 (those who have been anointed), but nothing follows: stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832a5",
+"i": 23,
+"w": "sting those who have",
+"rule": "R1",
+"why": "τύπτειν = sting; earlier words follow but no own words after them: stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 20,
+"by": "R1",
+"rules_dot": 20,
+"links": 20,
+"now": 29
+},
+{
+"n": "832a10",
+"a": {
+"n": "832a10",
+"i": 61,
+"w": "it ferments for a",
+"rule": "R1",
+"why": "ζεῖν = it ferments",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832a10",
+"i": 61,
+"w": "it ferments for a",
+"rule": "R1",
+"why": "ζεῖν = it ferments",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 62,
+"by": "R1",
+"rules_dot": 62,
+"links": 62,
+"now": 61
+},
+{
+"n": "832a14",
+"a": {
+"n": "832a14",
+"i": 0,
+"w": "They relate that in",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832a14",
+"i": 0,
+"w": "They relate that in",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "832a15",
+"a": {
+"n": "832a15",
+"i": 18,
+"w": "that if they had",
+"rule": "R1",
+"why": "ὥστε, εἰ μὴ = that, if",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832a15",
+"i": 18,
+"w": "that, if they had",
+"rule": "R1",
+"why": "ὥστε = that",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 18,
+"by": "R1",
+"rules_dot": 18,
+"links": 18,
+"now": 18
+},
+{
+"n": "832a20",
+"a": {
+"n": "832a20",
+"i": 20,
+"w": "owing to a scarcity",
+"rule": "R1",
+"why": "διὰ σπανοσιτίαν = owing to a scarcity",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832a20",
+"i": 20,
+"w": "owing to a scarcity",
+"rule": "R1",
+"why": "διὰ σπανοσιτίαν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 20,
+"by": "R1",
+"rules_dot": 20,
+"links": 20,
+"now": 19
+},
+{
+"n": "832a25",
+"a": {
+"n": "832a25",
+"i": 20,
+"w": "wherefore also as it",
+"rule": "R1",
+"why": "διὸ δὴ καὶ = wherefore also",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832a25",
+"i": 20,
+"w": "wherefore also, as it",
+"rule": "R1",
+"why": "διὸ δὴ καί",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 20,
+"by": "R1",
+"rules_dot": 20,
+"links": 20,
+"now": 20
+},
+{
+"n": "832a26",
+"a": {
+"n": "832a26",
+"i": 0,
+"w": "It is said that",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832a26",
+"i": 0,
+"w": "It is said that",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "832a30",
+"a": {
+"n": "832a30",
+"i": 48,
+"w": "he gave a prize",
+"rule": "R2",
+"why": "ἆθλον ἐδίδου = he gave a prize; own 4, earlier 7 (to him who caught the greatest number), but nothing follows: stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832a30",
+"i": 48,
+"w": "he gave a prize",
+"rule": "R1",
+"why": "ἆθλον ἐδίδου; \"and\" is δέ of the line before; earlier words follow but no own words after them: stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 48,
+"by": "R1",
+"rules_dot": 48,
+"links": 48,
+"now": 48
+},
+{
+"n": "832a31",
+"a": {
+"n": "832a31",
+"i": 0,
+"w": "Men say that in",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832a31",
+"i": 0,
+"w": "Men say that in",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 1,
+"now": 0
+},
+{
+"n": "832b1",
+"a": {
+"n": "832b1",
+"i": 12,
+"w": "mice but several kinds",
+"rule": "R3",
+"why": "0 + round(10/19 × 23) = 12; πλείω itself is 'several', two words on",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832b1",
+"i": 12,
+"w": "mice, but several kinds",
+"rule": "R3",
+"why": "0 + round(10/19 × 23) = 12",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 13,
+"by": "R3",
+"rules_dot": 13,
+"links": 14,
+"now": null
+},
+{
+"n": "832b4",
+"a": {
+"n": "832b4",
+"i": 0,
+"w": "In Cilicia they say",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832b4",
+"i": 0,
+"w": "In Cilicia they say",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "832b5",
+"a": {
+"n": "832b5",
+"i": 9,
+"w": "in which birds and",
+"rule": "R1",
+"why": "εἰς ὃ = in which",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832b5",
+"i": 9,
+"w": "in which birds, and",
+"rule": "R1",
+"why": "εἰς ὅ = in which",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 9,
+"by": "R1",
+"rules_dot": 9,
+"links": 9,
+"now": 9
+},
+{
+"n": "832b7",
+"a": {
+"n": "832b7",
+"i": 0,
+"w": "Among the Scythians who",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832b7",
+"i": 0,
+"w": "Among the Scythians who",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "832b10",
+"a": {
+"n": "832b10",
+"i": 34,
+"w": "according to the place",
+"rule": "R2",
+"why": "καθ' ὃν ἂν τόπον = according to the place",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832b10",
+"i": 34,
+"w": "according to the place",
+"rule": "R1",
+"why": "καθ' ὃν ἂν τόπον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 34,
+"by": "R1",
+"rules_dot": 34,
+"links": 34,
+"now": 34
+},
+{
+"n": "832b15",
+"a": {
+"n": "832b15",
+"i": 91,
+"w": "In size it resembles",
+"rule": "R1",
+"why": "τὸ δὲ μέγεθος = In size",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832b15",
+"i": 91,
+"w": "In size it resembles",
+"rule": "R1",
+"why": "τὸ δὲ μέγεθος",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 91,
+"by": "R1",
+"rules_dot": 91,
+"links": 91,
+"now": 91
+},
+{
+"n": "832b17",
+"a": {
+"n": "832b17",
+"i": 0,
+"w": "It is said that",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832b17",
+"i": 0,
+"w": "It is said that",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "832b20",
+"a": {
+"n": "832b20",
+"i": 37,
+"w": "to his senses he",
+"rule": "R2",
+"why": "τῆς παρακοπῆς = to his senses",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832b20",
+"i": 37,
+"w": "to his senses, he",
+"rule": "R1",
+"why": "τῆς παρακοπῆς = to his senses; \"was restored\" is κατέστη",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 37,
+"by": "R1",
+"rules_dot": 37,
+"links": 37,
+"now": 40
+},
+{
+"n": "832b25",
+"a": {
+"n": "832b25",
+"i": 46,
+"w": "he never lost it",
+"rule": "R6",
+"why": "ἀπώλεσεν = he lost; own 1 (he), earlier 1 (never): clause start, and R7 stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "832b25",
+"i": 46,
+"w": "he never lost it",
+"rule": "R6",
+"why": "ἀπώλεσεν = he lost it; before \"lost\" own 1 (he), earlier 1 (never): clause start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 46,
+"by": "R1",
+"rules_dot": 46,
+"links": 46,
+"now": 46
+},
+{
+"n": "832b30",
+"a": {
+"n": "832b30",
+"i": 0,
+"w": "People say that in",
+"rule": "R1",
+"why": "λέγουσιν, second word = People say; own 4 (people say, the island), earlier 3 (in, of Lipara): stays",
+"free": false,
+"objection": {
+"i": 5,
+"w": "island of Lipara there",
+"why": "νήσῳ, the line's first word, is 'island'; λέγουσιν is only drawn to the front by English order"
+}
+},
+"b": {
+"n": "832b30",
+"i": 8,
+"w": "there is a certain",
+"rule": "R7",
+"why": "from \"island\" (νήσῳ): own 1, earlier 2 (of Lipara): moves",
+"free": false,
+"objection": null
+},
+"gap": 8,
+"third": [
+"differ",
+"objection"
+],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 1,
+"now": null
+},
+{
+"n": "833a1",
+"a": {
+"n": "833a1",
+"i": 3,
+"w": "and in Psittacene a",
+"rule": "R3",
+"why": "0 + round(3/26 × 28) = 3",
+"free": false,
+"objection": {
+"i": 0,
+"w": "Both in Media and",
+"why": "the line opens with ἐν Μηδίᾳ, which stands before the fraction's word"
+}
+},
+"b": {
+"n": "833a1",
+"i": 3,
+"w": "and in Psittacene, a",
+"rule": "R3",
+"why": "0 + round(3/26 × 28) = 3",
+"free": false,
+"objection": {
+"i": 0,
+"w": "Both in Media and",
+"why": "the line opens with ἐν Μηδίᾳ; 3 puts Media before the number"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 0,
+"rules": 3,
+"by": "R3",
+"rules_dot": 4,
+"links": 1,
+"now": 41
+},
+{
+"n": "833a5",
+"a": {
+"n": "833a5",
+"i": 46,
+"w": "not in elevated places",
+"rule": "R2",
+"why": "καὶ οὐκ ἐν ὑψηλοῖς = not in elevated places",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "833a5",
+"i": 46,
+"w": "not in elevated places",
+"rule": "R1",
+"why": "καὶ οὐκ ἐν ὑψηλοῖς",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 46,
+"by": "R1",
+"rules_dot": 46,
+"links": 46,
+"now": 50
+},
+{
+"n": "833a10",
+"a": {
+"n": "833a10",
+"i": 3,
+"w": "that the places outside",
+"rule": "R1",
+"why": "τὰ ἔξω στηλῶν = the places outside the Pillars, with 'that' opening the phrase",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "833a10",
+"i": 4,
+"w": "the places outside the",
+"rule": "R1",
+"why": "τὰ ἔξω = the places outside",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 3,
+"by": "R1",
+"rules_dot": 3,
+"links": 3,
+"now": 4
+},
+{
+"n": "833a15",
+"a": {
+"n": "833a15",
+"i": 52,
+"w": "yet not burning",
+"rule": "R2",
+"why": "οὐ μὴν καιόμενον = yet not burning",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "833a15",
+"i": 52,
+"w": "yet not burning",
+"rule": "R1",
+"why": "οὐ μὴν καιόμενον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 52,
+"by": "R1",
+"rules_dot": 52,
+"links": 52,
+"now": 55
+},
+{
+"n": "833a20",
+"a": {
+"n": "833a20",
+"i": 13,
+"w": "and continued burning for",
+"rule": "R7",
+"why": "πάμπληθες = a vast amount; own 3, earlier 4 (of fire blazed up): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "833a20",
+"i": 13,
+"w": "and continued burning for",
+"rule": "R7",
+"why": "from \"a vast amount\": own 3, earlier 4 (of fire blazed up): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 6,
+"by": "R1",
+"rules_dot": 6,
+"links": 6,
+"now": 19
+},
+{
+"n": "833a25",
+"a": {
+"n": "833a25",
+"i": 16,
+"w": "and that it also",
+"rule": "R1",
+"why": "καὶ = and, before συντεθέντα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "833a25",
+"i": 16,
+"w": "and that it also",
+"rule": "R1",
+"why": "καί = and",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 16,
+"by": "R1",
+"rules_dot": 16,
+"links": 16,
+"now": 16
+},
+{
+"n": "833a30",
+"a": {
+"n": "833a30",
+"i": 18,
+"w": "produces gold and that",
+"rule": "R1",
+"why": "φύειν χρυσίον = produces gold",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "833a30",
+"i": 18,
+"w": "produces gold, and that",
+"rule": "R1",
+"why": "φύειν χρυσίον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 18,
+"by": "R1",
+"rules_dot": 18,
+"links": 18,
+"now": 27
+},
+{
+"n": "833b1",
+"a": {
+"n": "833b1",
+"i": 16,
+"w": "for men having cut",
+"rule": "R3",
+"why": "0/8: the sentence's first word",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "833b1",
+"i": 16,
+"w": "for men having cut",
+"rule": "R3",
+"why": "fraction 0; κατακόψαντες γάρ opens the sentence",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 16,
+"by": "R3",
+"rules_dot": 16,
+"links": 18,
+"now": null
+},
+{
+"n": "833b5",
+"a": {
+"n": "833b5",
+"i": 20,
+"w": "fills itself up again",
+"rule": "R2",
+"why": "ἀναπληρώματα γίγνεσθαι = fills itself up; nothing follows, so no R7",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "833b5",
+"i": 20,
+"w": "fills itself up again",
+"rule": "R1",
+"why": "ἀναπληρώματα γίγνεσθαι rendered together as fills itself up",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 2,
+"by": "R1",
+"rules_dot": 2,
+"links": 2,
+"now": 18
+},
+{
+"n": "833b6",
+"a": {
+"n": "833b6",
+"i": 0,
+"w": "In Paeonia they state",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "833b6",
+"i": 0,
+"w": "In Paeonia they state",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "833b10",
+"a": {
+"n": "833b10",
+"i": 48,
+"w": "in weight And they",
+"rule": "R2",
+"why": "ὁλκήν = in weight",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "833b10",
+"i": 48,
+"w": "in weight. And they",
+"rule": "R1",
+"why": "ὁλκήν = in weight",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 48,
+"by": "R1",
+"rules_dot": 48,
+"links": 48,
+"now": 50
+},
+{
+"n": "833b15",
+"a": {
+"n": "833b15",
+"i": 17,
+"w": "and moreover that in",
+"rule": "R7",
+"why": "πλήθει πολλά = numerous; own 1, earlier 4 (small nuggets of gold): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "833b15",
+"i": 17,
+"w": "and moreover that in",
+"rule": "R7",
+"why": "from \"numerous\": own 1, earlier 4 (small nuggets of gold): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 17,
+"by": "R7",
+"rules_dot": 17,
+"links": 12,
+"now": 17
+},
+{
+"n": "833b18",
+"a": {
+"n": "833b18",
+"i": 0,
+"w": "They state also that",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "833b18",
+"i": 0,
+"w": "They state also that",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "833b20",
+"a": {
+"n": "833b20",
+"i": 20,
+"w": "while there were four",
+"rule": "R1",
+"why": "χασμάτων τεττάρων ὄντων = while there were four cavities",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "833b20",
+"i": 20,
+"w": "while there were four",
+"rule": "R1",
+"why": "χασμάτων τεττάρων ὄντων",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 20,
+"by": "R1",
+"rules_dot": 20,
+"links": 20,
+"now": 20
+},
+{
+"n": "833b25",
+"a": {
+"n": "833b25",
+"i": 35,
+"w": "say that they simply",
+"rule": "R1",
+"why": "ἁπλῶς φασὶ = say that they simply; 'Some' is οἱ of the line before; own 5, earlier 1 (this): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "833b25",
+"i": 34,
+"w": "Some say that they",
+"rule": "R6",
+"why": "φασί = say; before it \"Some\" renders οἱ / μέν, partly this line's: clause start",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 35,
+"by": "R1",
+"rules_dot": 35,
+"links": 35,
+"now": 34
+},
+{
+"n": "833b30",
+"a": {
+"n": "833b30",
+"i": 89,
+"w": "it were not burnt",
+"rule": "R1",
+"why": "καμίνῳ ἐκαίετο = it were burnt in the furnace; own 5, earlier 2 (not, in): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "833b30",
+"i": 89,
+"w": "it were not burnt",
+"rule": "R1",
+"why": "ἐκαίετο = it were burnt; own 3, earlier 2 (not, in): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 89,
+"by": "R1",
+"rules_dot": 89,
+"links": 89,
+"now": 87
+},
+{
+"n": "834a1",
+"a": {
+"n": "834a1",
+"i": 0,
+"w": "They say also that",
+"rule": "R3",
+"why": "0/46: the sentence's first word",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834a1",
+"i": 0,
+"w": "They say also that",
+"rule": "R3",
+"why": "fraction 0; sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R3",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "834a5",
+"a": {
+"n": "834a5",
+"i": 50,
+"w": "one could not otherwise",
+"rule": "R1",
+"why": "οὐκ ἦν διαγνῶναι = one could not decide; own 3, earlier 1 (otherwise): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834a5",
+"i": 50,
+"w": "one could not otherwise",
+"rule": "R1",
+"why": "οὐκ ἦν διαγνῶναι; own 3, earlier 1 (otherwise): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 50,
+"by": "R1",
+"rules_dot": 50,
+"links": 50,
+"now": 50
+},
+{
+"n": "834a6",
+"a": {
+"n": "834a6",
+"i": 0,
+"w": "They say that the",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834a6",
+"i": 0,
+"w": "They say that the",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 2,
+"now": 0
+},
+{
+"n": "834a10",
+"a": {
+"n": "834a10",
+"i": 48,
+"w": "as they say the",
+"rule": "R1",
+"why": "ὡς φασί = as they say; only ἐντός (within) comes late",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834a10",
+"i": 48,
+"w": "as they say, the",
+"rule": "R1",
+"why": "ὡς φασί; ἐντός is a single stray word come late (within)",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 49,
+"by": "R4",
+"rules_dot": 49,
+"links": 67,
+"now": 48
+},
+{
+"n": "834a12",
+"a": {
+"n": "834a12",
+"i": 0,
+"w": "In the Pantheon there",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834a12",
+"i": 0,
+"w": "In the Pantheon there",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "834a15",
+"a": {
+"n": "834a15",
+"i": 41,
+"w": "branches like those of",
+"rule": "R1",
+"why": "τοὺς πτόρθους = branches; R6: own 1 (and), earlier 3 (it sends forth): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834a15",
+"i": 41,
+"w": "branches, like those of",
+"rule": "R1",
+"why": "τοὺς πτόρθους; R6 count: own 1 (and = τε), earlier 3 (it sends forth): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 41,
+"by": "R1",
+"rules_dot": 41,
+"links": 41,
+"now": 37
+},
+{
+"n": "834a20",
+"a": {
+"n": "834a20",
+"i": 94,
+"w": "a severe penalty is",
+"rule": "R1",
+"why": "μεγάλη = a severe; own 2, earlier 1 (penalty): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834a20",
+"i": 94,
+"w": "a severe penalty is",
+"rule": "R1",
+"why": "μεγάλη = severe, with its article; own 4, earlier 1 (penalty): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 95,
+"by": "R1",
+"rules_dot": 95,
+"links": 95,
+"now": 94
+},
+{
+"n": "834a23",
+"a": {
+"n": "834a23",
+"i": 0,
+"w": "In the Lydian mines",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834a23",
+"i": 0,
+"w": "In the Lydian mines",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "834a25",
+"a": {
+"n": "834a25",
+"i": 20,
+"w": "the workmen fled to",
+"rule": "R1",
+"why": "κατέφυγον οἱ ἐργαζόμενοι = the workmen fled",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834a25",
+"i": 20,
+"w": "the workmen fled to",
+"rule": "R1",
+"why": "κατέφυγον οἱ ἐργαζόμενοι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 20,
+"by": "R1",
+"rules_dot": 20,
+"links": 20,
+"now": 20
+},
+{
+"n": "834a30",
+"a": {
+"n": "834a30",
+"i": 73,
+"w": "had been turned to",
+"rule": "R7",
+"why": "ὑγροῦ = liquid; own 1, earlier 3 (it might be): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834a30",
+"i": 73,
+"w": "had been turned to",
+"rule": "R7",
+"why": "from \"liquid\": own 1, earlier 3 (it might be): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 73,
+"by": "R7",
+"rules_dot": 73,
+"links": 69,
+"now": 73
+},
+{
+"n": "834a35",
+"a": {
+"n": "834a35",
+"i": 9,
+"w": "one hundred and twenty",
+"rule": "R1",
+"why": "σταδίους ἑκατὸν εἴκοσι; own 5, earlier 3 (distant from Cius): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834a35",
+"i": 9,
+"w": "one hundred and twenty",
+"rule": "R1",
+"why": "σταδίους ἑκατὸν εἴκοσι; own 5, earlier 3 (distant from Cius): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 9,
+"by": "R1",
+"rules_dot": 9,
+"links": 9,
+"now": 9
+},
+{
+"n": "834b1",
+"a": {
+"n": "834b1",
+"i": 25,
+"w": "in the winter so",
+"rule": "R3",
+"why": "0 + round(18/34 × 48) = 25",
+"free": false,
+"objection": {
+"i": 28,
+"w": "so that one cannot",
+"why": "'in the winter' is τοῦ χειμῶνος of the line before; ὥστε μὴ ἐνδέχεσθαι begins just after it"
+}
+},
+"b": {
+"n": "834b1",
+"i": 25,
+"w": "in the winter, so",
+"rule": "R3",
+"why": "0 + round(18/34 × 48) = 25",
+"free": false,
+"objection": {
+"i": 19,
+"w": "all the wells are",
+"why": "\"in the winter\" is the line before's; the line opens with πάντα τὰ φρέατα = all the wells"
+}
+},
+"gap": 0,
+"third": [
+"objection"
+],
+"stand": null,
+"rules": 25,
+"by": "R3",
+"rules_dot": 25,
+"links": 19,
+"now": 48
+},
+{
+"n": "834b5",
+"a": {
+"n": "834b5",
+"i": 8,
+"w": "to Syracuse there is",
+"rule": "R1",
+"why": "εἰς Συρακούσας = to Syracuse",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834b5",
+"i": 8,
+"w": "to Syracuse there is",
+"rule": "R1",
+"why": "εἰς Συρακούσας",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 8,
+"by": "R1",
+"rules_dot": 8,
+"links": 8,
+"now": 8
+},
+{
+"n": "834b10",
+"a": {
+"n": "834b10",
+"i": 40,
+"w": "that the plain will",
+"rule": "R2",
+"why": "κατακλυσθήσεσθαι τὸ πεδίον = that the plain will be inundated",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834b10",
+"i": 41,
+"w": "the plain will be",
+"rule": "R1",
+"why": "κατακλυσθήσεσθαι τὸ πεδίον = the plain will be inundated",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 40,
+"by": "R1",
+"rules_dot": 40,
+"links": 40,
+"now": 40
+},
+{
+"n": "834b15",
+"a": {
+"n": "834b15",
+"i": 107,
+"w": "and disappears while the",
+"rule": "R7",
+"why": "φασι = they say; own 2, earlier 4 (the tablet grows heavy): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834b15",
+"i": 107,
+"w": "and disappears, while the",
+"rule": "R7",
+"why": "from \"they say that\" (φασι): own 2, earlier 4 (the tablet grows heavy): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 108,
+"by": "R7",
+"rules_dot": 108,
+"links": 100,
+"now": 100
+},
+{
+"n": "834b18",
+"a": {
+"n": "834b18",
+"i": 0,
+"w": "Demonesus the island of",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834b18",
+"i": 0,
+"w": "Demonesus, the island of",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "834b20",
+"a": {
+"n": "834b20",
+"i": 16,
+"w": "place contains the mine",
+"rule": "R1",
+"why": "τόπος = place, its article ends the line before; own 1, earlier 1 (contains): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834b20",
+"i": 16,
+"w": "place contains the mine",
+"rule": "R1",
+"why": "τόπος; \"The\" is ὁ at the end of the line before; own 1, earlier 1 (contains): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 15,
+"by": "R6",
+"rules_dot": 15,
+"links": 16,
+"now": 15
+},
+{
+"n": "834b25",
+"a": {
+"n": "834b25",
+"i": 82,
+"w": "so-called statues of mountain-copper",
+"rule": "R2",
+"why": "ὀρείχαλκοι καλούμενοι = so-called ... mountain-copper; 'the' is οἱ of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834b25",
+"i": 82,
+"w": "so-called statues of mountain-copper",
+"rule": "R1",
+"why": "ὀρείχαλκοι καλούμενοι; \"the\" is οἱ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 82,
+"by": "R1",
+"rules_dot": 82,
+"links": 82,
+"now": 86
+},
+{
+"n": "834b30",
+"a": {
+"n": "834b30",
+"i": 137,
+"w": "physicians use the flower",
+"rule": "R1",
+"why": "οἱ ἰατροὶ = physicians; 'wherefore also' is παρὸ καὶ of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "834b30",
+"i": 137,
+"w": "physicians use the flower",
+"rule": "R1",
+"why": "οἱ ἰατροί; \"wherefore also\" is παρὸ καί of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 137,
+"by": "R1",
+"rules_dot": 137,
+"links": 137,
+"now": 137
+},
+{
+"n": "834b35",
+"a": {
+"n": "834b35",
+"i": 44,
+"w": "there",
+"rule": "R1",
+"why": "in the next chapter: only Ἐκ falls here, 'Of the offspring of a pair of eagles'",
+"free": true,
+"objection": null
+},
+"b": {
+"n": "834b35",
+"i": 44,
+"w": "there",
+"rule": "R1",
+"why": "in the next chapter",
+"free": true,
+"objection": null
+},
+"gap": 0,
+"third": [
+"free"
+],
+"stand": null,
+"rules": null,
+"by": null,
+"rules_dot": null,
+"links": null,
+"now": 45
+},
+{
+"n": "835a1",
+"a": {
+"n": "835a1",
+"i": 11,
+"w": "they pair together every",
+"rule": "R3",
+"why": "0 + round(8/15 × 20) = 11",
+"free": false,
+"objection": {
+"i": 8,
+"w": "so long as they",
+"why": "ἕως ἂν σύζυγα γένηται begins here, and all from here to 'sea-eagle' is this line's; the fraction falls inside the clause"
+}
+},
+"b": {
+"n": "835a1",
+"i": 11,
+"w": "they pair together, every",
+"rule": "R3",
+"why": "0 + round(8/15 × 20) = 11",
+"free": false,
+"objection": {
+"i": 8,
+"w": "so long as they",
+"why": "11 falls inside the clause ἕως ἂν σύζυγα γένηται, all this line's; it opens at \"so long as\""
+}
+},
+"gap": 0,
+"third": [],
+"stand": 8,
+"rules": 11,
+"by": "R3",
+"rules_dot": 11,
+"links": 14,
+"now": 20
+},
+{
+"n": "835a5",
+"a": {
+"n": "835a5",
+"i": 63,
+"w": "this that no one",
+"rule": "R1",
+"why": "τοῦτο, διότι = this, that; R6: own 1 (And), earlier 2 (a proof): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835a5",
+"i": 63,
+"w": "this, that no one",
+"rule": "R1",
+"why": "τοῦτο = this; R6 count: own 1 (And = δέ), earlier 2 (a proof): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 63,
+"by": "R1",
+"rules_dot": 63,
+"links": 63,
+"now": 59
+},
+{
+"n": "835a9",
+"a": {
+"n": "835a9",
+"i": 0,
+"w": "Men say that the",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835a9",
+"i": 0,
+"w": "Men say that the",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 1,
+"now": 0
+},
+{
+"n": "835a10",
+"a": {
+"n": "835a10",
+"i": 13,
+"w": "no tin being mixed",
+"rule": "R7",
+"why": "εἶναι = is; own 1, earlier 4 (very brilliant and white): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835a10",
+"i": 13,
+"w": "no tin being mixed",
+"rule": "R7",
+"why": "from \"is\" (εἶναι): own 1, earlier 4 (very brilliant and white): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 13,
+"by": "R7",
+"rules_dot": 13,
+"links": 2,
+"now": 13
+},
+{
+"n": "835a15",
+"a": {
+"n": "835a15",
+"i": 0,
+"w": "Men state that in",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835a15",
+"i": 0,
+"w": "Men state that in",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 3,
+"now": 0
+},
+{
+"n": "835a20",
+"a": {
+"n": "835a20",
+"i": 61,
+"w": "have no perception of",
+"rule": "R1",
+"why": "μὴ αἰσθάνεσθαι = have no perception",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835a20",
+"i": 61,
+"w": "have no perception of",
+"rule": "R1",
+"why": "μὴ αἰσθάνεσθαι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 61,
+"by": "R1",
+"rules_dot": 61,
+"links": 61,
+"now": 61
+},
+{
+"n": "835a22",
+"a": {
+"n": "835a22",
+"i": 0,
+"w": "The bee is thought",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835a22",
+"i": 0,
+"w": "The bee is thought",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "835a25",
+"a": {
+"n": "835a25",
+"i": 30,
+"w": "to chirp only after",
+"rule": "R1",
+"why": "ᾄδειν = to chirp",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835a25",
+"i": 30,
+"w": "to chirp only after",
+"rule": "R1",
+"why": "ᾄδειν = to chirp",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 30,
+"by": "R1",
+"rules_dot": 30,
+"links": 30,
+"now": 30
+},
+{
+"n": "835a30",
+"a": {
+"n": "835a30",
+"i": 0,
+"w": "Men state also that",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835a30",
+"i": 0,
+"w": "Men state also that",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 1,
+"now": 0
+},
+{
+"n": "835a33",
+"a": {
+"n": "835a33",
+"i": 0,
+"w": "They say that the",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835a33",
+"i": 0,
+"w": "They say that the",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "835a35",
+"a": {
+"n": "835a35",
+"i": 20,
+"w": "the swine have solid",
+"rule": "R7",
+"why": "χώρᾳ = country; own 1, earlier 3 (of the Emathiotae): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835a35",
+"i": 20,
+"w": "the swine have solid",
+"rule": "R7",
+"why": "from \"country\": own 1, earlier 3 (of the Emathiotae): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 14,
+"by": "R6",
+"rules_dot": 14,
+"links": 16,
+"now": 20
+},
+{
+"n": "835b1",
+"a": {
+"n": "835b1",
+"i": 0,
+"w": "They say that in",
+"rule": "R3",
+"why": "0/11: the sentence's first word",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835b1",
+"i": 0,
+"w": "They say that in",
+"rule": "R3",
+"why": "fraction 0; sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R3",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "835b5",
+"a": {
+"n": "835b5",
+"i": 0,
+"w": "Among the Indians in",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835b5",
+"i": 0,
+"w": "Among the Indians, in",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "835b10",
+"a": {
+"n": "835b10",
+"i": 33,
+"w": "and walk upon their",
+"rule": "R1",
+"why": "καὶ βαδίζειν = and walk",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835b10",
+"i": 33,
+"w": "and walk upon their",
+"rule": "R1",
+"why": "καὶ βαδίζειν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 33,
+"by": "R1",
+"rules_dot": 33,
+"links": 33,
+"now": 33
+},
+{
+"n": "835b15",
+"a": {
+"n": "835b15",
+"i": 0,
+"w": "At Heraclea in Pontus",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835b15",
+"i": 0,
+"w": "At Heraclea in Pontus",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "835b20",
+"a": {
+"n": "835b20",
+"i": 59,
+"w": "enter into the mud",
+"rule": "R1",
+"why": "διίεσθαι εἰς τὴν ὕλην = enter into the mud",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835b20",
+"i": 59,
+"w": "enter into the mud",
+"rule": "R1",
+"why": "διίεσθαι = enter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 59,
+"by": "R1",
+"rules_dot": 59,
+"links": 59,
+"now": 59
+},
+{
+"n": "835b25",
+"a": {
+"n": "835b25",
+"i": 26,
+"w": "though neither is water",
+"rule": "R1",
+"why": "οὔτε ὑδάτων = though neither is water",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835b25",
+"i": 26,
+"w": "though neither is water",
+"rule": "R1",
+"why": "οὔτε ὑδάτων ... ὄντων, with the \"though\" that opens the clause",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 26,
+"by": "R6",
+"rules_dot": 26,
+"links": 27,
+"now": 26
+},
+{
+"n": "835b30",
+"a": {
+"n": "835b30",
+"i": 13,
+"w": "being useful for signet-rings",
+"rule": "R4",
+"why": "πρὸς ἄλλα comes last (for other things); 0 + round(10/18 × 23) = 13",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835b30",
+"i": 13,
+"w": "being useful for signet-rings",
+"rule": "R4",
+"why": "πρὸς ἄλλα comes last; 0 + round(10/18 × 23) = 13",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 10,
+"by": "R6",
+"rules_dot": 10,
+"links": 14,
+"now": 23
+},
+{
+"n": "835b33",
+"a": {
+"n": "835b33",
+"i": 0,
+"w": "It is said that",
+"rule": "R1",
+"why": "line opens the chapter and its first sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835b33",
+"i": 0,
+"w": "It is said that",
+"rule": "R1",
+"why": "line start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "835b35",
+"a": {
+"n": "835b35",
+"i": 18,
+"w": "potent that if it",
+"rule": "R1",
+"why": "δύναμιν ὥστε = potent that",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "835b35",
+"i": 18,
+"w": "potent that, if it",
+"rule": "R1",
+"why": "δύναμιν = potent",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 18,
+"by": "R1",
+"rules_dot": 18,
+"links": 18,
+"now": 18
+},
+{
+"n": "836a1",
+"a": {
+"n": "836a1",
+"i": 34,
+"w": "the hairs of his",
+"rule": "R3",
+"why": "0 + round(25/50 × 68) = 34; the line opens one word before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836a1",
+"i": 34,
+"w": "the hairs of his",
+"rule": "R3",
+"why": "0 + round(25/50 × 68) = 34",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 34,
+"by": "R3",
+"rules_dot": 34,
+"links": 33,
+"now": 68
+},
+{
+"n": "836a5",
+"a": {
+"n": "836a5",
+"i": 89,
+"w": "and that having been",
+"rule": "R7",
+"why": "Αὖλον = Aulus; own 7 (Aulus the Peucestian and Gaius were detected), earlier 10 (when about ... the Spartan): moves",
+"free": false,
+"objection": {
+"i": 72,
+"w": "Aulus the Peucestian and",
+"why": "the line opens with Αὖλον and seven words in a row are its own; the move cuts off its subject and main verb"
+}
+},
+"b": {
+"n": "836a5",
+"i": 72,
+"w": "Aulus the Peucestian and",
+"rule": "R1",
+"why": "Αὖλον",
+"free": false,
+"objection": null
+},
+"gap": 17,
+"third": [
+"differ",
+"objection"
+],
+"stand": null,
+"rules": 89,
+"by": "R7",
+"rules_dot": 89,
+"links": 71,
+"now": 72
+},
+{
+"n": "836a7",
+"a": {
+"n": "836a7",
+"i": 0,
+"w": "In the island of",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836a7",
+"i": 0,
+"w": "In the island of",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "836a10",
+"a": {
+"n": "836a10",
+"i": 35,
+"w": "having great hard beaks",
+"rule": "R1",
+"why": "ῥύγχη ἔχοντας = having beaks",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836a10",
+"i": 35,
+"w": "having great hard beaks",
+"rule": "R1",
+"why": "ῥύγχη ἔχοντας μεγάλα = having great beaks",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 35,
+"by": "R1",
+"rules_dot": 35,
+"links": 35,
+"now": 35
+},
+{
+"n": "836a15",
+"a": {
+"n": "836a15",
+"i": 87,
+"w": "the companions of Diomedes",
+"rule": "R1",
+"why": "ἐκ τῶν ἑταίρων = the companions; \"the story goes\" is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836a15",
+"i": 87,
+"w": "the companions of Diomedes",
+"rule": "R1",
+"why": "ἐκ τῶν ἑταίρων = the companions, before were metamorphosed (γενέσθαι)",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 86,
+"by": "R1",
+"rules_dot": 86,
+"links": 86,
+"now": 87
+},
+{
+"n": "836a19",
+"a": {
+"n": "836a19",
+"i": 0,
+"w": "Among the Umbrians they",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836a19",
+"i": 0,
+"w": "Among the Umbrians they",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "836a20",
+"a": {
+"n": "836a20",
+"i": 11,
+"w": "three times in the",
+"rule": "R1",
+"why": "τρὶς = three times",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836a20",
+"i": 11,
+"w": "three times in the",
+"rule": "R1",
+"why": "τρὶς τοῦ ἐνιαυτοῦ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 11,
+"by": "R1",
+"rules_dot": 11,
+"links": 11,
+"now": 16
+},
+{
+"n": "836a24",
+"a": {
+"n": "836a24",
+"i": 0,
+"w": "In the Amber islands",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836a24",
+"i": 0,
+"w": "In the Amber islands",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "836a25",
+"a": {
+"n": "836a25",
+"i": 10,
+"w": "of the Adriatic they",
+"rule": "R1",
+"why": "τοῦ Ἀδρίου = of the Adriatic",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836a25",
+"i": 10,
+"w": "of the Adriatic",
+"rule": "R1",
+"why": "τοῦ Ἀδρίου",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 10,
+"by": "R1",
+"rules_dot": 10,
+"links": 10,
+"now": 13
+},
+{
+"n": "836a30",
+"a": {
+"n": "836a30",
+"i": 63,
+"w": "they say that the",
+"rule": "R1",
+"why": "φασὶ = they say; \"But\" is δέ of the line before, so no R6",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836a30",
+"i": 63,
+"w": "they say that the",
+"rule": "R1",
+"why": "φασὶ = they say; But is the δέ of the line before, so no R6; R7: own 7, earlier 1 (these): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 65,
+"by": "R1",
+"rules_dot": 65,
+"links": 65,
+"now": 62
+},
+{
+"n": "836b1",
+"a": {
+"n": "836b1",
+"i": 122,
+"w": "two hundred stadia a",
+"rule": "R3",
+"why": "117 + round(5/12 x 13)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836b1",
+"i": 122,
+"w": "two hundred stadia",
+"rule": "R3",
+"why": "5/12 of words 117-129",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 122,
+"by": "R3",
+"rules_dot": 122,
+"links": 121,
+"now": 117
+},
+{
+"n": "836b5",
+"a": {
+"n": "836b5",
+"i": 165,
+"w": "gum and hardens like",
+"rule": "R1",
+"why": "κόμμι = gum; \"resembles\" is ὅμοιον of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836b5",
+"i": 165,
+"w": "gum, and hardens like",
+"rule": "R1",
+"why": "κόμμι; resembles is ὅμοιον of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 165,
+"by": "R1",
+"rules_dot": 165,
+"links": 165,
+"now": 164
+},
+{
+"n": "836b10",
+"a": {
+"n": "836b10",
+"i": 219,
+"w": "the Pelasgians who had",
+"rule": "R1",
+"why": "Πελασγῶν = the Pelasgians; ἐπ' αὐτοὺς comes later",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836b10",
+"i": 219,
+"w": "the Pelasgians, who had",
+"rule": "R1",
+"why": "Πελασγῶν is among the first three; sailed against them comes later; the sentence fraction gives the same word",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 219,
+"by": "R4",
+"rules_dot": 219,
+"links": 228,
+"now": 219
+},
+{
+"n": "836b13",
+"a": {
+"n": "836b13",
+"i": 0,
+"w": "In Sicily in the",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836b13",
+"i": 0,
+"w": "In Sicily, in the",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "836b15",
+"a": {
+"n": "836b15",
+"i": 27,
+"w": "a quantity of other",
+"rule": "R1",
+"why": "πλῆθος ἄλλων ἀνθέων = a quantity of other flowers",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836b15",
+"i": 27,
+"w": "a quantity of other",
+"rule": "R1",
+"why": "πλῆθος = a quantity, among the first three",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 27,
+"by": "R1",
+"rules_dot": 27,
+"links": 27,
+"now": 27
+},
+{
+"n": "836b20",
+"a": {
+"n": "836b20",
+"i": 78,
+"w": "there is an invisible",
+"rule": "R1",
+"why": "ἐστιν = there is; own 2+, earlier 1 (invisible): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836b20",
+"i": 78,
+"w": "there is an invisible",
+"rule": "R1",
+"why": "ἐστιν = there is; R7: own 2, earlier 1 (invisible): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 78,
+"by": "R1",
+"rules_dot": 78,
+"links": 78,
+"now": 78
+},
+{
+"n": "836b25",
+"a": {
+"n": "836b25",
+"i": 132,
+"w": "the wheat-fruit appeared first",
+"rule": "R1",
+"why": "φανῆναι πύρινον καρπόν; own 3, earlier 3 (first among themselves): a tie, stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836b25",
+"i": 132,
+"w": "the wheat-fruit appeared first",
+"rule": "R1",
+"why": "φανῆναι πύρινον καρπόν; R7: own 3, earlier 3 (first among themselves): tie, stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 132,
+"by": "R1",
+"rules_dot": 132,
+"links": 132,
+"now": 138
+},
+{
+"n": "836b30",
+"a": {
+"n": "836b30",
+"i": 0,
+"w": "In the sea outside",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "836b30",
+"i": 0,
+"w": "In the sea outside",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "837a1",
+"a": {
+"n": "837a1",
+"i": 54,
+"w": "some even dwelt there",
+"rule": "R3",
+"why": "40 + round(9/49 x 75); ἐνίων = some",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837a1",
+"i": 54,
+"w": "some even dwelt there",
+"rule": "R3",
+"why": "9/49 of words 40-114",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 54,
+"by": "R3",
+"rules_dot": 57,
+"links": 53,
+"now": 40
+},
+{
+"n": "837a5",
+"a": {
+"n": "837a5",
+"i": 103,
+"w": "get possession of the",
+"rule": "R7",
+"why": "from \"the island\" own 2, earlier 3 (in their time = ἐπ' αὐτῶν): moves to κυρίας τύχῃ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837a5",
+"i": 103,
+"w": "get possession of the",
+"rule": "R7",
+"why": "from 98: own 2 (the island), earlier 3 (in their time): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 103,
+"by": "R7",
+"rules_dot": 103,
+"links": 98,
+"now": 103
+},
+{
+"n": "837a7",
+"a": {
+"n": "837a7",
+"i": 0,
+"w": "From Italy as far",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837a7",
+"i": 0,
+"w": "From Italy as far",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "837a10",
+"a": {
+"n": "837a10",
+"i": 34,
+"w": "he is watched by",
+"rule": "R6",
+"why": "τηρεῖσθαι = is watched; clause opens with supplied \"he\"",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837a10",
+"i": 34,
+"w": "he is watched by",
+"rule": "R1",
+"why": "τηρεῖσθαι = he is watched; also the clause start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 34,
+"by": "R6",
+"rules_dot": 34,
+"links": 35,
+"now": 34
+},
+{
+"n": "837a12",
+"a": {
+"n": "837a12",
+"i": 0,
+"w": "They say that among",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837a12",
+"i": 0,
+"w": "They say that among",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "837a15",
+"a": {
+"n": "837a15",
+"i": 29,
+"w": "a stag or any",
+"rule": "R1",
+"why": "ἔλαφον = a stag",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837a15",
+"i": 29,
+"w": "a stag, or any",
+"rule": "R1",
+"why": "ἔλαφον; the clause opens with when, ὅταν of the line before, so no R6",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 29,
+"by": "R1",
+"rules_dot": 29,
+"links": 29,
+"now": 26
+},
+{
+"n": "837a20",
+"a": {
+"n": "837a20",
+"i": 97,
+"w": "which they call ravenswort",
+"rule": "R1",
+"why": "ὃ καλοῦσι = which they call",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837a20",
+"i": 97,
+"w": "which they call",
+"rule": "R1",
+"why": "ὃ καλοῦσι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 97,
+"by": "R1",
+"rules_dot": 97,
+"links": 97,
+"now": 97
+},
+{
+"n": "837a24",
+"a": {
+"n": "837a24",
+"i": 0,
+"w": "In Iberia they say",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837a24",
+"i": 0,
+"w": "In Iberia they say",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "837a25",
+"a": {
+"n": "837a25",
+"i": 13,
+"w": "certain shepherds and the",
+"rule": "R1",
+"why": "τινων = certain; \"by\" is ὑπό at the end of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837a25",
+"i": 13,
+"w": "certain shepherds, and the",
+"rule": "R1",
+"why": "τινων ποιμένων; by is ὑπό of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 13,
+"by": "R1",
+"rules_dot": 13,
+"links": 13,
+"now": 15
+},
+{
+"n": "837a30",
+"a": {
+"n": "837a30",
+"i": 0,
+"w": "In the islands called",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837a30",
+"i": 0,
+"w": "In the islands called",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "837a35",
+"a": {
+"n": "837a35",
+"i": 60,
+"w": "women that they give",
+"rule": "R4",
+"why": "ἀντὶ ἑνὸς σώματος comes last; 46 + round(10/22 x 30)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837a35",
+"i": 60,
+"w": "women that they give",
+"rule": "R4",
+"why": "ἀντὶ ἑνὸς σώματος θηλυκοῦ comes last in the English; 10/22 of words 46-75",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 60,
+"by": "R4",
+"rules_dot": 60,
+"links": 71,
+"now": 62
+},
+{
+"n": "837b1",
+"a": {
+"n": "837b1",
+"i": 71,
+"w": "in exchange for one",
+"rule": "R3",
+"why": "46 + round(18/22 x 30)",
+"free": false,
+"objection": {
+"i": 68,
+"w": "or five males in",
+"why": "καὶ πέντε σώματα ἄρρενα = or five males; \"in exchange for one female\" is the line before"
+}
+},
+"b": {
+"n": "837b1",
+"i": 71,
+"w": "in exchange for one",
+"rule": "R3",
+"why": "18/22 of words 46-75",
+"free": false,
+"objection": {
+"i": 68,
+"w": "or five males in",
+"why": "καὶ πέντε σώματα ἄρρενα = or five males; in exchange for one female is the line before"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 68,
+"rules": 71,
+"by": "R3",
+"rules_dot": 71,
+"links": 68,
+"now": 76
+},
+{
+"n": "837b5",
+"a": {
+"n": "837b5",
+"i": 107,
+"w": "as a reason for",
+"rule": "R1",
+"why": "ἐπὶ τῷ = as a reason for; \"But\" is δέ of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837b5",
+"i": 107,
+"w": "as a reason for",
+"rule": "R1",
+"why": "ἐπὶ τῷ κωλύειν; But is the δέ of the line before; R7: own 10, earlier 7: stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 107,
+"by": "R1",
+"rules_dot": 107,
+"links": 107,
+"now": 106
+},
+{
+"n": "837b8",
+"a": {
+"n": "837b8",
+"i": 0,
+"w": "In the country of",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837b8",
+"i": 0,
+"w": "In the country of",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "837b10",
+"a": {
+"n": "837b10",
+"i": 25,
+"w": "and casts out so",
+"rule": "R1",
+"why": "καὶ τοσούτους ἐκβάλλειν = and casts out so great",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837b10",
+"i": 25,
+"w": "and casts out so",
+"rule": "R1",
+"why": "καὶ τοσούτους ... ἐκβάλλειν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 25,
+"by": "R1",
+"rules_dot": 25,
+"links": 25,
+"now": 25
+},
+{
+"n": "837b15",
+"a": {
+"n": "837b15",
+"i": 69,
+"w": "easily take out of",
+"rule": "R1",
+"why": "ἑτοίμως = easily",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837b15",
+"i": 69,
+"w": "easily take out of",
+"rule": "R1",
+"why": "ἑτοίμως",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 69,
+"by": "R1",
+"rules_dot": 69,
+"links": 69,
+"now": 69
+},
+{
+"n": "837b20",
+"a": {
+"n": "837b20",
+"i": 10,
+"w": "the women bring forth",
+"rule": "R7",
+"why": "from \"there is\" own 2, earlier 5 (also this peculiarity amongst them): moves to the new sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837b20",
+"i": 10,
+"w": "the women bring forth",
+"rule": "R7",
+"why": "from 3: own 2 (there is), earlier 5 (also this peculiarity amongst them): moves to the new sentence",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 10,
+"by": "R7",
+"rules_dot": 10,
+"links": 2,
+"now": 10
+},
+{
+"n": "837b25",
+"a": {
+"n": "837b25",
+"i": 20,
+"w": "is lifted up on",
+"rule": "R1",
+"why": "αἴρεται = is lifted up",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837b25",
+"i": 20,
+"w": "is lifted up on",
+"rule": "R1",
+"why": "αἴρεται μετέωρον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 20,
+"by": "R1",
+"rules_dot": 20,
+"links": 20,
+"now": 20
+},
+{
+"n": "837b26",
+"a": {
+"n": "837b26",
+"i": 0,
+"w": "In Etruria there is",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837b26",
+"i": 0,
+"w": "In Etruria there is",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "837b30",
+"a": {
+"n": "837b30",
+"i": 56,
+"w": "from the same mine",
+"rule": "R7",
+"why": "from \"a long\" own 2, earlier 5 (interval of time had elapsed): moves to ἐκ τοῦ αὐτοῦ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837b30",
+"i": 56,
+"w": "from the same mine",
+"rule": "R7",
+"why": "from 49: own 2 (a long), earlier 5 (interval of time had elapsed): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 56,
+"by": "R7",
+"rules_dot": 56,
+"links": 50,
+"now": 56
+},
+{
+"n": "837b32",
+"a": {
+"n": "837b32",
+"i": 0,
+"w": "Now in Etruria there",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837b32",
+"i": 0,
+"w": "Now in Etruria there",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "837b35",
+"a": {
+"n": "837b35",
+"i": 35,
+"w": "and having at its",
+"rule": "R1",
+"why": "καὶ κάτω = and at its foot",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "837b35",
+"i": 35,
+"w": "and having at its",
+"rule": "R1",
+"why": "καὶ κάτω",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 35,
+"by": "R1",
+"rules_dot": 35,
+"links": 35,
+"now": 35
+},
+{
+"n": "838a1",
+"a": {
+"n": "838a1",
+"i": 49,
+"w": "that the inhabitants fearing",
+"rule": "R3",
+"why": "46 + round(2/16 x 24)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838a1",
+"i": 49,
+"w": "that the inhabitants",
+"rule": "R3",
+"why": "2/16 of words 46-69",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 49,
+"by": "R3",
+"rules_dot": 49,
+"links": 46,
+"now": 46
+},
+{
+"n": "838a5",
+"a": {
+"n": "838a5",
+"i": 0,
+"w": "At Cumae in Italy",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838a5",
+"i": 0,
+"w": "At Cumae in Italy",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "838a10",
+"a": {
+"n": "838a10",
+"i": 54,
+"w": "It is said that",
+"rule": "R6",
+"why": "sentence opens with λέγεται = it is said, this line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838a10",
+"i": 54,
+"w": "It is said that",
+"rule": "R1",
+"why": "opens the sentence; λέγεται among the first three",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 54,
+"by": "R6",
+"rules_dot": 54,
+"links": 57,
+"now": 54
+},
+{
+"n": "838a15",
+"a": {
+"n": "838a15",
+"i": 0,
+"w": "Men say that for",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838a15",
+"i": 0,
+"w": "Men say that for",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 2,
+"now": 0
+},
+{
+"n": "838a20",
+"a": {
+"n": "838a20",
+"i": 55,
+"w": "and sold it to",
+"rule": "R7",
+"why": "from \"Elder\" own 1, earlier 2 (obtained possession): moves; \"the\" is τὸν of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838a20",
+"i": 55,
+"w": "and sold it to",
+"rule": "R7",
+"why": "from 52: own 1 (Elder), earlier 2 (obtained possession): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 56,
+"by": "R7",
+"rules_dot": 56,
+"links": 49,
+"now": 56
+},
+{
+"n": "838a25",
+"a": {
+"n": "838a25",
+"i": 102,
+"w": "Near each extremity was",
+"rule": "R1",
+"why": "παρὰ = near",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838a25",
+"i": 102,
+"w": "Near each extremity was",
+"rule": "R1",
+"why": "παρὰ δ' ἑκάτερον πέρας",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 102,
+"by": "R1",
+"rules_dot": 102,
+"links": 102,
+"now": 102
+},
+{
+"n": "838a27",
+"a": {
+"n": "838a27",
+"i": 0,
+"w": "In the neighbourhood of",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838a27",
+"i": 0,
+"w": "In the neighbourhood of",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "838a30",
+"a": {
+"n": "838a30",
+"i": 40,
+"w": "owing to the oppressiveness",
+"rule": "R1",
+"why": "διὰ = owing to",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838a30",
+"i": 40,
+"w": "owing to the oppressiveness",
+"rule": "R1",
+"why": "διὰ τὸ βάρος",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 40,
+"by": "R1",
+"rules_dot": 40,
+"links": 40,
+"now": 40
+},
+{
+"n": "838b1",
+"a": {
+"n": "838b1",
+"i": 10,
+"w": "a stone big enough",
+"rule": "R3",
+"why": "0 + round(5/19 x 39); λίθος = a stone",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838b1",
+"i": 10,
+"w": "a stone big enough",
+"rule": "R3",
+"why": "5/19 of words 0-38",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 10,
+"by": "R3",
+"rules_dot": 10,
+"links": 10,
+"now": null
+},
+{
+"n": "838b3",
+"a": {
+"n": "838b3",
+"i": 0,
+"w": "In the city of",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838b3",
+"i": 0,
+"w": "In the city of",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "838b5",
+"a": {
+"n": "838b5",
+"i": 23,
+"w": "a certain subterranean passage",
+"rule": "R1",
+"why": "τινα = a certain; \"into\" is εἴς of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838b5",
+"i": 23,
+"w": "a certain subterranean passage",
+"rule": "R1",
+"why": "τινα ὑπόνομον; into is εἴς of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 23,
+"by": "R1",
+"rules_dot": 23,
+"links": 23,
+"now": 23
+},
+{
+"n": "838b10",
+"a": {
+"n": "838b10",
+"i": 80,
+"w": "they had a clear",
+"rule": "R6",
+"why": "εὐσυνόπτως θεάσασθαι = had a clear view; clause opens with supplied \"they\"",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838b10",
+"i": 80,
+"w": "they had a clear",
+"rule": "R1",
+"why": "εὐσυνόπτως ... θεάσασθαι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 80,
+"by": "R6",
+"rules_dot": 80,
+"links": 82,
+"now": 80
+},
+{
+"n": "838b12",
+"a": {
+"n": "838b12",
+"i": 0,
+"w": "In the island of",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838b12",
+"i": 0,
+"w": "In the island of",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "838b15",
+"a": {
+"n": "838b15",
+"i": 26,
+"w": "It is said that",
+"rule": "R7",
+"why": "from \"carved\" own 1, earlier 3 (in remarkable proportions): moves to the new sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838b15",
+"i": 26,
+"w": "It is said that",
+"rule": "R7",
+"why": "from 22: own 1 (carved), earlier 3 (in remarkable proportions): moves to the new sentence; R5 fails, only 3 earlier words",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 26,
+"by": "R7",
+"rules_dot": 26,
+"links": 22,
+"now": 26
+},
+{
+"n": "838b20",
+"a": {
+"n": "838b20",
+"i": 80,
+"w": "This island as it",
+"rule": "R1",
+"why": "αὕτη = this",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838b20",
+"i": 80,
+"w": "This island, as it",
+"rule": "R1",
+"why": "αὕτη δὲ ἡ νῆσος",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 80,
+"by": "R1",
+"rules_dot": 80,
+"links": 80,
+"now": 80
+},
+{
+"n": "838b25",
+"a": {
+"n": "838b25",
+"i": 135,
+"w": "which were formerly occupied",
+"rule": "R6",
+"why": "ὑπὸ μεγάλων ὀρνέων = by large birds; the whole clause is this line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838b25",
+"i": 133,
+"w": "these parts, which were",
+"rule": "R4",
+"why": "by many large birds comes after which were formerly occupied; 14/21 of words 112-142",
+"free": false,
+"objection": null
+},
+"gap": 2,
+"third": [],
+"stand": null,
+"rules": 133,
+"by": "R4",
+"rules_dot": 133,
+"links": 139,
+"now": 135
+},
+{
+"n": "838b30",
+"a": {
+"n": "838b30",
+"i": 0,
+"w": "In one of the",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "838b30",
+"i": 0,
+"w": "In one of the",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "839a1",
+"a": {
+"n": "839a1",
+"i": 53,
+"w": "of drums and cymbals",
+"rule": "R3",
+"why": "45 + round(5/13 x 22)",
+"free": false,
+"objection": {
+"i": 57,
+"w": "and laughter along with",
+"why": "\"of drums and cymbals\" is the line before; from here on the words are this line's"
+}
+},
+"b": {
+"n": "839a1",
+"i": 53,
+"w": "of drums and cymbals",
+"rule": "R3",
+"why": "5/13 of words 45-66",
+"free": false,
+"objection": {
+"i": 57,
+"w": "and laughter, along with",
+"why": "drums and cymbals are the line before; the line's own words run from and laughter (own 2, the sound, against earlier 4)"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 57,
+"rules": 53,
+"by": "R3",
+"rules_dot": 56,
+"links": 51,
+"now": 67
+},
+{
+"n": "839a5",
+"a": {
+"n": "839a5",
+"i": 106,
+"w": "for three days but",
+"rule": "R7",
+"why": "from \"continued\" own 1, earlier 7 (to be sought for by his servants): moves to the three days",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839a5",
+"i": 107,
+"w": "three days; but on",
+"rule": "R7",
+"why": "from 98: own 1 (continued), earlier 8 (to be sought for by his servants for): moves; the Greek sentence runs on past the semicolon, so own words follow",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 107,
+"by": "R1",
+"rules_dot": 107,
+"links": 107,
+"now": 106
+},
+{
+"n": "839a10",
+"a": {
+"n": "839a10",
+"i": 161,
+"w": "it unmentioned while giving",
+"rule": "R1",
+"why": "αὐτό = it; \"leave\" is παραλιπεῖν of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839a10",
+"i": 161,
+"w": "it unmentioned, while giving",
+"rule": "R1",
+"why": "ἀμνημόνευτον αὐτό",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 161,
+"by": "R1",
+"rules_dot": 161,
+"links": 161,
+"now": 162
+},
+{
+"n": "839a12",
+"a": {
+"n": "839a12",
+"i": 0,
+"w": "Near Cumae in Italy",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839a12",
+"i": 0,
+"w": "Near Cumae in Italy",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "839a15",
+"a": {
+"n": "839a15",
+"i": 27,
+"w": "not less than three",
+"rule": "R7",
+"why": "from \"round\" (κύκλῳ) own 1, earlier 2 (about it): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839a15",
+"i": 27,
+"w": "not less than three",
+"rule": "R7",
+"why": "κύκλῳ is at most round (24): own 1, earlier 2 (about it): moves; if κύκλῳ is left out, R1 gives the same word",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 27,
+"by": "R7",
+"rules_dot": 27,
+"links": 24,
+"now": 27
+},
+{
+"n": "839a20",
+"a": {
+"n": "839a20",
+"i": 75,
+"w": "is so very pure",
+"rule": "R1",
+"why": "οὕτω καθαρώτατόν ἐστι = is so very pure; clause opens with ἀλλ' of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839a20",
+"i": 75,
+"w": "is so very pure",
+"rule": "R1",
+"why": "οὕτω καθαρώτατόν ἐστι; the clause opens with while, ἀλλ' of the line before, so no R6",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 75,
+"by": "R1",
+"rules_dot": 75,
+"links": 75,
+"now": 73
+},
+{
+"n": "839a25",
+"a": {
+"n": "839a25",
+"i": 127,
+"w": "there is a large",
+"rule": "R1",
+"why": "γίνεσθαι = there is; own 2, earlier 5 (a large number of swans), but only \"in it\" would follow: stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839a25",
+"i": 131,
+"w": "number of swans in",
+"rule": "R4",
+"why": "ἐν αὐτῇ comes after there is; 7/10 of words 119-135",
+"free": false,
+"objection": {
+"i": 134,
+"w": "in it",
+"why": "ἐν αὐτῇ itself; number of swans is the line before"
+}
+},
+"gap": 4,
+"third": [
+"differ",
+"objection"
+],
+"stand": null,
+"rules": 128,
+"by": "R1",
+"rules_dot": 128,
+"links": 128,
+"now": 127
+},
+{
+"n": "839a26",
+"a": {
+"n": "839a26",
+"i": 0,
+"w": "They say that the",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839a26",
+"i": 0,
+"w": "They say that the",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "839a30",
+"a": {
+"n": "839a30",
+"i": 42,
+"w": "the city called Posidonia",
+"rule": "R1",
+"why": "τὴν Ποσειδωνίαν καλουμένην = the city called Posidonia",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839a30",
+"i": 42,
+"w": "the city called Posidonia",
+"rule": "R1",
+"why": "τὴν Ποσειδωνίαν καλουμένην",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 42,
+"by": "R1",
+"rules_dot": 42,
+"links": 42,
+"now": 42
+},
+{
+"n": "839a34",
+"a": {
+"n": "839a34",
+"i": 0,
+"w": "It is stated that",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839a34",
+"i": 0,
+"w": "It is stated that",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "839b1",
+"a": {
+"n": "839b1",
+"i": 10,
+"w": "of Istria there is",
+"rule": "R3",
+"why": "0 + round(8/17 x 22)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839b1",
+"i": 10,
+"w": "of Istria there is",
+"rule": "R3",
+"why": "8/17 of words 0-21",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 10,
+"by": "R3",
+"rules_dot": 10,
+"links": 12,
+"now": 22
+},
+{
+"n": "839b5",
+"a": {
+"n": "839b5",
+"i": 49,
+"w": "half-way between at which",
+"rule": "R1",
+"why": "ἀνὰ μέσον = half-way",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839b5",
+"i": 49,
+"w": "half-way between, at which",
+"rule": "R1",
+"why": "ἀνὰ μέσον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 49,
+"by": "R1",
+"rules_dot": 49,
+"links": 49,
+"now": 49
+},
+{
+"n": "839b9",
+"a": {
+"n": "839b9",
+"i": 0,
+"w": "Men say that the",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839b9",
+"i": 0,
+"w": "Men say that the",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 1,
+"now": 0
+},
+{
+"n": "839b10",
+"a": {
+"n": "839b10",
+"i": 12,
+"w": "woods divides and in",
+"rule": "R1",
+"why": "δρυμῶν = woods",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839b10",
+"i": 12,
+"w": "woods, divides, and in",
+"rule": "R1",
+"why": "δρυμῶν σχίζεσθαι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 12,
+"by": "R1",
+"rules_dot": 12,
+"links": 12,
+"now": 13
+},
+{
+"n": "839b15",
+"a": {
+"n": "839b15",
+"i": 76,
+"w": "by the Ister and",
+"rule": "R1",
+"why": "κατὰ τὸν Ἴστρον = by the Ister",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839b15",
+"i": 76,
+"w": "by the Ister",
+"rule": "R1",
+"why": "κατὰ τὸν Ἴστρον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 76,
+"by": "R1",
+"rules_dot": 76,
+"links": 76,
+"now": 76
+},
+{
+"n": "839b20",
+"a": {
+"n": "839b20",
+"i": 130,
+"w": "if he were not",
+"rule": "R1",
+"why": "εἰ μὴ = if not; καλουμένας has no English",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839b20",
+"i": 130,
+"w": "if he were not",
+"rule": "R1",
+"why": "καλουμένας has no English; εἰ μὴ = if not",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 130,
+"by": "R7",
+"rules_dot": 130,
+"links": 127,
+"now": 130
+},
+{
+"n": "839b25",
+"a": {
+"n": "839b25",
+"i": 193,
+"w": "say that they received",
+"rule": "R1",
+"why": "λέγουσι = say",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839b25",
+"i": 193,
+"w": "say that they received",
+"rule": "R1",
+"why": "λέγουσι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 193,
+"by": "R1",
+"rules_dot": 193,
+"links": 193,
+"now": 193
+},
+{
+"n": "839b30",
+"a": {
+"n": "839b30",
+"i": 249,
+"w": "citing the poet himself",
+"rule": "R6",
+"why": "ποιητῇ = poet; clause opens with χρώμενοι = citing; own 1, other 1",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "839b30",
+"i": 249,
+"w": "citing the poet himself",
+"rule": "R6",
+"why": "from 251 (poet): clause opens with citing = χρώμενοι; own 1, other 1 (the): moves back; R7: own 2, earlier 2: tie, stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 249,
+"by": "R6",
+"rules_dot": 249,
+"links": 252,
+"now": 249
+},
+{
+"n": "840a1",
+"a": {
+"n": "840a1",
+"i": 304,
+"w": "As regards the Dark",
+"rule": "R3",
+"why": "line opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840a1",
+"i": 304,
+"w": "As regards the",
+"rule": "R3",
+"why": "opens the sentence, 0/40",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 304,
+"by": "R3",
+"rules_dot": 304,
+"links": 304,
+"now": 304
+},
+{
+"n": "840a5",
+"a": {
+"n": "840a5",
+"i": 356,
+"w": "often spreads over the",
+"rule": "R1",
+"why": "πολλάκις = often",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840a5",
+"i": 356,
+"w": "often spreads over the",
+"rule": "R1",
+"why": "πολλάκις",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 356,
+"by": "R1",
+"rules_dot": 356,
+"links": 356,
+"now": 356
+},
+{
+"n": "840a6",
+"a": {
+"n": "840a6",
+"i": 0,
+"w": "In Tarentum they say",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840a6",
+"i": 0,
+"w": "In Tarentum they say",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "840a10",
+"a": {
+"n": "840a10",
+"i": 46,
+"w": "the victims offered to",
+"rule": "R1",
+"why": "τῶν θυομένων = the victims offered",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840a10",
+"i": 46,
+"w": "the victims offered to",
+"rule": "R1",
+"why": "τῶν ἐκείνοις θυομένων",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 46,
+"by": "R1",
+"rules_dot": 46,
+"links": 46,
+"now": 52
+},
+{
+"n": "840a15",
+"a": {
+"n": "840a15",
+"i": 103,
+"w": "it was called Sigeum",
+"rule": "R1",
+"why": "ὠνομάσθαι = it was called; R5 would send it to the next sentence, which is in the next chapter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840a15",
+"i": 103,
+"w": "it was called Sigeum",
+"rule": "R1",
+"why": "Σίγειον ὠνομάσθαι; R5 would send it to Among the Sybarites, which stands in the next chapter; R7 fails, no own words follow",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 104,
+"by": "R1",
+"rules_dot": 104,
+"links": 104,
+"now": 116
+},
+{
+"n": "840a20",
+"a": {
+"n": "840a20",
+"i": 53,
+"w": "the sea-god but from",
+"rule": "R1",
+"why": "τοῦ ἁλίου = the sea-god",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840a20",
+"i": 53,
+"w": "the sea-god: but from",
+"rule": "R1",
+"why": "τοῦ ἁλίου",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 53,
+"by": "R1",
+"rules_dot": 53,
+"links": 53,
+"now": 55
+},
+{
+"n": "840a25",
+"a": {
+"n": "840a25",
+"i": 117,
+"w": "had engaged in battle",
+"rule": "R1",
+"why": "μάχην συνάψασι = had engaged in battle",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840a25",
+"i": 117,
+"w": "had engaged in battle",
+"rule": "R1",
+"why": "μάχην συνάψασι; and is καὶ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 117,
+"by": "R1",
+"rules_dot": 117,
+"links": 117,
+"now": 117
+},
+{
+"n": "840a27",
+"a": {
+"n": "840a27",
+"i": 0,
+"w": "In that part of",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840a27",
+"i": 0,
+"w": "In that part of",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "840a30",
+"a": {
+"n": "840a30",
+"i": 32,
+"w": "he had prepared for",
+"rule": "R1",
+"why": "ἐποίησεν = he had prepared; \"which\" is ἃ of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840a30",
+"i": 32,
+"w": "he had prepared for",
+"rule": "R1",
+"why": "ἐποίησεν is among the first three; which is ἃ of the line before; R7: own 3, earlier 1 (for): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 34,
+"by": "R1",
+"rules_dot": 34,
+"links": 34,
+"now": 31
+},
+{
+"n": "840b1",
+"a": {
+"n": "840b1",
+"i": 0,
+"w": "In the district which",
+"rule": "R3",
+"why": "line opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840b1",
+"i": 0,
+"w": "In the district which",
+"rule": "R3",
+"why": "opens the sentence, 0/25",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R3",
+"rules_dot": 0,
+"links": 10,
+"now": 0
+},
+{
+"n": "840b5",
+"a": {
+"n": "840b5",
+"i": 46,
+"w": "do no harm to",
+"rule": "R1",
+"why": "οὐκ ἀδικοῦσιν = do no harm; own 6, earlier 5 (to such, as come there): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840b5",
+"i": 46,
+"w": "do no harm to",
+"rule": "R1",
+"why": "οὐκ ἀδικοῦσιν before of the Greeks; R7: own 6, earlier 5 (to such, as come there): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 47,
+"by": "R1",
+"rules_dot": 47,
+"links": 47,
+"now": 46
+},
+{
+"n": "840b10",
+"a": {
+"n": "840b10",
+"i": 108,
+"w": "fearing that they might",
+"rule": "R1",
+"why": "εὐλαβηθείσας = fearing",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840b10",
+"i": 108,
+"w": "fearing that they might",
+"rule": "R1",
+"why": "εὐλαβηθείσας μὴ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 108,
+"by": "R1",
+"rules_dot": 108,
+"links": 108,
+"now": 108
+},
+{
+"n": "840b15",
+"a": {
+"n": "840b15",
+"i": 167,
+"w": "for their husbands The",
+"rule": "R1",
+"why": "ἄνδρας = for their husbands",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840b15",
+"i": 167,
+"w": "for their husbands",
+"rule": "R1",
+"why": "ἄνδρας",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 167,
+"by": "R1",
+"rules_dot": 167,
+"links": 167,
+"now": 170
+},
+{
+"n": "840b18",
+"a": {
+"n": "840b18",
+"i": 0,
+"w": "In the country of",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840b18",
+"i": 0,
+"w": "In the country of",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "840b20",
+"a": {
+"n": "840b20",
+"i": 16,
+"w": "they state is dedicated",
+"rule": "R1",
+"why": "λέγουσιν = they state; own 6, earlier 5 (bronze, celebrated in those parts): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840b20",
+"i": 16,
+"w": "they state, is dedicated",
+"rule": "R1",
+"why": "ἀνακεῖσθαι λέγουσιν; R7: own 6, earlier 5 (bronze, celebrated in those parts): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 16,
+"by": "R6",
+"rules_dot": 16,
+"links": 17,
+"now": 16
+},
+{
+"n": "840b25",
+"a": {
+"n": "840b25",
+"i": 0,
+"w": "On the promontory of",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840b25",
+"i": 0,
+"w": "On the promontory of",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "840b30",
+"a": {
+"n": "840b30",
+"i": 57,
+"w": "spring-time strew their beds",
+"rule": "R1",
+"why": "ἐαρινὴν ὥραν = spring-time; \"in the\" is κατὰ τὴν of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840b30",
+"i": 57,
+"w": "spring-time strew their beds",
+"rule": "R1",
+"why": "ἐαρινὴν ὥραν; in the is κατὰ τὴν of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 56,
+"by": "R1",
+"rules_dot": 56,
+"links": 56,
+"now": 55
+},
+{
+"n": "840b32",
+"a": {
+"n": "840b32",
+"i": 0,
+"w": "Polycritus who has written",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840b32",
+"i": 0,
+"w": "Polycritus, who has written",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R4",
+"rules_dot": 0,
+"links": 10,
+"now": 0
+},
+{
+"n": "840b35",
+"a": {
+"n": "840b35",
+"i": 38,
+"w": "but somewhat turbid Now",
+"rule": "R6",
+"why": "μικρῷ = somewhat; clause opens with this line's δὲ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "840b35",
+"i": 38,
+"w": "but somewhat turbid",
+"rule": "R6",
+"why": "μικρῷ δὲ θολερώτερον; the clause opens with the line's δέ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 38,
+"by": "R1",
+"rules_dot": 38,
+"links": 38,
+"now": null
+},
+{
+"n": "841a1",
+"a": {
+"n": "841a1",
+"i": 50,
+"w": "himself it increases in",
+"rule": "R3",
+"why": "41 + round(7/18 x 24)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841a1",
+"i": 50,
+"w": "himself, it increases in",
+"rule": "R3",
+"why": "7/18 of words 41-64",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 50,
+"by": "R3",
+"rules_dot": 51,
+"links": 47,
+"now": 41
+},
+{
+"n": "841a5",
+"a": {
+"n": "841a5",
+"i": 94,
+"w": "it casts the bodies",
+"rule": "R1",
+"why": "ἐκβάλλειν = it casts",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841a5",
+"i": 94,
+"w": "it casts the bodies",
+"rule": "R1",
+"why": "ἐκβάλλειν = it casts",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 95,
+"by": "R1",
+"rules_dot": 95,
+"links": 95,
+"now": 94
+},
+{
+"n": "841a10",
+"a": {
+"n": "841a10",
+"i": 5,
+"w": "Carthaginians they say there",
+"rule": "R1",
+"why": "Καρχηδονίων; \"of the\" is τῶν of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841a10",
+"i": 5,
+"w": "Carthaginians they say there",
+"rule": "R1",
+"why": "Καρχηδονίων; of the is τῶν of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 4,
+"by": "R1",
+"rules_dot": 4,
+"links": 4,
+"now": 6
+},
+{
+"n": "841a15",
+"a": {
+"n": "841a15",
+"i": 51,
+"w": "they say that there",
+"rule": "R1",
+"why": "φασὶν = they say",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841a15",
+"i": 51,
+"w": "they say that there",
+"rule": "R1",
+"why": "φασὶν is among the first three",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 51,
+"by": "R1",
+"rules_dot": 51,
+"links": 51,
+"now": 51
+},
+{
+"n": "841a20",
+"a": {
+"n": "841a20",
+"i": 12,
+"w": "of great size Now",
+"rule": "R1",
+"why": "μεγάλην τῷ μεγέθει = of great size",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841a20",
+"i": 12,
+"w": "of great size",
+"rule": "R1",
+"why": "μεγάλην τῷ μεγέθει",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 12,
+"by": "R1",
+"rules_dot": 12,
+"links": 12,
+"now": 15
+},
+{
+"n": "841a25",
+"a": {
+"n": "841a25",
+"i": 78,
+"w": "it sends forth the",
+"rule": "R1",
+"why": "ἀνιέναι = it sends forth; \"but\" is ἀλλὰ of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841a25",
+"i": 78,
+"w": "it sends forth the",
+"rule": "R1",
+"why": "ἀνιέναι = it sends forth, among the first three; but is ἀλλὰ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 79,
+"by": "R1",
+"rules_dot": 79,
+"links": 79,
+"now": 78
+},
+{
+"n": "841a27",
+"a": {
+"n": "841a27",
+"i": 0,
+"w": "It is reported that",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841a27",
+"i": 0,
+"w": "It is reported that",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "841a30",
+"a": {
+"n": "841a30",
+"i": 35,
+"w": "and are of a",
+"rule": "R1",
+"why": "καὶ = and",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841a30",
+"i": 35,
+"w": "and are of a",
+"rule": "R1",
+"why": "καὶ τοὐναντίον πάσχουσι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 35,
+"by": "R1",
+"rules_dot": 35,
+"links": 35,
+"now": 35
+},
+{
+"n": "841b1",
+"a": {
+"n": "841b1",
+"i": 79,
+"w": "so bad and pungent",
+"rule": "R3",
+"why": "65 + round(10/22 x 30)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841b1",
+"i": 79,
+"w": "so bad and pungent",
+"rule": "R3",
+"why": "10/22 of words 65-94",
+"free": false,
+"objection": {
+"i": 82,
+"w": "pungent that no creeping",
+"why": "δριμεῖαν = pungent opens the line; so bad and is the line before"
+}
+},
+"gap": 0,
+"third": [
+"objection"
+],
+"stand": null,
+"rules": 79,
+"by": "R3",
+"rules_dot": 79,
+"links": 82,
+"now": null
+},
+{
+"n": "841b5",
+"a": {
+"n": "841b5",
+"i": 31,
+"w": "and oxen or any",
+"rule": "R1",
+"why": "καὶ βόες = and oxen",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841b5",
+"i": 31,
+"w": "and oxen, or any",
+"rule": "R1",
+"why": "καὶ βόες",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 31,
+"by": "R1",
+"rules_dot": 31,
+"links": 31,
+"now": 31
+},
+{
+"n": "841b9",
+"a": {
+"n": "841b9",
+"i": 0,
+"w": "At Scotussae in Thessaly",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841b9",
+"i": 0,
+"w": "At Scotussae in Thessaly",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "841b10",
+"a": {
+"n": "841b10",
+"i": 8,
+"w": "a little fountain from",
+"rule": "R1",
+"why": "τι μικρόν = a little",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841b10",
+"i": 8,
+"w": "a little fountain from",
+"rule": "R1",
+"why": "τι μικρόν; R7: own 2, earlier 1 (fountain): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 8,
+"by": "R1",
+"rules_dot": 8,
+"links": 8,
+"now": 11
+},
+{
+"n": "841b15",
+"a": {
+"n": "841b15",
+"i": 63,
+"w": "state",
+"rule": "R1",
+"why": "in the next chapter: only Περὶ stands here, and its English opens chapter 118",
+"free": true,
+"objection": null
+},
+"b": {
+"n": "841b15",
+"i": 63,
+"w": "state",
+"rule": "R1",
+"why": "in the next chapter",
+"free": true,
+"objection": null
+},
+"gap": 0,
+"third": [
+"free"
+],
+"stand": null,
+"rules": null,
+"by": null,
+"rules_dot": null,
+"links": null,
+"now": 64
+},
+{
+"n": "841b20",
+"a": {
+"n": "841b20",
+"i": 57,
+"w": "a suitable spot they",
+"rule": "R1",
+"why": "τόπον = a suitable spot; \"to\" is εἰς of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841b20",
+"i": 57,
+"w": "a suitable spot they",
+"rule": "R1",
+"why": "τόπον ἐπιτήδειον; to is εἰς of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 57,
+"by": "R1",
+"rules_dot": 57,
+"links": 57,
+"now": 60
+},
+{
+"n": "841b25",
+"a": {
+"n": "841b25",
+"i": 117,
+"w": "whenever the hawks themselves",
+"rule": "R1",
+"why": "ὅταν ἱέρακες = whenever the hawks",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841b25",
+"i": 117,
+"w": "whenever the hawks themselves",
+"rule": "R1",
+"why": "οἱ ἱέρακες ὅταν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 117,
+"by": "R1",
+"rules_dot": 117,
+"links": 117,
+"now": 116
+},
+{
+"n": "841b28",
+"a": {
+"n": "841b28",
+"i": 0,
+"w": "Another marvel also they",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841b28",
+"i": 0,
+"w": "Another marvel also they",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "841b30",
+"a": {
+"n": "841b30",
+"i": 20,
+"w": "and eat up the",
+"rule": "R7",
+"why": "from \"myriads\" own 3, earlier 6 (of jackdaws, frequently, to their country): moves to καὶ τὸν σῖτον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "841b30",
+"i": 20,
+"w": "and eat up the",
+"rule": "R7",
+"why": "from 11: own 3 (myriads, are, borne), earlier 6 (of jackdaws, frequently, to their country): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 20,
+"by": "R7",
+"rules_dot": 20,
+"links": 9,
+"now": 9
+},
+{
+"n": "842a1",
+"a": {
+"n": "842a1",
+"i": 60,
+"w": "if the jackdaws taste",
+"rule": "R3",
+"why": "31 + round(21/38 x 52)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842a1",
+"i": 60,
+"w": "if the jackdaws taste",
+"rule": "R3",
+"why": "21/38 of words 31-82",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 60,
+"by": "R3",
+"rules_dot": 63,
+"links": 61,
+"now": 59
+},
+{
+"n": "842a5",
+"a": {
+"n": "842a5",
+"i": 0,
+"w": "In the Thracian Chalcidice",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842a5",
+"i": 0,
+"w": "In the Thracian Chalcidice",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "842a10",
+"a": {
+"n": "842a10",
+"i": 53,
+"w": "die from hunger",
+"rule": "R1",
+"why": "τελευτῶσιν = die; own 1, earlier 2 (from hunger), but no own words follow: stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842a10",
+"i": 53,
+"w": "die from hunger",
+"rule": "R1",
+"why": "τελευτῶσιν = die; own 1, earlier 2 (from hunger), but nothing of the line follows: stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 46,
+"by": "R1",
+"rules_dot": 46,
+"links": 46,
+"now": 53
+},
+{
+"n": "842a15",
+"a": {
+"n": "842a15",
+"i": 0,
+"w": "Men say that",
+"rule": "R1",
+"why": "Φασὶ = men say",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842a15",
+"i": 0,
+"w": "Men say that in",
+"rule": "R1",
+"why": "Φασί = Men say",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 1,
+"now": 0
+},
+{
+"n": "842a20",
+"a": {
+"n": "842a20",
+"i": 60,
+"w": "it is said that",
+"rule": "R1",
+"why": "λέγεται = it is said",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842a20",
+"i": 60,
+"w": "it is said that",
+"rule": "R1",
+"why": "λέγεται = it is said",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 60,
+"by": "R1",
+"rules_dot": 60,
+"links": 60,
+"now": 60
+},
+{
+"n": "842a25",
+"a": {
+"n": "842a25",
+"i": 0,
+"w": "In Elis they relate",
+"rule": "R1",
+"why": "Ἐν Ἤλιδι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842a25",
+"i": 0,
+"w": "In Elis they relate",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "842a30",
+"a": {
+"n": "842a30",
+"i": 57,
+"w": "then, when they",
+"rule": "R7",
+"why": "θύρας = doors; own 1 (doors), earlier 3 (of the house): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842a30",
+"i": 57,
+"w": "then when they are",
+"rule": "R7",
+"why": "θύρας = doors; own 1 (doors), earlier 3 (of the house): moves to καὶ ἐπειδάν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 57,
+"by": "R7",
+"rules_dot": 57,
+"links": 53,
+"now": 57
+},
+{
+"n": "842a35",
+"a": {
+"n": "842a35",
+"i": 116,
+"w": "they say that amongst",
+"rule": "R1",
+"why": "φασι = they say; Moreover is the δέ of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842a35",
+"i": 116,
+"w": "they say that amongst",
+"rule": "R1",
+"why": "φασι = they say; Moreover is δέ of the line before; own 6, earlier 2 (there are): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 116,
+"by": "R1",
+"rules_dot": 116,
+"links": 116,
+"now": 82
+},
+{
+"n": "842b1",
+"a": {
+"n": "842b1",
+"i": 134,
+"w": "it through the market-place",
+"rule": "R3",
+"why": "13/23 of words 115-147",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842b1",
+"i": 134,
+"w": "it through the market-place",
+"rule": "R3",
+"why": "13/23 of words 115-147",
+"free": false,
+"objection": {
+"i": 127,
+"w": "snatch the meat from",
+"why": "the line's own ἁρπάζουσι τὰ κρέα = snatch the meat begins here; 'it' stands inside the phrase φερόντων"
+}
+},
+"gap": 0,
+"third": [
+"objection"
+],
+"stand": null,
+"rules": 134,
+"by": "R3",
+"rules_dot": 134,
+"links": 137,
+"now": 115
+},
+{
+"n": "842b3",
+"a": {
+"n": "842b3",
+"i": 0,
+"w": "It is said that",
+"rule": "R6",
+"why": "at Coronea; clause opens with this line's λέγεται",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842b3",
+"i": 0,
+"w": "It is said that",
+"rule": "R6",
+"why": "λέγεται = It is said, same line",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 4,
+"now": 0
+},
+{
+"n": "842b5",
+"a": {
+"n": "842b5",
+"i": 19,
+"w": "while the rest of",
+"rule": "R6",
+"why": "λοιπῆς = rest; while is the genitive absolute of this line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842b5",
+"i": 19,
+"w": "while the rest of",
+"rule": "R6",
+"why": "while = the participle ἐχούσης; own 1, earlier 1 (the): moves back",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 19,
+"by": "R6",
+"rules_dot": 19,
+"links": 21,
+"now": 19
+},
+{
+"n": "842b10",
+"a": {
+"n": "842b10",
+"i": 0,
+"w": "At Crannon in Thessaly",
+"rule": "R1",
+"why": "Ἐν Κράννωνι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842b10",
+"i": 0,
+"w": "At Crannon in Thessaly",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "842b14",
+"a": {
+"n": "842b14",
+"i": 0,
+"w": "In Apollonia, which lies",
+"rule": "R1",
+"why": "Ἐν Ἀπολλωνίᾳ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842b14",
+"i": 0,
+"w": "In Apollonia which lies",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "842b15",
+"a": {
+"n": "842b15",
+"i": 11,
+"w": "they say there is",
+"rule": "R7",
+"why": "χώρας = country; own 1, earlier 3 (of the Taulantii): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842b15",
+"i": 11,
+"w": "they say there is",
+"rule": "R7",
+"why": "χώρας = country; own 1, earlier 3 (of the Taulantii): moves to φασί",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 11,
+"by": "R7",
+"rules_dot": 11,
+"links": 7,
+"now": 11
+},
+{
+"n": "842b20",
+"a": {
+"n": "842b20",
+"i": 67,
+"w": "those who dwell",
+"rule": "R1",
+"why": "οἱ κατοικοῦντες; own 6, earlier 1 (assert): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842b20",
+"i": 67,
+"w": "those who dwell in",
+"rule": "R1",
+"why": "οἱ κατοικοῦντες = those who dwell; as is ὡς of the line before; own 6, earlier 1 (assert): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 67,
+"by": "R1",
+"rules_dot": 67,
+"links": 67,
+"now": 67
+},
+{
+"n": "842b25",
+"a": {
+"n": "842b25",
+"i": 123,
+"w": "Moreover, a fire burns",
+"rule": "R7",
+"why": "πήχεις τέσσαρας = four cubits; own 2, earlier 4 (distant from the fire): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842b25",
+"i": 123,
+"w": "Moreover a fire burns",
+"rule": "R7",
+"why": "πήχεις τέσσαρας = four cubits; own 2, earlier 4 (distant from the fire): moves to καίεται δέ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 123,
+"by": "R7",
+"rules_dot": 123,
+"links": 117,
+"now": 123
+},
+{
+"n": "842b27",
+"a": {
+"n": "842b27",
+"i": 0,
+"w": "It is said also",
+"rule": "R1",
+"why": "Λέγεται δὲ καί",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842b27",
+"i": 0,
+"w": "It is said also",
+"rule": "R1",
+"why": "Λέγεται = It is said",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "842b30",
+"a": {
+"n": "842b30",
+"i": 42,
+"w": "more; and, besides",
+"rule": "R2",
+"why": "πλείους = more; or is the καί of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842b30",
+"i": 42,
+"w": "more and besides that",
+"rule": "R2",
+"why": "πλείους = more; five or is the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 42,
+"by": "R1",
+"rules_dot": 42,
+"links": 42,
+"now": 43
+},
+{
+"n": "842b35",
+"a": {
+"n": "842b35",
+"i": 22,
+"w": "their horns contain",
+"rule": "R1",
+"why": "αὐτῶν = their; own 1, earlier 1 (horns): tie, stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "842b35",
+"i": 22,
+"w": "their horns contain twenty-four",
+"rule": "R1",
+"why": "αὐτῶν = their; own 1, earlier 1 (horns): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 21,
+"by": "R1",
+"rules_dot": 21,
+"links": 21,
+"now": 22
+},
+{
+"n": "843a1",
+"a": {
+"n": "843a1",
+"i": 0,
+"w": "Concerning the Sicilian Strait",
+"rule": "R3",
+"why": "0/17, sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "843a1",
+"i": 0,
+"w": "Concerning the Sicilian Strait",
+"rule": "R3",
+"why": "0/17, sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R3",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "843a5",
+"a": {
+"n": "843a5",
+"i": 41,
+"w": "that of Sicily",
+"rule": "R6",
+"why": "(τὸ) μὲν τῆς Σικελίας = that of Sicily, clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "843a5",
+"i": 41,
+"w": "that of Sicily and",
+"rule": "R6",
+"why": "τὸ μέν = that, clause start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 42,
+"by": "R1",
+"rules_dot": 42,
+"links": 42,
+"now": 41
+},
+{
+"n": "843a10",
+"a": {
+"n": "843a10",
+"i": 104,
+"w": "not resembling the rising",
+"rule": "R1",
+"why": "οὐχ ὅμοιον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "843a10",
+"i": 104,
+"w": "not resembling the rising",
+"rule": "R1",
+"why": "οὐχ ὅμοιον = not resembling",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 104,
+"by": "R1",
+"rules_dot": 104,
+"links": 104,
+"now": 104
+},
+{
+"n": "843a15",
+"a": {
+"n": "843a15",
+"i": 147,
+"w": "and unendurable for",
+"rule": "R6",
+"why": "ἀνυπομόνητον; and is this line's δέ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "843a15",
+"i": 147,
+"w": "and unendurable for the",
+"rule": "R1",
+"why": "ἀνυπομόνητον δέ = and unendurable",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 147,
+"by": "R1",
+"rules_dot": 147,
+"links": 147,
+"now": 148
+},
+{
+"n": "843a20",
+"a": {
+"n": "843a20",
+"i": 199,
+"w": "either of the two",
+"rule": "R1",
+"why": "ὁποτερονοῦν = either; on is the πρός of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "843a20",
+"i": 199,
+"w": "either of the two",
+"rule": "R1",
+"why": "ὁποτερονοῦν = either; on is πρός of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 199,
+"by": "R1",
+"rules_dot": 199,
+"links": 199,
+"now": 199
+},
+{
+"n": "843a25",
+"a": {
+"n": "843a25",
+"i": 252,
+"w": "for it appears",
+"rule": "R6",
+"why": "ποτὲ μέν = at one time; for is this line's γάρ, own 1, other 1 (appears; it supplied): moves back",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "843a25",
+"i": 252,
+"w": "for it appears at",
+"rule": "R6",
+"why": "γάρ = for; own 1, later 1 (appears): moves back to clause start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 255,
+"by": "R1",
+"rules_dot": 255,
+"links": 255,
+"now": 255
+},
+{
+"n": "843a30",
+"a": {
+"n": "843a30",
+"i": 311,
+"w": "the eddies are borne",
+"rule": "R6",
+"why": "δίνας = eddies; its article opens the clause",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "843a30",
+"i": 312,
+"w": "eddies are borne on",
+"rule": "R1",
+"why": "δίνας = eddies; its article ends the line before",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 311,
+"by": "R6",
+"rules_dot": 311,
+"links": 312,
+"now": 311
+},
+{
+"n": "843b1",
+"a": {
+"n": "843b1",
+"i": 0,
+"w": "Men say that",
+"rule": "R3",
+"why": "0/33, sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "843b1",
+"i": 0,
+"w": "Men say that while",
+"rule": "R3",
+"why": "0/33, sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1,
+"by": "R3",
+"rules_dot": 1,
+"links": 1,
+"now": 0
+},
+{
+"n": "843b5",
+"a": {
+"n": "843b5",
+"i": 45,
+"w": "the mother of Triptolemus",
+"rule": "R1",
+"why": "μητέρα; own 2, earlier 2 (of Triptolemus): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "843b5",
+"i": 45,
+"w": "the mother of Triptolemus",
+"rule": "R1",
+"why": "μητέρα = the mother; nothing of the line follows of Triptolemus",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 45,
+"by": "R1",
+"rules_dot": 45,
+"links": 45,
+"now": 45
+},
+{
+"n": "843b6",
+"a": {
+"n": "843b6",
+"i": 0,
+"w": "In one of the",
+"rule": "R1",
+"why": "Ἐν μιᾷ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "843b6",
+"i": 0,
+"w": "In one of the",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "843b10",
+"a": {
+"n": "843b10",
+"i": 51,
+"w": "But some state that",
+"rule": "R7",
+"why": "the tree received its name, own 5; earlier 9 (from the Phoenicians ... Syria): moves; But, the, themselves follow",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "843b10",
+"i": 51,
+"w": "But some state that",
+"rule": "R7",
+"why": "τὸ φυτὸν ἔλαβε = the tree received; own 5, earlier 9 (from the Phoenicians ... Syria): moves to ἀλλά",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 51,
+"by": "R7",
+"rules_dot": 51,
+"links": 37,
+"now": 36
+},
+{
+"n": "843b15",
+"a": {
+"n": "843b15",
+"i": 0,
+"w": "In what is called",
+"rule": "R1",
+"why": "Τῆς καλουμένης",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "843b15",
+"i": 0,
+"w": "In what is called",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "843b20",
+"a": {
+"n": "843b20",
+"i": 62,
+"w": "of their guest friends",
+"rule": "R1",
+"why": "τῶν ξένων; clause opens with the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "843b20",
+"i": 62,
+"w": "of their guest friends",
+"rule": "R1",
+"why": "τῶν ξένων = of their guest friends",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 62,
+"by": "R1",
+"rules_dot": 62,
+"links": 62,
+"now": 58
+},
+{
+"n": "843b25",
+"a": {
+"n": "843b25",
+"i": 128,
+"w": "found an explanation",
+"rule": "R4",
+"why": "ἀπὸ τῶν γνωριζομένων comes last; 3/15 of words 123-149",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "843b25",
+"i": 128,
+"w": "found an explanation of",
+"rule": "R4",
+"why": "ἀπὸ τῶν γνωριζομένων comes after the line's other English; 3/15 of words 123-149",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 128,
+"by": "R4",
+"rules_dot": 128,
+"links": 137,
+"now": 127
+},
+{
+"n": "843b30",
+"a": {
+"n": "843b30",
+"i": 180,
+"w": "But here my wife",
+"rule": "R6",
+"why": "τῇδε = here; But is this line's δέ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "843b30",
+"i": 180,
+"w": "But here my wife",
+"rule": "R1",
+"why": "τῇδε δέ = But here",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 180,
+"by": "R1",
+"rules_dot": 180,
+"links": 180,
+"now": 180
+},
+{
+"n": "844a1",
+"a": {
+"n": "844a1",
+"i": 210,
+"w": "With this inscription",
+"rule": "R3",
+"why": "0/20, sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844a1",
+"i": 210,
+"w": "With this inscription both",
+"rule": "R3",
+"why": "0/20, sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 210,
+"by": "R3",
+"rules_dot": 210,
+"links": 210,
+"now": 210
+},
+{
+"n": "844a5",
+"a": {
+"n": "844a5",
+"i": 255,
+"w": "of Erytheia to be",
+"rule": "R1",
+"why": "Ἐρυθείας = of Erytheia; no own words follow",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844a5",
+"i": 255,
+"w": "of Erytheia to be",
+"rule": "R1",
+"why": "Ἐρυθείας = of Erytheia",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 256,
+"by": "R1",
+"rules_dot": 256,
+"links": 256,
+"now": 256
+},
+{
+"n": "844a6",
+"a": {
+"n": "844a6",
+"i": 0,
+"w": "In the city called",
+"rule": "R1",
+"why": "ἐν Ἰτύκῃ τῇ καλουμένῃ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844a6",
+"i": 0,
+"w": "In the city called",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "844a10",
+"a": {
+"n": "844a10",
+"i": 43,
+"w": "two hundred and eighty-seven",
+"rule": "R4",
+"why": "αὐτῆς τῆς Καρχηδόνος comes last; 35/68 of words 0-83",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844a10",
+"i": 43,
+"w": "two hundred and eighty-seven",
+"rule": "R4",
+"why": "before Carthage itself comes after the line's number of years; 35/68 of words 0-83",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 43,
+"by": "R4",
+"rules_dot": 42,
+"links": 49,
+"now": 43
+},
+{
+"n": "844a15",
+"a": {
+"n": "844a15",
+"i": 93,
+"w": "and becomes like",
+"rule": "R1",
+"why": "καὶ γίνεσθαι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844a15",
+"i": 93,
+"w": "and becomes like Parian",
+"rule": "R1",
+"why": "καὶ γίνεσθαι = and becomes",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 93,
+"by": "R1",
+"rules_dot": 93,
+"links": 93,
+"now": 93
+},
+{
+"n": "844a17",
+"a": {
+"n": "844a17",
+"i": 4,
+"w": "those of the Phoenicians",
+"rule": "R1",
+"why": "Τοὺς πρώτους τῶν Φοινίκων; It is said is the next line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844a17",
+"i": 4,
+"w": "those of the Phoenicians",
+"rule": "R1",
+"why": "τοὺς πρώτους τῶν Φοινίκων = those of the Phoenicians; It is said is the next line's λέγεται",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 4,
+"by": "R1",
+"rules_dot": 4,
+"links": 4,
+"now": 0
+},
+{
+"n": "844a20",
+"a": {
+"n": "844a20",
+"i": 42,
+"w": "able to keep",
+"rule": "R1",
+"why": "ἔχειν δύνασθαι; no longer is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844a20",
+"i": 42,
+"w": "able to keep or",
+"rule": "R1",
+"why": "δύνασθαι ἔχειν = able to keep; no longer is the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 42,
+"by": "R7",
+"rules_dot": 42,
+"links": 39,
+"now": 37
+},
+{
+"n": "844a24",
+"a": {
+"n": "844a24",
+"i": 0,
+"w": "They say that",
+"rule": "R1",
+"why": "Λέγουσι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844a24",
+"i": 0,
+"w": "They say that the",
+"rule": "R1",
+"why": "Λέγουσι = They say",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "844a25",
+"a": {
+"n": "844a25",
+"i": 9,
+"w": "called Gades, when they",
+"rule": "R1",
+"why": "καλούμενα = called; own 1, earlier 1 (Gades): tie, stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844a25",
+"i": 9,
+"w": "called Gades when they",
+"rule": "R2",
+"why": "καλούμενα = called; own 1, earlier 1 (Gades): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 9,
+"by": "R1",
+"rules_dot": 9,
+"links": 9,
+"now": 11
+},
+{
+"n": "844a30",
+"a": {
+"n": "844a30",
+"i": 71,
+"w": "of a size and",
+"rule": "R1",
+"why": "μεγέθεσιν = of a size",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844a30",
+"i": 71,
+"w": "of a size and",
+"rule": "R1",
+"why": "μεγέθεσιν = of a size",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 71,
+"by": "R6",
+"rules_dot": 71,
+"links": 72,
+"now": 71
+},
+{
+"n": "844a35",
+"a": {
+"n": "844a35",
+"i": 0,
+"w": "In the district of",
+"rule": "R1",
+"why": "Ἐν τῇ Πηδασίᾳ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844a35",
+"i": 0,
+"w": "In the district of",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "844b1",
+"a": {
+"n": "844b1",
+"i": 16,
+"w": "which they send in",
+"rule": "R3",
+"why": "9/20 of words 0-34",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844b1",
+"i": 16,
+"w": "which they send in",
+"rule": "R3",
+"why": "9/20 of words 0-34",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 16,
+"by": "R3",
+"rules_dot": 16,
+"links": 15,
+"now": 82
+},
+{
+"n": "844b5",
+"a": {
+"n": "844b5",
+"i": 71,
+"w": "with a rope",
+"rule": "R1",
+"why": "σχοινίῳ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844b5",
+"i": 71,
+"w": "with a rope advances",
+"rule": "R1",
+"why": "σχοινίῳ = with a rope",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 71,
+"by": "R1",
+"rules_dot": 71,
+"links": 71,
+"now": 105
+},
+{
+"n": "844b9",
+"a": {
+"n": "844b9",
+"i": 0,
+"w": "In the country of",
+"rule": "R1",
+"why": "Ἐν Ἰλλυριοῖς",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844b9",
+"i": 0,
+"w": "In the country of",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "844b10",
+"a": {
+"n": "844b10",
+"i": 11,
+"w": "the boundaries separating them",
+"rule": "R1",
+"why": "τὰ μεθόρια; near is the παρά of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844b10",
+"i": 11,
+"w": "the boundaries separating them",
+"rule": "R1",
+"why": "τὰ μεθόρια = the boundaries; near is παρά of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 10,
+"by": "R6",
+"rules_dot": 10,
+"links": 11,
+"now": 11
+},
+{
+"n": "844b15",
+"a": {
+"n": "844b15",
+"i": 71,
+"w": "after they have done",
+"rule": "R1",
+"why": "τοῦτο ποιησάντων αὐτῶν; own 5, earlier 5 (for five or six days): tie, stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844b15",
+"i": 71,
+"w": "after they have done",
+"rule": "R1",
+"why": "τοῦτο ποιησάντων = after they have done this; own 5, earlier 5 (for five or six days): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 71,
+"by": "R1",
+"rules_dot": 71,
+"links": 71,
+"now": 71
+},
+{
+"n": "844b20",
+"a": {
+"n": "844b20",
+"i": 132,
+"w": "for they supply them",
+"rule": "R6",
+"why": "ἁλίζουσι; for is this line's γάρ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844b20",
+"i": 132,
+"w": "for they supply them",
+"rule": "R1",
+"why": "ἁλίζουσι γάρ = for they supply with salt",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 132,
+"by": "R1",
+"rules_dot": 132,
+"links": 132,
+"now": 132
+},
+{
+"n": "844b23",
+"a": {
+"n": "844b23",
+"i": 0,
+"w": "In Argos they say",
+"rule": "R1",
+"why": "Ἐν Ἄργει",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844b23",
+"i": 0,
+"w": "In Argos they say",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "844b25",
+"a": {
+"n": "844b25",
+"i": 23,
+"w": "it attacks him",
+"rule": "R2",
+"why": "ἀνθίσταται αὐτῷ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844b25",
+"i": 23,
+"w": "it attacks him and",
+"rule": "R1",
+"why": "ἀνθίσταται = it attacks",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 23,
+"by": "R1",
+"rules_dot": 23,
+"links": 23,
+"now": 23
+},
+{
+"n": "844b30",
+"a": {
+"n": "844b30",
+"i": 85,
+"w": "the locust approaches",
+"rule": "R1",
+"why": "ἡ ἀκρίς is the earliest of the line's opening words; own 2, earlier 1 (approaches): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844b30",
+"i": 85,
+"w": "the locust approaches and",
+"rule": "R1",
+"why": "ἡ ἀκρίς = the locust, earliest of the opening words; own 2, earlier 1 (approaches): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 85,
+"by": "R1",
+"rules_dot": 85,
+"links": 85,
+"now": 91
+},
+{
+"n": "844b32",
+"a": {
+"n": "844b32",
+"i": 0,
+"w": "They say that the",
+"rule": "R6",
+"why": "the wasps in Naxos; clause opens with this line's φασιν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844b32",
+"i": 0,
+"w": "They say that the",
+"rule": "R6",
+"why": "φασιν = They say, same line",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 3,
+"now": 0
+},
+{
+"n": "844b35",
+"a": {
+"n": "844b35",
+"i": 44,
+"w": "than that of the",
+"rule": "R7",
+"why": "φαίνεσθαι = seems; own 1, earlier 2 (more dangerous): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "844b35",
+"i": 44,
+"w": "than that of the",
+"rule": "R7",
+"why": "φαίνεσθαι = seems; own 1, earlier 2 (more dangerous): moves to τῆς πληγῆς",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 44,
+"by": "R7",
+"rules_dot": 44,
+"links": 41,
+"now": 41
+},
+{
+"n": "845a1",
+"a": {
+"n": "845a1",
+"i": 0,
+"w": "They say that the",
+"rule": "R3",
+"why": "0/11, sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845a1",
+"i": 0,
+"w": "They say that the",
+"rule": "R3",
+"why": "0/11, sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R3",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "845a5",
+"a": {
+"n": "845a5",
+"i": 55,
+"w": "they pour human blood",
+"rule": "R6",
+"why": "ἀνθρώπου αἷμα; clause opens with this line's ἐγχέοντες",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845a5",
+"i": 55,
+"w": "they pour human blood",
+"rule": "R6",
+"why": "ἐγχέοντες = they pour, same line, opens the clause",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 55,
+"by": "R6",
+"rules_dot": 55,
+"links": 57,
+"now": 55
+},
+{
+"n": "845a10",
+"a": {
+"n": "845a10",
+"i": 0,
+"w": "At Curium in Cyprus",
+"rule": "R1",
+"why": "Ἐν Κουρίῳ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845a10",
+"i": 0,
+"w": "At Curium in Cyprus",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "845a15",
+"a": {
+"n": "845a15",
+"i": 0,
+"w": "In Ceos they say",
+"rule": "R1",
+"why": "Ἐν Κέῳ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845a15",
+"i": 0,
+"w": "In Ceos they say",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "845a17",
+"a": {
+"n": "845a17",
+"i": 0,
+"w": "In Mysia they say",
+"rule": "R1",
+"why": "Ἐν Μυσίᾳ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845a17",
+"i": 0,
+"w": "In Mysia they say",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "845a20",
+"a": {
+"n": "845a20",
+"i": 37,
+"w": "and render them unfit",
+"rule": "R6",
+"why": "ἀβρώτους ποιεῖν; and is this line's τε",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845a20",
+"i": 37,
+"w": "and render them unfit",
+"rule": "R1",
+"why": "τε ποιεῖν ἀβρώτους = and render them unfit for food",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 37,
+"by": "R1",
+"rules_dot": 37,
+"links": 37,
+"now": 43
+},
+{
+"n": "845a24",
+"a": {
+"n": "845a24",
+"i": 0,
+"w": "In Arabia they say",
+"rule": "R1",
+"why": "Ἐν τῇ Ἀραβίᾳ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845a24",
+"i": 0,
+"w": "In Arabia they say",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "845a25",
+"a": {
+"n": "845a25",
+"i": 12,
+"w": "when it sees",
+"rule": "R1",
+"why": "ἐπειδὰν προΐδῃ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845a25",
+"i": 12,
+"w": "when it sees some",
+"rule": "R1",
+"why": "ἐπειδὰν προΐδῃ = when it sees",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 12,
+"by": "R1",
+"rules_dot": 12,
+"links": 12,
+"now": 12
+},
+{
+"n": "845a28",
+"a": {
+"n": "845a28",
+"i": 0,
+"w": "In Syria they say",
+"rule": "R1",
+"why": "Κατὰ Συρίαν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845a28",
+"i": 0,
+"w": "In Syria they say",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "845a30",
+"a": {
+"n": "845a30",
+"i": 25,
+"w": "He does not indeed",
+"rule": "R7",
+"why": "φάγῃ = he eats; own 2, earlier 3 (any of it): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845a30",
+"i": 25,
+"w": "He does not indeed",
+"rule": "R7",
+"why": "φάγῃ = he eats; own 2, earlier 3 (any of it): moves to ἑκὼν μὲν οὖν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 25,
+"by": "R7",
+"rules_dot": 25,
+"links": 20,
+"now": 25
+},
+{
+"n": "845a35",
+"a": {
+"n": "845a35",
+"i": 0,
+"w": "It is said also",
+"rule": "R1",
+"why": "Λέγεται καί",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845a35",
+"i": 0,
+"w": "It is said also",
+"rule": "R1",
+"why": "Λέγεται = It is said",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "845b1",
+"a": {
+"n": "845b1",
+"i": 13,
+"w": "any one anoints them",
+"rule": "R3",
+"why": "9/19 of words 0-26",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845b1",
+"i": 13,
+"w": "any one anoints them",
+"rule": "R3",
+"why": "9/19 of words 0-26",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 13,
+"by": "R3",
+"rules_dot": 13,
+"links": 6,
+"now": null
+},
+{
+"n": "845b4",
+"a": {
+"n": "845b4",
+"i": 0,
+"w": "They say that both",
+"rule": "R6",
+"why": "both in Sicily; clause opens with this line's φασι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845b4",
+"i": 0,
+"w": "They say that both",
+"rule": "R6",
+"why": "φασι = They say, same line",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 2,
+"now": 0
+},
+{
+"n": "845b5",
+"a": {
+"n": "845b5",
+"i": 10,
+"w": "have a deadly bite",
+"rule": "R1",
+"why": "θανάσιμον ἔχειν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845b5",
+"i": 10,
+"w": "have a deadly bite",
+"rule": "R1",
+"why": "θανάσιμον ἔχειν = have a deadly bite",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 10,
+"by": "R1",
+"rules_dot": 10,
+"links": 10,
+"now": 10
+},
+{
+"n": "845b10",
+"a": {
+"n": "845b10",
+"i": 28,
+"w": "great injury to strangers",
+"rule": "R2",
+"why": "σφόδρα = great; own 1, earlier 3, but no own words follow: stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845b10",
+"i": 28,
+"w": "great injury to strangers",
+"rule": "R1",
+"why": "σφόδρα = great; own 1, earlier 3, but nothing of the line follows in the chapter: stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 28,
+"by": "R1",
+"rules_dot": 28,
+"links": 28,
+"now": 32
+},
+{
+"n": "845b15",
+"a": {
+"n": "845b15",
+"i": 58,
+"w": "but do not spare",
+"rule": "R6",
+"why": "μὴ ἀπέχεσθαι; but is this line's δέ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845b15",
+"i": 58,
+"w": "but do not spare",
+"rule": "R1",
+"why": "τῶν δέ = but",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 58,
+"by": "R1",
+"rules_dot": 58,
+"links": 58,
+"now": 58
+},
+{
+"n": "845b16",
+"a": {
+"n": "845b16",
+"i": 0,
+"w": "In Thessaly they say",
+"rule": "R1",
+"why": "Ἐν Θεσσαλίᾳ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845b16",
+"i": 0,
+"w": "In Thessaly they say",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "845b20",
+"a": {
+"n": "845b20",
+"i": 44,
+"w": "all the other wild",
+"rule": "R2",
+"why": "πάντα θηρία; own 3, earlier 3 (the other, flee): tie, stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845b20",
+"i": 44,
+"w": "all the other wild",
+"rule": "R2",
+"why": "πάντα = all; own 3 (all, wild beasts), earlier 3 (the other, flee): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 44,
+"by": "R1",
+"rules_dot": 44,
+"links": 44,
+"now": 50
+},
+{
+"n": "845b25",
+"a": {
+"n": "845b25",
+"i": 106,
+"w": "the hissing of the",
+"rule": "R1",
+"why": "τὴν φωνήν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845b25",
+"i": 106,
+"w": "the hissing of the",
+"rule": "R1",
+"why": "τὴν φωνήν = the hissing",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 106,
+"by": "R1",
+"rules_dot": 106,
+"links": 106,
+"now": 106
+},
+{
+"n": "845b30",
+"a": {
+"n": "845b30",
+"i": 178,
+"w": "whereas if she used",
+"rule": "R7",
+"why": "ἐκεῖνος = he; own 1, earlier 2 (should perish): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845b30",
+"i": 178,
+"w": "whereas if she used",
+"rule": "R7",
+"why": "ἐκεῖνος = he; own 1, earlier 2 (should perish): moves to ἐὰν δέ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 178,
+"by": "R7",
+"rules_dot": 178,
+"links": 175,
+"now": 178
+},
+{
+"n": "845b33",
+"a": {
+"n": "845b33",
+"i": 0,
+"w": "It is said that",
+"rule": "R1",
+"why": "Λέγεται",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845b33",
+"i": 0,
+"w": "It is said that",
+"rule": "R1",
+"why": "Λέγεται = It is said",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "845b35",
+"a": {
+"n": "845b35",
+"i": 21,
+"w": "cold, but boils up",
+"rule": "R1",
+"why": "ψυχρά; very is the πάνυ of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "845b35",
+"i": 21,
+"w": "cold but boils up",
+"rule": "R2",
+"why": "ψυχρά = cold; very is πάνυ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 21,
+"by": "R1",
+"rules_dot": 21,
+"links": 21,
+"now": 21
+},
+{
+"n": "846a1",
+"a": {
+"n": "846a1",
+"i": 30,
+"w": "sweet and propitious",
+"rule": "R3",
+"why": "2/13 of words 27-47",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846a1",
+"i": 30,
+"w": "sweet and propitious to",
+"rule": "R3",
+"why": "2/13 of words 27-47",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 30,
+"by": "R3",
+"rules_dot": 30,
+"links": 30,
+"now": 27
+},
+{
+"n": "846a5",
+"a": {
+"n": "846a5",
+"i": 84,
+"w": "beside the water",
+"rule": "R1",
+"why": "πρὸς τῷ ὕδατι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846a5",
+"i": 84,
+"w": "beside the water confessing",
+"rule": "R1",
+"why": "πρὸς τῷ ὕδατι = beside the water",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 84,
+"by": "R1",
+"rules_dot": 84,
+"links": 84,
+"now": 84
+},
+{
+"n": "846a9",
+"a": {
+"n": "846a9",
+"i": 0,
+"w": "When the craters in",
+"rule": "R1",
+"why": "Τῶν ἐν Αἴτνῃ κρατήρων",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846a9",
+"i": 0,
+"w": "When the craters in",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "846a10",
+"a": {
+"n": "846a10",
+"i": 11,
+"w": "was carried hither and",
+"rule": "R1",
+"why": "φερομένων = was carried; lava is supplied, and is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846a10",
+"i": 11,
+"w": "was carried hither and",
+"rule": "R1",
+"why": "φερομένων = was carried, earliest of the opening words; own 5, earlier 1 (over): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 12,
+"by": "R1",
+"rules_dot": 12,
+"links": 12,
+"now": 9
+},
+{
+"n": "846a15",
+"a": {
+"n": "846a15",
+"i": 78,
+"w": "in this direction",
+"rule": "R1",
+"why": "ἔνθα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846a15",
+"i": 78,
+"w": "in this direction another",
+"rule": "R1",
+"why": "ἔνθα = in this direction",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 78,
+"by": "R1",
+"rules_dot": 78,
+"links": 78,
+"now": 84
+},
+{
+"n": "846a17",
+"a": {
+"n": "846a17",
+"i": 0,
+"w": "It is said that",
+"rule": "R1",
+"why": "Λέγεται",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846a17",
+"i": 0,
+"w": "It is said that",
+"rule": "R1",
+"why": "Λέγεται = It is said",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "846a20",
+"a": {
+"n": "846a20",
+"i": 27,
+"w": "by an imperceptible artifice",
+"rule": "R1",
+"why": "διά τινος ἀφανοῦς; own 4, earlier 3 (with the statue): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846a20",
+"i": 27,
+"w": "by an imperceptible artifice",
+"rule": "R1",
+"why": "διά τινος = by an; own 4, earlier 3 (with the statue): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 27,
+"by": "R1",
+"rules_dot": 27,
+"links": 27,
+"now": 27
+},
+{
+"n": "846a25",
+"a": {
+"n": "846a25",
+"i": 0,
+"w": "Men say that",
+"rule": "R1",
+"why": "Φασί",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846a25",
+"i": 0,
+"w": "Men say that the",
+"rule": "R1",
+"why": "Φασί = Men say",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 1,
+"now": 0
+},
+{
+"n": "846a28",
+"a": {
+"n": "846a28",
+"i": 0,
+"w": "In the river Phasis",
+"rule": "R1",
+"why": "Ἐν τῷ Φάσιδι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846a28",
+"i": 0,
+"w": "In the river Phasis",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "846a30",
+"a": {
+"n": "846a30",
+"i": 18,
+"w": "and throw round",
+"rule": "R6",
+"why": "ῥίπτουσι = throw; and is supplied for the participle",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846a30",
+"i": 18,
+"w": "and throw round the",
+"rule": "R6",
+"why": "ῥίπτουσι = throw; clause opens with a supplied and",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 19,
+"by": "R1",
+"rules_dot": 19,
+"links": 19,
+"now": 18
+},
+{
+"n": "846a35",
+"a": {
+"n": "846a35",
+"i": 10,
+"w": "resembling chick-pea",
+"rule": "R1",
+"why": "παραπλησίαν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846a35",
+"i": 10,
+"w": "resembling chick-pea and that",
+"rule": "R1",
+"why": "παραπλησίαν = resembling",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 10,
+"by": "R1",
+"rules_dot": 10,
+"links": 10,
+"now": 10
+},
+{
+"n": "846a38",
+"a": {
+"n": "846a38",
+"i": 0,
+"w": "In Libya there is",
+"rule": "R1",
+"why": "Περὶ Λιβύην",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846a38",
+"i": 0,
+"w": "In Libya there is",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "846b1",
+"a": {
+"n": "846b1",
+"i": 11,
+"w": "that ripens some of",
+"rule": "R3",
+"why": "8/25 of words 0-32",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846b1",
+"i": 11,
+"w": "that ripens some of",
+"rule": "R3",
+"why": "8/25 of words 0-32",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 11,
+"by": "R3",
+"rules_dot": 11,
+"links": 11,
+"now": null
+},
+{
+"n": "846b3",
+"a": {
+"n": "846b3",
+"i": 0,
+"w": "On Mount Sipylus",
+"rule": "R1",
+"why": "Περὶ τὸ Σίπυλον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846b3",
+"i": 0,
+"w": "On Mount Sipylus they",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "846b5",
+"a": {
+"n": "846b5",
+"i": 25,
+"w": "of the Mother of",
+"rule": "R1",
+"why": "τῆς μητρός",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846b5",
+"i": 25,
+"w": "of the Mother of",
+"rule": "R1",
+"why": "τῆς μητρός = of the Mother",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 25,
+"by": "R1",
+"rules_dot": 25,
+"links": 25,
+"now": 22
+},
+{
+"n": "846b10",
+"a": {
+"n": "846b10",
+"i": 0,
+"w": "Othrys is a mountain",
+"rule": "R1",
+"why": "Ὄθρυς ὄρος",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846b10",
+"i": 0,
+"w": "Othrys is a mountain",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "846b15",
+"a": {
+"n": "846b15",
+"i": 57,
+"w": "become like these",
+"rule": "R2",
+"why": "ἐξομοιοῦνται",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846b15",
+"i": 57,
+"w": "become like these in",
+"rule": "R1",
+"why": "ἐξομοιοῦνται = become like; own 2, earlier 1 (these): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 57,
+"by": "R1",
+"rules_dot": 57,
+"links": 57,
+"now": 57
+},
+{
+"n": "846b18",
+"a": {
+"n": "846b18",
+"i": 0,
+"w": "When the dark-coloured adder",
+"rule": "R1",
+"why": "Τοῦ περκνοῦ ἔχεως",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846b18",
+"i": 0,
+"w": "When the dark-coloured adder",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "846b20",
+"a": {
+"n": "846b20",
+"i": 23,
+"w": "young ones, as though",
+"rule": "R1",
+"why": "τέκνα; her is the τά of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846b20",
+"i": 23,
+"w": "young ones as though",
+"rule": "R1",
+"why": "τέκνα = young ones; her is τά of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 23,
+"by": "R1",
+"rules_dot": 23,
+"links": 23,
+"now": 23
+},
+{
+"n": "846b25",
+"a": {
+"n": "846b25",
+"i": 40,
+"w": "it is applied to",
+"rule": "R1",
+"why": "προστεθῆναι; as soon as is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846b25",
+"i": 40,
+"w": "it is applied to",
+"rule": "R1",
+"why": "προστεθῆναι = it is applied",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 37,
+"by": "R6",
+"rules_dot": 37,
+"links": 41,
+"now": 49
+},
+{
+"n": "846b29",
+"a": {
+"n": "846b29",
+"i": 0,
+"w": "The rivers Rhine and",
+"rule": "R1",
+"why": "Ῥῆνος καὶ Ἴστρος",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846b29",
+"i": 0,
+"w": "The rivers Rhine and",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 2,
+"now": 0
+},
+{
+"n": "846b30",
+"a": {
+"n": "846b30",
+"i": 9,
+"w": "one passing the Germans",
+"rule": "R6",
+"why": "Γερμανούς; (ὁ) μέν = one and παραμείβων = passing open the clause",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846b30",
+"i": 9,
+"w": "one passing the Germans",
+"rule": "R6",
+"why": "ὁ μέν = one; passing the Germans is this line's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 11,
+"by": "R1",
+"rules_dot": 11,
+"links": 11,
+"now": 9
+},
+{
+"n": "846b33",
+"a": {
+"n": "846b33",
+"i": 0,
+"w": "Near the city of",
+"rule": "R1",
+"why": "Περὶ τὴν Θούριον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846b33",
+"i": 0,
+"w": "Near the city of",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "846b35",
+"a": {
+"n": "846b35",
+"i": 25,
+"w": "it to be timorous",
+"rule": "R1",
+"why": "αὐτοῦ = it; of is the ἀπ' of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "846b35",
+"i": 25,
+"w": "it to be timorous",
+"rule": "R1",
+"why": "αὐτοῦ = it; of is ἀπ' of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 25,
+"by": "R1",
+"rules_dot": 25,
+"links": 25,
+"now": 24
+},
+{
+"n": "847a1",
+"a": {
+"n": "847a1",
+"i": 0,
+"w": "Near the river Lycormas",
+"rule": "R3",
+"why": "0/11, sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "847a1",
+"i": 0,
+"w": "Near the river Lycormas",
+"rule": "R3",
+"why": "0/11, sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R3",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "847a5",
+"a": {
+"n": "847a5",
+"i": 0,
+"w": "On Mount Berecynthius",
+"rule": "R1",
+"why": "Ἐν ὄρει",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "847a5",
+"i": 0,
+"w": "On Mount Berecynthius it",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "847a10",
+"a": {
+"n": "847a10",
+"i": 30,
+"w": "who have not yet",
+"rule": "R1",
+"why": "τῶν μή",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "847a10",
+"i": 30,
+"w": "who have not yet",
+"rule": "R1",
+"why": "τῶν μή = who have not",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 30,
+"by": "R1",
+"rules_dot": 30,
+"links": 30,
+"now": 31
+},
+{
+"n": "847b1",
+"a": {
+"n": "847b1",
+"i": 0,
+"w": "On the altar of",
+"rule": "R3",
+"why": "0/12, sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "847b1",
+"i": 0,
+"w": "On the altar of",
+"rule": "R3",
+"why": "0/12, sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R3",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "847b5",
+"a": {
+"n": "847b5",
+"i": 0,
+"w": "They say that elephants",
+"rule": "R1",
+"why": "φασι is among the first three words",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "847b5",
+"i": 0,
+"w": "They say that elephants",
+"rule": "R6",
+"why": "φασι = They say, same line",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "847b7",
+"a": {
+"n": "847b7",
+"i": 3,
+"w": "Demaratus, the pupil",
+"rule": "R1",
+"why": "Δημάρατον; They say is the next line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "847b7",
+"i": 3,
+"w": "Demaratus the pupil of",
+"rule": "R1",
+"why": "Δημάρατον; They say is the next line's φασιν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3,
+"by": "R1",
+"rules_dot": 3,
+"links": 3,
+"now": 0
+},
+{
+"n": "847b10",
+"a": {
+"n": "847b10",
+"i": 34,
+"w": "during that time he",
+"rule": "R1",
+"why": "τὸν χρόνον = during ... time; own 2, earlier 1 (that): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "847b10",
+"i": 36,
+"w": "time he had lived",
+"rule": "R1",
+"why": "τὸν χρόνον = time; that is ἐκεῖνον of the line before",
+"free": false,
+"objection": null
+},
+"gap": 2,
+"third": [],
+"stand": null,
+"rules": 35,
+"by": "R1",
+"rules_dot": 35,
+"links": 35,
+"now": 34
+}
+]

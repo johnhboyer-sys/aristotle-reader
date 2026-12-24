@@ -1,0 +1,267 @@
+[
+ {
+  "n": "830a15",
+  "i": 121,
+  "w": "are very black and",
+  "rule": "R1",
+  "why": "R7: own 2 (are very), earlier 1 (black): stays; R6: clause opens with 'and' = καί of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "831b15",
+  "i": 9,
+  "w": "are born white which",
+  "rule": "R1",
+  "why": "R7: own 2 (are born), earlier 1 (white): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "833a5",
+  "i": 46,
+  "w": "not in elevated places",
+  "rule": "R2",
+  "why": "R7: own 3 (not in elevated), earlier 1 (places = τόποις): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "833b30",
+  "i": 89,
+  "w": "it were not burnt",
+  "rule": "R1",
+  "why": "R7: own 2 (it were, of ἐκαίετο), earlier 1 (not = μή): stays; 'in' goes with furnace",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "834a5",
+  "i": 50,
+  "w": "one could not otherwise",
+  "rule": "R1",
+  "why": "R7: own 3 (one could not), earlier 1 (otherwise = ἄλλως): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "834a20",
+  "i": 94,
+  "w": "a severe penalty is",
+  "rule": "R1",
+  "why": "μεγάλη = severe, stepped back over 'a'. R7: from 'severe' own 1, earlier 1 (penalty): a tie, stays; R6: 'and' is the line before's",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "834a30",
+  "i": 73,
+  "w": "had been turned to",
+  "rule": "R7",
+  "why": "own 1 (liquid), earlier 3 (it might be = οὗ τινὸς ἔτυχον): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "834a35",
+  "i": 9,
+  "w": "one hundred and twenty",
+  "rule": "R1",
+  "why": "R7: own 5 (one hundred and twenty stadia), earlier 3 (distant from Cius): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "834b15",
+  "i": 107,
+  "w": "and disappears while the",
+  "rule": "R7",
+  "why": "own 3 (they say that), earlier 4 (the tablet grows heavy): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "835a35",
+  "i": 20,
+  "w": "the swine have solid",
+  "rule": "R7",
+  "why": "R1 is 'country' ('in the' = ἐν τῇ of the line before); own 1 (country), earlier 3 (of the Emathiotae): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "836a5",
+  "i": 89,
+  "w": "and that having been",
+  "rule": "R7",
+  "why": "own 8 (that Aulus the Peucestian and Gaius were detected), earlier 9 or 10 (when about to administer this poison to Cleonymus the Spartan): moves",
+  "settled": true,
+  "better": {
+   "i": 71,
+   "w": "that Aulus the Peucestian",
+   "why": "the line opens with the name Aulus and most of it is there; the rule's word is 18 words on, and the count is close"
+  }
+ },
+ {
+  "n": "836b20",
+  "i": 78,
+  "w": "there is an invisible",
+  "rule": "R1",
+  "why": "R7: own 2 (there is; 'an' goes with passage), earlier 1 (invisible = ἀσυμφανής): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "836b25",
+  "i": 132,
+  "w": "the wheat-fruit appeared first",
+  "rule": "R2",
+  "why": "R7: own 3 (the wheat-fruit appeared), earlier 3 (first among themselves): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "837a5",
+  "i": 103,
+  "w": "get possession of the",
+  "rule": "R7",
+  "why": "own 2 (the island), earlier 3 (in their time = ἐπ' αὐτῶν): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "837b20",
+  "i": 10,
+  "w": "the women bring forth",
+  "rule": "R7",
+  "why": "own 3 (that there is), earlier 5 (also this peculiarity amongst them): moves; R5 fails, only 5 words between",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "838a20",
+  "i": 55,
+  "w": "and sold it to",
+  "rule": "R7",
+  "why": "R1 is 'Elder' ('the' = τόν of the line before); own 1 (Elder), earlier 2 (obtained possession): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "838b15",
+  "i": 26,
+  "w": "It is said that",
+  "rule": "R7",
+  "why": "own 1 (carved), earlier 3 (in remarkable proportions): moves to the new sentence",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "839a15",
+  "i": 27,
+  "w": "not less than three",
+  "rule": "R7",
+  "why": "own 1 (round = κύκλῳ), earlier 2 (about it = περὶ αὐτήν): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "839b25",
+  "i": 193,
+  "w": "say that they received",
+  "rule": "R1",
+  "why": "R7: own 2 (say that), earlier 1 (they = ταύτας): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "841b10",
+  "i": 8,
+  "w": "a little fountain from",
+  "rule": "R1",
+  "why": "R7: own 2 (a little = τι μικρόν), earlier 1 (fountain): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "842a30",
+  "i": 57,
+  "w": "then when they are",
+  "rule": "R7",
+  "why": "own 1 (doors), earlier 3 (of the house): moves to the new clause",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "842b15",
+  "i": 11,
+  "w": "they say there is",
+  "rule": "R7",
+  "why": "own 1 (country), earlier 3 (of the Taulantii): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "842b25",
+  "i": 123,
+  "w": "Moreover a fire burns",
+  "rule": "R7",
+  "why": "own 2 (four cubits), earlier 4 (distant from the fire): moves to the new sentence",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "844b15",
+  "i": 71,
+  "w": "after they have done",
+  "rule": "R1",
+  "why": "R7: own 5 (after they have done this), earlier 5 (for five or six days): a tie, stays; R6: 'And' = καί of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "844b35",
+  "i": 44,
+  "w": "than that of the",
+  "rule": "R7",
+  "why": "own 1 (seems), earlier 2 (more dangerous = χαλεπωτέραν): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "845a30",
+  "i": 25,
+  "w": "He does not indeed",
+  "rule": "R7",
+  "why": "own 2 (he eats), earlier 3 (any of it = αὐτοῦ): moves to the new sentence",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "845b20",
+  "i": 44,
+  "w": "all the other wild",
+  "rule": "R2",
+  "why": "R7: own 3 (all wild beasts), earlier 3 (the other = τἆλλα, flee): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "845b30",
+  "i": 178,
+  "w": "whereas if she used",
+  "rule": "R7",
+  "why": "own 1 (he), earlier 2 (should perish): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "846a20",
+  "i": 27,
+  "w": "by an imperceptible artifice",
+  "rule": "R1",
+  "why": "R7: own 4 (by an imperceptible artifice), earlier 3 (with the statue): stays",
+  "settled": true,
+  "better": null
+ }
+]

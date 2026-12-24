@@ -1,0 +1,56 @@
+[
+ {
+  "n": "832b25",
+  "i": 46,
+  "w": "he never lost it",
+  "rule": "R2",
+  "why": "R7: own 1 (he), earlier 1 (never = οὐδέποτε): a tie, stays; nor would three own words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "834a15",
+  "i": 41,
+  "w": "branches like those of",
+  "rule": "R1",
+  "why": "R6: own 1 (and = τε), other 3 (it sends forth = ἀφίησι): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "835a5",
+  "i": 63,
+  "w": "this that no one",
+  "rule": "R1",
+  "why": "R6: own 1 (And = δέ), other 2 (a proof), 'is' supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "843a25",
+  "i": 255,
+  "w": "at one time dark",
+  "rule": "R1",
+  "why": "R6: own 1 (for = γάρ), other 2 (it appears = διαφαίνεσθαι, later line): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "844b32",
+  "i": 0,
+  "w": "They say that the",
+  "rule": "R6",
+  "why": "R1 is 'the wasps'; before it own 3 (They say that = φασιν), other 0: moves back",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "846b5",
+  "i": 25,
+  "w": "of the Mother of",
+  "rule": "R1",
+  "why": "R6: own 2 (they place = τιθέασι), other 4 (in the sacred precincts): stays",
+  "settled": true,
+  "better": null
+ }
+]
