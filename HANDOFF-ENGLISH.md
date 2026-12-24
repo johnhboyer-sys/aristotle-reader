@@ -233,9 +233,9 @@ on the text as it was before.
 
 ## 9. The audits' faults and a second comparison (2026-12-24)
 
-326 more places mended in 28 translations, on `claude/english-text-faults`, not merged or deployed.
+357 more places mended in 29 translations, on `claude/english-text-faults`, not merged or deployed.
 Report, open list and the word-number table: `docs/english-sweep/text-faults/REPORT.md`. The first
 sweep's `scandiff.py` drops stops and numbers and most one-word changes in long runs; `fulldiff.py`
 there keeps them. Two scans of one edition, agreeing against our text, is the test that worked; margin
 numbers read as "to" or "so" and italics read as nothing are its false alarms.
-`english-corrections.json` has 3,486 entries.
+`english-corrections.json` has 3,517 entries.
