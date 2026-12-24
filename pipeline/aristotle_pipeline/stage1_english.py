@@ -171,7 +171,7 @@ def add_bekker_gutter(english: dict, spine: dict, dense: bool = False,
     ~line-20 mark); intervening ticks are proportional estimates (real=False),
     word-snapped. The reader renders them as a left gutter beside the prose.
     `moved` is {column: [run, ...]} for lines the translation prints out of
-    order (refs.printed_order): there the gutter counts places in the printed
+    order (refs.printed_order), or an empty list where only the Greek is: there the gutter counts places in the printed
     order instead of numbers, and the runs go out with the chunk as `moved`."""
     line_ms = english.get("_line_ms", {})
     greek_by_id = {s["id"]: s["lines"] for s in spine["segments"]}
@@ -180,7 +180,7 @@ def add_bekker_gutter(english: dict, spine: dict, dense: bool = False,
         if not greek:
             continue
         text, tlen = c["text"], len(c["text"])
-        if runs := (moved or {}).get(c.get("column")):
+        if (runs := (moved or {}).get(c.get("column"))) is not None:
             c["bekker"] = _moved_gutter(text, printed_order([l["n"] for l in greek], runs),
                                         dict(line_ms.get(c["id"], [])), dense)
             c["moved"] = runs

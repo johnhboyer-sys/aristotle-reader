@@ -32,6 +32,8 @@ const b = seg('7:1029b', '1029b', order1029b, order1029b, [3, 5, 10, 1, 15, 20, 
 const order1070a = [...range(1, 11), 20, ...range(12, 19), ...range(21, 36)];
 const c = seg('12:1070a', '1070a', range(1, 36), order1070a, [1, 5, 10, 20, 15, 25, 30, 35], {},
   [{ from: 20, to: 20, before: 12 }]);
+// Only the Greek is out of order: 7-12 stand first, the English runs 1-12.
+const g = seg('3:205a', '205a', [...range(7, 12), ...range(1, 6)], range(1, 12), [1, 5, 10], {}, []);
 const ross = { id: 'ross', slot: 'english' as const };
 const work = { defaultTranslation: 'ross', translations: [{ ...ross, name: 'Ross', short: 'Ross' }] } as Parameters<typeof resumePassage>[1];
 const book = (...segments: Segment[]) => ({ book: 7, segments }) as BookData;
@@ -52,7 +54,7 @@ describe('the order a translation prints its lines in', () => {
   });
 });
 
-describe.each([['1029b', b], ['1070a', c]] as const)('%s', (_name, s) => {
+describe.each([['1029b', b], ['1070a', c], ['Greek moved', g]] as const)('%s', (_name, s) => {
   it('places every English word on its own line', () => {
     // Past the last tick there is nothing to count towards, so the words there
     // read as its line, moved lines or none.

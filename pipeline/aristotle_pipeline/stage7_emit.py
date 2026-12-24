@@ -404,7 +404,7 @@ def emit_books(spine, tokens_doc, english, range_map, out_dir: Path, ross=None,
                         "notes": eng["notes"],
                         "markers": eng["markers"],
                         "bekker": eng.get("bekker", []),
-                        **({"moved": eng["moved"]} if eng.get("moved") else {}),
+                        **({"moved": eng["moved"]} if "moved" in eng else {}),
                         **({"italics": eng["italics"]} if eng.get("italics") else {}),
                     }
                     if eng

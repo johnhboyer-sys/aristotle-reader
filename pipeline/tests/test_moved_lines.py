@@ -104,14 +104,14 @@ PROSE = ("<p>Part 1</p>\n<p>One opens it. Two here. Three here. Four here. Five 
          "Six here. Seven here. Eight here. Nine here. Ten ends it.</p>\n")
 
 
-def _build(tmp_path, monkeypatch, anchors, moved):
+def _build(tmp_path, monkeypatch, anchors, moved, greek=range(1, 21)):
     (tmp_path / "tst").mkdir()
     (tmp_path / "tst" / "book-01.html").write_text(PROSE, encoding="utf-8")
     (tmp_path / "tst" / "anchors.yaml").write_text(
         yaml.safe_dump([{"bekker": b, "at": at} for b, at in anchors]), encoding="utf-8")
     monkeypatch.setattr(stage1_archive, "SOURCES_DIR", tmp_path)
     spine = {"segments": [{"id": "1:1a", "book": 1, "column": "1a",
-                           "lines": [{"n": n, "text": "λόγος"} for n in range(1, 21)]}]}
+                           "lines": [{"n": n, "text": "λόγος"} for n in greek]}]}
     cfg = {"id": "tst", "name": "Test", "dir": "tst", "books": 1, "chapter_marker": "part",
            "anchors": "tst/anchors.yaml", "moved_lines": moved}
     return stage1_archive.build_english(
@@ -137,6 +137,29 @@ def test_a_declared_run_builds(tmp_path, monkeypatch):
 def test_a_declaration_the_text_does_not_bear_out_stops_the_build(tmp_path, monkeypatch, anchors, moved, says):
     with pytest.raises(ValueError, match=says):
         _build(tmp_path, monkeypatch, anchors, moved)
+
+
+# The other way round: the Greek is printed out of order and the English is not
+# (Physics 205a). The column opens on a higher number than its lowest, so
+# without the entry the low numbers get no tick.
+def _greek_moved(tmp_path, monkeypatch, moved, greek=(*range(7, 13), *range(1, 7))):
+    return _build(tmp_path, monkeypatch, [("1a1", "One"), ("1a5", "Four"), ("1a10", "Eight")], moved, greek)
+
+
+def test_a_column_whose_greek_moves_keeps_the_english_numbers(tmp_path, monkeypatch):
+    [c] = _greek_moved(tmp_path, monkeypatch, [{"column": "1a", "by_number": True}])["chunks"]
+    assert [(t["n"], t["real"]) for t in c["bekker"]] == [(1, True), (5, True), (10, True)]
+    assert c["moved"] == []
+
+
+def test_without_the_entry_its_low_numbers_are_lost(tmp_path, monkeypatch):
+    [c] = _greek_moved(tmp_path, monkeypatch, [])["chunks"]
+    assert 1 not in [t["n"] for t in c["bekker"]] and "moved" not in c
+
+
+def test_by_number_on_a_column_already_in_order_is_an_error(tmp_path, monkeypatch):
+    with pytest.raises(ValueError, match="keeps the numbers too"):
+        _greek_moved(tmp_path, monkeypatch, [{"column": "1a", "by_number": True}], range(1, 13))
 
 
 # --- an undeclared run backwards --------------------------------------------

@@ -7,10 +7,11 @@ import type { GreekLine, Segment } from './data';
 type Lines = Pick<Segment, 'greek' | 'english'>;
 
 /** The column's line numbers in the order its primary translation prints them,
- * or null where nothing is moved and the numbers are the order. */
+ * or null where nothing is moved and the numbers are the order. An empty
+ * `moved` marks a column whose Greek is the side out of order. */
 export function printedOrder(seg: Lines): number[] | null {
   const runs = seg.english?.moved;
-  if (!runs?.length) return null;
+  if (!runs) return null;
   let order = [...new Set(seg.greek.map(l => l.n))].sort((a, b) => a - b);
   for (const { from, to, before } of runs) {
     const rest = order.filter(n => n < from || n > to);

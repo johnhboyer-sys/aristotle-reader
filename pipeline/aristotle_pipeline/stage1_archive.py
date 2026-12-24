@@ -260,6 +260,8 @@ def _moved_orders(moved: dict[str, list[dict]], spine: dict) -> dict[str, list[i
     lines = {s["column"]: [l["n"] for l in s["lines"]] for s in spine["segments"]}
     if unknown := sorted(set(moved) - set(lines)):
         raise ValueError(f"moved lines: no such column: {unknown}")
+    if idle := [col for col, runs in moved.items() if not runs and lines[col] == sorted(lines[col])]:
+        raise ValueError(f"moved lines: by_number, but the Greek keeps the numbers too: {idle}")
     return {col: printed_order(lines[col], runs) for col, runs in moved.items()}
 
 
@@ -268,10 +270,12 @@ def _check_moved(english: dict, spine: dict, moved: dict[str, list[dict]]) -> No
     lines the numbers run in the declared order and no other."""
     lines = {s["id"]: [l["n"] for l in s["lines"]] for s in spine["segments"]}
     for c in english["chunks"]:
-        for r in (runs := moved.get(c["column"], [])):
+        if (runs := moved.get(c["column"])) is None:
+            continue
+        for r in runs:
             if not any(t["real"] and r["from"] <= t["n"] <= r["to"] for t in c["bekker"]):
                 raise ValueError(f"moved lines: no anchor in {c['column']}{r['from']}-{r['to']}")
-        if runs and (back := runs_back(c["bekker"], lines[c["id"]], runs)):
+        if back := runs_back(c["bekker"], lines[c["id"]], runs):
             raise ValueError(f"moved lines: {c['column']} runs back at {back}")
 
 
@@ -368,10 +372,13 @@ def build_english(manifest: Manifest, spine: dict, chapters: list[dict],
     prose = _load_prose(cfg)
     # `anchor_cuts: true` (Lin): column breaks come from the anchors file's
     # line-1 entries rather than from the proportional estimate.
-    # `moved_lines`: runs of lines this translation prints out of order.
+    # `moved_lines`: runs of lines this translation prints out of order, and,
+    # as {column, by_number: true}, columns where the Greek does and it does not.
     moved: dict[str, list[dict]] = {}
     for r in cfg.get("moved_lines", []):
-        moved.setdefault(r["column"], []).append({k: r[k] for k in ("from", "to", "before")})
+        runs = moved.setdefault(r["column"], [])
+        if r.get("by_number") is not True:
+            runs.append({k: r[k] for k in ("from", "to", "before")})
     orders = _moved_orders(moved, spine)
     opens = {col: order[0] for col, order in orders.items() if order[0] != min(order)}
     cuts = bool(cfg.get("anchor_cuts"))

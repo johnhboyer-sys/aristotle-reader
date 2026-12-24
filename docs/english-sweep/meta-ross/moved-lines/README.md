@@ -2,7 +2,8 @@
 
 How a move is declared: `moved_lines` under `english.primary` in the manifest, one entry per run,
 `{ column, from, to, before }`. `pipeline/aristotle_pipeline/refs.py` (`printed_order`) and
-`shared/lib/moved-lines.ts` read it. A run must stay inside one column. The screenshots here are of the two
+`shared/lib/moved-lines.ts` read it. A run must stay inside one column.
+Where only the Greek is out of order, the entry is `{ column, by_number: true }`. The screenshots here are of the two
 Metaphysics places, before and after.
 
 ## Other places (a list only; nothing here is fixed)
@@ -17,16 +18,19 @@ wrong chapter. The places below were then read in the text. The links are machin
 |---|---|---|
 | Politics 1300b24-26, Jowett | The kinds of homicide come after 1300b30 | Shows 30, then 25: right for his order, undeclared. The Politics audit proposes a later word for b25, which keeps the order |
 | Poetics 1456a7-10, Fyfe | Plot and denouement come before "There are four varieties", 1455b32 | 1456a10 has no number, and 1456a1 stands on the words of a9 |
-| Physics 227a7-10, the Oxford translation | "Every change implies a pair of opposites" comes before the last lines of 226b | 227a7 stands on "A thing is 'in succession'", which is 226b34 on. The Physics audit found this too |
+| Physics 227a7-10, the Oxford translation | "Every change implies a pair of opposites" comes before the last lines of 226b | 227a7 stands on "A thing is 'in succession'", which is 226b34 on. The Greek moves these lines as well, to a third place, after 226b23; Bekker has them after 227a6 |
 
 The last two cross a column, which `moved_lines` cannot say yet.
 
 ### The Greek is moved, and the English keeps the old order
 
-The Oxford text we print moves these lines; the translations do not. The English numbers need no declaration.
+The Oxford text we print moves these lines; the translations do not. The English numbers rise, so nothing fails; but in
+a column whose Greek opens on a higher number, the lower ones get no number until it is declared `by_number`.
 
 - De anima 430b14-15 (printed at 430b20), Smith.
-- Physics 205a25-29 (printed at the end of 205a).
+- Physics 205a25-29 (printed at the end of 205a). 205a30 and 205a35 have no number on the site.
+- Not settled here: Physics 227a1, 227a5 and 243a15-243a40 have no number either. 227a opens on line 7 in the Greek.
+  243a runs 30-40, then 11-20, so its two parts need a look before it is declared.
 - Prior Analytics 68a8-11 and 70a10, both translations.
 
 ### Moved, but no printed number runs back
