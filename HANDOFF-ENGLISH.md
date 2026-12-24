@@ -233,15 +233,16 @@ on the text as it was before.
 
 ## 9. The audits' faults and a second comparison (2026-12-24)
 
-357 more places mended in 29 translations, on `claude/english-text-faults`, not merged or deployed.
+416 more places mended in 33 translations, on `claude/english-text-faults`, not merged or deployed.
 Report, open list and the word-number table: `docs/english-sweep/text-faults/REPORT.md`. The first
 sweep's `scandiff.py` drops stops and numbers and most one-word changes in long runs; `fulldiff.py`
 there keeps them. Two scans of one edition, agreeing against our text, is the test that worked; margin
 numbers read as "to" or "so" and italics read as nothing are its false alarms.
-`english-corrections.json` has 3,517 entries.
+`english-corrections.json` has 3,576 entries.
 
-209 of the 357 were read on the page image, including every one that touches a word or a list number; the rest are stops,
+267 of the 416 were read on the page image, including every one that touches a word or a list number (one hyphen, HA "mouse-whale", rests on three scans); the rest are stops,
 marks and capitals on which two scans agree. Jowett follows Ross's 1921 revision, Ross's Metaphysics the 1928 second edition,
 Butcher the fourth: the same editions as the scans used, and no mend had to be undone (table in the report). The full public
-build passes on the branch: 7,564 pages, 422,052 links, 0 broken. Waiting for the audits' files: the hyphens printed for
-dashes, and the 39 phrases there that need re-reading.
+build passes on the branch: 7,564 pages, 422,052 links, 0 broken. `fulldiff.py` cannot see a loss of more than 60 words (Problems XVI.13 had lost its ending so): use `lost.py` as well. Two
+scans can share one misreading, above all a small word beside a margin number, so a word is settled on the page. Waiting for the audits' files: the hyphens printed for
+dashes, and the 49 phrases there that need re-reading.
