@@ -1,0 +1,171 @@
+[
+ {
+  "n": "100a30",
+  "i": 60,
+  "w": "but the dialectic syllogism",
+  "rule": "R6",
+  "why": "R1 'syllogism'; clause opens on this line's 'but the'; own 2 (but the), earlier 1 (dialectic): back to clause start and stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "102b20",
+  "i": 60,
+  "w": "the question arises as",
+  "rule": "R6",
+  "why": "R1 'the predicate'; clause opens on this line's ἡ ζήτησις γίνεται; before it own 3, earlier 2 (to which; 'as' supplied); then own 5, earlier 3 (to which, rather): stays. Not R4: most of the line does not stand before its opening",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "103b15",
+  "i": 60,
+  "w": "it would be genus",
+  "rule": "R1",
+  "why": "ἂν εἴη; own 3 (it would be), earlier 1 (genus): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "109a30",
+  "i": 62,
+  "w": "from saying that what",
+  "rule": "R6",
+  "why": "R1 'present'; clause opens with λέγοντες of this line; own 4 (from saying that, is), earlier 2 (what, not): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "115a25",
+  "i": 70,
+  "w": "from the more the",
+  "rule": "R1",
+  "why": "ἐκ τοῦ μᾶλλον; the clause opens with 'It is possible' of the next line, so R6 does not apply",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "It is possible then",
+   "why": "the chapter opens here, and 'then' and 'in so many ways' before 'from' are this line's"
+  }
+ },
+ {
+  "n": "115b5",
+  "i": 60,
+  "w": "will neither be said",
+  "rule": "R6",
+  "why": "R1 'less'; clause opens with ῥηθήσεται of this line; own 5 (will be said to be), earlier 3 (neither, more or): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "117a20",
+  "i": 60,
+  "w": "health are not preferable",
+  "rule": "R1",
+  "why": "ἡ ὑγίεια; own 1 (health), earlier 0: 'are not preferable' is the translator's repetition, no Greek here, counts for neither: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "118b30",
+  "i": 60,
+  "w": "would be more eligible",
+  "rule": "R1",
+  "why": "ὑπάρχοι, with its helping verb; own 2 (would be), earlier 2 (more eligible): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "119a1",
+  "i": 68,
+  "w": "comparisons of things with",
+  "rule": "R1",
+  "why": "πρὸς ἄλληλα συγκρίσεις; 'We must make' is ποιητέον of the next line; not R4, since most of the line does not stand before its opening",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "We must make then",
+   "why": "chapter and sentence open here, and 'then, as we have said' is this line's"
+  }
+ },
+ {
+  "n": "120a1",
+  "i": 64,
+  "w": "not present with any",
+  "rule": "R1",
+  "why": "τινὶ μὴ ὑπάρχειν; the clause opens with 'but if' of the line before, so R6 does not move it",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "it is laid down",
+   "why": "this is the line's own κεῖται, in the same clause just before the place"
+  }
+ },
+ {
+  "n": "126a10",
+  "i": 60,
+  "w": "pleasure also is in",
+  "rule": "R1",
+  "why": "καὶ ἡ ἡδονή; own 2 (pleasure also), earlier 2 (in this), 'is' supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "129b25",
+  "i": 81,
+  "w": "of the topics capable",
+  "rule": "R1",
+  "why": "τόπων; own 3 (of the topics), earlier 3 (capable of confirming): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "129b35",
+  "i": 77,
+  "w": "a natural aptitude to",
+  "rule": "R6",
+  "why": "R1 'well'; clause opens with αἰσθάνεσθαι πεφυκός of this line; own 5, earlier 3 (would not be): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "131b15",
+  "i": 66,
+  "w": "assigning what is property",
+  "rule": "R1",
+  "why": "ἀποδιδούς; own 4 (assigning, what is property: the article goes with its noun), earlier 2 (at present): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "132b20",
+  "i": 68,
+  "w": "of what is stated",
+  "rule": "R7",
+  "why": "from 'is assigned': own 2 (is assigned), earlier 3 (as the property, 'as' going with its noun): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "133b20",
+  "i": 76,
+  "w": "if man is white",
+  "rule": "R7",
+  "why": "from 'will also be': own 2 (will be), earlier 4 (also, with white man): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "135a10",
+  "i": 80,
+  "w": "will not be property",
+  "rule": "R1",
+  "why": "οὐ ἔσται ἴδιον, after a comma, so R6 goes no further; not R4, only about half the line stands before it",
+  "settled": true,
+  "better": {
+   "i": 74,
+   "w": "for what is stated",
+   "why": "the sentence opens here, and 'for what is stated to be' is all this line's"
+  }
+ }
+]

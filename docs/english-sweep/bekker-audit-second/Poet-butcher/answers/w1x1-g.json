@@ -1,0 +1,458 @@
+[
+ {
+  "n": "1447a10",
+  "i": 27,
+  "w": "as requisite to a",
+  "rule": "R1",
+  "why": "εἰ μέλλει = 'as requisite'; all that follows is own: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1447b15",
+  "i": 65,
+  "w": "the imitation that makes",
+  "rule": "R1",
+  "why": "κατὰ τὴν μίμησιν; 'as if it were not' is οὐχ ὡς of the line before, so no step to the clause start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1448a30",
+  "i": 66,
+  "w": "claim the invention both",
+  "rule": "R1",
+  "why": "ἀντιποιοῦνται; the clause opens on διὸ καί of the line before, so R6 does not step back",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1448b1",
+  "i": 60,
+  "w": "They add also that",
+  "rule": "R6",
+  "why": "the line opens the sentence: καί = 'also', and the clause opening goes with it",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1448b10",
+  "i": 60,
+  "w": "in the facts of",
+  "rule": "R2",
+  "why": "ἐπὶ τῶν ἔργων = 'in the facts'; own 3, earlier 2 (of experience): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1449a1",
+  "i": 71,
+  "w": "and Odyssey do to",
+  "rule": "R1",
+  "why": "καὶ ἡ Ὀδύσσεια; the clause opens on ὁ Μαργίτης of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1449a10",
+  "i": 60,
+  "w": "Tragedy- as also Comedy-",
+  "rule": "R1",
+  "why": "αὐτὴ καὶ ἡ κωμῳδία; the dash after it ends the stretch, so no earlier words are counted: stays (past the dash it would be own 4, earlier 5)",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1449a30",
+  "i": 60,
+  "w": "accessories of which tradition",
+  "rule": "R1",
+  "why": "ἕκαστα κοσμηθῆναι λέγεται; what follows is own: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1449a35",
+  "i": 60,
+  "w": "in some defect or",
+  "rule": "R1",
+  "why": "τι = 'some', back over 'in'; own 2 (in some), earlier 1 (defect): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1449b10",
+  "i": 69,
+  "w": "it is an imitation",
+  "rule": "R1",
+  "why": "μίμησις εἶναι, with μετὰ μέτρου just after; the clause opens on ἡ ἐποποιία of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1449b20",
+  "i": 71,
+  "w": "the Epic poem Of",
+  "rule": "R2",
+  "why": "ἐποποιίᾳ closes the sentence; 'in' is ἐν of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1449b35",
+  "i": 66,
+  "w": "metrical arrangement of the",
+  "rule": "R1",
+  "why": "μέτρων σύνθεσιν; 'By Diction I mean the mere' is the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1450a20",
+  "i": 64,
+  "w": "their actions that they",
+  "rule": "R1",
+  "why": "πράξεις; 'but it is by' is κατὰ δέ of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1451a10",
+  "i": 66,
+  "w": "the nature of the",
+  "rule": "R1",
+  "why": "φύσιν τοῦ πράγματος; the clause opens 'But the limit as fixed by', mostly ὁ δὲ κατ' αὐτήν, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1451a25",
+  "i": 60,
+  "w": "In composing the Odyssey",
+  "rule": "R1",
+  "why": "ποιῶν; own 2 (in composing), earlier 2 (the Odyssey): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1451b20",
+  "i": 72,
+  "w": "or two well-known names",
+  "rule": "R1",
+  "why": "ἢ δύο; 'only one' is the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1452a1",
+  "i": 61,
+  "w": "are often forced to",
+  "rule": "R1",
+  "why": "ἀναγκάζονται; own 1 (are), earlier 1 (often): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1452a20",
+  "i": 75,
+  "w": "It makes all the",
+  "rule": "R7",
+  "why": "from 'the necessary': own 4 (the necessary or probable), earlier 5 (result of the preceding action): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1452b10",
+  "i": 60,
+  "w": "and Recognition- turn upon",
+  "rule": "R2",
+  "why": "καὶ ἀναγνώρισις; the dash after it ends the stretch: stays. Only three words before the next sentence, so no R5",
+  "settled": true,
+  "better": null,
+  "text": "Butcher reads περὶ ταῦτ' ἐστί ('turn upon surprises'), not in our Greek"
+ },
+ {
+  "n": "1452b35",
+  "i": 75,
+  "w": "from prosperity to adversity",
+  "rule": "R7",
+  "why": "from 'presented' (φαίνεσθαι): own 3 at most (presented, the spectacle), earlier 8 (must not be, of a virtuous man brought): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1453a1",
+  "i": 66,
+  "w": "nor calls forth pity",
+  "rule": "R1",
+  "why": "οὔτε ἐλεεινόν; the clause opens on οὔτε φιλάνθρωπον of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1453a5",
+  "i": 60,
+  "w": "fear by the misfortune",
+  "rule": "R6",
+  "why": "περὶ τὸν ὅμοιον, with 'fear' (φόβος δέ) opening the clause; own fear, by, of a man like ourselves, earlier 2 at most: stays",
+  "settled": true,
+  "better": null,
+  "text": "Butcher does not repeat ἔλεος μὲν περὶ τὸν ἀνάξιον, φόβος δὲ περὶ τὸν ὅμοιον"
+ },
+ {
+  "n": "1453a25",
+  "i": 60,
+  "w": "he follows this principle",
+  "rule": "R1",
+  "why": "δρᾷ; own 2 (he follows), earlier 2 (this principle): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1453b15",
+  "i": 71,
+  "w": "as terrible or pitiful",
+  "rule": "R5",
+  "why": "three words close the sentence and about 9 of the line before (what, which strike us as terrible or pitiful) still follow: fraction 60 + 7/10 of 15",
+  "settled": true,
+  "better": {
+   "i": 75,
+   "w": "Actions capable of this",
+   "why": "the fraction falls inside the line before's φαίνεται ... οἰκτρά; the line's next sentence begins here"
+  }
+ },
+ {
+  "n": "1453b20",
+  "i": 75,
+  "w": "if for example a",
+  "rule": "R7",
+  "why": "from 'the tragic incident': own 3, earlier 12 (occurs between those who are near or dear to one another): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1453b35",
+  "i": 69,
+  "w": "to do an irreparable",
+  "rule": "R1",
+  "why": "ποιεῖν τι τῶν ἀνηκέστων; 'some one is about' is τὸ μέλλοντα",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1454a5",
+  "i": 60,
+  "w": "The last case is",
+  "rule": "R2",
+  "why": "τὸ τελευταῖον; own 3 (the last case), earlier 3 (is the best): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1454a20",
+  "i": 64,
+  "w": "to each class Even",
+  "rule": "R2",
+  "why": "ἐν ἑκάστῳ γένει; 'This rule is relative' is ἔστιν δέ of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1454b15",
+  "i": 69,
+  "w": "Homer These then are",
+  "rule": "R2",
+  "why": "Ὅμηρος; 'and' is καί of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1455b5",
+  "i": 65,
+  "w": "country where the custom",
+  "rule": "R1",
+  "why": "χώραν; 'she is transported to another' is the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1455b20",
+  "i": 60,
+  "w": "suitors are wasting his",
+  "rule": "R1",
+  "why": "ὑπὸ μνηστήρων ἀναλίσκεσθαι; own 3, earlier 2 (his substance): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1456a1",
+  "i": 70,
+  "w": "on Ajax and Ixion",
+  "rule": "R1",
+  "why": "Αἴαντες; 'such as the tragedies' is οἷον οἵ τε",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1456a30",
+  "i": 60,
+  "w": "a practice first begun",
+  "rule": "R1",
+  "why": "τοῦ τοιούτου = 'a practice'; own 2, earlier 2 (first begun): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1456b30",
+  "i": 63,
+  "w": "a vowel sound becomes",
+  "rule": "R1",
+  "why": "τῶν ἐχόντων τινὰ φωνήν; 'but joined to' is μετὰ δέ",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1457b5",
+  "i": 60,
+  "w": "the same word may",
+  "rule": "R6",
+  "why": "from 'and current': the clause opens on τὸ αὐτό and is mostly own (the same word may be; earlier only strange)",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1457b30",
+  "i": 69,
+  "w": "light ' There is",
+  "rule": "R2",
+  "why": "φλόγα; the rest of the quotation is the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1458a1",
+  "i": 62,
+  "w": "is lengthened when its",
+  "rule": "R1",
+  "why": "ἐστιν = 'is'; own 1, earlier 1 (lengthened): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1459b5",
+  "i": 63,
+  "w": "Iliad for eight- the",
+  "rule": "R1",
+  "why": "Ἰλιάδος; 'and the Little' is the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1459b30",
+  "i": 64,
+  "w": "of the hearer and",
+  "rule": "R1",
+  "why": "ἀκούοντα; 'diverting the mind' is μεταβάλλειν",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1459b35",
+  "i": 70,
+  "w": "the most massive and",
+  "rule": "R7",
+  "why": "from 'of all measures' (τῶν μέτρων): own 4 (of all measures, is), earlier 5 (the heroic, the stateliest and): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1460a10",
+  "i": 63,
+  "w": "prefatory words at once",
+  "rule": "R7",
+  "why": "from 'after' (φροιμιασάμενος): own 1, earlier 2 (a few): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1460a25",
+  "i": 60,
+  "w": "the mind knowing the",
+  "rule": "R1",
+  "why": "ὄν, παραλογίζεται and ἡ ψυχή (ἡμῶν has no English), the earliest 'the mind'; own 4 (the mind, to be), earlier 4 (knowing the second, true): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1460a35",
+  "i": 60,
+  "w": "of likelihood imparted to",
+  "rule": "R1",
+  "why": "εὐλογωτέρως; own 2, 'imparted to it' only fills out 'an air' (φαίνηται): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1460b10",
+  "i": 68,
+  "w": "things as they were",
+  "rule": "R7",
+  "why": "from 'one' (ἕν τι): own 1, earlier 3 (of three objects): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1461a30",
+  "i": 64,
+  "w": "'to pour the wine",
+  "rule": "R7",
+  "why": "from 'Ganymede': own 1, earlier 2 (is said): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1461b10",
+  "i": 68,
+  "w": "artistic requirements or to",
+  "rule": "R1",
+  "why": "ποίησιν; 'by reference to' is πρὸς τήν, and the clause opens on τὸ ἀδύνατον of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1461b20",
+  "i": 60,
+  "w": "there is no inner",
+  "rule": "R1",
+  "why": "οὔσης; own 2 (there is), earlier 2 (no necessity; 'inner' supplied): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1462a1",
+  "i": 60,
+  "w": "was held of Pindarus",
+  "rule": "R2",
+  "why": "ἦν; own 2 (was held), earlier 2 (of Pindarus): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1462b1",
+  "i": 68,
+  "w": "for the concentrated effect",
+  "rule": "R7",
+  "why": "from 'the art' (τῆς μιμήσεως): own 3 (the art attains), earlier 5 (its end within narrower limits): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1462b10",
+  "i": 60,
+  "w": "with a certain magnitude",
+  "rule": "R2",
+  "why": "ἔχει μέγεθος; own 3 (with a magnitude), earlier 3 (of its own): stays",
+  "settled": true,
+  "better": null
+ }
+]

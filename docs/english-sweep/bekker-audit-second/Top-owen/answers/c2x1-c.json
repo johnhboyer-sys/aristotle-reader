@@ -1,0 +1,425 @@
+[
+ {
+  "n": "135b25",
+  "i": 60,
+  "w": "one indeed with relation",
+  "rule": "R1",
+  "why": "Owen renders the line as 'one indeed with relation to two, but two to one'; its English opens at 'one'",
+  "settled": true,
+  "better": null,
+  "text": "Owen has 'one indeed with relation to two, but two to one', the two halves in the other order from our δύο πρὸς ἓν πρὸς τὸ ἓν πρὸς δύο"
+ },
+ {
+  "n": "137a25",
+  "i": 60,
+  "w": "the property of man",
+  "rule": "R1",
+  "why": "ἴδιον; own 2 (the property), earlier 2 (of man): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "137a35",
+  "i": 63,
+  "w": "is the property of",
+  "rule": "R1",
+  "why": "ἀνθρώπου ἐστὶν ἴδιον: 'is' comes first of the opening words; the clause opens on 'since' (ἐπεί, the line before), so no R6; no earlier words follow: stays",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "to be mortal is",
+   "why": "'to be mortal' is this line's τὸ εἶναι βροτόν, and all after 'since' is this line's"
+  }
+ },
+ {
+  "n": "137b20",
+  "i": 67,
+  "w": "nor in short will",
+  "rule": "R7",
+  "why": "ἴδιον is 'the property': own 2, earlier 5 (of what is less body): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "138b25",
+  "i": 64,
+  "w": "in respect of something",
+  "rule": "R1",
+  "why": "ἐπὶ τοῦ ὑπάρχειν τι; the clause opens 'and is not' (οὐκ, the line before), so no R6; no earlier words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "138b30",
+  "i": 60,
+  "w": "what is laid down",
+  "rule": "R2",
+  "why": "τὸ κείμενον εἶναι; own 6 (what is laid down to be), earlier 3 (will not be): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "139a25",
+  "i": 14,
+  "w": "because it is not",
+  "rule": "R1",
+  "why": "ὅτι is 'because'; γάρ is skipped and the bracket is Owen's supplement; no earlier words follow: stays",
+  "settled": true,
+  "better": {
+   "i": 9,
+   "w": "for the latter is",
+   "why": "'for' (γάρ) opens the line's sentence, and the bracket after it belongs to no other line"
+  }
+ },
+ {
+  "n": "141b5",
+  "i": 64,
+  "w": "from those which are",
+  "rule": "R1",
+  "why": "ἡμῖν ἀγνωστοτέρων, just after 'or' (ἤ, the line before); no earlier words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "142a10",
+  "i": 68,
+  "w": "but that which is",
+  "rule": "R7",
+  "why": "ἐστιν is the 'is' before 'not': own 3 (is, is known), earlier 5 (not that which, to all): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "142a20",
+  "i": 64,
+  "w": "through what is in",
+  "rule": "R1",
+  "why": "τοῦ ἐν κινήσει; only half the line's other Greek (ἀποδέδοται ὁ λόγος ἡμῖν) stands before it, so not R4; no earlier words follow: stays",
+  "settled": true,
+  "better": null,
+  "text": "Owen has 'is a sign to us' where our Greek has ἀποδέδοται ἡμῖν"
+ },
+ {
+  "n": "143b20",
+  "i": 63,
+  "w": "species is from the",
+  "rule": "R4",
+  "why": "'and the genus' comes after 'the definition of species is', most of the line's other words (ὁ τοῦ εἴδους ἐστὶ λόγος): 59 + round(4/21 x 21)",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "the definition of species",
+   "why": "the fraction cuts into 'the definition of species', the line's own phrase"
+  }
+ },
+ {
+  "n": "144a25",
+  "i": 66,
+  "w": "accidentally present as neither",
+  "rule": "R7",
+  "why": "ἐστί is 'is': own 1, earlier 5 (of the number of things, τῶν): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "145a1",
+  "i": 60,
+  "w": "will be terrestrial and",
+  "rule": "R6",
+  "why": "from 'and not aquatic' back to the clause start 'will be' (ἔσται); own 2, earlier 1 (terrestrial): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "145a20",
+  "i": 60,
+  "w": "relative is naturally adapted",
+  "rule": "R5",
+  "why": "four words close the sentence, and 8 of the line before (that to which each relative is naturally adapted) stand between: 49 + round(10/14 x 15)",
+  "settled": true,
+  "better": {
+   "i": 64,
+   "w": "for some things can",
+   "why": "the fraction falls in the line before's English; the line's next sentence starts here"
+  }
+ },
+ {
+  "n": "145b10",
+  "i": 61,
+  "w": "the harmony of each",
+  "rule": "R1",
+  "why": "συμμετρία; own 2 (the harmony), earlier 2 (of each): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "146a5",
+  "i": 72,
+  "w": "what is assigned according",
+  "rule": "R6",
+  "why": "κατὰ τὸν λόγον is 'according to the definition'; the clause opens with 'what is assigned' (ἀποδοθέν), this line's; no earlier words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "146b1",
+  "i": 72,
+  "w": "as if some one",
+  "rule": "R7",
+  "why": "ἢ αὐτὸ ἢ κατὰ τὸ γένος: own 5 (either per se or generically), earlier 7 (has not been mentioned in the definition): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "146b30",
+  "i": 78,
+  "w": "for the quantity quality",
+  "rule": "R6",
+  "why": "πόσου is 'the quantity', back to the clause start 'for' (γάρ); the line opens its sentence; no earlier words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "146b35",
+  "i": 76,
+  "w": "wind be the motion",
+  "rule": "R1",
+  "why": "πνεῦμα is the whole line: no next sentence in it for R5, and own 1, earlier 12, but no own words left to follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "147a10",
+  "i": 64,
+  "w": "pleasant since that a",
+  "rule": "R2",
+  "why": "ἡδέος; 'nor of the apparent' is the line before's οὐδὲ φαινομένου; no earlier words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "147b5",
+  "i": 60,
+  "w": "are said to be",
+  "rule": "R1",
+  "why": "λέγεται; own 4 (are said to be), earlier 3 (from the privation): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "147b10",
+  "i": 66,
+  "w": "to such an error",
+  "rule": "R6",
+  "why": "the clause after 'therefore' is all this line's (τὴν τοιαύτην ἁμαρτίαν, then 'in contraries'); no earlier words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "149a10",
+  "i": 90,
+  "w": "for opinion is not",
+  "rule": "R7",
+  "why": "εἰπών is 'states': own 2 (states, contemplative), earlier 3 (contemplative science, opinion): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "149a30",
+  "i": 63,
+  "w": "is common to any",
+  "rule": "R1",
+  "why": "κοινὸς comes first of the opening words; the clause opens on 'examine whether', the line before's, so no R6; no earlier words follow: stays",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "the assigned difference is",
+   "why": "'the assigned difference' is this line's own English (ὁ ἀποδοθεὶς ὁρισμός)"
+  },
+  "text": "Owen has 'the assigned difference' where our Greek has ὁ ἀποδοθεὶς ὁρισμός"
+ },
+ {
+  "n": "149b15",
+  "i": 60,
+  "w": "each relative would not",
+  "rule": "R1",
+  "why": "ἕκαστον; own 5 (each relative would be referred), earlier 4 (not, to one, but): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "150a35",
+  "i": 78,
+  "w": "the whole should perish",
+  "rule": "R2",
+  "why": "ὅλον; own 2 (the whole), earlier 2 (should perish): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "150b1",
+  "i": 60,
+  "w": "should be produced from",
+  "rule": "R2",
+  "why": "γενέσθαι; own 3 (should be produced), earlier 2 (from neither): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "151a1",
+  "i": 60,
+  "w": "is by no means",
+  "rule": "R2",
+  "why": "ἐστιν; own 1, earlier 4 (by no means with), but only one own word ('that') would follow in the sentence: stays",
+  "settled": true,
+  "better": {
+   "i": 65,
+   "w": "that If however when",
+   "why": "'by no means with' is the line before's; τοῦδε, the line's first word, is 'that'"
+  }
+ },
+ {
+  "n": "151a15",
+  "i": 64,
+  "w": "division as if anger",
+  "rule": "R7",
+  "why": "πίπτει is 'fall': own 1, earlier 3 (under the above-mentioned): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "151a35",
+  "i": 60,
+  "w": "does he state who",
+  "rule": "R1",
+  "why": "ὁ ... εἴρηκεν is 'does he state who'; no earlier words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "153a5",
+  "i": 67,
+  "w": "which have been mentioned",
+  "rule": "R7",
+  "why": "δεῖ ἔχειν: own 3 (must necessarily possess), earlier 4 (all those other things): moves, with four own words left",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "154a10",
+  "i": 69,
+  "w": "as neither can there",
+  "rule": "R7",
+  "why": "ἐπίσκεψις is 'the consideration': own 4 (the consideration, the more), earlier 5 (from, is of no use): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "154a25",
+  "i": 60,
+  "w": "for him who interrogates",
+  "rule": "R1",
+  "why": "ἰδεῖν αὐτόν: 'for him' comes first; no earlier words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "154a30",
+  "i": 63,
+  "w": "what it is it",
+  "rule": "R1",
+  "why": "τῷ τί ἐστι; 'in respect of' is the line before's ἐν; the line's other English is about equal on either side, so not R4; no earlier words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "154b10",
+  "i": 80,
+  "w": "the name is predicated",
+  "rule": "R1",
+  "why": "τοὔνομα comes first of the opening words; own 4 (the name is predicated), earlier 4 (of what the definition): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "155b5",
+  "i": 26,
+  "w": "should discover a place",
+  "rule": "R1",
+  "why": "εὑρεῖν with its helping verb; own 2 (should discover), earlier 2 (a place): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "155b15",
+  "i": 65,
+  "w": "known and approximate as",
+  "rule": "R1",
+  "why": "γνώριμα καὶ σύνεγγυς; 'especially' is the line before's μάλιστα; no earlier words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "156b30",
+  "i": 63,
+  "w": "that also is assumed",
+  "rule": "R7",
+  "why": "τούτου is 'this': own 1, earlier 2 (is assumed): moves; the stop after 'this' is a misprint",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "158a30",
+  "i": 60,
+  "w": "does he not reprove",
+  "rule": "R1",
+  "why": "ἐπιτιμᾷ with its helping verb; own 2 (does he), earlier 1 (not): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "159a5",
+  "i": 60,
+  "w": "it is more difficult",
+  "rule": "R6",
+  "why": "back from 'and a proposition' to the clause start, μεῖζον ἔργον διαλεγῆναι; own 6 (it is more difficult to discuss), earlier 2 (an axiom): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "159a10",
+  "i": 66,
+  "w": "that axiom must be",
+  "rule": "R7",
+  "why": "ποιεῖν: own 2 (to make), earlier 4 (the problem more difficult): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "159b15",
+  "i": 60,
+  "w": "what is less known",
+  "rule": "R2",
+  "why": "ἧττον γνώριμον περαίνεσθαι; own 8 (what is less known is to be concluded), earlier 4 (through things better known): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "160b15",
+  "i": 60,
+  "w": "may previously argue against",
+  "rule": "R2",
+  "why": "προεπιχειρήσαντα; own 3 (may previously argue), earlier 2 (against himself): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "162b10",
+  "i": 65,
+  "w": "or the non-dialectic to",
+  "rule": "R7",
+  "why": "μὴ ὢν γεωμετρικός: own 2 (the non-geometrical), earlier 3 (to be geometrical): moves",
+  "settled": true,
+  "better": null
+ }
+]
