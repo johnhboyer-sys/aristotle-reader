@@ -37,6 +37,7 @@ english:
     name: "W. A. Pickard-Cambridge (Oxford, 1928)"
     model: archive
     dir: "top-pickard"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 8
     chapter_marker: part
     anchors: "top-pickard/anchors.yaml"   # gloss-aligned Bekker ticks (batch runner, 2026-10-25)

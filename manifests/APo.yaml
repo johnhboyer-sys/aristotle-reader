@@ -42,6 +42,7 @@ english:
     name: "G. R. G. Mure (Oxford, 1928)"
     model: archive
     dir: "apo-mure"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 2
     chapter_marker: part
     # Real per-line Bekker ticks for Mure, from the gloss/verifier aligner

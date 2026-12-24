@@ -22,6 +22,7 @@ english:
     name: "R. P. Hardie and R. K. Gaye (Oxford, 1930)"
     model: archive
     dir: "phys-hardie"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 8
     chapter_marker: part
     anchors: "phys-hardie/anchors.yaml"
@@ -30,6 +31,8 @@ english:
     # comes before 226b32. Line 10 stays: "The 'continuous'" is its second half.
     moved_lines:
       - { column: "227a", from: 7, to: 9, into: "226b", before: 32 }
+      - { column: "205a", by_number: true }
+      - { column: "243a", from: 30, to: 40, before: 11 }
 
 mid_column_book_starts:
   - { book: 2, column: "192b" }

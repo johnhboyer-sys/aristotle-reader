@@ -33,6 +33,7 @@ english:
     name: "J. Solomon (Oxford, 1915)"
     model: archive
     dir: ee-solomon
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 5
     chapter_marker: number
     anchors: "ee-solomon/anchors.yaml"   # gloss-aligned Bekker ticks (batch runner, 2026-10-25)

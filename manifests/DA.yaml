@@ -53,6 +53,7 @@ english:
     name: "Edwin Wallace (Cambridge, 1882)"
     model: archive
     dir: "da-wallace"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 3
     chapter_marker: number
     # Tier 1 (machine): 433 anchors placed by UGARIT/grc-alignment via

@@ -44,6 +44,7 @@ english:
     name: "Benjamin Jowett, rev. W. D. Ross (Oxford, 1921)"
     model: archive
     dir: pol-jowett
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 8
     chapter_marker: part_roman
     # Real per-line Bekker ticks for Jowett, from the gloss/verifier aligner
@@ -68,6 +69,8 @@ english:
     name: "William Ellis (1776; repr. 1912)"
     model: archive
     dir: "pol-ellis"
+    anchors: "pol-ellis/anchors.yaml"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 8
     chapter_marker: number
 

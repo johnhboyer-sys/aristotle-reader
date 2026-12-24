@@ -49,6 +49,7 @@ english:
     name: "E. M. Edghill (Oxford, 1928)"
     model: archive
     dir: "int-edghill"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 1
     chapter_marker: part
     anchors: "int-edghill/anchors.yaml"

@@ -29,6 +29,7 @@ english:
     name: "D'Arcy Wentworth Thompson (Oxford, 1910)"
     model: archive
     dir: "ha-thompson"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 9
     chapter_marker: part
     anchors: "ha-thompson/anchors.yaml"

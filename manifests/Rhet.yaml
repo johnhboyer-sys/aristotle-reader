@@ -49,11 +49,14 @@ chapters:
 # matching the Bekker 15/26/19 division. Tier 0: no anchors — chapters pinned to
 # the Greek spine, within-chapter line gutter interpolated (estimates).
 english:
+  primary: { id: freese, anchors: "rhet-freese/anchors.yaml", anchor_cuts: true }
   secondary:
     id: roberts
     name: "W. Rhys Roberts (Oxford, 1924)"
     model: archive
     dir: "rhet-roberts"
+    anchors: "rhet-roberts/anchors.yaml"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 3
     chapter_marker: part
 

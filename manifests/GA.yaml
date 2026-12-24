@@ -37,6 +37,9 @@ english:
     name: "Arthur Platt (Oxford, 1910)"
     model: archive
     dir: "ga-platt"
+    anchor_cuts: true   # the anchors file places the column starts too
+    moved_lines:
+      - { column: "755b", from: 1, to: 1, into: "755a" }
     books: 5
     chapter_marker: number
     anchors: "ga-platt/anchors.yaml"   # gloss-aligned Bekker ticks (batch runner, 2026-10-25)
