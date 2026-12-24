@@ -1,0 +1,118 @@
+[
+{
+"n": "611b5",
+"i": 350,
+"w": "The forward-pointing tips of",
+"rule": "R7",
+"why": "R1 at 340 'have ceased to grow' (οὐκέτι φύουσιν); R5 fails (only 6 earlier words); own 4 (have ceased to grow), earlier 6 (the pointed tips to their antlers): moves to new sentence Καλοῦνται … προνενευκότα",
+"free": false,
+"objection": null
+},
+{
+"n": "614a15",
+"i": 575,
+"w": "the rest of the males",
+"rule": "R7",
+"why": "R1 at 565 ὁ ἡγεμών = 'the leader'; 'of the wild birds' supplied; own 2 (the leader), earlier 4 (give a counter one = ἀντᾴσῃ, 571-574): moves to οἱ ἄλλοι",
+"free": false,
+"objection": null
+},
+{
+"n": "614b5",
+"i": 67,
+"w": "better adapted than those",
+"rule": "R1",
+"why": "βελτίους … πεφυκότας = better adapted; 'its claws' is the line before, so no R6 move back; no earlier words follow",
+"free": false,
+"objection": null
+},
+{
+"n": "617b25",
+"i": 20,
+"w": "long beak, and in",
+"rule": "R1",
+"why": "ῥύγχος μακρόν = long beak; 'a' renders τὸ at the end of 617b24, so no step back",
+"free": false,
+"objection": null
+},
+{
+"n": "618b20",
+"i": 25,
+"w": "cities; some call it",
+"rule": "R2",
+"why": "τὰς πόλεις = cities, closing the sentence; γίνεται ('is found') is a stray word earlier; περὶ ('in the neighbourhood of') is the line before",
+"free": false,
+"objection": null
+},
+{
+"n": "624a1",
+"i": 381,
+"w": "they are always building",
+"rule": "R2",
+"why": "line opens with πλάττουσι = 'they are always building' (ἀεὶ is the line before); R3 gives 387 'kings', inside 'for the kings'; R7: own 2, earlier 1 (always): stays",
+"free": false,
+"objection": null
+},
+{
+"n": "627a1",
+"i": 3050,
+"w": "and dried. When the",
+"rule": "R3",
+"why": "3043 + round(3/4 × 9) = 3050; the line's real place is 3052 'When the thyme' (R7 off αὐτό = 'it' 3047), only two words on, so R3's word stands",
+"free": false,
+"objection": null
+},
+{
+"n": "628a25",
+"i": 451,
+"w": "but rest quietly indoors",
+"rule": "R7",
+"why": "R1/R2 at 441 τῶν ἐργατῶν = '(of the working-wasps)'; own 3 (of the working-wasps), earlier 7 (no longer fly out at this time = μηκέτι ἐκπέτεσθαι): moves to ἀλλ' ἔνδον μένοντας",
+"free": false,
+"objection": null
+},
+{
+"n": "628a35",
+"i": 565,
+"w": "The so-called mother-wasps are",
+"rule": "R1",
+"why": "αἱ μῆτραι καλούμεναι ἔνεισιν = The so-called mother-wasps are found; R7: own 5, earlier 4 (in most of the): stays",
+"free": false,
+"objection": null
+},
+{
+"n": "630b35",
+"i": 52,
+"w": "the operation was completed",
+"rule": "R1",
+"why": "τὴν συνουσίαν = the operation; 'though' is μὲν of the line before; R7: own 2 (the operation), earlier 2 (was completed): a tie, stays",
+"free": false,
+"objection": null
+},
+{
+"n": "632a30",
+"i": 565,
+"w": "they run, in consequence",
+"rule": "R1",
+"why": "Θέουσι = they run (main verb); the clause after the comma opens here, so R6 has nothing to move",
+"free": false,
+"objection": {
+"i": 562,
+"w": "when they run, they",
+"why": "the English sentence opens at 'when they run' = ἐὰν θέωσι, also this line's, with nothing of another line before 565"
+}
+},
+{
+"n": "633a15",
+"i": 1182,
+"w": "the bird called by some",
+"rule": "R4",
+"why": "καλοῦσί τινες οἰνάνθην (1184) comes after 'At the rise of this star' (ἀνίσχοντος τοῦ σειρίου), most of the line's English; 1176 + round(4/13 × 19) = 1182",
+"free": false,
+"objection": {
+"i": 1176,
+"w": "At the rise of this",
+"why": "the English sentence opens with ἀνίσχοντος τοῦ σειρίου, this line's; the line before has only 'the bird … disappears' inside it, so the sentence reads across from this line"
+}
+}
+]

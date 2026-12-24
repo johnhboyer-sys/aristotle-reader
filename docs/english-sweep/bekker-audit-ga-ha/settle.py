@@ -31,6 +31,7 @@ X = {}
 for q in 'de':
     X[q] = {}
     for f in sorted(glob.glob(f'{R}/answers/{q}{WK}-*-c.json')): X[q].update({x['n']: x for x in json.load(open(f)) if x['n'] in F})
+ATSEAM = {n for f in glob.glob(os.path.join(os.path.dirname(R.rstrip('/')), 'SEAM*/seams.json')) for b in json.load(open(f)).values() if b['work'] == WK for n in b['numbers']}      # settled by the seam readings below
 need = {'d': [], 'e': []}; moved = []
 def weigh(n, i, rule, how, y, rd):
     more = [X[q][n] for q in 'de' if n in X[q]]; near = lambda j: sum(abs(j - k) <= 2 for k in rd + [z['i'] for z in more])
@@ -57,7 +58,7 @@ for t in T:
         elif y: i, rule, how = y['i'], y['rule'] if not (COL.search(n) and y.get('r3')) else 'R3 overruled', 'third' if y['settled'] else 'unsettled'
         elif x['stand'] is not None: s = next(x[r] for r in 'ab' if x[r]['objection']['i'] == x['stand']); i, rule, how, y = x['stand'], 'R3 overruled', 'two, against R3', dict(why=s['objection'].get('why'), r3=dict(i=s['i'], w=s['w']))
         else: y = x['b'] if x['b']['i'] == t['rules'] else x['a']; i, rule, how = y['i'], y['rule'], 'two'
-        if how in ('third', 'reread, third') and n not in UN and not (COL.search(n) and y.get('better')):
+        if how in ('third', 'reread, third') and n not in UN and n not in ATSEAM and not (COL.search(n) and y.get('better')):
             rd3 = ([x[r]['objection']['i'] if COL.search(n) and x[r].get('objection') else x[r]['i'] for r in 'ab'] + ([third[n]['i']] if n in third else []) + [G[r][n]['i'] for r in 'abc' if n in again and n in G.get(r, {})])
             i, rule, how, y = weigh(n, i, rule, how, y, rd3)
     rows.append(dict(n=n, chapter=t['chapter'], i=i, rule=rule, how=how, why=y['why'], better=y.get('better'), r3=y.get('r3'), untranslated=n in UN,
