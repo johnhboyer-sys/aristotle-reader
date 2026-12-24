@@ -1,0 +1,175 @@
+[
+ {
+  "n": "72a5",
+  "i": 78,
+  "w": "and those nearest which",
+  "rule": "R6",
+  "why": "R1 gives 'which are singular' (τὰ καθ' ἕκαστα); the clause opens 'and those' (δὲ τὰ); own 2 (and those), earlier 1 (nearest), so it goes back to the clause start and R7 leaves it there",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "74a20",
+  "i": 61,
+  "w": "at least to be",
+  "rule": "R1",
+  "why": "γε is 'at least', then δειχθῆναι and κατὰ πάντων; 'possible' is ἐνδεχόμενον of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "74a25",
+  "i": 60,
+  "w": "to be universally inherent",
+  "rule": "R2",
+  "why": "ὑπάρχειν closes the sentence; own 2 (to be), earlier 1 (universally): stays; fewer than 8 words to the next sentence, so no R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "75a20",
+  "i": 60,
+  "w": "it is not possible",
+  "rule": "R1",
+  "why": "ἔστιν is 'it is ... possible'; own 2 (it is), earlier 1 (not, οὐ): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "77a15",
+  "i": 60,
+  "w": "in respect of the",
+  "rule": "R2",
+  "why": "τὸ τρίτον is 'in respect of the third', closing the sentence; only 5 words to the next sentence, so no R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "77b10",
+  "i": 88,
+  "w": "if he demonstrate any",
+  "rule": "R7",
+  "why": "R1 gives 'It is evident' (68); own 8 (it is evident that he does well, thus), earlier 11 (who disputes with a geometrician, so far as he is such): moves; ἐὰν ἐκ τούτων τι follows",
+  "settled": true,
+  "better": {
+   "i": 68,
+   "w": "It is evident then",
+   "why": "φανερὸν ὅτι καὶ καλῶς, most of the line, stands here, set before the words of the line before"
+  }
+ },
+ {
+  "n": "88b35",
+  "i": 64,
+  "w": "of subsisting otherwise could",
+  "rule": "R4",
+  "why": "the line's first ἄλλως ἔχειν is 'subsist otherwise' (70), after most of the line's English; sentence 58-71, 58 + round(4/10 x 14) = 64",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "things which are capable",
+   "why": "the fraction falls inside 'capable of subsisting otherwise'; the line's own words τὰ δυνατὰ ἄλλως ἔχειν begin here"
+  }
+ },
+ {
+  "n": "89a30",
+  "i": 64,
+  "w": "that the diameter of",
+  "rule": "R1",
+  "why": "σύμμετρον εἶναι τὴν διάμετρον is 'that the diameter ... is commensurate'; R6 does not reach back, the clause opening with 'For' (γάρ of the line before); no earlier words follow",
+  "settled": true,
+  "better": {
+   "i": 61,
+   "w": "to opine truly that",
+   "why": "ἀληθῶς δοξάζειν is this line's and opens the clause after 'For'"
+  }
+ },
+ {
+  "n": "92a10",
+  "i": 64,
+  "w": "the very nature of",
+  "rule": "R2",
+  "why": "ἦν εἶναι finishes the question inside the one phrase 'the very nature of a thing' (τὸ τί ἦν εἶναι), article kept with it; five closing words, so no R5; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "93b20",
+  "i": 64,
+  "w": "in the doubts Of",
+  "rule": "R1",
+  "why": "ἐν τοῖς διαπορήμασιν is 'in the doubts'; only εἴπομεν stands before, so no R4; the clause opens on 'as' (ὥσπερ of the line before), so no R6",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "we have already observed",
+   "why": "εἴπομεν stands here and the whole line is this clause"
+  }
+ },
+ {
+  "n": "96b10",
+  "i": 60,
+  "w": "more widely extended according",
+  "rule": "R2",
+  "why": "ἐπὶ πλέον is 'more widely extended'; own 3 (more widely extended), earlier 3 (according to power): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "97b15",
+  "i": 60,
+  "w": "the question will not",
+  "rule": "R1",
+  "why": "'the question' is τὸ ζητούμενον; own 2 (the question), earlier 2 (will not, οὐκ ἂν εἴη): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "98a25",
+  "i": 60,
+  "w": "from having the same",
+  "rule": "R1",
+  "why": "μέσον ἔχειν, with 'from' going with 'having'; own 2 (from having), earlier 2 (the same): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "98a30",
+  "i": 63,
+  "w": "from the medium being",
+  "rule": "R1",
+  "why": "μέσον is 'medium', stepping back over 'from the'; the clause opens on 'Other' (τὰ δὲ of the line before), so no R6; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "98b15",
+  "i": 63,
+  "w": "which sheds its leaf",
+  "rule": "R1",
+  "why": "τὸ φυλλορροοῦν; 'every thing' is ἅπαν of the line before, 2 of the 3 words before the place, so no R6; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "98b20",
+  "i": 60,
+  "w": "the demonstration by cause",
+  "rule": "R1",
+  "why": "ἀπόδειξις with its article; own 2 (the demonstration), earlier 2 (by cause): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "99b10",
+  "i": 62,
+  "w": "or that to the",
+  "rule": "R5",
+  "why": "four closing words; τοῖς καθ' ἕκαστον is 'to singulars' (52), more than 8 words of the line before stand between it and 'Evidently'; fraction 45 + round(15/19 x 22) = 62",
+  "settled": true,
+  "better": {
+   "i": 65,
+   "w": "the singular Evidently the",
+   "why": "the fraction falls on ἢ τὸ πρός of the line before; the line's first word ἕκαστον is 'the singular'"
+  }
+ }
+]

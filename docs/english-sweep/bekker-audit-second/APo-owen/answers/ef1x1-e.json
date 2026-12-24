@@ -1,0 +1,38 @@
+[
+ {
+  "n": "72a5",
+  "i": 78,
+  "w": "and those nearest which",
+  "rule": "R6",
+  "why": "'those ... which are singular' is τὰ καθ' ἕκαστα and 'and' is δέ, so the clause opens on this line; own 2 (and those), earlier 1 (nearest): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "75a20",
+  "i": 60,
+  "w": "it is not possible",
+  "rule": "R1",
+  "why": "ἔστιν is 'it is ... possible'; own 2 (it is), earlier 1 (not, οὐ): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "89a30",
+  "i": 60,
+  "w": "For to opine truly",
+  "rule": "R6",
+  "why": "R1 gives 'that the diameter' (64); before it in the clause 'to opine truly' is this line's ἀληθῶς δοξάζειν, 3 words of 4, so back to the clause start; own 3 or more, earlier 1 (For): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "93b20",
+  "i": 61,
+  "w": "have already observed in",
+  "rule": "R4",
+  "why": "ἐν τοῖς διαπορήμασιν, 'in the doubts' (64), comes after all the line's other English (we have already observed); 33 + round(19/23 x 34) = 61",
+  "settled": true,
+  "better": null
+ }
+]
