@@ -1,0 +1,38 @@
+[
+ {
+  "n": "394b10",
+  "i": 60,
+  "w": "a word used in",
+  "rule": "R1",
+  "why": "'a word' takes up πνεῦμα, second word of the line; own 2 (a word), earlier 1 (used, λέγεται): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "396a20",
+  "i": 67,
+  "w": "and sometimes there is",
+  "rule": "R7",
+  "why": "R1 is 'is ... followed' (ἔχουσαι), R6 to 'this' (60); own at most 3 (this is followed), earlier 4 (sometimes, by a recoil = ποτὲ μὲν ἀντανακοπήν): moves; ποτὲ δὲ πρόωσιν μόνον follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "396b35",
+  "i": 60,
+  "w": "and the reason of",
+  "rule": "R6",
+  "why": "R1 is 'of this agreement' (63); the clause opens on 'and' (δέ), and 'the reason' is the translator's repetition of αἰτία, counting for neither: back to the clause start; no earlier words follow, own 4, earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "401b20",
+  "i": 60,
+  "w": "Lachesis is concerned with",
+  "rule": "R1",
+  "why": "Λάχεσις, second word of the line, comes first; 'is concerned' is supplied and 'with the' goes with 'future' (μέλλον); own 4, earlier 0 (at most 1, if 'with' is κατά): stays",
+  "settled": true,
+  "better": null
+ }
+]

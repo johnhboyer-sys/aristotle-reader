@@ -1147,7 +1147,7 @@ false
 "i": 817,
 "half": 0,
 "rule": "R2",
-"how": "3 of 3",
+"how": "4 of 5",
 "why": "λέγονται; own 4, earlier 3 (most properly essences): stays",
 "rule_word": null,
 "reader_word": null,
@@ -1158,9 +1158,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -1168,16 +1172,21 @@ false
 "readers": {
 "a": 817,
 "b": 817,
-"c": 817
+"c": 817,
+"g": 817,
+"h": 824
 },
 "rules_said": {
 "a": "R2",
 "b": "R1",
-"c": "R2"
+"c": "R2",
+"g": "R2",
+"h": "R7"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 824,
 "script_rule": "R1",
@@ -1397,7 +1406,7 @@ false
 "i": 1178,
 "half": 0,
 "rule": "R4",
-"how": "3 of 3",
+"how": "5 of 5",
 "why": "ὄντα τοῖς ὅλοις comes near the end; 2070 + round(11/22 x 33)",
 "rule_word": {
 "i": 1178,
@@ -1409,11 +1418,13 @@ false
 "w": "lest we should be at",
 "why": "the fraction falls in 'the parts of essences', which is the line before (τὰ μέρη τῶν οὐσιῶν); 'lest we should be at any time compelled' (μή ποτε ἀναγκασθῶμεν) is the first English of this line"
 },
-"reader_votes": 2,
+"reader_votes": 4,
 "better": null,
 "other": null,
 "text": null,
 "moved": [
+false,
+false,
 false,
 false,
 false
@@ -1421,21 +1432,28 @@ false
 "free": [
 false,
 false,
+false,
+false,
 false
 ],
 "readers": {
 "a": 1178,
 "b": 1178,
-"c": 1178
+"c": 1178,
+"g": 1178,
+"h": 1178
 },
 "rules_said": {
 "a": "R4",
 "b": "R4",
-"c": "R4"
+"c": "R4",
+"g": "R4",
+"h": "R4"
 },
 "john": null,
 "sent": [
-"objection"
+"objection",
+"reread"
 ],
 "script": 1177,
 "script_rule": "R4",
@@ -1451,7 +1469,7 @@ false
 "i": 1232,
 "half": 0,
 "rule": "R1",
-"how": "3 of 3",
+"how": "5 of 5",
 "why": "κατηγορίαι; own 2, earlier 2: stays",
 "rule_word": null,
 "reader_word": null,
@@ -1462,9 +1480,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -1472,16 +1494,21 @@ false
 "readers": {
 "a": 1232,
 "b": 1232,
-"c": 1232
+"c": 1232,
+"g": 1232,
+"h": 1232
 },
 "rules_said": {
 "a": "R1",
 "b": "R1",
-"c": "R1"
+"c": "R1",
+"g": "R1",
+"h": "R7"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 1236,
 "script_rule": "R7",
@@ -1880,7 +1907,7 @@ false
 "i": 1806,
 "half": 0,
 "rule": "R1",
-"how": "two readers",
+"how": "4 of 4",
 "why": "θερμὸν καὶ ἧττον; 'more' is the line before",
 "rule_word": null,
 "reader_word": null,
@@ -1890,22 +1917,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 1806,
-"b": 1806
+"b": 1806,
+"g": 1806,
+"h": 1806
 },
 "rules_said": {
 "a": "R1",
-"b": "R1"
+"b": "R1",
+"g": "R2",
+"h": "R2"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 1806,
 "script_rule": "R1",
 "now": 1807,
@@ -2088,7 +2125,7 @@ false
 "i": 2100,
 "half": 0,
 "rule": "R1",
-"how": "two readers",
+"how": "4 of 4",
 "why": "τῶν οὐσιῶν; 'in' is ἐπί of the line before",
 "rule_word": null,
 "reader_word": null,
@@ -2098,22 +2135,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 2100,
-"b": 2100
+"b": 2100,
+"g": 2100,
+"h": 2100
 },
 "rules_said": {
 "a": "R1",
-"b": "R1"
+"b": "R1",
+"g": "R1",
+"h": "R1"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 2099,
 "script_rule": "R1",
 "now": 2100,
@@ -2728,7 +2775,7 @@ false
 "i": 580,
 "half": 0,
 "rule": "R2",
-"how": "3 of 3",
+"how": "5 of 5",
 "why": "χρόνου; own 2, earlier 2 (is prior): stays",
 "rule_word": null,
 "reader_word": null,
@@ -2739,9 +2786,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -2749,16 +2800,21 @@ false
 "readers": {
 "a": 580,
 "b": 580,
-"c": 580
+"c": 580,
+"g": 580,
+"h": 580
 },
 "rules_said": {
 "a": "R2",
 "b": "R1",
-"c": "R2"
+"c": "R2",
+"g": "R1",
+"h": "R7"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 584,
 "script_rule": "R7",
@@ -2946,7 +3002,7 @@ false
 "i": 915,
 "half": 0,
 "rule": "R1",
-"how": "two readers",
+"how": "4 of 4",
 "why": "φαίη τις; own 6, earlier 5 (the much, to the few): stays",
 "rule_word": null,
 "reader_word": null,
@@ -2956,22 +3012,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 915,
-"b": 915
+"b": 915,
+"g": 915,
+"h": 915
 },
 "rules_said": {
 "a": "R1",
-"b": "R1"
+"b": "R1",
+"g": "R1",
+"h": "R7"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 915,
 "script_rule": "R1",
 "now": 917,
@@ -3234,7 +3300,7 @@ false
 "i": 1438,
 "half": 0,
 "rule": "R1",
-"how": "3 of 3",
+"how": "5 of 5",
 "why": "μὴ τῶν πρός τι; the clause opens with 'though' (κἂν) of the line before, so no R6",
 "rule_word": null,
 "reader_word": null,
@@ -3249,9 +3315,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -3259,16 +3329,21 @@ false
 "readers": {
 "a": 1438,
 "b": 1438,
-"c": 1438
+"c": 1438,
+"g": 1438,
+"h": 1438
 },
 "rules_said": {
 "a": "R1",
 "b": "R1",
-"c": "R1"
+"c": "R1",
+"g": "R1",
+"h": "R1"
 },
 "john": null,
 "sent": [
-"objection"
+"objection",
+"reread"
 ],
 "script": 1438,
 "script_rule": "R1",
@@ -3284,7 +3359,7 @@ false
 "i": 1488,
 "half": 0,
 "rule": "R1",
-"how": "two readers",
+"how": "4 of 4",
 "why": "μέσῳ διάστασιν, order reversed; 'greatest' is the line before",
 "rule_word": null,
 "reader_word": null,
@@ -3294,22 +3369,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 1488,
-"b": 1488
+"b": 1488,
+"g": 1488,
+"h": 1488
 },
 "rules_said": {
 "a": "R1",
-"b": "R1"
+"b": "R1",
+"g": "R1",
+"h": "R1"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 1488,
 "script_rule": "R1",
 "now": 1490,
@@ -3576,7 +3661,7 @@ false
 "i": 247,
 "half": 0,
 "rule": "R1",
-"how": "3 of 3",
+"how": "4 of 5",
 "why": "λέγεται; own 4, earlier 3 (similar to something): stays",
 "rule_word": null,
 "reader_word": null,
@@ -3587,9 +3672,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -3597,16 +3686,21 @@ false
 "readers": {
 "a": 247,
 "b": 247,
-"c": 247
+"c": 247,
+"g": 247,
+"h": 254
 },
 "rules_said": {
 "a": "R1",
 "b": "R1",
-"c": "R1"
+"c": "R1",
+"g": "R1",
+"h": "R7"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 254,
 "script_rule": "R7",
@@ -4052,7 +4146,7 @@ false
 "i": 953,
 "half": 0,
 "rule": "R2",
-"how": "two readers",
+"how": "4 of 4",
 "why": "λέγεται; 'which' is the line before",
 "rule_word": null,
 "reader_word": null,
@@ -4062,22 +4156,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 953,
-"b": 953
+"b": 953,
+"g": 953,
+"h": 953
 },
 "rules_said": {
 "a": "R2",
-"b": "R1"
+"b": "R1",
+"g": "R2",
+"h": "R2"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 951,
 "script_rule": "R1",
 "now": 956,
@@ -4739,7 +4843,7 @@ false
 "i": 2028,
 "half": 0,
 "rule": "R1",
-"how": "3 of 3",
+"how": "5 of 5",
 "why": "χαλεπῶν; 'very' is πάνυ of the line before",
 "rule_word": null,
 "reader_word": null,
@@ -4750,9 +4854,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -4760,16 +4868,21 @@ false
 "readers": {
 "a": 2028,
 "b": 2028,
-"c": 2028
+"c": 2028,
+"g": 2028,
+"h": 2028
 },
 "rules_said": {
 "a": "R1",
 "b": "R1",
-"c": "R1"
+"c": "R1",
+"g": "R1",
+"h": "R1"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 2020,
 "script_rule": "R6",
@@ -4905,7 +5018,7 @@ false
 "i": 2341,
 "half": 0,
 "rule": "R6",
-"how": "two readers",
+"how": "4 of 4",
 "why": "δὲ εἴσεται; own 4, earlier 2 (not indefinitely): stays",
 "rule_word": null,
 "reader_word": null,
@@ -4915,22 +5028,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 2341,
-"b": 2341
+"b": 2341,
+"g": 2341,
+"h": 2341
 },
 "rules_said": {
 "a": "R6",
-"b": "R6"
+"b": "R6",
+"g": "R6",
+"h": "R6"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 2341,
 "script_rule": "R1",
 "now": 2332,
@@ -4945,7 +5068,7 @@ false
 "i": 2410,
 "half": 0,
 "rule": "R7",
-"how": "3 of 3",
+"how": "5 of 5",
 "why": "opens on 'should also definitely know that to which': own 3, earlier 4 (also, that to which): moves",
 "rule_word": null,
 "reader_word": null,
@@ -4956,9 +5079,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -4966,16 +5093,21 @@ false
 "readers": {
 "a": 2410,
 "b": 2410,
-"c": 2410
+"c": 2410,
+"g": 2410,
+"h": 2410
 },
 "rules_said": {
 "a": "R7",
 "b": "R7",
-"c": "R7"
+"c": "R7",
+"g": "R7",
+"h": "R7"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 2403,
 "script_rule": "R6",
@@ -5353,7 +5485,7 @@ false
 "i": 485,
 "half": 0,
 "rule": "R2",
-"how": "two readers",
+"how": "4 of 4",
 "why": "ἔχει; R7 count: own 3 (have a subsistence), earlier 3 (similar to these), tie stays; under 8 words, no R5",
 "rule_word": null,
 "reader_word": null,
@@ -5363,22 +5495,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 485,
-"b": 485
+"b": 485,
+"g": 485,
+"h": 485
 },
 "rules_said": {
 "a": "R2",
-"b": "R7"
+"b": "R7",
+"g": "R2",
+"h": "R7"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 485,
 "script_rule": "R1",
 "now": 485,
@@ -5599,7 +5741,7 @@ false
 "i": 773,
 "half": 0,
 "rule": "R1",
-"how": "two readers",
+"how": "4 of 4",
 "why": "τῶν τοιούτων τι παθῶν",
 "rule_word": null,
 "reader_word": null,
@@ -5609,22 +5751,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 773,
-"b": 773
+"b": 773,
+"g": 773,
+"h": 773
 },
 "rules_said": {
 "a": "R1",
-"b": "R1"
+"b": "R1",
+"g": "R1",
+"h": "R1"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 773,
 "script_rule": "R1",
 "now": 772,
@@ -5639,7 +5791,7 @@ false
 "i": 825,
 "half": 0,
 "rule": "R7",
-"how": "3 of 3",
+"how": "5 of 5",
 "why": "from 'symptoms' own 1, earlier 5 (therefore, of this kind, as): moves",
 "rule_word": null,
 "reader_word": null,
@@ -5654,9 +5806,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -5664,17 +5820,22 @@ false
 "readers": {
 "a": 825,
 "b": 825,
-"c": 825
+"c": 825,
+"g": 825,
+"h": 825
 },
 "rules_said": {
 "a": "R7",
 "b": "R7",
-"c": "R7"
+"c": "R7",
+"g": "R7",
+"h": "R7"
 },
 "john": null,
 "sent": [
 "objection",
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 821,
 "script_rule": "R6",
@@ -5690,7 +5851,7 @@ false
 "i": 874,
 "half": 0,
 "rule": "R1",
-"how": "two readers",
+"how": "4 of 4",
 "why": "συμβέβηκεν ὠχρότης; R7 count: own 4, earlier 3 (to the same), stays",
 "rule_word": null,
 "reader_word": null,
@@ -5700,22 +5861,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 874,
-"b": 874
+"b": 874,
+"g": 874,
+"h": 874
 },
 "rules_said": {
 "a": "R1",
-"b": "R7"
+"b": "R7",
+"g": "R1",
+"h": "R1"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 874,
 "script_rule": "R1",
 "now": 874,
@@ -5854,7 +6025,7 @@ false
 "i": 1095,
 "half": 0,
 "rule": "R2",
-"how": "two readers",
+"how": "4 of 4",
 "why": "καὶ τὰ τοιαῦτα; R7 count: own 5, earlier 1 (qualities), stays",
 "rule_word": null,
 "reader_word": null,
@@ -5864,22 +6035,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 1095,
-"b": 1095
+"b": 1095,
+"g": 1095,
+"h": 1095
 },
 "rules_said": {
 "a": "R2",
-"b": "R7"
+"b": "R7",
+"g": "R1",
+"h": "R2"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 1095,
 "script_rule": "R1",
 "now": 1095,
@@ -5976,7 +6157,7 @@ false
 "i": 1299,
 "half": 0,
 "rule": "R1",
-"how": "3 of 3",
+"how": "4 of 5",
 "why": "ἑκάτερον; R7 count: own 6, earlier 4 (rather, a certain position), stays",
 "rule_word": null,
 "reader_word": null,
@@ -5987,9 +6168,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -5997,16 +6182,21 @@ false
 "readers": {
 "a": 1299,
 "b": 1299,
-"c": 1299
+"c": 1299,
+"g": 1299,
+"h": 1303
 },
 "rules_said": {
 "a": "R1",
 "b": "R7",
-"c": "R1"
+"c": "R1",
+"g": "R1",
+"h": "R7"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 1303,
 "script_rule": "R1",
@@ -6222,7 +6412,7 @@ false
 "i": 1618,
 "half": 0,
 "rule": "R1",
-"how": "3 of 4",
+"how": "4 of 6",
 "why": "τὰ λεγόμενα, λέγεται; R7 count: own 4, earlier 2 (therefore, qualia), stays",
 "rule_word": null,
 "reader_word": null,
@@ -6234,9 +6424,13 @@ false
 false,
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false,
@@ -6246,17 +6440,22 @@ false
 "a": 1618,
 "b": 1621,
 "c": 1618,
-"d": 1618
+"d": 1618,
+"g": 1618,
+"h": 1621
 },
 "rules_said": {
 "a": "R1",
 "b": "R7",
 "c": "R1",
-"d": "R1"
+"d": "R1",
+"g": "R1",
+"h": "R7"
 },
 "john": null,
 "sent": [
-"differ"
+"differ",
+"reread"
 ],
 "script": 1618,
 "script_rule": "R1",
@@ -6354,7 +6553,7 @@ false
 "i": 1869,
 "half": 0,
 "rule": "R1",
-"how": "3 of 3",
+"how": "5 of 5",
 "why": "πάντα δέ, ἀλλὰ τὰ πλεῖστα",
 "rule_word": null,
 "reader_word": null,
@@ -6365,9 +6564,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -6375,16 +6578,21 @@ false
 "readers": {
 "a": 1869,
 "b": 1869,
-"c": 1869
+"c": 1869,
+"g": 1869,
+"h": 1869
 },
 "rules_said": {
 "a": "R2",
 "b": "R1",
-"c": "R1"
+"c": "R1",
+"g": "R1",
+"h": "R2"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 1865,
 "script_rule": "R6",
@@ -6545,7 +6753,7 @@ false
 "i": 2060,
 "half": 0,
 "rule": "R2",
-"how": "two readers",
+"how": "4 of 4",
 "why": "μᾶλλον ῥηθήσεται; R7 count: own 4, earlier 2 (than another), stays",
 "rule_word": null,
 "reader_word": null,
@@ -6555,22 +6763,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 2060,
-"b": 2060
+"b": 2060,
+"g": 2058,
+"h": 2060
 },
 "rules_said": {
 "a": "R2",
-"b": "R7"
+"b": "R7",
+"g": "R2",
+"h": "R7"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 2058,
 "script_rule": "R1",
 "now": 2063,
@@ -7003,7 +7221,7 @@ false
 "i": 110,
 "half": 0,
 "rule": "R7",
-"how": "two readers",
+"how": "3 of 4",
 "why": "from 'are said' own 2, earlier 4 (that which they are): moves",
 "rule_word": null,
 "reader_word": null,
@@ -7013,22 +7231,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 110,
-"b": 110
+"b": 110,
+"g": 102,
+"h": 110
 },
 "rules_said": {
 "a": "R7",
-"b": "R7"
+"b": "R7",
+"g": "R1",
+"h": "R7"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 112,
 "script_rule": "R1",
 "now": 110,
@@ -7043,7 +7271,7 @@ false
 "i": 197,
 "half": 0,
 "rule": "R7",
-"how": "3 of 3",
+"how": "5 of 5",
 "why": "from 'is said' own 2, earlier 7 (that which it is, with reference to): moves",
 "rule_word": null,
 "reader_word": null,
@@ -7054,9 +7282,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -7064,16 +7296,21 @@ false
 "readers": {
 "a": 197,
 "b": 197,
-"c": 197
+"c": 197,
+"g": 197,
+"h": 195
 },
 "rules_said": {
 "a": "R7",
 "b": "R2",
-"c": "R7"
+"c": "R7",
+"g": "R7",
+"h": "R5"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 194,
 "script_rule": "R6",
@@ -7214,22 +7451,26 @@ false
 "book": 1,
 "chapter": "1.10",
 "greek_chapter": "1.10",
-"i": 465,
+"i": 460,
 "half": 0,
-"rule": "R1",
-"how": "3 of 3",
-"why": "μὴ ἀναγκαῖον; 'those contraries in which' is ὧν of the line before",
+"rule": "R6",
+"how": "open",
+"why": "R1 is 'it is not necessary' (65, μὴ ἀναγκαῖον); the clause opens on δέ and τούτων, 3 words (But those contraries) against 2 earlier (in which, ὧν): back to the clause start; R7 own 3, earlier 2: stays",
 "rule_word": null,
 "reader_word": null,
-"reader_votes": 1,
-"better": {
-"i": 460,
-"w": "But those contraries in which",
-"why": "the new sentence opens here, and the line begins only one word (ὧν) into it, with δέ γε, 'But'"
+"reader_votes": null,
+"better": null,
+"other": {
+"i": 465,
+"w": "it is not necessary that",
+"why": "μὴ ἀναγκαῖον; 'those contraries in which' is ὧν of the line before"
 },
-"other": null,
 "text": null,
 "moved": [
+false,
+false,
+false,
+false,
 false,
 false,
 false
@@ -7237,27 +7478,40 @@ false
 "free": [
 false,
 false,
+false,
+false,
+false,
+false,
 false
 ],
 "readers": {
 "a": 465,
 "b": 465,
-"c": 465
+"c": 465,
+"e": 460,
+"f": 460,
+"g": 460,
+"h": 460
 },
 "rules_said": {
 "a": "R1",
 "b": "R1",
-"c": "R1"
+"c": "R1",
+"e": "R6",
+"f": "R6",
+"g": "R6",
+"h": "R6"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 460,
 "script_rule": "R6",
 "now": 476,
-"words": "it is not necessary that one",
-"at": "it is not necessary that one of them should be inherent, have something intermediate. Thus black"
+"words": "But those contraries in which it",
+"at": "But those contraries in which it is not necessary that one of them should be inherent, have something intermediate. Thus black"
 },
 {
 "n": "12a15",
@@ -7309,7 +7563,7 @@ false
 "i": 591,
 "half": 0,
 "rule": "R2",
-"how": "3 of 3",
+"how": "5 of 5",
 "why": "σπουδαῖον; 'is the medium' is supplied, own 2, earlier 0, stays",
 "rule_word": null,
 "reader_word": null,
@@ -7320,9 +7574,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -7330,16 +7588,21 @@ false
 "readers": {
 "a": 591,
 "b": 591,
-"c": 591
+"c": 591,
+"g": 591,
+"h": 591
 },
 "rules_said": {
 "a": "R2",
 "b": "R2",
-"c": "R2"
+"c": "R2",
+"g": "R2",
+"h": "R2"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 596,
 "script_rule": "R7",
@@ -7685,7 +7948,7 @@ false
 "i": 1108,
 "half": 0,
 "rule": "R1",
-"how": "two readers",
+"how": "4 of 4",
 "why": "λέγοιτ' ἄν",
 "rule_word": null,
 "reader_word": null,
@@ -7695,22 +7958,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 1108,
-"b": 1108
+"b": 1108,
+"g": 1106,
+"h": 1108
 },
 "rules_said": {
 "a": "R1",
-"b": "R1"
+"b": "R1",
+"g": "R1",
+"h": "R1"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 1106,
 "script_rule": "R1",
 "now": 1108,
@@ -7807,7 +8080,7 @@ false
 "i": 1341,
 "half": 0,
 "rule": "R1",
-"how": "3 of 4",
+"how": "5 of 6",
 "why": "first three words ἀνὰ μέσον τι; 'since' is the previous line's γὰρ; own 3, earlier 2 (between these): stays",
 "rule_word": null,
 "reader_word": null,
@@ -7823,9 +8096,13 @@ false
 false,
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false,
@@ -7835,18 +8112,23 @@ false
 "a": 1337,
 "b": 1341,
 "c": 1341,
-"d": 1341
+"d": 1341,
+"g": 1341,
+"h": 1341
 },
 "rules_said": {
 "a": "R6",
 "b": "R1",
 "c": "R1",
-"d": "R1"
+"d": "R1",
+"g": "R1",
+"h": "R1"
 },
 "john": null,
 "sent": [
 "differ",
-"objection"
+"objection",
+"reread"
 ],
 "script": 1341,
 "script_rule": "R1",
@@ -7988,7 +8270,7 @@ false
 "i": 1595,
 "half": 0,
 "rule": "R7",
-"how": "two readers",
+"how": "4 of 4",
 "why": "from 'is' own 1, earlier 3 (now naturally adapted): moves",
 "rule_word": null,
 "reader_word": null,
@@ -7998,22 +8280,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 1595,
-"b": 1595
+"b": 1595,
+"g": 1595,
+"h": 1595
 },
 "rules_said": {
 "a": "R7",
-"b": "R1"
+"b": "R1",
+"g": "R7",
+"h": "R7"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 1595,
 "script_rule": "R7",
 "now": 1598,
@@ -8150,7 +8442,7 @@ false
 "i": 1882,
 "half": 0,
 "rule": "R1",
-"how": "3 of 3",
+"how": "4 of 5",
 "why": "εἰς τὴν ἐναντίαν ἕξιν",
 "rule_word": null,
 "reader_word": null,
@@ -8161,9 +8453,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -8171,16 +8467,21 @@ false
 "readers": {
 "a": 1882,
 "b": 1882,
-"c": 1882
+"c": 1882,
+"g": 1882,
+"h": 1874
 },
 "rules_said": {
 "a": "R1",
 "b": "R1",
-"c": "R1"
+"c": "R1",
+"g": "R1",
+"h": "R6"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 1877,
 "script_rule": "R4",
@@ -8608,7 +8909,7 @@ false
 "i": 77,
 "half": 0,
 "rule": "R1",
-"how": "3 of 3",
+"how": "5 of 5",
 "why": "τὸ τοιοῦτον ἴδοι τις; R7 count: own 4, earlier 4 (in a few things), tie stays",
 "rule_word": null,
 "reader_word": null,
@@ -8619,9 +8920,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -8629,16 +8934,21 @@ false
 "readers": {
 "a": 77,
 "b": 77,
-"c": 77
+"c": 77,
+"g": 77,
+"h": 77
 },
 "rules_said": {
 "a": "R1",
 "b": "R7",
-"c": "R1"
+"c": "R1",
+"g": "R1",
+"h": "R7"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 86,
 "script_rule": "R7",
@@ -8774,7 +9084,7 @@ false
 "i": 322,
 "half": 0,
 "rule": "R2",
-"how": "two readers",
+"how": "4 of 4",
 "why": "τινῶν; from 'are' (ὄντα) own 1, earlier 3 would come here too",
 "rule_word": null,
 "reader_word": null,
@@ -8784,22 +9094,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 322,
-"b": 322
+"b": 322,
+"g": 322,
+"h": 322
 },
 "rules_said": {
 "a": "R2",
-"b": "R2"
+"b": "R2",
+"g": "R7",
+"h": "R2"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 322,
 "script_rule": "R7",
 "now": 325,
@@ -9014,7 +9334,7 @@ false
 "i": 329,
 "half": 0,
 "rule": "R1",
-"how": "two readers",
+"how": "4 of 4",
 "why": "ἀκολούθησιν; R7 count: own 2, earlier 2 (of existence), tie stays",
 "rule_word": null,
 "reader_word": null,
@@ -9024,22 +9344,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 329,
-"b": 329
+"b": 329,
+"g": 329,
+"h": 329
 },
 "rules_said": {
 "a": "R1",
-"b": "R7"
+"b": "R7",
+"g": "R1",
+"h": "R7"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 329,
 "script_rule": "R1",
 "now": 332,
@@ -9094,7 +9424,7 @@ false
 "i": 17,
 "half": 0,
 "rule": "R1",
-"how": "two readers",
+"how": "4 of 4",
 "why": "ἐν τῷ αὐτῷ χρόνῳ",
 "rule_word": null,
 "reader_word": null,
@@ -9104,22 +9434,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 17,
-"b": 17
+"b": 17,
+"g": 17,
+"h": 17
 },
 "rules_said": {
 "a": "R1",
-"b": "R2"
+"b": "R2",
+"g": "R1",
+"h": "R2"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 17,
 "script_rule": "R1",
 "now": 17,
@@ -9174,7 +9514,7 @@ false
 "i": 137,
 "half": 0,
 "rule": "R7",
-"how": "two readers",
+"how": "4 of 4",
 "why": "from 'those things' (τά) own 2, earlier 7 (are said to have a division opposite): moves",
 "rule_word": null,
 "reader_word": null,
@@ -9184,22 +9524,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 137,
-"b": 137
+"b": 137,
+"g": 137,
+"h": 137
 },
 "rules_said": {
 "a": "R7",
-"b": "R1"
+"b": "R1",
+"g": "R7",
+"h": "R1"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 137,
 "script_rule": "R1",
 "now": 137,
@@ -9214,7 +9564,7 @@ false
 "i": 198,
 "half": 0,
 "rule": "R2",
-"how": "3 of 3",
+"how": "5 of 5",
 "why": "τοιαῦτα δοκεῖ εἶναι",
 "rule_word": null,
 "reader_word": null,
@@ -9225,9 +9575,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -9235,16 +9589,21 @@ false
 "readers": {
 "a": 198,
 "b": 199,
-"c": 198
+"c": 198,
+"g": 198,
+"h": 198
 },
 "rules_said": {
 "a": "R2",
 "b": "R7",
-"c": "R2"
+"c": "R2",
+"g": "R1",
+"h": "R2"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 207,
 "script_rule": "R1",
@@ -9260,7 +9619,7 @@ false
 "i": 249,
 "half": 0,
 "rule": "R2",
-"how": "two readers",
+"how": "4 of 4",
 "why": "ἀεὶ πρότερα; R7 count: own 3, earlier 2 (to species), stays",
 "rule_word": null,
 "reader_word": null,
@@ -9270,22 +9629,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 249,
-"b": 249
+"b": 249,
+"g": 249,
+"h": 249
 },
 "rules_said": {
 "a": "R2",
-"b": "R7"
+"b": "R7",
+"g": "R2",
+"h": "R2"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 250,
 "script_rule": "R1",
 "now": 250,
@@ -9300,7 +9669,7 @@ false
 "i": 302,
 "half": 0,
 "rule": "R1",
-"how": "two readers",
+"how": "4 of 4",
 "why": "τὸ ἕτερον; R7 count: own 3 (the one is), earlier 3 (by no means), tie stays",
 "rule_word": null,
 "reader_word": null,
@@ -9310,22 +9679,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 302,
-"b": 302
+"b": 302,
+"g": 302,
+"h": 302
 },
 "rules_said": {
 "a": "R1",
-"b": "R7"
+"b": "R7",
+"g": "R1",
+"h": "R7"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 302,
 "script_rule": "R1",
 "now": 308,
@@ -9340,7 +9719,7 @@ false
 "i": 26,
 "half": 0,
 "rule": "R1",
-"how": "3 of 3",
+"how": "5 of 5",
 "why": "κινήσεις",
 "rule_word": null,
 "reader_word": null,
@@ -9351,9 +9730,13 @@ false
 "moved": [
 false,
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false,
 false
@@ -9361,16 +9744,21 @@ false
 "readers": {
 "a": 26,
 "b": 26,
-"c": 26
+"c": 26,
+"g": 26,
+"h": 26
 },
 "rules_said": {
 "a": "R1",
 "b": "R7",
-"c": "R1"
+"c": "R1",
+"g": "R1",
+"h": "R7"
 },
 "john": null,
 "sent": [
-"script elsewhere"
+"script elsewhere",
+"reread"
 ],
 "script": 21,
 "script_rule": "R6",
@@ -9386,7 +9774,7 @@ false
 "i": 85,
 "half": 0,
 "rule": "R7",
-"how": "two readers",
+"how": "4 of 4",
 "why": "from 'is so changed' own at most 3, earlier 4 (according to some one): moves",
 "rule_word": null,
 "reader_word": null,
@@ -9396,22 +9784,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 85,
-"b": 86
+"b": 86,
+"g": 85,
+"h": 85
 },
 "rules_said": {
 "a": "R7",
-"b": "R1"
+"b": "R1",
+"g": "R7",
+"h": "R7"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 85,
 "script_rule": "R7",
 "now": 87,
@@ -9426,7 +9824,7 @@ false
 "i": 153,
 "half": 0,
 "rule": "R1",
-"how": "two readers",
+"how": "4 of 4",
 "why": "εἴη; R7 count: own 2, earlier 1 (different), stays",
 "rule_word": null,
 "reader_word": null,
@@ -9436,22 +9834,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 153,
-"b": 153
+"b": 153,
+"g": 153,
+"h": 153
 },
 "rules_said": {
 "a": "R1",
-"b": "R7"
+"b": "R7",
+"g": "R1",
+"h": "R7"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 154,
 "script_rule": "R1",
 "now": 152,
@@ -9466,7 +9874,7 @@ false
 "i": 225,
 "half": 0,
 "rule": "R2",
-"how": "two readers",
+"how": "4 of 4",
 "why": "ἀλλοιοῦται; 'not' is οὐκ of the line before",
 "rule_word": null,
 "reader_word": null,
@@ -9476,22 +9884,32 @@ false
 "text": null,
 "moved": [
 false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
 false,
 false
 ],
 "readers": {
 "a": 225,
-"b": 225
+"b": 225,
+"g": 223,
+"h": 225
 },
 "rules_said": {
 "a": "R2",
-"b": "R2"
+"b": "R2",
+"g": "R2",
+"h": "R2"
 },
 "john": null,
-"sent": [],
+"sent": [
+"reread"
+],
 "script": 223,
 "script_rule": "R1",
 "now": 228,
