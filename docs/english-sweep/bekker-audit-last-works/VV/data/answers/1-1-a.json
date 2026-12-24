@@ -1,0 +1,411 @@
+[
+ {
+  "n": "1249a26",
+  "i": 0,
+  "w": "THE noble is the",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1249a30",
+  "i": 52,
+  "w": "the acts they give",
+  "rule": "R1",
+  "why": "τὰ ἔργα = the acts; \"including\" is the καί of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1249b26",
+  "i": 77,
+  "w": "then prudence is the",
+  "rule": "R6",
+  "why": "ἡ φρόνησις = prudence; \"then\" opens the clause and has no Greek",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1249b30",
+  "i": 112,
+  "w": "of the rational",
+  "rule": "R7",
+  "why": "from Folly: own 1 (Folly), earlier 3 (is the vice): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250a1",
+  "i": 128,
+  "w": "of the soul as",
+  "rule": "R3",
+  "why": "25/37 of words 108-137; ὅλης τῆς ψυχῆς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250a3",
+  "i": 0,
+  "w": "Prudence is a virtue",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250a5",
+  "i": 17,
+  "w": "is a virtue of",
+  "rule": "R1",
+  "why": "ἐστὶν ἀρετή; Gentleness is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250a10",
+  "i": 70,
+  "w": "is a virtue of",
+  "rule": "R1",
+  "why": "ἐστὶν ἀρετή; Continence is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250a15",
+  "i": 132,
+  "w": "good and bad fortune",
+  "rule": "R1",
+  "why": "εὐτυχίαν καὶ ἀτυχίαν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250a16",
+  "i": 0,
+  "w": "Folly is a vice",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250a20",
+  "i": 43,
+  "w": "such as relate to",
+  "rule": "R2",
+  "why": "τῶν περὶ θάνατον; especially is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250a25",
+  "i": 83,
+  "w": "Injustice is a vice",
+  "rule": "R1",
+  "why": "ἀδικία opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250a30",
+  "i": 0,
+  "w": "To prudence belongs right",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250a35",
+  "i": 56,
+  "w": "of all that is",
+  "rule": "R2",
+  "why": "τῶν χρησίμων πάντων",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250a40",
+  "i": 112,
+  "w": "belongs the power to",
+  "rule": "R1",
+  "why": "ἐστὶ τὸ δύνασθαι; To gentleness is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250a45",
+  "i": 161,
+  "w": "of death, to be",
+  "rule": "R2",
+  "why": "τῶν περὶ θάνατον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250b1",
+  "i": 174,
+  "w": "risks, and to choose",
+  "rule": "R3",
+  "why": "18/36 of words 152-194",
+  "free": false,
+  "objection": {
+   "i": 171,
+   "w": "bold in facing risks",
+   "why": "εὔτολμον πρὸς τοὺς κινδύνους = bold in facing risks; the fraction falls on the last word of that phrase"
+  }
+ },
+ {
+  "n": "1250b5",
+  "i": 215,
+  "w": "readiness to dare",
+  "rule": "R1",
+  "why": "ἡ εὐτολμία; the words before are the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250b10",
+  "i": 253,
+  "w": "an ordered course of",
+  "rule": "R1",
+  "why": "τὸ τετάσθαι περὶ τὸν βίον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250b12",
+  "i": 0,
+  "w": "To continence belongs the",
+  "rule": "R1",
+  "why": "in the chapter before: αἰδώς, εὐλάβεια = shame, caution; ἐγκρατείας opens here",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "1250b15",
+  "i": 20,
+  "w": "under natural want and",
+  "rule": "R2",
+  "why": "τῆς κατὰ φύσιν ἐνδείας",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250b20",
+  "i": 60,
+  "w": "acts of justice come",
+  "rule": "R1",
+  "why": "δικαιοσυνῶν; First among = πρώτη τῶν, the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250b25",
+  "i": 117,
+  "w": "to be profuse of",
+  "rule": "R1",
+  "why": "τὸ προετικὸν εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250b30",
+  "i": 173,
+  "w": "enjoyable without profit",
+  "rule": "R1",
+  "why": "διαγωγὴν ἐχόντων ἡδεῖαν; and = the καί of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250b35",
+  "i": 218,
+  "w": "to bear nobly and",
+  "rule": "R1",
+  "why": "τὸ καλῶς ἐνεγκεῖν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250b40",
+  "i": 268,
+  "w": "but is in disposition",
+  "rule": "R6",
+  "why": "ἁπλοῦς τῷ ἤθει; the clause opens with this line's δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250b43",
+  "i": 0,
+  "w": "To folly it belongs",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1250b45",
+  "i": 19,
+  "w": "badly present goods",
+  "rule": "R2",
+  "why": "κακῶς τοῖς παροῦσιν; to use is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251a1",
+  "i": 25,
+  "w": "about what is good",
+  "rule": "R3",
+  "why": "23/31 of words 0-33; περὶ τῶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251a5",
+  "i": 69,
+  "w": "small slights or defeats",
+  "rule": "R1",
+  "why": "τὰς μικρὰς ὀλιγωρήσεις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251a10",
+  "i": 115,
+  "w": "rapid and on slight",
+  "rule": "R1",
+  "why": "ταχέως; all these is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251a15",
+  "i": 160,
+  "w": "despair, love of life",
+  "rule": "R2",
+  "why": "ἀπονία, φιλοψυχία",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251a20",
+  "i": 209,
+  "w": "wit, and levity in",
+  "rule": "R1",
+  "why": "φιλευτράπελον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251a25",
+  "i": 249,
+  "w": "it to be better",
+  "rule": "R1",
+  "why": "κρεῖττον εἶναι; R6 back to \"to partake\": own 4, others 5: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251a30",
+  "i": 0,
+  "w": "Of injustice there are",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251a35",
+  "i": 49,
+  "w": "one brings shame on",
+  "rule": "R7",
+  "why": "from in providing: own 2, earlier 3 (pleasure for oneself): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251b1",
+  "i": 84,
+  "w": "to commit perjury",
+  "rule": "R3",
+  "why": "21/31 of words 67-91",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251b5",
+  "i": 114,
+  "w": "stinginess: pursuit of disgraceful",
+  "rule": "R2",
+  "why": "κιμβεία",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251b10",
+  "i": 175,
+  "w": "from not spending in",
+  "rule": "R1",
+  "why": "τῷ μὴ κατὰ καιρόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251b15",
+  "i": 229,
+  "w": "sullenness, small-mindedness",
+  "rule": "R1",
+  "why": "βαρυθυμία",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251b20",
+  "i": 278,
+  "w": "to regard any ill-success",
+  "rule": "R7",
+  "why": "from to be unable to bear: own 5, earlier 6 (even the smallest deprivation of honour): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251b25",
+  "i": 330,
+  "w": "grumbling, hopelessness",
+  "rule": "R1",
+  "why": "μεμψιμοιρία",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251b26",
+  "i": 0,
+  "w": "In general it belongs",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251b30",
+  "i": 43,
+  "w": "It belongs also to",
+  "rule": "R5",
+  "why": "two closing words; soul seems a pattern of a good political constitution (9) stands between",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1251b35",
+  "i": 96,
+  "w": "love of home",
+  "rule": "R1",
+  "why": "φίλοικον εἶναι; as = οἷον, the line before",
+  "free": false,
+  "objection": null
+ }
+]
