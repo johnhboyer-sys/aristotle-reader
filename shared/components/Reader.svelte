@@ -922,8 +922,8 @@
   let linkData: WordLinkData | null = null;
   let linksFailed = false;
   let links: WordLinks | null = null;
-  // The translation on screen that has links: in Compare, whichever column shows it.
-  $: linkTrans = b ? (trans === 'compare' ? [compareLeft, compareRight] : [trans]).find((id) => transById(id)?.wordLinks) ?? '' : '';
+  // The translation on screen that has links for this book: in Compare, whichever column shows it.
+  $: linkTrans = b ? (trans === 'compare' ? [compareLeft, compareRight] : [trans]).find((id) => transById(id)?.wordLinks?.includes(bookNum)) ?? '' : '';
   $: linksOffered = !!linkTrans && view === 'both';
   $: linksWanted = mounted && linksOffered && linksEnabled;
   $: if (linksWanted) loadLinks(work, linkTrans, bookNum);
@@ -2745,7 +2745,7 @@
 {#snippet transList()}
   <ul class="b-pick">
     {#each translations as t (t.id)}
-      <li><button type="button" aria-pressed={primaryId === t.id} on:click={() => pickPrimary(t.id)}><span>{whoOf(t.name)}</span>{#if pubOf(t.name)}<small>{pubOf(t.name)}</small>{/if}{#if b && t.wordLinks}<small class="wl-n">{LINKS_LONG} (experimental)</small>{/if}</button></li>
+      <li><button type="button" aria-pressed={primaryId === t.id} on:click={() => pickPrimary(t.id)}><span>{whoOf(t.name)}</span>{#if pubOf(t.name)}<small>{pubOf(t.name)}</small>{/if}{#if b && t.wordLinks?.includes(bookNum)}<small class="wl-n">{LINKS_LONG} (experimental)</small>{/if}</button></li>
     {/each}
   </ul>
   {#if canCompare}

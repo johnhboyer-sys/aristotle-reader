@@ -27,6 +27,7 @@ vi.mock('../lib/data', async (original) => ({
 }));
 import * as data from '../lib/data';
 import Reader from '../components/Reader.svelte';
+import { WORKS } from '../lib/works';
 
 const ANCHORS = { v: 1, t: { third: { src: 'haiku', a: [['1094a', '1', 0, '1', 2, 'art']] } } } as unknown as data.LevelData;
 
@@ -60,6 +61,22 @@ describe('Reader word links', () => {
     await fireEvent.click(greek(c, 1));
     expect(await screen.findByRole('dialog')).toBeInTheDocument();
     expect(lit(c)).toEqual([]);
+  });
+
+  it('is offered only in the books listed as ready', async () => {
+    const ready = WORKS.find((w) => w.id === 'EN')!.translations.find((t) => t.id === 'ostwald')!;
+    const books = ready.wordLinks!;
+    expect(books.length).toBeGreaterThan(0);
+    ready.wordLinks = [1];
+    try {
+      const c = await mount(ON, { bookNum: 2, bookData: { ...book, book: 2 } });
+      await settings();
+      expect(screen.queryByRole('checkbox', { name: 'Word links' })).toBeNull();
+      expect(data.fetchWordLinks).not.toHaveBeenCalled();
+      expect(body(c).innerHTML).not.toMatch(/wl-/);
+      await fireEvent.click(greek(c, 1));
+      expect(await screen.findByRole('dialog')).toBeInTheDocument();
+    } finally { ready.wordLinks = books; }
   });
 
   it('on: the first tap lights, the second opens the dictionary, closing puts the light out', async () => {

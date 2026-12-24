@@ -57,11 +57,38 @@ def greek_words(book: dict) -> list[tuple[str, int, str]]:
             for s in book["segments"] for line in s["greek"] for i, t in enumerate(line["tokens"])]
 
 
+def _regroup(group: dict, row: dict, where: str) -> None:
+    ids = [item.split("=", 1)[0] for item in group["greek"].split(" ")]
+    names = [row["greek"], *row.get("join", row.get("split"))]
+    if set(names) - set(ids) or len(set(names)) < 2 or ("join" in row) == ("split" in row):
+        raise WordLinkError(f"{where}: does not name Greek words of this chapter to join or split")
+    nums = [ids.index(n) for n in names]
+    units = group["units"]
+    held = [u for u in units if set(u[0]) & set(nums)]
+    if "join" in row:
+        if len(held) < 2:
+            raise WordLinkError(f"{where}: already one unit")
+        lit, loose, sup = (set().union(*(u[k] for u in held)) for k in (1, 2, 3))
+        one = [sorted(set().union(*(u[0] for u in held))), sorted(lit), sorted(loose - lit), sorted(sup - lit - loose)]
+        units[:] = [one if u is held[0] else u for u in units if u is held[0] or u not in held]
+    else:
+        if len(held) != 1:
+            raise WordLinkError(f"{where}: those words are not in one unit")
+        out = set(nums[1:])
+        held[0][0] = [t for t in held[0][0] if t not in out]
+        units.insert(units.index(held[0]) + 1, [sorted(out), [], [], []])
+
+
 def apply_corrections(source: dict, file: dict) -> dict:
     """The source with the corrections read by hand laid over it (<translation>-corrections.json); the source
     itself stays as the alignment left it. A row puts words into a list of one Greek unit, or takes them out:
 
       {"book":1,"chapters":["2"],"greek":"1094a23.4","to":"loose","words":[[61,"important"]],"why":"…"}
+
+    or joins Greek units into one, or takes Greek words out of a unit to stand alone with no English:
+
+      {"book":1,"chapters":["1"],"greek":"1094a15.4","join":["1094a15.5"],"why":"…"}
+      {"book":2,"chapters":["1"],"greek":"1103a14.1","split":["1103a14.3"],"why":"…"}
 
     `to` is lit, loose, sup or none; `greek` is any word of the unit; a word is its number in the alignment and
     the word itself. A row that does not fit, or changes nothing, is an error, so none can go stale unseen."""
@@ -78,6 +105,9 @@ def apply_corrections(source: dict, file: dict) -> dict:
             raise WordLinkError(f"{where}: this chapter is John's own reading")
         if not row.get("why"):
             raise WordLinkError(f"{where}: no reason given")
+        if "join" in row or "split" in row:
+            _regroup(group, row, where)
+            continue
         if row["to"] not in ("lit", "loose", "sup", "none"):
             raise WordLinkError(f"{where}: no such kind as {row['to']}")
         ids = [item.split("=", 1)[0] for item in group["greek"].split(" ")]

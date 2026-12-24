@@ -170,3 +170,24 @@ def test_a_correction_adds_moves_and_removes_and_leaves_the_source_alone():
     assert units[1] == [[1], [1], [3], [2]]
     assert units[3] == [[3], [5], [], []]
     assert SOURCE == before
+
+
+def test_greek_words_can_be_joined_into_one_unit_or_taken_out_of_one():
+    before = copy.deepcopy(SOURCE)
+    join = {"book": 1, "chapters": ["1"], "greek": "1094b1.0", "join": ["1094a1.1"], "why": "one phrase"}
+    out = corrected(join)
+    old, new = SOURCE["groups"][0]["units"], out["groups"][0]["units"]
+    whole = next(u for u in new if u[0] == [1, 2])
+    assert len(new) == len(old) - 1 and sorted(t for u in new for t in u[0]) == sorted(t for u in old for t in u[0])
+    assert [sorted({*old[1][k], *old[2][k]}) for k in (1, 2, 3)] == whole[1:]
+    again = corrected(join, {"book": 1, "chapters": ["1"], "greek": "1094a1.1", "split": ["1094b1.0"], "why": "test"})["groups"][0]["units"]
+    assert again[1][0] == [1] and again[1][1:] == whole[1:] and again[2] == [[2], [], [], []]
+    for bad, why in ((join | {"join": ["1094a1.1"], "greek": "1094a1.1"}, "does not name"), (join | {"join": ["1099a1.0"]}, "does not name"),
+                     ({**join, "split": ["1094a1.1"]}, "does not name")):
+        with pytest.raises(wl.WordLinkError, match=why):
+            corrected(bad)
+    with pytest.raises(wl.WordLinkError, match="already one"):
+        corrected(join, join)
+    with pytest.raises(wl.WordLinkError, match="not in one"):
+        corrected({"book": 1, "chapters": ["1"], "greek": "1094a1.1", "split": ["1094b1.0"], "why": "test"})
+    assert SOURCE == before

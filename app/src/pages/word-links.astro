@@ -8,10 +8,17 @@ import BNav from '../components/BNav.astro';
 import BFoot from '../components/BFoot.astro';
 import '@shared/styles/global.css';
 import '@shared/styles/b.css';
+import { WORKS } from '@shared/lib/works';
 import { jsonLdSafe } from '../lib/jsonld';
 import { shareCard } from '../lib/og';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+// The books that have links, as the registry lists them: "all ten books", "Book I", "Books I–IV and VI".
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+const ready = WORKS.find((w) => w.id === 'EN')?.translations.find((t) => t.id === 'ostwald')?.wordLinks ?? [];
+const runs = ready.reduce<number[][]>((r, n) => (r.at(-1)?.at(-1) === n - 1 ? r.at(-1)!.push(n) : r.push([n]), r), []);
+const named = runs.map((r) => ROMAN[r[0] - 1] + (r.length > 1 ? `–${ROMAN[r.at(-1)! - 1]}` : ''));
+const books = ready.length === 10 ? 'all ten books' : `${ready.length === 1 ? 'Book' : 'Books'} ${named.length > 1 ? `${named.slice(0, -1).join(', ')} and ${named.at(-1)}` : named[0]}`;
 const pageTitle = 'Greek–English word links — The Aristotle Reader';
 const metaDescription =
   'In Martin Ostwald’s Nicomachean Ethics, tap a Greek word and the English that renders it lights up.' +
@@ -60,7 +67,7 @@ const jsonLd = {
       In some translations the Greek and the English are linked word by word.
       Choose a Greek word and the English that renders it lights up. Choose an
       English word and its Greek lights up. For now the links cover one
-      translation: Martin Ostwald’s <a href={`${base}/EN/`}><em>Nicomachean Ethics</em></a>, all ten books.
+      translation: Martin Ostwald’s <a href={`${base}/EN/`}><em>Nicomachean Ethics</em></a>, {books}.
     </p>
 
     <h2 class="b-h2">The three marks</h2>
@@ -72,7 +79,7 @@ const jsonLd = {
 
     <h2 class="b-h2">Turning them on</h2>
     <p>
-      Word links are off until you turn them on. Open a book of the
+      Word links are off until you turn them on. Open {ready.length === 10 ? 'a book' : 'one of these books'} of the
       <em>Ethics</em> in Ostwald with Greek and English side by side, open
       <b>Aa</b>, and tick <b>Word links</b>. The same box turns them off.
     </p>
