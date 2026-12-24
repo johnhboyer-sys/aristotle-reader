@@ -1,0 +1,5 @@
+# What applying the proposed file needs beside it. moved_lines goes into the manifest's english.primary; extra_anchors are added by settle.py to anchors-proposed.yaml.
+moved_lines:
+  - {column: "755b", from: 1, to: 1, into: "755a"}
+extra_anchors:
+  - {bekker: "755b2", at: "A proof that these fish also are oviparous", cut: true, number: false}

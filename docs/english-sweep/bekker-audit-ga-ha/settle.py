@@ -116,6 +116,9 @@ for r in rows:
     if len(hits) > 1 and near == [own]: far_twins.append(r['n'])
     elif hits != [own]: bad.append(f"{r['n']}: phrase stands at {len(hits)} places, not once at its own")
     r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
+if os.path.exists(f'{HERE}/moved-lines.yaml'):            # column breaks that stand after a moved line: no number, only the break
+    for e in yaml.safe_load(open(f'{HERE}/moved-lines.yaml'))['extra_anchors']:
+        q = next(i for i, x in enumerate(out) if '"%s"' % re.sub(r'(?<=[ab])\d+$', '1', e['bekker']) in x); out.insert(q + 1, f'- bekker: "{e["bekker"]}"\n  at: {json.dumps(e["at"], ensure_ascii=False)}\n  cut: true\n  number: false\n')
 json.dump(rows, open(f'{HERE}/result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 open(f'{HERE}/anchors-proposed.yaml', 'w', encoding='utf-8').write(f'# PROPOSED places for the English Bekker numbers of {WK} ({cfg["name"]}), books {lo}-{hi}. Nothing reads this file.\n' + ''.join(out))
 S = [r for r in rows if r['how'] not in ('unsettled', 'chapter opening')]

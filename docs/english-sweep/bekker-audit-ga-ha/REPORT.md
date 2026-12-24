@@ -82,9 +82,15 @@ lines behind the questions, which he can skip.
 
 ## A trial build
 
-`trial_build.py` runs the text stage with the proposed anchors and `anchor_cuts: true`, in memory. The English comes out unchanged, word for word (68,388 and 128,553 words). 3,507 of the 3,511 proposed anchors stand on
-the proposed word. **The other four are column starts whose English closes the chapter before: 716a1, 722a1, 755b1, 511b1.** The pipeline cannot begin a column there. It needs a change to the code, or these four take the
-chapter's opening, as now. The site also keeps estimated numbers at 719b35 and 726b25, which Platt leaves untranslated, and at 535a25 and 610a35, which are not in the Greek text.
+`trial_build.py` runs the text stage with the proposed anchors and `anchor_cuts: true`, in memory. The English comes out unchanged, word for word (68,388 and 128,553 words). With the
+pipeline on main, 3,507 of the 3,511 proposed anchors stand on the proposed word; the other four (716a1, 722a1, 755b1, 511b1) are column starts whose English closes the chapter before, where that pipeline cannot begin a
+column. **With the pipeline on `claude/ross-moved-lines` (05e40ff) all 3,511 stand on the proposed word.** The site also keeps estimated numbers at 719b35 and 726b25, which Platt leaves untranslated, and at 535a25 and 610a35, which are not in the Greek text.
+
+**What applying these files needs:**
+
+- The pipeline of `claude/ross-moved-lines`, and `anchor_cuts: true` in each manifest.
+- The `moved_lines` entry in `GA/moved-lines.yaml` and `HA/moved-lines.yaml`, copied into the manifest: 755b1 stands in column 755a, and 511b1 in column 511a.
+- The two entries already in the anchors files that only begin a column and show no number: 755b2 at “A proof that these fish also are oviparous” and 511b2 at “In sanguineous animals the homogeneous” (`cut: true`, `number: false`). The pipeline on main does not know `number: false`.
 
 ## Left out of the anchors
 
