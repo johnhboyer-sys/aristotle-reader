@@ -1,0 +1,958 @@
+[
+ {
+  "n": "1181a24",
+  "i": 0,
+  "w": "Since our purpose is",
+  "rule": "R1",
+  "why": "Ἐπειδὴ opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1181a25",
+  "i": 8,
+  "w": "we must first inquire",
+  "rule": "R1",
+  "why": "σκεπτέον = we must inquire; one earlier word (first) between",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1181b24",
+  "i": 62,
+  "w": "is to possess the",
+  "rule": "R3",
+  "why": "4/9 of words 58-66",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1181b25",
+  "i": 71,
+  "w": "to act successfully in",
+  "rule": "R1",
+  "why": "πρακτικὸς εἶναι = to act successfully",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182a1",
+  "i": 122,
+  "w": "We must therefore",
+  "rule": "R3",
+  "why": "0/15, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182a5",
+  "i": 175,
+  "w": "to how it is",
+  "rule": "R1",
+  "why": "καὶ ἐκ τίνων = to how",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182a10",
+  "i": 249,
+  "w": "in the sciences",
+  "rule": "R1",
+  "why": "ἐπὶ τῶν ἐπιστημῶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182a15",
+  "i": 306,
+  "w": "After him came",
+  "rule": "R1",
+  "why": "Μετὰ τοῦτον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182a20",
+  "i": 367,
+  "w": "in the rational part",
+  "rule": "R7",
+  "why": "αὐτὸν = him, then γίνονται (are to be found) is the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182a25",
+  "i": 432,
+  "w": "the irrational part",
+  "rule": "R1",
+  "why": "εἰς τὸ ἄλογον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182a30",
+  "i": 485,
+  "w": "to have discoursed upon",
+  "rule": "R1",
+  "why": "φράζειν = to have discoursed",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182a35",
+  "i": 556,
+  "w": "exists for the sake",
+  "rule": "R1",
+  "why": "ἕνεκεν κακοῦ ἐστίν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182b1",
+  "i": 587,
+  "w": "But statecraft is",
+  "rule": "R3",
+  "why": "0/14, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182b5",
+  "i": 645,
+  "w": "and the inquiry is",
+  "rule": "R1",
+  "why": "καὶ ἀλλοτρία ἡ σκέψις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182b10",
+  "i": 731,
+  "w": "are good that is",
+  "rule": "R1",
+  "why": "ἐστίν = are; one own word to one earlier, a tie, so it stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182b15",
+  "i": 800,
+  "w": "that which is apart",
+  "rule": "R1",
+  "why": "τὸ χωριστὸν; only ποτε (possibly) comes late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182b20",
+  "i": 868,
+  "w": "else it may be",
+  "rule": "R1",
+  "why": "ἄλλο ᾖ; whatever is ὅ τι of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182b25",
+  "i": 946,
+  "w": "for neither the physician",
+  "rule": "R1",
+  "why": "οὔτε γὰρ ὁ ἰατρὸς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182b30",
+  "i": 1022,
+  "w": "as end It",
+  "rule": "R1",
+  "why": "ὡς τέλος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1182b35",
+  "i": 1095,
+  "w": "we wish to show",
+  "rule": "R1",
+  "why": "βουλώμεθα δεῖξαι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1183a1",
+  "i": 1125,
+  "w": "a good and courage",
+  "rule": "R3",
+  "why": "43/63 of words 1068-1150",
+  "free": false,
+  "objection": {
+   "i": 1122,
+   "w": "that justice is",
+   "why": "the line opens ὅτι ἡ δικαιοσύνη; R3's word falls inside \"is a good\""
+  }
+ },
+ {
+  "n": "1183a5",
+  "i": 1173,
+  "w": "in this case as",
+  "rule": "R1",
+  "why": "τούτῳ = in this case",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1183a10",
+  "i": 1257,
+  "w": "the categories in",
+  "rule": "R7",
+  "why": "ἐστίν = occurs, then ἐν πάσαις (in all) is the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1183a15",
+  "i": 1314,
+  "w": "and the pilot when",
+  "rule": "R6",
+  "why": "clause opens with δὲ ... ὁ κυβερνήτης of this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1183a20",
+  "i": 1388,
+  "w": "and the good which",
+  "rule": "R1",
+  "why": "καὶ τὸ κατὰ τὰς ἄλλας",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1183a25",
+  "i": 1462,
+  "w": "to show something",
+  "rule": "R1",
+  "why": "τι δεικνύναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1183a30",
+  "i": 1532,
+  "w": "to speak about",
+  "rule": "R1",
+  "why": "λέγειν = to speak; ἰδέας follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1183a35",
+  "i": 1610,
+  "w": "but about that",
+  "rule": "R1",
+  "why": "ἀλλὰ τοῦ ἡμῖν ἀγαθοῦ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1183b1",
+  "i": 1687,
+  "w": "assumes ought to",
+  "rule": "R3",
+  "why": "3/6 of words 1681-1691, half rounds up",
+  "free": false,
+  "objection": {
+   "i": 1682,
+   "w": "the first principles that",
+   "why": "the line opens ἀρχὰς; R3's word falls inside \"that one assumes\""
+  }
+ },
+ {
+  "n": "1183b5",
+  "i": 1755,
+  "w": "of a triangle are",
+  "rule": "R4",
+  "why": "εἶναι ἀθάνατον (the immortality) comes after the rest; 7/17 of words 1743-1772",
+  "free": false,
+  "objection": {
+   "i": 1748,
+   "w": "one can prove that",
+   "why": "δείξει τις begins this line's English; R4's word falls inside \"angles of a triangle\""
+  }
+ },
+ {
+  "n": "1183b10",
+  "i": 1820,
+  "w": "to be in vain",
+  "rule": "R1",
+  "why": "μάτην εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1183b15",
+  "i": 1885,
+  "w": "But this result does",
+  "rule": "R1",
+  "why": "ἀλλ' οὐκ ἐπὶ τῶν ἀρετῶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1183b20",
+  "i": 12,
+  "w": "in how many senses",
+  "rule": "R1",
+  "why": "ποσαχῶς λέγεται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1183b25",
+  "i": 87,
+  "w": "at least when",
+  "rule": "R1",
+  "why": "ὅταν γε δὴ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1183b30",
+  "i": 157,
+  "w": "ill Wherefore such",
+  "rule": "R1",
+  "why": "κακῶς = ill",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1183b35",
+  "i": 212,
+  "w": "and generally all",
+  "rule": "R1",
+  "why": "καὶ ὅλως ὅσα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184a1",
+  "i": 270,
+  "w": "the other virtues",
+  "rule": "R3",
+  "why": "4/26 of words 266-292",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184a5",
+  "i": 312,
+  "w": "the means to",
+  "rule": "R1",
+  "why": "ἕνεκεν = the means to",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184a10",
+  "i": 392,
+  "w": "may be present",
+  "rule": "R1",
+  "why": "παραγενομένου",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184a15",
+  "i": 450,
+  "w": "The next point is",
+  "rule": "R1",
+  "why": "Μετὰ ταῦτα is rendered as one phrase",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184a20",
+  "i": 511,
+  "w": "in looking for the",
+  "rule": "R1",
+  "why": "βέλτιστον σκοπῶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184a25",
+  "i": 595,
+  "w": "the best Are",
+  "rule": "R1",
+  "why": "τὸ βέλτιστον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184a30",
+  "i": 650,
+  "w": "the right method of",
+  "rule": "R1",
+  "why": "ὀρθῶς σκοποῖτο",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184a35",
+  "i": 714,
+  "w": "goods when they are",
+  "rule": "R1",
+  "why": "ἀγαθῶν καθ' ἓν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184b1",
+  "i": 0,
+  "w": "After this then",
+  "rule": "R3",
+  "why": "0/8, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184b5",
+  "i": 44,
+  "w": "are best But",
+  "rule": "R1",
+  "why": "βέλτιστα = are best",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184b10",
+  "i": 104,
+  "w": "single but twofold",
+  "rule": "R1",
+  "why": "ἁπλοῦν ἀλλὰ διττόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184b15",
+  "i": 172,
+  "w": "may be both used",
+  "rule": "R1",
+  "why": "χρῆσις καὶ ἕξις ἐστίν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184b20",
+  "i": 247,
+  "w": "and what the housebuilder",
+  "rule": "R1",
+  "why": "καὶ οὗ ποιητικὸς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184b25",
+  "i": 37,
+  "w": "virtue in each thing",
+  "rule": "R1",
+  "why": "ἀρετὴ ἐν ἑκάστῳ; But is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184b30",
+  "i": 108,
+  "w": "in accordance with the",
+  "rule": "R1",
+  "why": "κατὰ τὰς ἀρετὰς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1184b35",
+  "i": 177,
+  "w": "will be its activity",
+  "rule": "R1",
+  "why": "ἂν εἴη",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185a1",
+  "i": 230,
+  "w": "and shall have the",
+  "rule": "R3",
+  "why": "24/28 of words 194-235",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185a5",
+  "i": 290,
+  "w": "an incomplete but in",
+  "rule": "R1",
+  "why": "ἀτελεῖ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185a10",
+  "i": 367,
+  "w": "For supposing some one",
+  "rule": "R6",
+  "why": "γὰρ opens the clause, with οἷον εἴ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185a15",
+  "i": 435,
+  "w": "alien from it",
+  "rule": "R1",
+  "why": "ἀπέχον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185a20",
+  "i": 507,
+  "w": "none of these parts",
+  "rule": "R1",
+  "why": "τούτων τῶν μορίων οὐθὲν; one step back so as not to split none of these",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185a25",
+  "i": 566,
+  "w": "we ought to act",
+  "rule": "R1",
+  "why": "δεήσει ἐνεργεῖν, among the first three words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185a30",
+  "i": 639,
+  "w": "fire For that",
+  "rule": "R1",
+  "why": "πυρί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185a35",
+  "i": 712,
+  "w": "co-operates towards happiness",
+  "rule": "R7",
+  "why": "τὸ μόριον τοῦτο, then οὐδὲν (in no way) is the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185b1",
+  "i": 0,
+  "w": "First then we ought",
+  "rule": "R1",
+  "why": "chapter opens inside this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185b5",
+  "i": 50,
+  "w": "In the rational part",
+  "rule": "R1",
+  "why": "ἐν τῷ λόγον ἔχοντι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185b10",
+  "i": 106,
+  "w": "no one is praised",
+  "rule": "R1",
+  "why": "οὐδεὶς ἐπαινεῖται; four own words to three earlier, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185b15",
+  "i": 173,
+  "w": "and excess destroy",
+  "rule": "R1",
+  "why": "καὶ ἡ ὑπερβολὴ φθείρει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185b20",
+  "i": 244,
+  "w": "health is destroyed",
+  "rule": "R1",
+  "why": "φθείρεται ἡ ὑγίεια",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185b25",
+  "i": 299,
+  "w": "but if you make",
+  "rule": "R1",
+  "why": "ἂν δὲ φοβούμενον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185b30",
+  "i": 363,
+  "w": "Courage then is both",
+  "rule": "R4",
+  "why": "ὑπὸ τῶν αὐτῶν (by the same things) comes last; 0/10, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1185b35",
+  "i": 21,
+  "w": "we commit base actions",
+  "rule": "R1",
+  "why": "τὰ φαῦλα πράττομεν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1186a1",
+  "i": 77,
+  "w": "perhaps it has",
+  "rule": "R3",
+  "why": "18/21 of words 59-79",
+  "free": false,
+  "objection": {
+   "i": 76,
+   "w": "as perhaps it has",
+   "why": "R3's word splits the parenthesis (δεῖ δ' ἴσως) after its first word"
+  }
+ },
+ {
+  "n": "1186a5",
+  "i": 126,
+  "w": "For instance a stone",
+  "rule": "R7",
+  "why": "γίνεται = becomes, then ἔθει ἄλλως (other by training) is the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1186a10",
+  "i": 13,
+  "w": "know what are the",
+  "rule": "R7",
+  "why": "ἀρετή = virtue, then ἐστιν and δεῖ (is, we must) are the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1186a15",
+  "i": 80,
+  "w": "for instance those things",
+  "rule": "R7",
+  "why": "λεγόμεθα = we are said, then παθητικοὶ τούτων is the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1186a20",
+  "i": 163,
+  "w": "The mean state then",
+  "rule": "R1",
+  "why": "τὸ ἄρα μέσως ἔχειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1186a25",
+  "i": 218,
+  "w": "mock-humility For to",
+  "rule": "R1",
+  "why": "εἰρωνείας",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1186a30",
+  "i": 36,
+  "w": "towards the excess nor",
+  "rule": "R1",
+  "why": "πρὸς τὴν ὑπερβολὴν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1186a35",
+  "i": 100,
+  "w": "pain or pleasure",
+  "rule": "R1",
+  "why": "λύπης ἢ ἡδονῆς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1186b1",
+  "i": 155,
+  "w": "free women too much",
+  "rule": "R3",
+  "why": "5/8 of words 147-158, half rounds up",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1186b5",
+  "i": 12,
+  "w": "is opposed to the",
+  "rule": "R1",
+  "why": "μεσότητι ἀντίκειται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1186b10",
+  "i": 77,
+  "w": "insensibility which is the",
+  "rule": "R1",
+  "why": "ἡ ἀναισθησία ἔνδεια οὖσα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1186b15",
+  "i": 128,
+  "w": "the liberal prodigals",
+  "rule": "R1",
+  "why": "τοὺς ἐλευθερίους ἀσώτους",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1186b20",
+  "i": 184,
+  "w": "is nearer to",
+  "rule": "R1",
+  "why": "ἐγγύτερόν ἐστι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1186b25",
+  "i": 246,
+  "w": "of the thing itself",
+  "rule": "R1",
+  "why": "πράγματος = of the thing",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1186b30",
+  "i": 322,
+  "w": "opposed and our tendency",
+  "rule": "R1",
+  "why": "ἐναντία",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1186b35",
+  "i": 391,
+  "w": "the mean with regard",
+  "rule": "R1",
+  "why": "τὴν μεσότητα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1187a1",
+  "i": 449,
+  "w": "indeed is easy",
+  "rule": "R3",
+  "why": "26/38 of words 411-466; μὲν ῥᾴδιον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1187a5",
+  "i": 506,
+  "w": "Since then virtue has",
+  "rule": "R1",
+  "why": "Ἐπεὶ δ' οὖν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1187a10",
+  "i": 567,
+  "w": "injustice Similarly in",
+  "rule": "R1",
+  "why": "ἀδικίαν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1187a15",
+  "i": 630,
+  "w": "bid the doing of",
+  "rule": "R1",
+  "why": "κελεύει = bid; R7 fails, under three own words would follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1187a20",
+  "i": 703,
+  "w": "that are accorded",
+  "rule": "R1",
+  "why": "γινόμενοι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1187a25",
+  "i": 765,
+  "w": "they say when we",
+  "rule": "R1",
+  "why": "φασίν, ὅταν νοσῶμεν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1187a30",
+  "i": 0,
+  "w": "One can see this",
+  "rule": "R1",
+  "why": "τις τοῦτο ... ἴδοι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1187a35",
+  "i": 65,
+  "w": "are the principles so",
+  "rule": "R1",
+  "why": "ἔχωσιν αἱ ἀρχαί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1187b1",
+  "i": 127,
+  "w": "so does the quadrilateral",
+  "rule": "R3",
+  "why": "31/59 of words 85-163",
+  "free": false,
+  "objection": {
+   "i": 121,
+   "w": "then according as the",
+   "why": "the line opens ὡς ἂν μεταβάλλῃ τὸ τρίγωνον, a whole clause before R3's word"
+  }
+ },
+ {
+  "n": "1187b5",
+  "i": 16,
+  "w": "For since man is",
+  "rule": "R1",
+  "why": "ἐπειδὴ γὰρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1187b10",
+  "i": 78,
+  "w": "we see that the",
+  "rule": "R1",
+  "why": "ὁρῶμεν; Since is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1187b15",
+  "i": 134,
+  "w": "of an act whether",
+  "rule": "R1",
+  "why": "πράξεως = of an act",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1187b20",
+  "i": 186,
+  "w": "to be either virtuous",
+  "rule": "R1",
+  "why": "σπουδαίοις εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1187b25",
+  "i": 265,
+  "w": "For it is necessary",
+  "rule": "R7",
+  "why": "ἕξει τὸ σῶμα is wrapped in πάντων ἄριστον (the best, that any one has) of the earlier line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1187b30",
+  "i": 327,
+  "w": "Nature also be presupposed",
+  "rule": "R1",
+  "why": "ἡ φύσις ὑπάρξῃ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1187b35",
+  "i": 41,
+  "w": "when not under compulsion",
+  "rule": "R1",
+  "why": "μὴ ἀναγκαζόμενοι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1188a1",
+  "i": 105,
+  "w": "on what ground",
+  "rule": "R3",
+  "why": "2/4 of words 102-107",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1188a5",
+  "i": 155,
+  "w": "involuntary but voluntary",
+  "rule": "R1",
+  "why": "ἀκούσια, ἀλλ' ἑκούσια",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1188a10",
+  "i": 213,
+  "w": "therefore he is under",
+  "rule": "R1",
+  "why": "ἀναγκαζόμενος ἄρα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1188a15",
+  "i": 283,
+  "w": "and the incontinent are",
+  "rule": "R1",
+  "why": "οἱ δὲ ἀκρατεῖς",
+  "free": false,
+  "objection": null
+ }
+]
