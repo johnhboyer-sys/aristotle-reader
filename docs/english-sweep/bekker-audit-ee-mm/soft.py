@@ -34,7 +34,7 @@ def block(r):
     c = C[r['chapter']]; W = c['words']; L = [x[0] for x in c['greek']]; j = L.index(r['n']); q = 70; lo = max(0, r['i'] - g.randint(q, q + 50)); hi = min(len(W), r['i'] + g.randint(q - 30, q + 30)); e, p = '', c['wstart'][lo]
     for i in range(lo, hi): e += c['raw'][p:c['wstart'][i]] + (f'‹{i}›' if i % 5 == 0 else ''); p = c['wstart'][i]
     e += c['raw'][p:c['wend'][hi - 1]]; s = c['greek'][j][3]
-    return '\n'.join([f"## {r['n']}   ({r['chapter']})", ''] + [('* ' if z == j else '  ') + f'{L[z]}  {c["greek"][z][1]}' for z in range(max(0, j - 4), min(len(L), j + 4))] + ['', f'Sentence count: [s {s[0]}/{s[1]}]', '', ('… ' if lo else '') + e + (' …' if hi < len(W) else ''), ''])
+    return '\n'.join([f"## {r['n']}   ({r['chapter']})" + ('   COLUMN START' if r['top'] else ''), ''] + [('* ' if z == j else '  ') + f'{L[z]}  {c["greek"][z][1]}' for z in range(max(0, j - 4), min(len(L), j + 4))] + ['', f'Sentence count: [s {s[0]}/{s[1]}]', '', ('… ' if lo else '') + e + (' …' if hi < len(W) else ''), ''])
 P = max(1, round(len(pick) / int(sys.argv[5] if len(sys.argv) > 5 else 90)))
 for k in range(P):
     b = pick[k * len(pick) // P:(k + 1) * len(pick) // P]; f = f'{D}/packets/{NM}-{k + 1}'; open(f + '.md', 'w').write('\n'.join(block(r) for r in b)); json.dump(dict(want=[r['n'] for r in b], chapter={r['n']: r['chapter'] for r in b}, words={r['chapter']: C[r['chapter']]['words'] for r in b}), open(f + '.json', 'w')); print(f'{NM}-{k + 1}', len(b), os.path.getsize(f + '.md'))

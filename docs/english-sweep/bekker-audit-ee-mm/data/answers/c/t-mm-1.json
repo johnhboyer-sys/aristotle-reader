@@ -1,0 +1,373 @@
+[
+ {
+  "n": "1182a30",
+  "i": 485,
+  "w": "to have discoursed upon",
+  "rule": "R2",
+  "why": "φράζειν = to have discoursed; only 'upon virtue' is the earlier line's",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1182b15",
+  "i": 800,
+  "w": "that which is apart",
+  "rule": "R1",
+  "why": "τὸ χωριστὸν = that which is apart; 'For' is the line before's, only ποτε comes late",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1183a10",
+  "i": 1257,
+  "w": "the categories in that",
+  "rule": "R7",
+  "why": "ἐστίν = occurs, then 'in all' (ἐν πάσαις) is the earlier line's; ταῖς κατηγορίαις follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1184a5",
+  "i": 312,
+  "w": "the means to health",
+  "rule": "R2",
+  "why": "ἕνεκεν = the means to; only 'health' is the earlier line's",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1184b15",
+  "i": 172,
+  "w": "may be both used",
+  "rule": "R1",
+  "why": "χρῆσις ... ἐστίν = may be ... used; the verb goes with used, and only 'both' is earlier",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1185b10",
+  "i": 106,
+  "w": "no one is praised",
+  "rule": "R2",
+  "why": "οὐδεὶς ἐπαινεῖται = no one is praised; four own to three earlier, 'rational part' shared",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1185b25",
+  "i": 299,
+  "w": "but if you make",
+  "rule": "R6",
+  "why": "ἂν δὲ φοβούμενον = but if ... afraid; δέ opens the clause",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1186a10",
+  "i": 13,
+  "w": "know what are the",
+  "rule": "R7",
+  "why": "ἀρετή = virtue, then 'is, we must' is the earlier line's; εἰδῆσαι = know",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1189b5",
+  "i": 506,
+  "w": "in making the penalties",
+  "rule": "R6",
+  "why": "ἐλάττους τὰς ζημίας = making the penalties ... less; clause start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1189b25",
+  "i": 785,
+  "w": "error comes in",
+  "rule": "R2",
+  "why": "ἁμαρτία = error, closing the sentence; 'there' is ἐνταῦθα, the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1190a5",
+  "i": 111,
+  "w": "is good for health",
+  "rule": "R1",
+  "why": "ἀγαθὸν πρὸς ὑγίειαν = is good for health; less than half the line's other English precedes, so no R4, and the clause opens with πότερον, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1191b15",
+  "i": 228,
+  "w": "the man who acts",
+  "rule": "R6",
+  "why": "τοῦ καλοῦ ἕνεκεν ... πράττοντα = the man who acts for the sake of right; clause start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1192a15",
+  "i": 70,
+  "w": "Is it then the",
+  "rule": "R1",
+  "why": "πότερον οὖν = Is it, then",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1193a5",
+  "i": 48,
+  "w": "say or do anything",
+  "rule": "R4",
+  "why": "πρὸς πάντας = before anybody, after all the rest; 17 + round(24/39 × 50) = 48",
+  "settled": true,
+  "better": {
+   "i": 45,
+   "w": "is afraid to say",
+   "why": "εὐλαβούμενος = is afraid; the fraction splits 'to say'"
+  }
+ },
+ {
+  "n": "1193b5",
+  "i": 55,
+  "w": "generally to perform the",
+  "rule": "R1",
+  "why": "ἁπλῶς = generally; 'and' is the line before's καί",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1196a30",
+  "i": 3085,
+  "w": "the better or worse",
+  "rule": "R2",
+  "why": "βέλτιον = the better; 'or worse' is earlier, a tie, so it stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1199a10",
+  "i": 85,
+  "w": "For where there is",
+  "rule": "R7",
+  "why": "'turn out right spontaneously' is four own words, then six earlier (do not seem, of good counsel); too few for R5; οἷς γάρ opens the new sentence",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1199b20",
+  "i": 736,
+  "w": "right in this supposition",
+  "rule": "R2",
+  "why": "ὀρθῶς ὑπολαμβάνοντες = right in this supposition; 'not' is the line before's οὐκ",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1199b35",
+  "i": 960,
+  "w": "whose soul is bad",
+  "rule": "R1",
+  "why": "τὴν ψυχὴν = whose soul; 'is bad' only ties",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1202a25",
+  "i": 1671,
+  "w": "Why he did so",
+  "rule": "R1",
+  "why": "καὶ γὰρ οὗτος = Why, he",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1203b5",
+  "i": 2929,
+  "w": "of the impression will",
+  "rule": "R7",
+  "why": "ἀκρατής = incontinence, then 'is due to the suddenness' is the earlier line's; φαντασίας = of the impression",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1204b25",
+  "i": 541,
+  "w": "on the application of",
+  "rule": "R5",
+  "why": "four closing words, nine earlier words after 'is a becoming'; 530 + round(8/12 × 17) = 541",
+  "settled": true,
+  "better": {
+   "i": 547,
+   "w": "but it is not",
+   "why": "the fraction falls inside the line before's English; ἔστι δ' οὔ = but it is not"
+  }
+ },
+ {
+  "n": "1205a5",
+  "i": 770,
+  "w": "pleasures there is no",
+  "rule": "R2",
+  "why": "ἡδονῶν οὐδέν = pleasures there is no; only 'want' is earlier",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1205a20",
+  "i": 962,
+  "w": "will be disposed by",
+  "rule": "R1",
+  "why": "διακείσεται = will be disposed; 'as a grammarian' is the next line's, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1206a1",
+  "i": 1721,
+  "w": "ground that it is",
+  "rule": "R3",
+  "why": "1710 + round(8/12 × 17) = 1721",
+  "settled": true,
+  "better": {
+   "i": 1711,
+   "w": "it was denied that",
+   "why": "(οὐκ) ἔφασαν αὐτὴν ἀγαθὸν εἶναι = it was denied that pleasure is a good; the fraction falls inside the line before's 'on the ground'"
+  }
+ },
+ {
+  "n": "1206b20",
+  "i": 2460,
+  "w": "first be produced in",
+  "rule": "R1",
+  "why": "πρῶτον ἐγγίνεσθαι = first be produced; only the adjective ἄλογόν τινα comes late",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1207a1",
+  "i": 131,
+  "w": "effects are disorderly and",
+  "rule": "R3",
+  "why": "105 + round(20/26 × 34) = 131",
+  "settled": true,
+  "better": {
+   "i": 125,
+   "w": "never the case with",
+   "why": "οὐδέποτε = never the case; the fraction splits 'her effects'"
+  }
+ },
+ {
+  "n": "1207b5",
+  "i": 735,
+  "w": "to do something apart",
+  "rule": "R2",
+  "why": "πράττειν τι = to do something; 'apart from reason' only ties",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1208b5",
+  "i": 31,
+  "w": "it is co-extensive with",
+  "rule": "R1",
+  "why": "παρὰ πάντα τὸν βίον παρατείνουσαν = it is co-extensive with life",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1209b5",
+  "i": 1184,
+  "w": "they have all the",
+  "rule": "R1",
+  "why": "αὐτοῖς ὑπάρχει = they have; only 'all' is earlier, the qualifications for friendship are supplied",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1209b15",
+  "i": 1335,
+  "w": "should be unchangeable whereas",
+  "rule": "R2",
+  "why": "εἶναι = should be; one earlier word follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1210a35",
+  "i": 2190,
+  "w": "for differences For the",
+  "rule": "R2",
+  "why": "αἱ διαφοραί = for differences; 'there is room' is supplied, 'more' is earlier",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1210b5",
+  "i": 2308,
+  "w": "think that they ought",
+  "rule": "R1",
+  "why": "οἴονται δεῖν = think that they ought; only ἐνδεεστέρων comes late",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1211a40",
+  "i": 3295,
+  "w": "for he is always",
+  "rule": "R6",
+  "why": "γὰρ ἀεὶ = for ... always; after 'strife' only two own words follow, so no R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1211b30",
+  "i": 156,
+  "w": "and his activity but",
+  "rule": "R7",
+  "why": "ἐστι = is, then 'both his end' is the earlier line's; καὶ ἐνέργεια follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1211b40",
+  "i": 285,
+  "w": "which are called and",
+  "rule": "R1",
+  "why": "τῶν λεγομένων = which are called; 'other things' is the line before's",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1212a5",
+  "i": 364,
+  "w": "when he was alive",
+  "rule": "R7",
+  "why": "εὔνους = goodwill ('felt' is ἦν, the line before), then 'towards Darius' is earlier; ἐν Πέρσαις ὄντι follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1212b1",
+  "i": 188,
+  "w": "not think they might",
+  "rule": "R3",
+  "why": "172 + round(10/22 × 35) = 188",
+  "settled": true,
+  "better": {
+   "i": 189,
+   "w": "think they might make",
+   "why": "οἴονται = think; the fraction's 'not' is the line before's οὐ"
+  }
+ },
+ {
+  "n": "1212b5",
+  "i": 251,
+  "w": "he will not resign",
+  "rule": "R2",
+  "why": "ἂν ἐκσταίη = he will ... resign; only 'not' is earlier",
+  "settled": true,
+  "better": null
+ }
+]

@@ -4,7 +4,7 @@ Chapter openings are left out: a convention fixes them, not a reading.
 python3 -I sample.py OUT READ NAME open 0   one more blind reading: the numbers settle.py leaves open, in the same form (NAME x1-..., x2-...)"""
 import json, os, random, sys
 O, D, NM, WK, N = sys.argv[1:6]; H = os.path.dirname(os.path.abspath(__file__)); R = json.load(open(os.environ.get('RESULT') or f'{H}/result.json'));      # RESULT: the places as they stood before the check
-C = json.load(open(f'{O}/chapters.json')); g = random.Random('20261224' + NM); WK = WK.split(',')
+C = json.load(open(f'{O}/chapters.json')); g = random.Random('20261225' + NM); WK = WK.split(',')
 f = f'{D}/packets/{NM}'
 if '--score' in sys.argv:
     want = json.load(open(f + '.json'))['want']; Y = {x['n']: x for x in json.load(open(sys.argv[-1]))}; pick = [r for r in R if r['n'] in want]
@@ -18,7 +18,7 @@ if '--score' in sys.argv:
         else: tag = 'APART'; real += 1
         print(tag, r['n'], r['how'], r['rule'], r['i'], '“' + ' '.join(w[r['i']:r['i'] + 5]), '” | fresh', y['rule'], y['i'], '“' + y['w'], '” | its better', o, '| script', r['script'], r['script_rule'], '|', r['own'], '|', r['greek'], '|', y['why'][:140])
     n_ = len(pick); print(f"{NM}: over two words apart, by the word given {strict} of {n_} ({100 * strict / n_:.0f}%). Of these {own} are column starts where the fresh reader gives R3’s word and names ours as better; {strict - own - real} where it gives R3’s word and does not; {real} ({100 * real / n_:.0f}%) are on another place altogether"); sys.exit()
-OPEN = WK == ['open']; pool = [r for r in R if r['how'] == 'open' and r['n'] not in ('469a25', '469a27', '437a19', '651b20', '664a12', '667b10', '672b10', '673a32', '673b1')] if OPEN else [r for r in R if r['work'] in WK and r['how'] not in ('open', 'chapter opening', 'chapter edge', 'by hand') and r['chapter'] == r['greek_chapter']]; import glob; seen = {n for q in glob.glob(f'{D}/packets/s*-*.json') if not q.endswith(f'/{NM}.json') for n in json.load(open(q))['want']}; pool = pool if OPEN else [r for r in pool if r['n'] not in seen]; pick = pool if OPEN else g.sample(pool, int(N)); pick.sort(key=R.index); out = []
+OPEN = WK == ['open']; pool = [r for r in R if r['how'] == 'open' and not any(k.startswith('edge') for k in r['readings'])] if OPEN else [r for r in R if r['work'] in WK and r['how'] not in ('open', 'chapter opening', 'chapter edge', 'by hand') and r['chapter'] == r['greek_chapter']]; import glob; seen = {n for q in glob.glob(f'{D}/packets/s*-*.json') if not q.endswith(f'/{NM}.json') for n in json.load(open(q))['want']}; pool = pool if OPEN else [r for r in pool if r['n'] not in seen]; pick = pool if OPEN else g.sample(pool, int(N)); pick.sort(key=R.index); out = []
 for r in pick:
     c = C[r['chapter']]; W = c['words']; L = [x[0] for x in c['greek']]; j = L.index(r['n']); q = 120 if r['top'] or r['script_rule'] in ('R4', 'R5') else 60; lo = max(0, r['i'] - g.randint(q, q + 70)); hi = min(len(W), r['i'] + g.randint(q, q + 70)); e, p = '', c['wstart'][lo]
     for i in range(lo, hi): e += c['raw'][p:c['wstart'][i]] + (f'‹{i}›' if i % 5 == 0 else ''); p = c['wstart'][i]

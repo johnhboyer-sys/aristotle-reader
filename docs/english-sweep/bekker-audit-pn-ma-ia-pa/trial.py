@@ -7,10 +7,11 @@ from pathlib import Path
 WT = Path(sys.argv[1]).resolve(); PROP = Path(sys.argv[2]).resolve(); HERE = Path(__file__).resolve().parent; os.chdir(WT); sys.path.insert(0, str(WT / 'pipeline'))
 import yaml
 from aristotle_pipeline import stage1_archive as sa, stage1_chapters as sc, stage1_greek as sg
+from aristotle_pipeline.stage1_relineate import relineate
 from aristotle_pipeline.config import Manifest, SOURCES_DIR
 MOVED = json.load(open(HERE / 'moved-lines.json')) if (HERE / 'moved-lines.json').exists() else {}; bad = 0
 def build(work, cfgmod):
-    m = Manifest.for_work(work, public=True) if (WT / 'manifests' / f'{work}-public.yaml').exists() else Manifest.for_work(work); spine = sg.parse_spine(sg.spine_source(m), m); c = m.data['chapters']
+    m = Manifest.for_work(work, public=True) if (WT / 'manifests' / f'{work}-public.yaml').exists() else Manifest.for_work(work); lin = (m.data.get('greek') or {}).get('lineation'); src_ = sg.spine_source(m); spine = sg._segments(relineate(src_, SOURCES_DIR / lin), [], m) if lin else sg.parse_spine(src_, m); c = m.data['chapters']
     ch = sc.extract_chapters_explicit(spine, c['list']) if c['source'] == 'explicit' else sc.extract_chapters_grc(spine, c['grc_tei'], c.get('chapter_subtype', 'chapter'), c.get('book_subtype', 'book'), c.get('chapter_marker', 'div'), c.get('grc_book'), c.get('extra'), c.get('skip'))
     if c.get('chapter_renumber') == 'sequential':
         for n, x in enumerate(ch, 1): x['chapter'] = str(n)
