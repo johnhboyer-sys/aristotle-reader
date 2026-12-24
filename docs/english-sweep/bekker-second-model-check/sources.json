@@ -1,0 +1,50 @@
+{
+ "Meta": {
+  "branch": "claude/bekker-audit-metaphysics",
+  "commit": "74c7a66d2d304eafae44518ce374b42cce5c613a",
+  "file": "docs/english-sweep/meta-ross/bekker-audit/result.json",
+  "seed": "second-model-20261224-Meta"
+ },
+ "Phys": {
+  "branch": "claude/bekker-audit-physics-caelo",
+  "commit": "630c612deba3ce6d0bf3d2705f56f5772ea33662",
+  "file": "docs/english-sweep/bekker-audit-phys-cael/Phys/result.json",
+  "seed": "second-model-20261224-Phys"
+ },
+ "Cael": {
+  "branch": "claude/bekker-audit-physics-caelo",
+  "commit": "630c612deba3ce6d0bf3d2705f56f5772ea33662",
+  "file": "docs/english-sweep/bekker-audit-phys-cael/Cael/result.json",
+  "seed": "second-model-20261224-Cael"
+ },
+ "DA": {
+  "branch": "claude/bekker-audit-wallace-gc-mete",
+  "commit": "b31e1db362e2f8d71262fd825bb03983c79a6c4c",
+  "file": "docs/english-sweep/bekker-audit-wallace-gc-mete/DA/result.json",
+  "seed": "second-model-20261224-DA"
+ },
+ "GC": {
+  "branch": "claude/bekker-audit-wallace-gc-mete",
+  "commit": "b31e1db362e2f8d71262fd825bb03983c79a6c4c",
+  "file": "docs/english-sweep/bekker-audit-wallace-gc-mete/GC/result.json",
+  "seed": "second-model-20261224-GC"
+ },
+ "Mete": {
+  "branch": "claude/bekker-audit-wallace-gc-mete",
+  "commit": "b31e1db362e2f8d71262fd825bb03983c79a6c4c",
+  "file": "docs/english-sweep/bekker-audit-wallace-gc-mete/Mete/result.json",
+  "seed": "second-model-20261224-Mete"
+ },
+ "Rhet": {
+  "branch": "claude/bekker-audit-rhetoric",
+  "commit": "3562302a82156cbc2191e158bdbfcb6684655697",
+  "file": "docs/english-sweep/rhet/bekker-audit/ross/result.json",
+  "seed": "second-model-20261224-Rhet"
+ },
+ "Pol": {
+  "branch": "claude/bekker-audit-politics",
+  "commit": "b8d2408a0e7ad2f90b5565066752240d2d6fe046",
+  "file": "docs/english-sweep/pol-bekker-audit/jowett/result.json",
+  "seed": "second-model-20261224-Pol"
+ }
+}
