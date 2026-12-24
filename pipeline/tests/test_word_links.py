@@ -117,6 +117,17 @@ def test_joined_chapters_count_through():
     assert data["groups"][0]["units"][3][1] == [[5, "action"]]
 
 
+def test_a_chapter_heading_may_move_inside_a_joined_group():
+    """Ethics VI.2 opens at 1138b35 or at 1139a17: the English pieces are cut elsewhere, the links are the same."""
+    src = copy.deepcopy(SOURCE)
+    src["groups"][0]["chapters"] = ["1", "2"]
+    early = book([[("1", "Every art[^1.1] or craft,"), ("2", "and")], [("2", " action.")]])
+    late = book([[("1", "Every art[^1.1] or")], [("1", " craft,"), ("2", "and action.")]])
+    a, b = (wl.convert_book(src, 1, x, slot="third")[0] for x in (early, late))
+    assert a == b and a["groups"][0]["words"] == [4, 2]
+    assert wl.verify(a, early, slot="third") == wl.verify(b, late, slot="third") == 7
+
+
 def test_the_checked_in_ethics_source():
     src = json.loads((wl.SOURCE_DIR / "EN" / "ostwald.json").read_text(encoding="utf-8"))
     assert len(src["groups"]) == 115 and {g["book"] for g in src["groups"]} == set(range(1, 11))

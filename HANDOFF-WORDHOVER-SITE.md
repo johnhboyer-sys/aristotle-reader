@@ -87,6 +87,14 @@ before settling it.
 3. After the deploy, check `https://aristotle-data.johnhboyer.com/EN/word-links/ostwald-01.json` answers 200.
 4. If `claude/bekker-rehearsal` is merged first, run the converter again; it should still report 0 dropped.
 
+## The Bekker branch and VI.2 (checked 2026-12-24)
+
+John approved moving the start of VI.2 in the Greek from 1138b35 to 1139a17. I built the Ethics from `claude/bekker-rehearsal` at
+be0e2e31, with the heading in each place. The word-link files of all ten books are byte for byte today's in both. In the reader
+every link was found (Books I, III, V, VI on a computer, VI, VIII, X on a phone), and words at 1138b35 and 1139a17-18 light the
+same English. Nothing to change here. **`vi2.patch` does not apply** to that commit: it expects a `starts=` option in
+`__main__.py` and `stage1_chapters.py` that neither it nor main has. I left that line out for the test.
+
 ## Learned
 
 - **The November book files the cuts came from** are in the GitHub release `deploy/2026-12-12`
