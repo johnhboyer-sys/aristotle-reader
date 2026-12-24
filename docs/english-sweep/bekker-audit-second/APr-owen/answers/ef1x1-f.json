@@ -1,0 +1,42 @@
+[
+ {
+  "n": "24b10",
+  "i": 61,
+  "w": "assumed through hypotheses from",
+  "rule": "R1",
+  "why": "'assumed' opens the line's English and 'and' is καὶ of the line before; 'through' goes with 'hypotheses': own 3 (assumed through hypotheses), earlier 3 (from the beginning): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "27b25",
+  "i": 60,
+  "w": "let M be present",
+  "rule": "R6",
+  "why": "R1 at 'with every' (παντί); the clause after 'e. g.' opens on 'let' (ὑπαρχέτω) and 3 of the 4 words before are this line's; own 5 (let be present with every), earlier 2 (M, N): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "30b35",
+  "i": 60,
+  "w": "let the propositions be",
+  "rule": "R2",
+  "why": "εἰλήφθωσαν is 'let ... be ... assumed'; no R5; own 2 (let be), earlier 3 (the propositions, similarly), but only 'assumed' (1 own) follows before the colon, so no move",
+  "settled": true,
+  "better": {
+   "i": 65,
+   "w": "assumed for it is",
+   "why": "'let the propositions be similarly' is mostly the line before; this line's Greek is met at 'assumed: for it is possible'"
+  }
+ },
+ {
+  "n": "42b30",
+  "i": 66,
+  "w": "for that which is",
+  "rule": "R6",
+  "why": "R1 at 'in many', R6 back to 'for' (γάρ); 'that which is concluded' renders περαινόμενον with its article τό, so 'that which' counts with this line: own 3 (for that which), earlier 0: stays",
+  "settled": true,
+  "better": null
+ }
+]

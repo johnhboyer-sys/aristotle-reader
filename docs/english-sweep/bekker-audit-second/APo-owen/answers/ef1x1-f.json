@@ -1,0 +1,38 @@
+[
+ {
+  "n": "72a5",
+  "i": 78,
+  "w": "and those nearest which",
+  "rule": "R6",
+  "why": "R1 at 'which are singular' (τὰ καθ' ἕκαστα); the clause opens 'and those' (δὲ τὰ), this line's, so back to 'and'; own 2 (and those), earlier 1 (nearest): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "75a20",
+  "i": 60,
+  "w": "it is not possible",
+  "rule": "R1",
+  "why": "ἔστιν is 'it is ... possible'; 'since' (γάρ) is the line before, so no R6; own 2 (it is), earlier 1 (not = οὐ): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "89a30",
+  "i": 64,
+  "w": "that the diameter of",
+  "rule": "R1",
+  "why": "σύμμετρον εἶναι τὴν διάμετρον is 'that the diameter ... is commensurate'; the clause opens on 'For' (γάρ of the line before), so R6 does not reach back; own only after, earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "93b20",
+  "i": 64,
+  "w": "in the doubts",
+  "rule": "R1",
+  "why": "ἐν τοῖς διαπορήμασιν is 'in the doubts'; only εἴπομεν stands before, so not R4; no R5 (none of the earlier line's English follows); the clause opens on 'as' (ὥσπερ), so no R6; own 3, earlier 0: stays",
+  "settled": true,
+  "better": null
+ }
+]

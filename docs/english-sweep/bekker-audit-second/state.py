@@ -33,6 +33,9 @@ def status(t, vs, john=None):
     if a['free'] or b['free']: why.append('free')
     if any(q['other'] and abs(q['other']['i'] - q['i']) > 2 for q in (a, b)): why.append('objection')
     if t['rules'] is not None and min(abs(t['rules'] - q['i']) for q in (a, b)) > 2: why.append('script elsewhere')
+    if 'g' in r and 'h' in r:                                     # reread as a class after the end check: a lead of two readings, else e and f, else open
+        m, m2 = tally(vs)[1::2]; why.append('reread')
+        return ('done' if m - m2 >= 2 else 'open' if 'e' in r and 'f' in r else 'ef'), why
     if not why: return 'done', why
     if 'c' not in r: return 'c', why
     _, m, _, m2 = tally(vs)
