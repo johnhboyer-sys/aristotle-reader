@@ -12,6 +12,7 @@ from typing import Any
 import yaml
 
 from .refs import column_key, line_key, ref_key
+from .sigma import count_words, final_inside
 
 
 Problem = tuple[str, str, str]
@@ -625,6 +626,7 @@ def _validate_books(
     token_keys: set[str] = set()
     seen_segment_ids: set[str] = set()
     previous_segment_key: tuple[int, str, int] | None = None
+    greek_words = 0
 
     for book in manifest.data.get("books", []):
         if not isinstance(book, dict) or not isinstance(book.get("n"), int):
@@ -693,6 +695,7 @@ def _validate_books(
                 anchors.add(anchor)
                 line_numbers.add(n)
                 _collect_token_keys(manifest, name, seg_id or f"segments[{i}]", line, token_keys, problems)
+                greek_words += _validate_sigmas(manifest, name, f"{column}{n}{sub or ''}", line, problems)
 
             first_line = min(line_numbers)
             current_key = line_key(column, first_line)
@@ -705,7 +708,27 @@ def _validate_books(
             segments_by_book_col[(book["n"], column)] = {"segment": segment, "lines": line_numbers, "file": name}
             _validate_english_bekker(manifest, name, seg_id or f"segments[{i}]", segment, line_numbers, problems)
             _validate_chapter_starts(manifest, name, seg_id or f"segments[{i}]", segment, line_numbers, anchors, book["n"], column, problems, bekker_native)
+    # The sigma check reads the lines above; a work it found no Greek in was
+    # not checked, and must not pass as if it had been.
+    if segments_by_book_col and not greek_words:
+        problems.append((manifest.work_id, "book-*.json", "no Greek words in any line: the sigma check examined nothing"))
     return segments_by_book_col, anchors, token_keys
+
+
+def _validate_sigmas(manifest: WorkManifest, file_name: str, ref: str, line: dict[str, Any],
+                     problems: list[Problem]) -> int:
+    """No ς before another letter of the same word, in the line, its cells or
+    its tokens: that is a word cut at a printed line's end after a sigma and
+    joined without mending it (ὥς- / περ), or cut by an editor's bracket. See
+    sigma.py. Returns how many Greek words the line's text holds."""
+    parts = [line, *(c for c in line.get("cells") or [] if isinstance(c, dict))]
+    texts = [p["text"] for p in parts if isinstance(p.get("text"), str)]
+    texts += [t["t"] for p in parts for t in p.get("tokens") or []
+              if isinstance(t, dict) and isinstance(t.get("t"), str)]
+    bad = sorted({w for text in texts for w in final_inside(text)})
+    if bad:
+        problems.append((manifest.work_id, file_name, f"{ref}: ς inside a word: {', '.join(bad)}"))
+    return count_words(line.get("text") or "")
 
 
 def _collect_token_keys(

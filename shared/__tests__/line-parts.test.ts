@@ -97,6 +97,17 @@ describe('locateToken', () => {
     expect(locateToken('ἀρετή λόγος', 'λόγος', 0)).toEqual({ start: 6, end: 11 });
   });
 
+  it('takes a bracketed word before the same word printed plain later on', () => {
+    // Ath. Pol. 66.2: "ἑκάσ[τη," and further on a plain "ἑκάστη". Going to the
+    // plain one lost the click target of every word between the two.
+    const text = 'ἑκάσ[τη, τούτῳ ἑκάστη';
+    expect(locateToken(text, 'ἑκάστη', 0)).toEqual({ start: 0, end: 7 });
+    const tokens = [tok('ἑκάστη', 0), tok('τούτῳ', 9), tok('ἑκάστη', 15)];
+    const parts = lineParts({ text, tokens });
+    expect(texts(parts)).toEqual(['ἑκάσ[τη', ', ', 'τούτῳ', ' ', 'ἑκάστη']);
+    expect(parts.filter(p => p.tok).map(p => p.tok)).toEqual(tokens);
+  });
+
   it('never matches before `from`', () => {
     expect(locateToken('καὶ καὶ', 'καὶ', 4)).toEqual({ start: 4, end: 7 });
     expect(locateToken('καὶ', 'καὶ', 1)).toBeNull();
