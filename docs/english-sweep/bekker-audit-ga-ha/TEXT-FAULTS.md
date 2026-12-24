@@ -108,6 +108,20 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | HA 582b27-28 | "to its proper place..." | Ἐνίοτε δὲ κἂν συμβῇ ... ἀποφυσᾷ τοῦ σπέρματος τὸ ὑγρότερον | a sentence is not translated; dots stand for it |
 | HA 585a26-28 | "When women have partaken of salt in over-abundance" opens chapter 5 | it closes chapter 4 in the Greek | the chapters part at different places |
 | HA 586a3 | "the woman in Elis" | ἐν Σικελίᾳ | "Sicily" in the Greek; another reading or a slip |
+| HA 590b4-7 | "browses on grass)" |  | a closing bracket with no opening one |
+| HA 594b31 | "the so-called castor, the satyrium, the otter, and the so-called latax" | κάστωρ, σαθέριον, σατύριον, ἐνυδρίς, λάταξ | the satherium is missing |
+| HA 583a30 | "for the discharge to be withheld for an equal number of days" | τὸν αὐτὸν ἀριθμὸν ἀποδιδόναι | "withheld" looks wrong |
+| HA 595b3 | "their young, swinelike all other animals-get attenuated" | καὶ αἱ ὕες καὶ τἆλλα πάντα | a dash has dropped out: "swine—like all other animals—get" |
+| HA 597b13 | "when the bird from the violence of the wind is unable to fly" | Εὐδίας δ' οὐκ εὖ πέτονται διὰ τὸ βάρος | "in fine weather" is not rendered; perhaps another reading |
+| HA 596b4 | "Sheep that have flat tails can stand the winter better than long-tailed sheep" | δυσχειμερώτεραι | "worse" in the Greek |
+| HA 598a27 | "penetrate into the Euxine in summer" | τοῦ ἔαρος | "in spring" in the Greek |
+| HA 602a9-11 | "caught out at sea in seasons of severe cold." | τυφλοί; ἐλήφθησαν δὲ πολλοὶ καὶ λευκὴν ἔχοντες τὴν ὄψιν | "blind" and a whole clause are not translated |
+| HA 605a14-15 | "if the water be impure or cold, or mixed up with alien matter" | μὴ καθαρὸν ... καὶ ψυχρὸν καὶ ἀκέραιον | the Greek says: not clean, cold and unmixed |
+| HA 605a29 | "will prove a costive" | ἵστησιν | reads oddly |
+| HA 606a9 | "such as go into hiding or go torpid" | τὰ φολιδωτά | "scaly" in the Greek; perhaps another reading |
+| HA 606a19 | "as Homer' words it" |  | a stray quotation mark |
+| HA 607a16, 607a20 | "in Caria" | ἐν τῇ Σκυθίᾳ | "Scythia" in the Greek; perhaps another reading |
+| HA 607a25 | "put into water and drunk off" | ἐν οἴνῳ | "wine" in the Greek |
 
 Left out by the translator, so not faults: GA 719b34-720a3 and 726b24-29 (bracketed in the Greek), 744a18 καὶ τὰ σώματα, 746a28 and
 746a34 (editor's supplements), 748a19-20 and 765a20-21 (bracketed).
@@ -126,3 +140,8 @@ the other chapter.
 | GA 755a6 | 3.4 | "Such is the process of development in those fish" |
 | GA 755a36 | 3.5 | "So much for the growth of such eggs and its reason" |
 | GA 773a30 | 4.5 | "We have now spoken of the production of few and many young" |
+| HA 592a28 | 8.3 | "And so much for the food of fishes" |
+| HA 595b5 | 8.7 (line starts there in 8.6) | "So much for these animals" |
+| HA 596b19 | 8.12 | "So much for the food of animals of the leading genera" |
+| HA 546b15 | 5.14 | its English opens 5.15: "So much for the copulations of such animals as copulate" |
+| HA 605b6 | 8.27 | "So much, then, for quadrupeds." |
