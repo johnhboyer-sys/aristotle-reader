@@ -138,5 +138,12 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | Oec 1351b19 | "Charidemus of Orus" | Ὠρείτης | the Greek has "of Oreus"; perhaps a slip |
 | Oec 1346a4 | "derived from other sources" | ἀπὸ τῶν ἀνθρώπων | perhaps another reading |
 | Oec 1353b22 | "crowns of silver" |  | no silver in the Greek; perhaps another reading |
+| Mech 848b22 | "And the converse is also true" |  | no Greek for these words; perhaps the translator's own |
+| Mech 850a17 | "greater by ΘΠ", "perpendicular AM" | ΦΠ, ΑΒ | the diagram letters differ from the Greek |
+| Mech 849b14 | "by its unnatural movement to K" | ἐς τὸ ΚΒ | the diagram letters differ from the Greek |
+| Mech 853a14 | "must be subject to pressure" | αἴρεσθαι | the Greek has "be lifted"; perhaps another reading |
+| Mech 851a22 | "has really, as we saw" | ἄρα τοίνυν τὴν ΑΒ, καὶ οὐχ ἡ τὸ Γ | much fuller than the Greek, which looks corrupt here |
+| Mech 850a1 | "where the root is is heavier" |  | "is" twice (it may be sound: "where the root is, is heavier") |
+| Mech 849b13 | "the point B comes by its natural movement to H" | τὸ κέντρον | perhaps another reading |
 
 Left out by the translator, so not faults: Prob 859a1 (the section's title).

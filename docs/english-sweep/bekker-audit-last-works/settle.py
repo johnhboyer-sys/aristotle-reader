@@ -101,7 +101,7 @@ for r in rows:
 key = lambda r: (int(re.match(r'\d+', r['n'])[0]), re.sub(r'\d', '', r['n'])[0], int(re.sub(r'^\d+[ab]', '', r['n'])))
 if ns != [r['n'] for r in sorted(rows, key=key)]: bad.append('not in Bekker order')
 rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); allp = '\n'.join(prose.values()); at0, q = {}, 0
-far_twins = []; low1 = {}
+far_twins = []; low1 = {}; LEAD = json.load(open(f'{HERE}/lead.json')) if os.path.exists(f'{HERE}/lead.json') else {}      # figures or Greek letters that open the line's English; they are not counted as words, so the number is put before them by hand
 for k in C:
     for g in C[k]['greek']: low1.setdefault(re.sub(r'\d+$', '', g[0]), g[0])
 OPENS = set(list(low1.values())[1:])            # a column that opens at another line than 1 (RhetAl 1420b5) needs its break declared
@@ -110,6 +110,7 @@ for r in rows:
     if r.get('dropped'): continue
     t = prose[r['chapter']]; o = pos[r['chapter']][r['i']]
     while o and t[o - 1] in '(\'"‘“[': o -= 1
+    if r['n'] in LEAD: assert t[:o].endswith(LEAD[r['n']]), r['n']; o -= len(LEAD[r['n']]); r['lead'] = LEAD[r['n']]
     w = allp[at0[r['chapter']] + o:][:1500 if r['how'] != 'chapter opening' else 4000].split()                # a phrase may run on into the next chapter, as the column's text does
     inside = len(t[o:].split())                # the pipeline looks a column start up in one chapter's text, so its phrase stays inside the chapter where that is enough
     for m in ([inside] if COL.search(r['n']) and inside < 8 and len(rx(' '.join(w[:inside])).findall(allp)) == 1 else range(8, 120)):
@@ -128,6 +129,9 @@ if os.path.exists(f'{HERE}/moved-lines.yaml'):            # column breaks that s
 json.dump(rows, open(f'{HERE}/result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 open(f'{HERE}/anchors-proposed.yaml', 'w', encoding='utf-8').write(f'# PROPOSED places for the English Bekker numbers of {WK} ({cfg["name"]}), books {lo}-{hi}. Nothing reads this file.\n' + ''.join(out))
 S = [r for r in rows if r['how'] not in ('unsettled', 'chapter opening')]
+for r in rows:            # does a line open at a figure or a Greek letter?
+    k = C[r['chapter']]; g = k['raw'][k['wend'][r['i'] - 1] if r['i'] else 0:k['wstart'][r['i']]]
+    if re.search(r'[0-9\u0370-\u03ff\u1f00-\u1fff]', g): print('after a figure or Greek letter:', r['n'], r.get('lead', '-'), '|', k['raw'][max(0, k['wstart'][r['i']] - 40):k['wstart'][r['i']]], '>>', r['words'], '|', r['greek'])
 for r in rows:
     if not re.search('[A-Za-z]', C[r['chapter']]['words'][r['i']]): bad.append(f"{r['n']}: stands on a mark, not a word")
 print('on two words joined by a hyphen for a dash:', [(r['n'], C[r['chapter']]['words'][r['i']]) for r in rows if '-' in C[r['chapter']]['words'][r['i']]])

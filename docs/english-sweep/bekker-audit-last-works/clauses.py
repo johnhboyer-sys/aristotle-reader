@@ -6,7 +6,7 @@ W_, R, H, K = sys.argv[1:5]; lo, hi = map(int, sys.argv[5].split('-')) if len(sy
 done = {n for f in glob.glob(f'{R}/packets/r{W_}-[0-9].json') if not f.endswith(f'-{K}.json') for n in json.load(open(f))}
 for r in json.load(open(f'{H}/{W_}/result.json')):
     n = r['n']; c = C[r['chapter']]; lk = c['links']
-    if n in done or not lo <= int(r['chapter'].split('.')[0]) <= hi or r['rule'] not in ('R1', 'R2', 'R6', 'R7') or r['how'] == 'chapter opening' or r['untranslated'] or re.search('[ab]1$', n): continue
+    if n in done or not lo <= int(r['chapter'].split('.')[0]) <= hi or r['rule'] not in ('R1', 'R2', 'R6', 'R7') or r['how'] in ('chapter opening', 'seam') or r['untranslated'] or re.search('[ab]1$', n): continue
     i = q = r['i']
     while q > 0 and not B.search(c['raw'][c['wend'][q - 1]:c['wstart'][q]]): q -= 1
     if r['rule'] == 'R6' and q == i:            # the number has been moved back: was the count close?

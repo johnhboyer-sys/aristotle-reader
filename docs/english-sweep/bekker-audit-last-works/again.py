@@ -37,7 +37,7 @@ if __name__ == '__main__':
     W_, R, H = sys.argv[1:4]; lo, hi = map(int, sys.argv[4].split('-')) if len(sys.argv) > 4 else (1, 99); C = json.load(open(f'{R}/chapters.json'))['chapters']; res = json.load(open(f'{H}/{W_}/result.json')); T = {t['bekker']: t for t in json.load(open(f'{H}/{W_}/data/ticks.json'))}; ns, rows = [], []
     for r in res:
         n = r['n']
-        if not lo <= int(r['chapter'].split('.')[0]) <= hi or r['how'] == 'chapter opening' or r['untranslated'] or re.search(r'[ab]1$', n) or r['rule'] not in ('R1', 'R2', 'R6', 'R7'): continue
+        if not lo <= int(r['chapter'].split('.')[0]) <= hi or r['how'] in ('chapter opening', 'seam') or r['untranslated'] or re.search(r'[ab]1$', n) or r['rule'] not in ('R1', 'R2', 'R6', 'R7'): continue
         c = C[r['chapter']]; starts = {r['i']} if r['rule'] != 'R7' else {T[n]['links'], *(q for q in r['readers'] if q < r['i'])} - {None}; hit = set()
         for p in starts:
             v = r7(c, n, p)
