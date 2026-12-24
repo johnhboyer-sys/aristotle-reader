@@ -107,13 +107,15 @@ def test_the_list_is_read():
     # the Oeconomica (vol. X); and On Dreams 459b27-460a23 set in Beare's Latin.
     # 2026-11-30: 2 found while aligning words (APr 65b Owen, 69a Jenkinson).
     # 2026-12-23: 95 in Smith's De anima, John's answers (docs/english-sweep/da-smith).
-    assert len(CORRECTIONS) == 3160
+    # 2026-12-24: 357 from the Bekker audits' lists and a second comparison with the
+    # scans (docs/english-sweep/text-faults); the first in Kenyon's Ath. Pol.
+    assert len(CORRECTIONS) == 3517
     old = [c for c in CORRECTIONS if not c.get("dir")]
     assert len(old) == 62
     assert {c["work"] for c in old} == {
         "Cael", "DA", "GC", "Lin", "Meta", "Mete", "Phys", "SE", "PA", "Sens"}
     swept = {c["dir"] for c in CORRECTIONS if c.get("dir")}
-    assert len(swept) == 52 and "ostwald" not in swept
+    assert len(swept) == 53 and "ostwald" not in swept
     assert swept <= set(_slots())
     assert all(c["find"] != c["replace"] for c in CORRECTIONS)
 
