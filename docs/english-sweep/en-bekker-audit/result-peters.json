@@ -35075,5 +35075,9205 @@ null
 "second_model": null,
 "votes": null,
 "anchor": 564
+},
+{
+"n": "1163b35",
+"before_reread": 35,
+"chapter": "9.1",
+"i": 35,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+35,
+35
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 38,
+"script_rule": "R7",
+"script_every_stop": 38,
+"rule_every_stop": "R7",
+"closing": null,
+"live": null,
+"first": false,
+"why_third": [
+"script elsewhere",
+"R7"
+],
+"second_model": null,
+"votes": "a 35, b 35, third 35",
+"anchor": 35
+},
+{
+"n": "1164a1",
+"before_reread": 51,
+"chapter": "9.1",
+"i": 51,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+51,
+51
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 51,
+"script_rule": "R3",
+"script_every_stop": 51,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 51,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 51
+},
+{
+"n": "1164a5",
+"before_reread": 108,
+"chapter": "9.1",
+"i": 108,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+108,
+108
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 108,
+"script_rule": "R1",
+"script_every_stop": 108,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 108,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 108
+},
+{
+"n": "1164a10",
+"before_reread": 167,
+"chapter": "9.1",
+"i": 167,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+167,
+167
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 167,
+"script_rule": "R1",
+"script_every_stop": 167,
+"rule_every_stop": "R1",
+"closing": 5,
+"live": 185,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 167
+},
+{
+"n": "1164a15",
+"before_reread": 245,
+"chapter": "9.1",
+"i": 245,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+245,
+245
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 245,
+"script_rule": "R1",
+"script_every_stop": 245,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 260,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 245
+},
+{
+"n": "1164a20",
+"before_reread": 336,
+"chapter": "9.1",
+"i": 336,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+336,
+337
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 336,
+"script_rule": "R6",
+"script_every_stop": 336,
+"rule_every_stop": "R6",
+"closing": 9,
+"live": 341,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 336
+},
+{
+"n": "1164a25",
+"before_reread": 418,
+"chapter": "9.1",
+"i": 418,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+418,
+418
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 418,
+"script_rule": "R1",
+"script_every_stop": 418,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 426,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 418
+},
+{
+"n": "1164a30",
+"before_reread": 493,
+"chapter": "9.1",
+"i": 493,
+"rule": "R7",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+493,
+493
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 488,
+"script_rule": "R1",
+"script_every_stop": 488,
+"rule_every_stop": "R1",
+"closing": 1,
+"live": 504,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 493, b 493, third 493",
+"anchor": 493
+},
+{
+"n": "1164a35",
+"before_reread": 563,
+"chapter": "9.1",
+"i": 563,
+"rule": "R7",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+556,
+563
+],
+"readers_rule": [
+"R1",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 553,
+"script_rule": "R6",
+"script_every_stop": 553,
+"rule_every_stop": "R6",
+"closing": null,
+"live": null,
+"first": false,
+"why_third": [
+"differ",
+"script elsewhere",
+"R7"
+],
+"second_model": null,
+"votes": "a 556, b 563, third 563",
+"anchor": 563
+},
+{
+"n": "1164b1",
+"before_reread": 578,
+"chapter": "9.1",
+"i": 578,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+578,
+578
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+576
+],
+"script": 577,
+"script_rule": "R3",
+"script_every_stop": 578,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 580,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": "a 578, b 578, b better 576",
+"anchor": 578
+},
+{
+"n": "1164b5",
+"before_reread": 644,
+"chapter": "9.1",
+"i": 644,
+"rule": "R4",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+644,
+644
+],
+"readers_rule": [
+"R4",
+"R4"
+],
+"objections": [
+null,
+646
+],
+"script": 641,
+"script_rule": "R4",
+"script_every_stop": 644,
+"rule_every_stop": "R4",
+"closing": null,
+"live": 645,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 644
+},
+{
+"n": "1164b10",
+"before_reread": 716,
+"chapter": "9.1",
+"i": 716,
+"rule": "R5",
+"how": "third",
+"free": false,
+"better": 709,
+"readers": [
+716,
+716
+],
+"readers_rule": [
+"R5",
+"R5"
+],
+"objections": [
+709,
+709
+],
+"script": 721,
+"script_rule": "R7",
+"script_every_stop": 715,
+"rule_every_stop": "R5",
+"closing": 3,
+"live": 725,
+"first": false,
+"why_third": [
+"objection"
+],
+"second_model": null,
+"votes": "a 716, b 716, third 716",
+"anchor": 716
+},
+{
+"n": "1164b15",
+"before_reread": 802,
+"chapter": "9.1",
+"i": 802,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+802,
+802
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 802,
+"script_rule": "R1",
+"script_every_stop": 802,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": 810,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 802
+},
+{
+"n": "1164b20",
+"before_reread": 885,
+"chapter": "9.1",
+"i": 885,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+885,
+885
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 886,
+"script_rule": "R1",
+"script_every_stop": 886,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": 899,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 885
+},
+{
+"n": "1164b25",
+"before_reread": 54,
+"chapter": "9.2",
+"i": 54,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+53,
+54
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 54,
+"script_rule": "R1",
+"script_every_stop": 54,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 52,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 54
+},
+{
+"n": "1164b30",
+"before_reread": 120,
+"chapter": "9.2",
+"i": 120,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+120,
+120
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 120,
+"script_rule": "R7",
+"script_every_stop": 120,
+"rule_every_stop": "R7",
+"closing": 1,
+"live": 140,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 120
+},
+{
+"n": "1164b35",
+"before_reread": 206,
+"chapter": "9.2",
+"i": 206,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+206,
+206
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 206,
+"script_rule": "R1",
+"script_every_stop": 206,
+"rule_every_stop": "R1",
+"closing": null,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 206
+},
+{
+"n": "1165a1",
+"before_reread": 219,
+"chapter": "9.2",
+"i": 219,
+"rule": "R3 left",
+"how": "both left R3",
+"free": false,
+"better": null,
+"readers": [
+222,
+222
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+219,
+219
+],
+"script": 220,
+"script_rule": "R3",
+"script_every_stop": 222,
+"rule_every_stop": "R3",
+"closing": 6,
+"live": 237,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": "a 222, b 222, a better 219, b better 219",
+"anchor": 219
+},
+{
+"n": "1165a5",
+"before_reread": 287,
+"chapter": "9.2",
+"i": 287,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+287,
+288
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 287,
+"script_rule": "R1",
+"script_every_stop": 287,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 303,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 287
+},
+{
+"n": "1165a10",
+"before_reread": 378,
+"chapter": "9.2",
+"i": 378,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+378,
+378
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 378,
+"script_rule": "R1",
+"script_every_stop": 378,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": 397,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 378
+},
+{
+"n": "1165a15",
+"before_reread": 462,
+"chapter": "9.2",
+"i": 462,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+468,
+464
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+462,
+null
+],
+"script": 462,
+"script_rule": "R1",
+"script_every_stop": 462,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 475,
+"first": false,
+"why_third": [
+"differ",
+"objection"
+],
+"second_model": null,
+"votes": "a 468, b 464, third 462",
+"anchor": 462
+},
+{
+"n": "1165a20",
+"before_reread": 536,
+"chapter": "9.2",
+"i": 536,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+536,
+536
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 536,
+"script_rule": "R1",
+"script_every_stop": 536,
+"rule_every_stop": "R1",
+"closing": 5,
+"live": 555,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 536
+},
+{
+"n": "1165a25",
+"before_reread": 618,
+"chapter": "9.2",
+"i": 618,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+618,
+618
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 616,
+"script_rule": "R6",
+"script_every_stop": 616,
+"rule_every_stop": "R6",
+"closing": 1,
+"live": 644,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 618
+},
+{
+"n": "1165a30",
+"before_reread": 715,
+"chapter": "9.2",
+"i": 715,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+715,
+715
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 715,
+"script_rule": "R1",
+"script_every_stop": 715,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": 725,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 715
+},
+{
+"n": "1165a35",
+"before_reread": 789,
+"chapter": "9.2",
+"i": 789,
+"rule": "R7",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+789,
+789
+],
+"readers_rule": [
+"R1",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 784,
+"script_rule": "R6",
+"script_every_stop": 784,
+"rule_every_stop": "R6",
+"closing": null,
+"live": null,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 789, b 789, third 789",
+"anchor": 789
+},
+{
+"n": "1165a36",
+"before_reread": 0,
+"chapter": "9.3",
+"i": 0,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+0,
+0
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 0,
+"script_rule": "R1",
+"script_every_stop": 0,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 0,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 0
+},
+{
+"n": "1165b1",
+"before_reread": 14,
+"chapter": "9.3",
+"i": 14,
+"rule": "R3",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+14,
+14
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+7
+],
+"script": 14,
+"script_rule": "R3",
+"script_every_stop": 14,
+"rule_every_stop": "R3",
+"closing": 6,
+"live": 23,
+"first": true,
+"why_third": [
+"objection"
+],
+"second_model": null,
+"votes": "a 14, b 14, b better 7, third 14",
+"anchor": 14
+},
+{
+"n": "1165b5",
+"before_reread": 71,
+"chapter": "9.3",
+"i": 71,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+71,
+71
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 71,
+"script_rule": "R1",
+"script_every_stop": 71,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 90,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 71
+},
+{
+"n": "1165b10",
+"before_reread": 140,
+"chapter": "9.3",
+"i": 140,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+140,
+140
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 140,
+"script_rule": "R1",
+"script_every_stop": 140,
+"rule_every_stop": "R1",
+"closing": 1,
+"live": 169,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 140
+},
+{
+"n": "1165b15",
+"before_reread": 234,
+"chapter": "9.3",
+"i": 234,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+234,
+234
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 234,
+"script_rule": "R1",
+"script_every_stop": 234,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": 262,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 234
+},
+{
+"n": "1165b20",
+"before_reread": 323,
+"chapter": "9.3",
+"i": 323,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+322,
+323
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 323,
+"script_rule": "R1",
+"script_every_stop": 323,
+"rule_every_stop": "R1",
+"closing": 7,
+"live": 346,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 323
+},
+{
+"n": "1165b25",
+"before_reread": 428,
+"chapter": "9.3",
+"i": 428,
+"rule": "R4",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+428,
+428
+],
+"readers_rule": [
+"R6",
+"R4"
+],
+"objections": [
+null,
+null
+],
+"script": 423,
+"script_rule": "R4",
+"script_every_stop": 428,
+"rule_every_stop": "R4",
+"closing": null,
+"live": 434,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 428
+},
+{
+"n": "1165b30",
+"before_reread": 515,
+"chapter": "9.3",
+"i": 515,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+515,
+515
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 513,
+"script_rule": "R6",
+"script_every_stop": 513,
+"rule_every_stop": "R6",
+"closing": 5,
+"live": 518,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 515
+},
+{
+"n": "1165b35",
+"before_reread": 592,
+"chapter": "9.3",
+"i": 592,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+592,
+592
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 592,
+"script_rule": "R1",
+"script_every_stop": 592,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 600,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 592
+},
+{
+"n": "1166a1",
+"before_reread": 0,
+"chapter": "9.4",
+"i": 0,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+0,
+0
+],
+"readers_rule": [
+"R1",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 0,
+"script_rule": "R3",
+"script_every_stop": 0,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 0,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 0
+},
+{
+"n": "1166a5",
+"before_reread": 55,
+"chapter": "9.4",
+"i": 55,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+55,
+55
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 55,
+"script_rule": "R7",
+"script_every_stop": 55,
+"rule_every_stop": "R7",
+"closing": 5,
+"live": 62,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 55
+},
+{
+"n": "1166a10",
+"before_reread": 132,
+"chapter": "9.4",
+"i": 132,
+"rule": "R5",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+132,
+132
+],
+"readers_rule": [
+"R5",
+"R5"
+],
+"objections": [
+null,
+null
+],
+"script": 133,
+"script_rule": "R5",
+"script_every_stop": 133,
+"rule_every_stop": "R5",
+"closing": 1,
+"live": 137,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 132
+},
+{
+"n": "1166a15",
+"before_reread": 200,
+"chapter": "9.4",
+"i": 200,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+200,
+200
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 200,
+"script_rule": "R1",
+"script_every_stop": 200,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 222,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 200
+},
+{
+"n": "1166a20",
+"before_reread": 278,
+"chapter": "9.4",
+"i": 278,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+280,
+278
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 278,
+"script_rule": "R1",
+"script_every_stop": 278,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 312,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 278
+},
+{
+"n": "1166a25",
+"before_reread": 372,
+"chapter": "9.4",
+"i": 372,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+372,
+372
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 372,
+"script_rule": "R7",
+"script_every_stop": 372,
+"rule_every_stop": "R7",
+"closing": null,
+"live": 397,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 372
+},
+{
+"n": "1166a30",
+"before_reread": 441,
+"chapter": "9.4",
+"i": 441,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+441,
+441
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 444,
+"script_rule": "R4",
+"script_every_stop": 444,
+"rule_every_stop": "R4",
+"closing": null,
+"live": 478,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 441, b 441, third 441",
+"anchor": 441
+},
+{
+"n": "1166a35",
+"before_reread": 514,
+"chapter": "9.4",
+"i": 514,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+514,
+515
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 514,
+"script_rule": "R1",
+"script_every_stop": 514,
+"rule_every_stop": "R1",
+"closing": null,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 514
+},
+{
+"n": "1166b1",
+"before_reread": 538,
+"chapter": "9.4",
+"i": 538,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+538,
+538
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 540,
+"script_rule": "R3",
+"script_every_stop": 538,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 556,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 538
+},
+{
+"n": "1166b5",
+"before_reread": 601,
+"chapter": "9.4",
+"i": 601,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+601,
+601
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 601,
+"script_rule": "R1",
+"script_every_stop": 601,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 611,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 601
+},
+{
+"n": "1166b10",
+"before_reread": 672,
+"chapter": "9.4",
+"i": 672,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+672,
+672
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 672,
+"script_rule": "R1",
+"script_every_stop": 672,
+"rule_every_stop": "R1",
+"closing": 1,
+"live": 681,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 672
+},
+{
+"n": "1166b15",
+"before_reread": 734,
+"chapter": "9.4",
+"i": 734,
+"rule": "R4",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+734,
+734
+],
+"readers_rule": [
+"R1",
+"R4"
+],
+"objections": [
+null,
+null
+],
+"script": 734,
+"script_rule": "R1",
+"script_every_stop": 734,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 756,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 734
+},
+{
+"n": "1166b20",
+"before_reread": 808,
+"chapter": "9.4",
+"i": 808,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+808,
+808
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 808,
+"script_rule": "R1",
+"script_every_stop": 808,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 824,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 808
+},
+{
+"n": "1166b25",
+"before_reread": 887,
+"chapter": "9.4",
+"i": 887,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+887,
+887
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 887,
+"script_rule": "R1",
+"script_every_stop": 887,
+"rule_every_stop": "R1",
+"closing": 3,
+"live": 900,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 887
+},
+{
+"n": "1166b30",
+"before_reread": 0,
+"chapter": "9.5",
+"i": 0,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+0,
+0
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 0,
+"script_rule": "R1",
+"script_every_stop": 0,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 0,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 0
+},
+{
+"n": "1166b35",
+"before_reread": 72,
+"chapter": "9.5",
+"i": 72,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+72,
+73
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 72,
+"script_rule": "R1",
+"script_every_stop": 72,
+"rule_every_stop": "R1",
+"closing": null,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 72
+},
+{
+"n": "1167a1",
+"before_reread": 92,
+"chapter": "9.5",
+"i": 92,
+"rule": "R5",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+92,
+91
+],
+"readers_rule": [
+"R5",
+"R3"
+],
+"objections": [
+null,
+92
+],
+"script": 97,
+"script_rule": "R3",
+"script_every_stop": 92,
+"rule_every_stop": "R5",
+"closing": 1,
+"live": 67,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": "a 92, b 91, b better 92",
+"anchor": 92
+},
+{
+"n": "1167a5",
+"before_reread": 162,
+"chapter": "9.5",
+"i": 162,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+162,
+162
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 169,
+"script_rule": "R1",
+"script_every_stop": 169,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 134,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 162, b 162, third 162",
+"anchor": 162
+},
+{
+"n": "1167a10",
+"before_reread": 249,
+"chapter": "9.5",
+"i": 249,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+249,
+249
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 253,
+"script_rule": "R7",
+"script_every_stop": 253,
+"rule_every_stop": "R7",
+"closing": 5,
+"live": 229,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 249, b 249, third 249",
+"anchor": 249
+},
+{
+"n": "1167a15",
+"before_reread": 314,
+"chapter": "9.5",
+"i": 314,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+314,
+314
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 314,
+"script_rule": "R1",
+"script_every_stop": 314,
+"rule_every_stop": "R1",
+"closing": 6,
+"live": 311,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 314
+},
+{
+"n": "1167a20",
+"before_reread": 405,
+"chapter": "9.5",
+"i": 405,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+405,
+405
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 405,
+"script_rule": "R7",
+"script_every_stop": 405,
+"rule_every_stop": "R7",
+"closing": null,
+"live": 405,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 405
+},
+{
+"n": "1167a25",
+"before_reread": 54,
+"chapter": "9.6",
+"i": 54,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+54,
+54
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 54,
+"script_rule": "R1",
+"script_every_stop": 54,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 45,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 54
+},
+{
+"n": "1167a30",
+"before_reread": 136,
+"chapter": "9.6",
+"i": 136,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+136,
+136
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 136,
+"script_rule": "R1",
+"script_every_stop": 136,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 118,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 136
+},
+{
+"n": "1167a35",
+"before_reread": 228,
+"chapter": "9.6",
+"i": 228,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+228,
+228
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 228,
+"script_rule": "R1",
+"script_every_stop": 228,
+"rule_every_stop": "R1",
+"closing": null,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 228
+},
+{
+"n": "1167b1",
+"before_reread": 246,
+"chapter": "9.6",
+"i": 246,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+246,
+246
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 244,
+"script_rule": "R3",
+"script_every_stop": 246,
+"rule_every_stop": "R3",
+"closing": 6,
+"live": 191,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 246
+},
+{
+"n": "1167b5",
+"before_reread": 310,
+"chapter": "9.6",
+"i": 310,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+310,
+310
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 310,
+"script_rule": "R1",
+"script_every_stop": 310,
+"rule_every_stop": "R1",
+"closing": 3,
+"live": 266,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 310
+},
+{
+"n": "1167b10",
+"before_reread": 379,
+"chapter": "9.6",
+"i": 379,
+"rule": "R6",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+379,
+380
+],
+"readers_rule": [
+"R6",
+"R4"
+],
+"objections": [
+null,
+null
+],
+"script": 379,
+"script_rule": "R6",
+"script_every_stop": 379,
+"rule_every_stop": "R6",
+"closing": null,
+"live": 361,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 379
+},
+{
+"n": "1167b15",
+"before_reread": 459,
+"chapter": "9.6",
+"i": 459,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+459,
+459
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 459,
+"script_rule": "R1",
+"script_every_stop": 459,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 457,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 459
+},
+{
+"n": "1167b20",
+"before_reread": 41,
+"chapter": "9.7",
+"i": 41,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+41,
+41
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 38,
+"script_rule": "R1",
+"script_every_stop": 38,
+"rule_every_stop": "R1",
+"closing": 5,
+"live": 48,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 41, b 41, third 41",
+"anchor": 41
+},
+{
+"n": "1167b25",
+"before_reread": 115,
+"chapter": "9.7",
+"i": 115,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+115,
+116
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 115,
+"script_rule": "R1",
+"script_every_stop": 115,
+"rule_every_stop": "R1",
+"closing": 7,
+"live": 135,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 115
+},
+{
+"n": "1167b30",
+"before_reread": 201,
+"chapter": "9.7",
+"i": 201,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+201,
+201
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 201,
+"script_rule": "R7",
+"script_every_stop": 201,
+"rule_every_stop": "R7",
+"closing": 1,
+"live": 224,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 201
+},
+{
+"n": "1167b35",
+"before_reread": 275,
+"chapter": "9.7",
+"i": 275,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+275,
+275
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 275,
+"script_rule": "R1",
+"script_every_stop": 275,
+"rule_every_stop": "R1",
+"closing": null,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 275
+},
+{
+"n": "1168a1",
+"before_reread": 286,
+"chapter": "9.7",
+"i": 286,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+286,
+286
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 287,
+"script_rule": "R3",
+"script_every_stop": 286,
+"rule_every_stop": "R3",
+"closing": 8,
+"live": 312,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 286
+},
+{
+"n": "1168a5",
+"before_reread": 343,
+"chapter": "9.7",
+"i": 343,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+343,
+343
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 343,
+"script_rule": "R1",
+"script_every_stop": 343,
+"rule_every_stop": "R1",
+"closing": 4,
+"live": 377,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 343
+},
+{
+"n": "1168a10",
+"before_reread": 448,
+"chapter": "9.7",
+"i": 448,
+"rule": "R6",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+448,
+452
+],
+"readers_rule": [
+"R6",
+"R4"
+],
+"objections": [
+null,
+448
+],
+"script": 452,
+"script_rule": "R4",
+"script_every_stop": 452,
+"rule_every_stop": "R4",
+"closing": null,
+"live": 457,
+"first": false,
+"why_third": [
+"differ",
+"objection"
+],
+"second_model": null,
+"votes": "a 448, b 452, third 448",
+"anchor": 448
+},
+{
+"n": "1168a15",
+"before_reread": 525,
+"chapter": "9.7",
+"i": 525,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+525,
+525
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 525,
+"script_rule": "R1",
+"script_every_stop": 525,
+"rule_every_stop": "R1",
+"closing": 5,
+"live": 533,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 525
+},
+{
+"n": "1168a20",
+"before_reread": 604,
+"chapter": "9.7",
+"i": 604,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+604,
+604
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 605,
+"script_rule": "R1",
+"script_every_stop": 605,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": 606,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 604
+},
+{
+"n": "1168a25",
+"before_reread": 674,
+"chapter": "9.7",
+"i": 674,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+674,
+674
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 674,
+"script_rule": "R1",
+"script_every_stop": 674,
+"rule_every_stop": "R1",
+"closing": 4,
+"live": 681,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 674
+},
+{
+"n": "1168a30",
+"before_reread": 25,
+"chapter": "9.8",
+"i": 25,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+25,
+25
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 25,
+"script_rule": "R1",
+"script_every_stop": 25,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 35,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 25
+},
+{
+"n": "1168a35",
+"before_reread": 109,
+"chapter": "9.8",
+"i": 109,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+109,
+109
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 109,
+"script_rule": "R1",
+"script_every_stop": 109,
+"rule_every_stop": "R1",
+"closing": 4,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 109
+},
+{
+"n": "1168b1",
+"before_reread": 119,
+"chapter": "9.8",
+"i": 119,
+"rule": "R3 left",
+"how": "both left R3",
+"free": false,
+"better": null,
+"readers": [
+123,
+123
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+119,
+119
+],
+"script": 123,
+"script_rule": "R3",
+"script_every_stop": 123,
+"rule_every_stop": "R3",
+"closing": 2,
+"live": 126,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": "a 123, b 123, a better 119, b better 119",
+"anchor": 119
+},
+{
+"n": "1168b5",
+"before_reread": 196,
+"chapter": "9.8",
+"i": 196,
+"rule": "R5",
+"how": "third",
+"free": false,
+"better": 182,
+"readers": [
+182,
+182
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 204,
+"script_rule": "R7",
+"script_every_stop": 196,
+"rule_every_stop": "R5",
+"closing": 4,
+"live": 196,
+"first": false,
+"why_third": [
+"script elsewhere",
+"R7"
+],
+"second_model": null,
+"votes": "a 182, b 182, third 196",
+"anchor": 196
+},
+{
+"n": "1168b10",
+"before_reread": 272,
+"chapter": "9.8",
+"i": 272,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+272,
+273
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 272,
+"script_rule": "R6",
+"script_every_stop": 272,
+"rule_every_stop": "R6",
+"closing": 2,
+"live": 269,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 272
+},
+{
+"n": "1168b15",
+"before_reread": 359,
+"chapter": "9.8",
+"i": 359,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+359,
+359
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 359,
+"script_rule": "R1",
+"script_every_stop": 359,
+"rule_every_stop": "R1",
+"closing": 1,
+"live": 348,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 359
+},
+{
+"n": "1168b20",
+"before_reread": 429,
+"chapter": "9.8",
+"i": 429,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+429,
+429
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 429,
+"script_rule": "R1",
+"script_every_stop": 429,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 427,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 429
+},
+{
+"n": "1168b25",
+"before_reread": 526,
+"chapter": "9.8",
+"i": 526,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+526,
+527
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 526,
+"script_rule": "R1",
+"script_every_stop": 526,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 507,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 526
+},
+{
+"n": "1168b30",
+"before_reread": 602,
+"chapter": "9.8",
+"i": 602,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+602,
+602
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 602,
+"script_rule": "R1",
+"script_every_stop": 602,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 591,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 602
+},
+{
+"n": "1168b35",
+"before_reread": 684,
+"chapter": "9.8",
+"i": 684,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+684,
+684
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 684,
+"script_rule": "R1",
+"script_every_stop": 684,
+"rule_every_stop": "R1",
+"closing": 10,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 684
+},
+{
+"n": "1169a1",
+"before_reread": 707,
+"chapter": "9.8",
+"i": 707,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+707,
+707
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 714,
+"script_rule": "R3",
+"script_every_stop": 707,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 676,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 707
+},
+{
+"n": "1169a5",
+"before_reread": 786,
+"chapter": "9.8",
+"i": 786,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+786,
+786
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 786,
+"script_rule": "R1",
+"script_every_stop": 786,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 747,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 786
+},
+{
+"n": "1169a10",
+"before_reread": 865,
+"chapter": "9.8",
+"i": 865,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+865,
+865
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 859,
+"script_rule": "R6",
+"script_every_stop": 859,
+"rule_every_stop": "R6",
+"closing": null,
+"live": 823,
+"first": false,
+"why_third": [
+"script elsewhere",
+"R7"
+],
+"second_model": null,
+"votes": "a 865, b 865, third 865",
+"anchor": 865
+},
+{
+"n": "1169a15",
+"before_reread": 938,
+"chapter": "9.8",
+"i": 938,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+938,
+938
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 938,
+"script_rule": "R7",
+"script_every_stop": 938,
+"rule_every_stop": "R7",
+"closing": 1,
+"live": 904,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 938
+},
+{
+"n": "1169a20",
+"before_reread": 1022,
+"chapter": "9.8",
+"i": 1022,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1022,
+1021
+],
+"readers_rule": [
+"R2",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 1022,
+"script_rule": "R1",
+"script_every_stop": 1022,
+"rule_every_stop": "R1",
+"closing": 1,
+"live": 991,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1022
+},
+{
+"n": "1169a25",
+"before_reread": 1086,
+"chapter": "9.8",
+"i": 1086,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1086,
+1086
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 1086,
+"script_rule": "R1",
+"script_every_stop": 1086,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": 1080,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1086
+},
+{
+"n": "1169a30",
+"before_reread": 1159,
+"chapter": "9.8",
+"i": 1159,
+"rule": "R7",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+1159,
+1159
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 1147,
+"script_rule": "R6",
+"script_every_stop": 1147,
+"rule_every_stop": "R6",
+"closing": 2,
+"live": 1167,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 1159, b 1159, third 1159",
+"anchor": 1159
+},
+{
+"n": "1169a35",
+"before_reread": 1235,
+"chapter": "9.8",
+"i": 1235,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+1235,
+1237
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 1231,
+"script_rule": "R6",
+"script_every_stop": 1231,
+"rule_every_stop": "R6",
+"closing": null,
+"live": null,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 1235, b 1237, third 1235",
+"anchor": 1235
+},
+{
+"n": "1169b1",
+"before_reread": 1253,
+"chapter": "9.8",
+"i": 1253,
+"rule": "R5",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1253,
+1253
+],
+"readers_rule": [
+"R5",
+"R5"
+],
+"objections": [
+null,
+null
+],
+"script": 1254,
+"script_rule": "R5",
+"script_every_stop": 1254,
+"rule_every_stop": "R5",
+"closing": 1,
+"live": 1253,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1253
+},
+{
+"n": "1169b5",
+"before_reread": 27,
+"chapter": "9.9",
+"i": 27,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+27,
+27
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 27,
+"script_rule": "R7",
+"script_every_stop": 27,
+"rule_every_stop": "R7",
+"closing": 2,
+"live": 26,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 27
+},
+{
+"n": "1169b10",
+"before_reread": 88,
+"chapter": "9.9",
+"i": 88,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+88,
+88
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 88,
+"script_rule": "R1",
+"script_every_stop": 88,
+"rule_every_stop": "R1",
+"closing": 6,
+"live": 88,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 88
+},
+{
+"n": "1169b15",
+"before_reread": 168,
+"chapter": "9.9",
+"i": 168,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+168,
+168
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 168,
+"script_rule": "R1",
+"script_every_stop": 168,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 158,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 168
+},
+{
+"n": "1169b20",
+"before_reread": 240,
+"chapter": "9.9",
+"i": 240,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+240,
+240
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 243,
+"script_rule": "R1",
+"script_every_stop": 243,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 224,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 240, b 240, third 240",
+"anchor": 240
+},
+{
+"n": "1169b25",
+"before_reread": 319,
+"chapter": "9.9",
+"i": 319,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+319,
+319
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 319,
+"script_rule": "R1",
+"script_every_stop": 319,
+"rule_every_stop": "R1",
+"closing": 4,
+"live": 290,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 319
+},
+{
+"n": "1169b30",
+"before_reread": 411,
+"chapter": "9.9",
+"i": 411,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+411,
+411
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 411,
+"script_rule": "R1",
+"script_every_stop": 411,
+"rule_every_stop": "R1",
+"closing": 7,
+"live": 356,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 411
+},
+{
+"n": "1169b35",
+"before_reread": 488,
+"chapter": "9.9",
+"i": 488,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+488,
+488
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 488,
+"script_rule": "R1",
+"script_every_stop": 488,
+"rule_every_stop": "R1",
+"closing": null,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 488
+},
+{
+"n": "1170a1",
+"before_reread": 501,
+"chapter": "9.9",
+"i": 501,
+"rule": "R3 left",
+"how": "both left R3",
+"free": false,
+"better": null,
+"readers": [
+504,
+504
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+501,
+501
+],
+"script": 508,
+"script_rule": "R3",
+"script_every_stop": 504,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 428,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": "a 504, b 504, a better 501, b better 501",
+"anchor": 501
+},
+{
+"n": "1170a5",
+"before_reread": 567,
+"chapter": "9.9",
+"i": 567,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+566,
+567
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 567,
+"script_rule": "R1",
+"script_every_stop": 567,
+"rule_every_stop": "R1",
+"closing": 4,
+"live": 498,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 567
+},
+{
+"n": "1170a10",
+"before_reread": 647,
+"chapter": "9.9",
+"i": 647,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+647,
+647
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 647,
+"script_rule": "R1",
+"script_every_stop": 647,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 586,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 647
+},
+{
+"n": "1170a15",
+"before_reread": 705,
+"chapter": "9.9",
+"i": 705,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+705,
+705
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 702,
+"script_rule": "R6",
+"script_every_stop": 702,
+"rule_every_stop": "R6",
+"closing": null,
+"live": 675,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 705, b 705, third 705",
+"anchor": 705
+},
+{
+"n": "1170a20",
+"before_reread": 784,
+"chapter": "9.9",
+"i": 784,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+784,
+784
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 777,
+"script_rule": "R6",
+"script_every_stop": 777,
+"rule_every_stop": "R6",
+"closing": 5,
+"live": 763,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 784, b 784, third 784",
+"anchor": 784
+},
+{
+"n": "1170a25",
+"before_reread": 863,
+"chapter": "9.9",
+"i": 863,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+863,
+863
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+860,
+860
+],
+"script": 863,
+"script_rule": "R1",
+"script_every_stop": 863,
+"rule_every_stop": "R1",
+"closing": 7,
+"live": 855,
+"first": false,
+"why_third": [
+"objection"
+],
+"second_model": null,
+"votes": "a 863, b 863, third 863",
+"anchor": 863
+},
+{
+"n": "1170a30",
+"before_reread": 927,
+"chapter": "9.9",
+"i": 927,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+927,
+927
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 927,
+"script_rule": "R1",
+"script_every_stop": 927,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 941,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 927
+},
+{
+"n": "1170b1",
+"before_reread": 989,
+"chapter": "9.9",
+"i": 989,
+"rule": "R3 left",
+"how": "both left R3",
+"free": false,
+"better": null,
+"readers": [
+986,
+986
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+989,
+989
+],
+"script": 987,
+"script_rule": "R3",
+"script_every_stop": 986,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 990,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": "a 986, b 986, a better 989, b better 989",
+"anchor": 989
+},
+{
+"n": "1170b5",
+"before_reread": 1042,
+"chapter": "9.9",
+"i": 1042,
+"rule": "R6",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+1042,
+1050
+],
+"readers_rule": [
+"R6",
+"R1"
+],
+"objections": [
+null,
+1042
+],
+"script": 1042,
+"script_rule": "R6",
+"script_every_stop": 1042,
+"rule_every_stop": "R6",
+"closing": null,
+"live": 1051,
+"first": false,
+"why_third": [
+"differ",
+"objection"
+],
+"second_model": null,
+"votes": "a 1042, b 1050, third 1042",
+"anchor": 1042
+},
+{
+"n": "1170b10",
+"before_reread": 1112,
+"chapter": "9.9",
+"i": 1112,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1112,
+1113
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 1111,
+"script_rule": "R6",
+"script_every_stop": 1111,
+"rule_every_stop": "R6",
+"closing": 4,
+"live": 1124,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1112
+},
+{
+"n": "1170b15",
+"before_reread": 1196,
+"chapter": "9.9",
+"i": 1196,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1196,
+1196
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 1196,
+"script_rule": "R7",
+"script_every_stop": 1196,
+"rule_every_stop": "R7",
+"closing": null,
+"live": 1198,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1196
+},
+{
+"n": "1170b20",
+"before_reread": 0,
+"chapter": "9.10",
+"i": 0,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+0,
+0
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 0,
+"script_rule": "R6",
+"script_every_stop": 0,
+"rule_every_stop": "R6",
+"closing": null,
+"live": 0,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 0
+},
+{
+"n": "1170b25",
+"before_reread": 75,
+"chapter": "9.10",
+"i": 75,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+75,
+75
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 75,
+"script_rule": "R1",
+"script_every_stop": 75,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 86,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 75
+},
+{
+"n": "1170b30",
+"before_reread": 171,
+"chapter": "9.10",
+"i": 171,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+171,
+171
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 171,
+"script_rule": "R1",
+"script_every_stop": 171,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 176,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 171
+},
+{
+"n": "1171a1",
+"before_reread": 234,
+"chapter": "9.10",
+"i": 234,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+234,
+234
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 234,
+"script_rule": "R3",
+"script_every_stop": 234,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 230,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 234
+},
+{
+"n": "1171a5",
+"before_reread": 302,
+"chapter": "9.10",
+"i": 302,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+302,
+302
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 305,
+"script_rule": "R7",
+"script_every_stop": 305,
+"rule_every_stop": "R7",
+"closing": 4,
+"live": 304,
+"first": false,
+"why_third": [
+"script elsewhere",
+"R7"
+],
+"second_model": null,
+"votes": "a 302, b 302, third 302",
+"anchor": 302
+},
+{
+"n": "1171a10",
+"before_reread": 375,
+"chapter": "9.10",
+"i": 375,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+375,
+375
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 376,
+"script_rule": "R1",
+"script_every_stop": 376,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": 400,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 375
+},
+{
+"n": "1171a15",
+"before_reread": 468,
+"chapter": "9.10",
+"i": 468,
+"rule": "R7",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+463,
+468
+],
+"readers_rule": [
+"R1",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 465,
+"script_rule": "R1",
+"script_every_stop": 465,
+"rule_every_stop": "R1",
+"closing": 7,
+"live": 489,
+"first": false,
+"why_third": [
+"differ"
+],
+"second_model": null,
+"votes": "a 463, b 468, third 468",
+"anchor": 468
+},
+{
+"n": "1171a20",
+"before_reread": 566,
+"chapter": "9.10",
+"i": 566,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+566,
+566
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 566,
+"script_rule": "R1",
+"script_every_stop": 566,
+"rule_every_stop": "R1",
+"closing": null,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 566
+},
+{
+"n": "1171a25",
+"before_reread": 55,
+"chapter": "9.11",
+"i": 55,
+"rule": "R7",
+"how": "third",
+"free": false,
+"better": 44,
+"readers": [
+55,
+55
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+44,
+44
+],
+"script": 55,
+"script_rule": "R7",
+"script_every_stop": 55,
+"rule_every_stop": "R7",
+"closing": null,
+"live": 67,
+"first": false,
+"why_third": [
+"objection"
+],
+"second_model": null,
+"votes": "a 55, b 55, third 55",
+"anchor": 55
+},
+{
+"n": "1171a30",
+"before_reread": 106,
+"chapter": "9.11",
+"i": 106,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+106,
+106
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 106,
+"script_rule": "R1",
+"script_every_stop": 106,
+"rule_every_stop": "R1",
+"closing": 3,
+"live": 154,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 106
+},
+{
+"n": "1171a35",
+"before_reread": 178,
+"chapter": "9.11",
+"i": 178,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+178,
+178
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 179,
+"script_rule": "R1",
+"script_every_stop": 179,
+"rule_every_stop": "R1",
+"closing": 6,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 178
+},
+{
+"n": "1171b1",
+"before_reread": 193,
+"chapter": "9.11",
+"i": 193,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+193,
+193
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+194
+],
+"script": 194,
+"script_rule": "R3",
+"script_every_stop": 193,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 240,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": "a 193, b 193, b better 194",
+"anchor": 193
+},
+{
+"n": "1171b5",
+"before_reread": 249,
+"chapter": "9.11",
+"i": 249,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+249,
+249
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 249,
+"script_rule": "R1",
+"script_every_stop": 249,
+"rule_every_stop": "R1",
+"closing": 5,
+"live": 296,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 249
+},
+{
+"n": "1171b10",
+"before_reread": 320,
+"chapter": "9.11",
+"i": 320,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+320,
+320
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 321,
+"script_rule": "R1",
+"script_every_stop": 321,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": 362,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 320
+},
+{
+"n": "1171b15",
+"before_reread": 390,
+"chapter": "9.11",
+"i": 390,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+390,
+390
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 390,
+"script_rule": "R1",
+"script_every_stop": 390,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 429,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 390
+},
+{
+"n": "1171b20",
+"before_reread": 480,
+"chapter": "9.11",
+"i": 480,
+"rule": "R4",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+480,
+480
+],
+"readers_rule": [
+"R1",
+"R4"
+],
+"objections": [
+null,
+null
+],
+"script": 480,
+"script_rule": "R4",
+"script_every_stop": 480,
+"rule_every_stop": "R4",
+"closing": null,
+"live": 499,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 480
+},
+{
+"n": "1171b25",
+"before_reread": 563,
+"chapter": "9.11",
+"i": 563,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+563,
+564
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 563,
+"script_rule": "R1",
+"script_every_stop": 563,
+"rule_every_stop": "R1",
+"closing": 5,
+"live": 573,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 563
+},
+{
+"n": "1171b30",
+"before_reread": 11,
+"chapter": "9.12",
+"i": 11,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+11,
+11
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 11,
+"script_rule": "R1",
+"script_every_stop": 11,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 21,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 11
+},
+{
+"n": "1171b35",
+"before_reread": 98,
+"chapter": "9.12",
+"i": 98,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+98,
+98
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 96,
+"script_rule": "R1",
+"script_every_stop": 96,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 98
+},
+{
+"n": "1172a1",
+"before_reread": 115,
+"chapter": "9.12",
+"i": 115,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+115,
+115
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 112,
+"script_rule": "R3",
+"script_every_stop": 113,
+"rule_every_stop": "R3",
+"closing": 4,
+"live": 122,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 115
+},
+{
+"n": "1172a5",
+"before_reread": 167,
+"chapter": "9.12",
+"i": 167,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+167,
+167
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 167,
+"script_rule": "R1",
+"script_every_stop": 167,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 180,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 167
+},
+{
+"n": "1172a10",
+"before_reread": 252,
+"chapter": "9.12",
+"i": 252,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+252,
+252
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 252,
+"script_rule": "R7",
+"script_every_stop": 252,
+"rule_every_stop": "R7",
+"closing": null,
+"live": 256,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 252
+},
+{
+"n": "1172a15",
+"before_reread": 319,
+"chapter": "9.12",
+"i": 319,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+319,
+319
+],
+"readers_rule": [
+"R1",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 317,
+"script_rule": "R1",
+"script_every_stop": 317,
+"rule_every_stop": "R1",
+"closing": 1,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 319
+},
+{
+"n": "1172a20",
+"before_reread": 18,
+"chapter": "10.1",
+"i": 18,
+"rule": "R7",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+18,
+18
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+11
+],
+"script": 18,
+"script_rule": "R7",
+"script_every_stop": 18,
+"rule_every_stop": "R7",
+"closing": null,
+"live": 16,
+"first": false,
+"why_third": [
+"objection"
+],
+"second_model": null,
+"votes": "a 18, b 18, third 18",
+"anchor": 18
+},
+{
+"n": "1172a25",
+"before_reread": 95,
+"chapter": "10.1",
+"i": 95,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+95,
+95
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 95,
+"script_rule": "R1",
+"script_every_stop": 95,
+"rule_every_stop": "R1",
+"closing": 1,
+"live": 97,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 95
+},
+{
+"n": "1172a30",
+"before_reread": 171,
+"chapter": "10.1",
+"i": 171,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+171,
+171
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 171,
+"script_rule": "R7",
+"script_every_stop": 171,
+"rule_every_stop": "R7",
+"closing": null,
+"live": 177,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 171
+},
+{
+"n": "1172a35",
+"before_reread": 242,
+"chapter": "10.1",
+"i": 242,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+242,
+242
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 242,
+"script_rule": "R7",
+"script_every_stop": 242,
+"rule_every_stop": "R7",
+"closing": 8,
+"live": 258,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 242
+},
+{
+"n": "1172b1",
+"before_reread": 268,
+"chapter": "10.1",
+"i": 268,
+"rule": "R3",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+268,
+268
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+265,
+null
+],
+"script": 278,
+"script_rule": "R3",
+"script_every_stop": 268,
+"rule_every_stop": "R3",
+"closing": 2,
+"live": 272,
+"first": true,
+"why_third": [
+"objection"
+],
+"second_model": null,
+"votes": "a 268, b 268, a better 265, third 268",
+"anchor": 268
+},
+{
+"n": "1172b5",
+"before_reread": 327,
+"chapter": "10.1",
+"i": 327,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+327,
+327
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 327,
+"script_rule": "R1",
+"script_every_stop": 327,
+"rule_every_stop": "R1",
+"closing": 7,
+"live": 332,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 327
+},
+{
+"n": "1172b10",
+"before_reread": 7,
+"chapter": "10.2",
+"i": 7,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+7,
+7
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 6,
+"script_rule": "R6",
+"script_every_stop": 6,
+"rule_every_stop": "R6",
+"closing": null,
+"live": 16,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 7
+},
+{
+"n": "1172b15",
+"before_reread": 91,
+"chapter": "10.2",
+"i": 91,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+91,
+91
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 91,
+"script_rule": "R7",
+"script_every_stop": 91,
+"rule_every_stop": "R7",
+"closing": 1,
+"live": 105,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 91
+},
+{
+"n": "1172b20",
+"before_reread": 175,
+"chapter": "10.2",
+"i": 175,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+175,
+175
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 175,
+"script_rule": "R1",
+"script_every_stop": 175,
+"rule_every_stop": "R1",
+"closing": 3,
+"live": 194,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 175
+},
+{
+"n": "1172b25",
+"before_reread": 253,
+"chapter": "10.2",
+"i": 253,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+253,
+253
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 253,
+"script_rule": "R6",
+"script_every_stop": 253,
+"rule_every_stop": "R6",
+"closing": null,
+"live": 284,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 253
+},
+{
+"n": "1172b30",
+"before_reread": 329,
+"chapter": "10.2",
+"i": 329,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+329,
+329
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 337,
+"script_rule": "R7",
+"script_every_stop": 337,
+"rule_every_stop": "R7",
+"closing": null,
+"live": 371,
+"first": false,
+"why_third": [
+"script elsewhere",
+"R7"
+],
+"second_model": null,
+"votes": "a 329, b 329, third 329",
+"anchor": 329
+},
+{
+"n": "1172b35",
+"before_reread": 418,
+"chapter": "10.2",
+"i": 418,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+418,
+418
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 418,
+"script_rule": "R1",
+"script_every_stop": 418,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": 466,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 418
+},
+{
+"n": "1173a1",
+"before_reread": 451,
+"chapter": "10.2",
+"i": 451,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+451,
+451
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 452,
+"script_rule": "R3",
+"script_every_stop": 451,
+"rule_every_stop": "R3",
+"closing": 5,
+"live": 485,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 451
+},
+{
+"n": "1173a5",
+"before_reread": 533,
+"chapter": "10.2",
+"i": 533,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+533,
+533
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 533,
+"script_rule": "R1",
+"script_every_stop": 533,
+"rule_every_stop": "R1",
+"closing": 9,
+"live": 549,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 533
+},
+{
+"n": "1173a10",
+"before_reread": 621,
+"chapter": "10.2",
+"i": 621,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+621,
+621
+],
+"readers_rule": [
+"R6",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 621,
+"script_rule": "R1",
+"script_every_stop": 621,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 641,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 621
+},
+{
+"n": "1173a15",
+"before_reread": 19,
+"chapter": "10.3",
+"i": 19,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+19,
+19
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 19,
+"script_rule": "R6",
+"script_every_stop": 19,
+"rule_every_stop": "R6",
+"closing": 7,
+"live": 32,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 19
+},
+{
+"n": "1173a20",
+"before_reread": 92,
+"chapter": "10.3",
+"i": 92,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+92,
+92
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 89,
+"script_rule": "R4",
+"script_every_stop": 89,
+"rule_every_stop": "R4",
+"closing": 7,
+"live": 113,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 92, b 92, third 92",
+"anchor": 92
+},
+{
+"n": "1173a25",
+"before_reread": 164,
+"chapter": "10.3",
+"i": 164,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": 179,
+"readers": [
+164,
+179
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+179,
+null
+],
+"script": 174,
+"script_rule": "R4",
+"script_every_stop": 172,
+"rule_every_stop": "R4",
+"closing": 7,
+"live": 191,
+"first": false,
+"why_third": [
+"differ",
+"objection",
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 164, b 179, third 164",
+"anchor": 164
+},
+{
+"n": "1173a30",
+"before_reread": 243,
+"chapter": "10.3",
+"i": 243,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+243,
+243
+],
+"readers_rule": [
+"R1",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 244,
+"script_rule": "R1",
+"script_every_stop": 244,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 271,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 243
+},
+{
+"n": "1173b1",
+"before_reread": 310,
+"chapter": "10.3",
+"i": 310,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+310,
+310
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 310,
+"script_rule": "R3",
+"script_every_stop": 310,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 329,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 310
+},
+{
+"n": "1173b5",
+"before_reread": 366,
+"chapter": "10.3",
+"i": 366,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+366,
+366
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 366,
+"script_rule": "R1",
+"script_every_stop": 366,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 398,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 366
+},
+{
+"n": "1173b10",
+"before_reread": 437,
+"chapter": "10.3",
+"i": 437,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+437,
+437
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 437,
+"script_rule": "R7",
+"script_every_stop": 437,
+"rule_every_stop": "R7",
+"closing": 9,
+"live": 470,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 437
+},
+{
+"n": "1173b15",
+"before_reread": 525,
+"chapter": "10.3",
+"i": 525,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+525,
+525
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 525,
+"script_rule": "R1",
+"script_every_stop": 525,
+"rule_every_stop": "R1",
+"closing": 5,
+"live": 550,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 525
+},
+{
+"n": "1173b20",
+"before_reread": 589,
+"chapter": "10.3",
+"i": 589,
+"rule": "R6",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+589,
+589
+],
+"readers_rule": [
+"R6",
+"R6"
+],
+"objections": [
+null,
+null
+],
+"script": 589,
+"script_rule": "R6",
+"script_every_stop": 589,
+"rule_every_stop": "R6",
+"closing": 5,
+"live": 625,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 589
+},
+{
+"n": "1173b25",
+"before_reread": 670,
+"chapter": "10.3",
+"i": 670,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+670,
+670
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 673,
+"script_rule": "R7",
+"script_every_stop": 673,
+"rule_every_stop": "R7",
+"closing": 5,
+"live": 704,
+"first": false,
+"why_third": [
+"script elsewhere",
+"R7"
+],
+"second_model": null,
+"votes": "a 670, b 670, third 670",
+"anchor": 670
+},
+{
+"n": "1173b30",
+"before_reread": 762,
+"chapter": "10.3",
+"i": 762,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+762,
+762
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 762,
+"script_rule": "R1",
+"script_every_stop": 762,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 781,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 762
+},
+{
+"n": "1174a1",
+"before_reread": 832,
+"chapter": "10.3",
+"i": 832,
+"rule": "R3 left",
+"how": "both left R3",
+"free": false,
+"better": null,
+"readers": [
+836,
+836
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+832,
+832
+],
+"script": 836,
+"script_rule": "R3",
+"script_every_stop": 836,
+"rule_every_stop": "R3",
+"closing": 5,
+"live": 844,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": "a 836, b 836, a better 832, b better 832",
+"anchor": 832
+},
+{
+"n": "1174a5",
+"before_reread": 907,
+"chapter": "10.3",
+"i": 907,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+907,
+907
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 907,
+"script_rule": "R1",
+"script_every_stop": 907,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 903,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 907
+},
+{
+"n": "1174a10",
+"before_reread": 966,
+"chapter": "10.3",
+"i": 966,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+966,
+966
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 966,
+"script_rule": "R1",
+"script_every_stop": 966,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 970,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 966
+},
+{
+"n": "1174a15",
+"before_reread": 24,
+"chapter": "10.4",
+"i": 24,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+24,
+24
+],
+"readers_rule": [
+"R1",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 24,
+"script_rule": "R1",
+"script_every_stop": 24,
+"rule_every_stop": "R1",
+"closing": 3,
+"live": 41,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 24
+},
+{
+"n": "1174a20",
+"before_reread": 93,
+"chapter": "10.4",
+"i": 93,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+93,
+93
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 93,
+"script_rule": "R1",
+"script_every_stop": 93,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 134,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 93
+},
+{
+"n": "1174a25",
+"before_reread": 170,
+"chapter": "10.4",
+"i": 170,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+170,
+170
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 170,
+"script_rule": "R1",
+"script_every_stop": 170,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 225,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 170
+},
+{
+"n": "1174a30",
+"before_reread": 256,
+"chapter": "10.4",
+"i": 256,
+"rule": "R6",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+256,
+256
+],
+"readers_rule": [
+"R6",
+"R6"
+],
+"objections": [
+null,
+null
+],
+"script": 256,
+"script_rule": "R6",
+"script_every_stop": 256,
+"rule_every_stop": "R6",
+"closing": null,
+"live": 324,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 256
+},
+{
+"n": "1174b1",
+"before_reread": 329,
+"chapter": "10.4",
+"i": 329,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+329,
+329
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 334,
+"script_rule": "R3",
+"script_every_stop": 329,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 404,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 329
+},
+{
+"n": "1174b5",
+"before_reread": 396,
+"chapter": "10.4",
+"i": 396,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+396,
+396
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 396,
+"script_rule": "R7",
+"script_every_stop": 396,
+"rule_every_stop": "R7",
+"closing": 6,
+"live": 466,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 396
+},
+{
+"n": "1174b10",
+"before_reread": 482,
+"chapter": "10.4",
+"i": 482,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+482,
+482
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 482,
+"script_rule": "R1",
+"script_every_stop": 482,
+"rule_every_stop": "R1",
+"closing": 10,
+"live": 546,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 482
+},
+{
+"n": "1174b15",
+"before_reread": 575,
+"chapter": "10.4",
+"i": 575,
+"rule": "R6",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+575,
+575
+],
+"readers_rule": [
+"R6",
+"R6"
+],
+"objections": [
+null,
+null
+],
+"script": 578,
+"script_rule": "R1",
+"script_every_stop": 578,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 621,
+"first": false,
+"why_third": [
+"script elsewhere",
+"R7"
+],
+"second_model": null,
+"votes": "a 575, b 575, third 575",
+"anchor": 575
+},
+{
+"n": "1174b20",
+"before_reread": 677,
+"chapter": "10.4",
+"i": 677,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+677,
+677
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 678,
+"script_rule": "R1",
+"script_every_stop": 678,
+"rule_every_stop": "R1",
+"closing": 4,
+"live": 700,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 677
+},
+{
+"n": "1174b25",
+"before_reread": 766,
+"chapter": "10.4",
+"i": 766,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+766,
+766
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 766,
+"script_rule": "R1",
+"script_every_stop": 766,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 777,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 766
+},
+{
+"n": "1174b30",
+"before_reread": 850,
+"chapter": "10.4",
+"i": 850,
+"rule": "R7",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+850,
+850
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 845,
+"script_rule": "R1",
+"script_every_stop": 845,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 854,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 850, b 850, third 850",
+"anchor": 850
+},
+{
+"n": "1175a1",
+"before_reread": 938,
+"chapter": "10.4",
+"i": 938,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+938,
+939
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+940,
+null
+],
+"script": 941,
+"script_rule": "R3",
+"script_every_stop": 938,
+"rule_every_stop": "R3",
+"closing": 7,
+"live": 916,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": "a 938, b 939, a better 940",
+"anchor": 938
+},
+{
+"n": "1175a5",
+"before_reread": 1010,
+"chapter": "10.4",
+"i": 1010,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1010,
+1010
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 1010,
+"script_rule": "R1",
+"script_every_stop": 1010,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": 993,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1010
+},
+{
+"n": "1175a10",
+"before_reread": 1080,
+"chapter": "10.4",
+"i": 1080,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1080,
+1080
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 1080,
+"script_rule": "R1",
+"script_every_stop": 1080,
+"rule_every_stop": "R1",
+"closing": 1,
+"live": 1076,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1080
+},
+{
+"n": "1175a15",
+"before_reread": 1149,
+"chapter": "10.4",
+"i": 1149,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1149,
+1149
+],
+"readers_rule": [
+"R1",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 1150,
+"script_rule": "R1",
+"script_every_stop": 1150,
+"rule_every_stop": "R1",
+"closing": 6,
+"live": 1163,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1149
+},
+{
+"n": "1175a20",
+"before_reread": 1226,
+"chapter": "10.4",
+"i": 1226,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1226,
+1226
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 1226,
+"script_rule": "R7",
+"script_every_stop": 1226,
+"rule_every_stop": "R7",
+"closing": 5,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1226
+},
+{
+"n": "1175a25",
+"before_reread": 47,
+"chapter": "10.5",
+"i": 47,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+47,
+47
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 47,
+"script_rule": "R1",
+"script_every_stop": 47,
+"rule_every_stop": "R1",
+"closing": 4,
+"live": 66,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 47
+},
+{
+"n": "1175a30",
+"before_reread": 120,
+"chapter": "10.5",
+"i": 120,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+120,
+120
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 119,
+"script_rule": "R1",
+"script_every_stop": 119,
+"rule_every_stop": "R1",
+"closing": 4,
+"live": 146,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 120
+},
+{
+"n": "1175a35",
+"before_reread": 192,
+"chapter": "10.5",
+"i": 192,
+"rule": "John",
+"how": "John",
+"free": false,
+"better": null,
+"readers": [
+192,
+192
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 192,
+"script_rule": "R1",
+"script_every_stop": 192,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 231,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 192
+},
+{
+"n": "1175b1",
+"before_reread": 227,
+"chapter": "10.5",
+"i": 227,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+227,
+227
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 228,
+"script_rule": "R3",
+"script_every_stop": 227,
+"rule_every_stop": "R3",
+"closing": 9,
+"live": 247,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 227
+},
+{
+"n": "1175b5",
+"before_reread": 297,
+"chapter": "10.5",
+"i": 297,
+"rule": "John",
+"how": "John",
+"free": false,
+"better": null,
+"readers": [
+297,
+297
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 297,
+"script_rule": "R1",
+"script_every_stop": 297,
+"rule_every_stop": "R1",
+"closing": 4,
+"live": 308,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 297
+},
+{
+"n": "1175b10",
+"before_reread": 362,
+"chapter": "10.5",
+"i": 362,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+362,
+362
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 362,
+"script_rule": "R1",
+"script_every_stop": 362,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": 378,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 362
+},
+{
+"n": "1175b15",
+"before_reread": 429,
+"chapter": "10.5",
+"i": 429,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+429,
+429
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 429,
+"script_rule": "R7",
+"script_every_stop": 429,
+"rule_every_stop": "R7",
+"closing": null,
+"live": 453,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 429
+},
+{
+"n": "1175b20",
+"before_reread": 510,
+"chapter": "10.5",
+"i": 510,
+"rule": "R2",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+510,
+510
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 514,
+"script_rule": "R7",
+"script_every_stop": 514,
+"rule_every_stop": "R7",
+"closing": 1,
+"live": 529,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 510, b 510, third 510",
+"anchor": 510
+},
+{
+"n": "1175b25",
+"before_reread": 590,
+"chapter": "10.5",
+"i": 590,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+590,
+590
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 590,
+"script_rule": "R1",
+"script_every_stop": 590,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 606,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 590
+},
+{
+"n": "1175b30",
+"before_reread": 661,
+"chapter": "10.5",
+"i": 661,
+"rule": "R6",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+661,
+661
+],
+"readers_rule": [
+"R6",
+"R6"
+],
+"objections": [
+null,
+null
+],
+"script": 661,
+"script_rule": "R4",
+"script_every_stop": 661,
+"rule_every_stop": "R4",
+"closing": null,
+"live": 682,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 661
+},
+{
+"n": "1175b35",
+"before_reread": 743,
+"chapter": "10.5",
+"i": 743,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+743,
+743
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 743,
+"script_rule": "R1",
+"script_every_stop": 743,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 758,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 743
+},
+{
+"n": "1176a1",
+"before_reread": 772,
+"chapter": "10.5",
+"i": 772,
+"rule": "R3 left",
+"how": "both left R3",
+"free": false,
+"better": null,
+"readers": [
+775,
+775
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+772,
+772
+],
+"script": 777,
+"script_rule": "R3",
+"script_every_stop": 775,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 772,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": "a 775, b 775, a better 772, b better 772",
+"anchor": 772
+},
+{
+"n": "1176a5",
+"before_reread": 846,
+"chapter": "10.5",
+"i": 846,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+846,
+846
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 846,
+"script_rule": "R1",
+"script_every_stop": 846,
+"rule_every_stop": "R1",
+"closing": 6,
+"live": 834,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 846
+},
+{
+"n": "1176a10",
+"before_reread": 926,
+"chapter": "10.5",
+"i": 926,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+926,
+926
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 926,
+"script_rule": "R1",
+"script_every_stop": 926,
+"rule_every_stop": "R1",
+"closing": 7,
+"live": 914,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 926
+},
+{
+"n": "1176a15",
+"before_reread": 1000,
+"chapter": "10.5",
+"i": 1000,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1000,
+999
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 1001,
+"script_rule": "R1",
+"script_every_stop": 1001,
+"rule_every_stop": "R1",
+"closing": 1,
+"live": 1005,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1000
+},
+{
+"n": "1176a20",
+"before_reread": 1079,
+"chapter": "10.5",
+"i": 1079,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1079,
+1079
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 1079,
+"script_rule": "R1",
+"script_every_stop": 1079,
+"rule_every_stop": "R1",
+"closing": 8,
+"live": 1098,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1079
+},
+{
+"n": "1176a25",
+"before_reread": 1155,
+"chapter": "10.5",
+"i": 1155,
+"rule": "R7",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+1155,
+1155
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 1151,
+"script_rule": "R1",
+"script_every_stop": 1151,
+"rule_every_stop": "R1",
+"closing": 5,
+"live": 1182,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 1155, b 1155, third 1155",
+"anchor": 1155
+},
+{
+"n": "1176a30",
+"before_reread": 0,
+"chapter": "10.6",
+"i": 0,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+0,
+0
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 0,
+"script_rule": "R1",
+"script_every_stop": 0,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 0,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 0
+},
+{
+"n": "1176a35",
+"before_reread": 80,
+"chapter": "10.6",
+"i": 80,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+80,
+80
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 79,
+"script_rule": "R1",
+"script_every_stop": 79,
+"rule_every_stop": "R1",
+"closing": 7,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 80
+},
+{
+"n": "1176b1",
+"before_reread": 96,
+"chapter": "10.6",
+"i": 96,
+"rule": "R3 left",
+"how": "both left R3",
+"free": false,
+"better": null,
+"readers": [
+100,
+101
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+96,
+98
+],
+"script": 100,
+"script_rule": "R3",
+"script_every_stop": 100,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 96,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": "a 100, b 101, a better 96, b better 98",
+"anchor": 96
+},
+{
+"n": "1176b5",
+"before_reread": 153,
+"chapter": "10.6",
+"i": 153,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+153,
+153
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 153,
+"script_rule": "R1",
+"script_every_stop": 153,
+"rule_every_stop": "R1",
+"closing": 4,
+"live": 151,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 153
+},
+{
+"n": "1176b10",
+"before_reread": 223,
+"chapter": "10.6",
+"i": 223,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+223,
+223
+],
+"readers_rule": [
+"R2",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 224,
+"script_rule": "R1",
+"script_every_stop": 224,
+"rule_every_stop": "R1",
+"closing": 3,
+"live": 219,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 223
+},
+{
+"n": "1176b15",
+"before_reread": 287,
+"chapter": "10.6",
+"i": 287,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+287,
+287
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 287,
+"script_rule": "R1",
+"script_every_stop": 287,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 295,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 287
+},
+{
+"n": "1176b20",
+"before_reread": 362,
+"chapter": "10.6",
+"i": 362,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+362,
+362
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 362,
+"script_rule": "R1",
+"script_every_stop": 362,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 365,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 362
+},
+{
+"n": "1176b25",
+"before_reread": 425,
+"chapter": "10.6",
+"i": 425,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+425,
+425
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 426,
+"script_rule": "R1",
+"script_every_stop": 426,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 437,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 425
+},
+{
+"n": "1176b30",
+"before_reread": 504,
+"chapter": "10.6",
+"i": 504,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+504,
+504
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 503,
+"script_rule": "R7",
+"script_every_stop": 503,
+"rule_every_stop": "R7",
+"closing": 4,
+"live": 510,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 504
+},
+{
+"n": "1176b35",
+"before_reread": 573,
+"chapter": "10.6",
+"i": 573,
+"rule": "R6",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+573,
+573
+],
+"readers_rule": [
+"R6",
+"R6"
+],
+"objections": [
+null,
+null
+],
+"script": 573,
+"script_rule": "R6",
+"script_every_stop": 573,
+"rule_every_stop": "R6",
+"closing": 4,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 573
+},
+{
+"n": "1177a1",
+"before_reread": 588,
+"chapter": "10.6",
+"i": 588,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+588,
+588
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+590,
+null
+],
+"script": 590,
+"script_rule": "R3",
+"script_every_stop": 588,
+"rule_every_stop": "R3",
+"closing": 2,
+"live": 584,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": "a 588, b 588, a better 590",
+"anchor": 588
+},
+{
+"n": "1177a5",
+"before_reread": 647,
+"chapter": "10.6",
+"i": 647,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+647,
+647
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 647,
+"script_rule": "R1",
+"script_every_stop": 647,
+"rule_every_stop": "R1",
+"closing": 6,
+"live": 648,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 647
+},
+{
+"n": "1177a10",
+"before_reread": 735,
+"chapter": "10.6",
+"i": 735,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+735,
+735
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 735,
+"script_rule": "R7",
+"script_every_stop": 735,
+"rule_every_stop": "R7",
+"closing": null,
+"live": 729,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 735
+},
+{
+"n": "1177a15",
+"before_reread": 58,
+"chapter": "10.7",
+"i": 58,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+58,
+58
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 58,
+"script_rule": "R1",
+"script_every_stop": 58,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 50,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 58
+},
+{
+"n": "1177a20",
+"before_reread": 120,
+"chapter": "10.7",
+"i": 120,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+120,
+120
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 120,
+"script_rule": "R1",
+"script_every_stop": 120,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 123,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 120
+},
+{
+"n": "1177a25",
+"before_reread": 201,
+"chapter": "10.7",
+"i": 201,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+201,
+201
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 201,
+"script_rule": "R7",
+"script_every_stop": 201,
+"rule_every_stop": "R7",
+"closing": 1,
+"live": 196,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 201
+},
+{
+"n": "1177a30",
+"before_reread": 275,
+"chapter": "10.7",
+"i": 275,
+"rule": "R6",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+275,
+275
+],
+"readers_rule": [
+"R6",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 276,
+"script_rule": "R1",
+"script_every_stop": 276,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 269,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 275
+},
+{
+"n": "1177b1",
+"before_reread": 352,
+"chapter": "10.7",
+"i": 352,
+"rule": "R3 left",
+"how": "both left R3",
+"free": false,
+"better": null,
+"readers": [
+356,
+356
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+352,
+352
+],
+"script": 357,
+"script_rule": "R3",
+"script_every_stop": 357,
+"rule_every_stop": "R3",
+"closing": 1,
+"live": 336,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": "a 356, b 356, a better 352, b better 352",
+"anchor": 352
+},
+{
+"n": "1177b5",
+"before_reread": 405,
+"chapter": "10.7",
+"i": 405,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+405,
+405
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 405,
+"script_rule": "R1",
+"script_every_stop": 405,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 396,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 405
+},
+{
+"n": "1177b10",
+"before_reread": 464,
+"chapter": "10.7",
+"i": 464,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+464,
+464
+],
+"readers_rule": [
+"R1",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 464,
+"script_rule": "R1",
+"script_every_stop": 464,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": 478,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 464
+},
+{
+"n": "1177b15",
+"before_reread": 522,
+"chapter": "10.7",
+"i": 522,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+522,
+522
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 522,
+"script_rule": "R1",
+"script_every_stop": 522,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 549,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 522
+},
+{
+"n": "1177b20",
+"before_reread": 600,
+"chapter": "10.7",
+"i": 600,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+600,
+604
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 600,
+"script_rule": "R1",
+"script_every_stop": 600,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 624,
+"first": false,
+"why_third": [
+"differ"
+],
+"second_model": null,
+"votes": "a 600, b 604, third 600",
+"anchor": 600
+},
+{
+"n": "1177b25",
+"before_reread": 669,
+"chapter": "10.7",
+"i": 669,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+669,
+669
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 667,
+"script_rule": "R1",
+"script_every_stop": 667,
+"rule_every_stop": "R1",
+"closing": 4,
+"live": 701,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 669
+},
+{
+"n": "1177b30",
+"before_reread": 753,
+"chapter": "10.7",
+"i": 753,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+753,
+753
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 753,
+"script_rule": "R1",
+"script_every_stop": 753,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 781,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 753
+},
+{
+"n": "1178a1",
+"before_reread": 835,
+"chapter": "10.7",
+"i": 835,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+835,
+836
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 834,
+"script_rule": "R3",
+"script_every_stop": 835,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 852,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 835
+},
+{
+"n": "1178a5",
+"before_reread": 897,
+"chapter": "10.7",
+"i": 897,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+897,
+897
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 897,
+"script_rule": "R1",
+"script_every_stop": 897,
+"rule_every_stop": "R1",
+"closing": 3,
+"live": 912,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 897
+},
+{
+"n": "1178a10",
+"before_reread": 20,
+"chapter": "10.8",
+"i": 20,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+20,
+20
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 21,
+"script_rule": "R1",
+"script_every_stop": 21,
+"rule_every_stop": "R1",
+"closing": 3,
+"live": 17,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 20
+},
+{
+"n": "1178a15",
+"before_reread": 96,
+"chapter": "10.8",
+"i": 96,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+96,
+96
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 97,
+"script_rule": "R1",
+"script_every_stop": 97,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 85,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 96
+},
+{
+"n": "1178a20",
+"before_reread": 147,
+"chapter": "10.8",
+"i": 147,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+147,
+147
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 147,
+"script_rule": "R1",
+"script_every_stop": 147,
+"rule_every_stop": "R1",
+"closing": 6,
+"live": 151,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 147
+},
+{
+"n": "1178a25",
+"before_reread": 234,
+"chapter": "10.8",
+"i": 234,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+234,
+234
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 234,
+"script_rule": "R1",
+"script_every_stop": 234,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": 218,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 234
+},
+{
+"n": "1178a30",
+"before_reread": 301,
+"chapter": "10.8",
+"i": 301,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+301,
+301
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 301,
+"script_rule": "R6",
+"script_every_stop": 301,
+"rule_every_stop": "R6",
+"closing": null,
+"live": 288,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 301
+},
+{
+"n": "1178a35",
+"before_reread": 369,
+"chapter": "10.8",
+"i": 369,
+"rule": "R1",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+369,
+369
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 377,
+"script_rule": "R1",
+"script_every_stop": 377,
+"rule_every_stop": "R1",
+"closing": null,
+"live": null,
+"first": false,
+"why_third": [
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 369, b 369, third 369",
+"anchor": 369
+},
+{
+"n": "1178b1",
+"before_reread": 384,
+"chapter": "10.8",
+"i": 384,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+384,
+384
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 379,
+"script_rule": "R3",
+"script_every_stop": 384,
+"rule_every_stop": "R3",
+"closing": 1,
+"live": 365,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 384
+},
+{
+"n": "1178b5",
+"before_reread": 442,
+"chapter": "10.8",
+"i": 442,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+442,
+442
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 442,
+"script_rule": "R1",
+"script_every_stop": 442,
+"rule_every_stop": "R1",
+"closing": 3,
+"live": 419,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 442
+},
+{
+"n": "1178b10",
+"before_reread": 507,
+"chapter": "10.8",
+"i": 507,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+507,
+507
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 507,
+"script_rule": "R1",
+"script_every_stop": 507,
+"rule_every_stop": "R1",
+"closing": 5,
+"live": 493,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 507
+},
+{
+"n": "1178b15",
+"before_reread": 578,
+"chapter": "10.8",
+"i": 578,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+578,
+578
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 578,
+"script_rule": "R1",
+"script_every_stop": 578,
+"rule_every_stop": "R1",
+"closing": 5,
+"live": 564,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 578
+},
+{
+"n": "1178b20",
+"before_reread": 658,
+"chapter": "10.8",
+"i": 658,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+658,
+658
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 658,
+"script_rule": "R1",
+"script_every_stop": 658,
+"rule_every_stop": "R1",
+"closing": 1,
+"live": 640,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 658
+},
+{
+"n": "1178b25",
+"before_reread": 732,
+"chapter": "10.8",
+"i": 732,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+732,
+732
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 732,
+"script_rule": "R4",
+"script_every_stop": 732,
+"rule_every_stop": "R4",
+"closing": 5,
+"live": 702,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 732
+},
+{
+"n": "1178b30",
+"before_reread": 796,
+"chapter": "10.8",
+"i": 796,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+796,
+796
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 796,
+"script_rule": "R1",
+"script_every_stop": 796,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 775,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 796
+},
+{
+"n": "1178b35",
+"before_reread": 862,
+"chapter": "10.8",
+"i": 862,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+862,
+862
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 862,
+"script_rule": "R1",
+"script_every_stop": 862,
+"rule_every_stop": "R1",
+"closing": null,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 862
+},
+{
+"n": "1179a1",
+"before_reread": 873,
+"chapter": "10.8",
+"i": 873,
+"rule": "John",
+"how": "John",
+"free": false,
+"better": null,
+"readers": [
+873,
+873
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 874,
+"script_rule": "R3",
+"script_every_stop": 874,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 834,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 873
+},
+{
+"n": "1179a5",
+"before_reread": 938,
+"chapter": "10.8",
+"i": 938,
+"rule": "R5",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+938,
+938
+],
+"readers_rule": [
+"R5",
+"R5"
+],
+"objections": [
+null,
+null
+],
+"script": 938,
+"script_rule": "R7",
+"script_every_stop": 938,
+"rule_every_stop": "R5",
+"closing": 2,
+"live": 893,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 938
+},
+{
+"n": "1179a10",
+"before_reread": 993,
+"chapter": "10.8",
+"i": 993,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+993,
+993
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 993,
+"script_rule": "R1",
+"script_every_stop": 993,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 974,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 993
+},
+{
+"n": "1179a15",
+"before_reread": 1066,
+"chapter": "10.8",
+"i": 1066,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1066,
+1066
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 1066,
+"script_rule": "R1",
+"script_every_stop": 1066,
+"rule_every_stop": "R1",
+"closing": 8,
+"live": 1054,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1066
+},
+{
+"n": "1179a20",
+"before_reread": 1140,
+"chapter": "10.8",
+"i": 1140,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1140,
+1140
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 1140,
+"script_rule": "R1",
+"script_every_stop": 1140,
+"rule_every_stop": "R1",
+"closing": 2,
+"live": 1137,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1140
+},
+{
+"n": "1179a25",
+"before_reread": 1218,
+"chapter": "10.8",
+"i": 1218,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1218,
+1218
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 1218,
+"script_rule": "R7",
+"script_every_stop": 1218,
+"rule_every_stop": "R7",
+"closing": null,
+"live": 1212,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1218
+},
+{
+"n": "1179a30",
+"before_reread": 1284,
+"chapter": "10.8",
+"i": 1284,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1284,
+1284
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 1286,
+"script_rule": "R1",
+"script_every_stop": 1286,
+"rule_every_stop": "R1",
+"closing": 6,
+"live": 1295,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1284
+},
+{
+"n": "1179a35",
+"before_reread": 21,
+"chapter": "10.9",
+"i": 21,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+21,
+21
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 21,
+"script_rule": "R1",
+"script_every_stop": 21,
+"rule_every_stop": "R1",
+"closing": 3,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 21
+},
+{
+"n": "1179b1",
+"before_reread": 40,
+"chapter": "10.9",
+"i": 40,
+"rule": "R3 left",
+"how": "both left R3",
+"free": false,
+"better": null,
+"readers": [
+44,
+44
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+40,
+40
+],
+"script": 48,
+"script_rule": "R3",
+"script_every_stop": 44,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 33,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": "a 44, b 44, a better 40, b better 40",
+"anchor": 40
+},
+{
+"n": "1179b5",
+"before_reread": 101,
+"chapter": "10.9",
+"i": 101,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+101,
+101
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 101,
+"script_rule": "R1",
+"script_every_stop": 101,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 101,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 101
+},
+{
+"n": "1179b10",
+"before_reread": 161,
+"chapter": "10.9",
+"i": 161,
+"rule": "R6",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+161,
+161
+],
+"readers_rule": [
+"R6",
+"R6"
+],
+"objections": [
+null,
+null
+],
+"script": 161,
+"script_rule": "R6",
+"script_every_stop": 161,
+"rule_every_stop": "R6",
+"closing": null,
+"live": 179,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 161
+},
+{
+"n": "1179b15",
+"before_reread": 239,
+"chapter": "10.9",
+"i": 239,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+239,
+239
+],
+"readers_rule": [
+"R6",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 239,
+"script_rule": "R6",
+"script_every_stop": 239,
+"rule_every_stop": "R6",
+"closing": null,
+"live": 254,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 239
+},
+{
+"n": "1179b20",
+"before_reread": 325,
+"chapter": "10.9",
+"i": 325,
+"rule": "R5",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+325,
+325
+],
+"readers_rule": [
+"R5",
+"R5"
+],
+"objections": [
+null,
+null
+],
+"script": 325,
+"script_rule": "R5",
+"script_every_stop": 325,
+"rule_every_stop": "R5",
+"closing": 2,
+"live": 336,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 325
+},
+{
+"n": "1179b25",
+"before_reread": 396,
+"chapter": "10.9",
+"i": 396,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+396,
+396
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 396,
+"script_rule": "R1",
+"script_every_stop": 396,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 413,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 396
+},
+{
+"n": "1179b30",
+"before_reread": 488,
+"chapter": "10.9",
+"i": 488,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+488,
+488
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 488,
+"script_rule": "R1",
+"script_every_stop": 488,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 497,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 488
+},
+{
+"n": "1179b35",
+"before_reread": 559,
+"chapter": "10.9",
+"i": 559,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+559,
+559
+],
+"readers_rule": [
+"R1",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 559,
+"script_rule": "R1",
+"script_every_stop": 559,
+"rule_every_stop": "R1",
+"closing": 3,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 559
+},
+{
+"n": "1180a1",
+"before_reread": 578,
+"chapter": "10.9",
+"i": 578,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+578,
+578
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 578,
+"script_rule": "R3",
+"script_every_stop": 578,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 578,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 578
+},
+{
+"n": "1180a5",
+"before_reread": 647,
+"chapter": "10.9",
+"i": 647,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+647,
+647
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 648,
+"script_rule": "R1",
+"script_every_stop": 648,
+"rule_every_stop": "R1",
+"closing": 9,
+"live": 649,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 647
+},
+{
+"n": "1180a10",
+"before_reread": 733,
+"chapter": "10.9",
+"i": 733,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+733,
+733
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 733,
+"script_rule": "R7",
+"script_every_stop": 733,
+"rule_every_stop": "R7",
+"closing": 2,
+"live": 727,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 733
+},
+{
+"n": "1180a15",
+"before_reread": 802,
+"chapter": "10.9",
+"i": 802,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+802,
+802
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 802,
+"script_rule": "R6",
+"script_every_stop": 802,
+"rule_every_stop": "R6",
+"closing": null,
+"live": 813,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 802
+},
+{
+"n": "1180a20",
+"before_reread": 869,
+"chapter": "10.9",
+"i": 869,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+869,
+869
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 869,
+"script_rule": "R1",
+"script_every_stop": 869,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 891,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 869
+},
+{
+"n": "1180a25",
+"before_reread": 945,
+"chapter": "10.9",
+"i": 945,
+"rule": "R7",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+945,
+945
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+941
+],
+"script": 941,
+"script_rule": "R1",
+"script_every_stop": 941,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 971,
+"first": false,
+"why_third": [
+"objection",
+"script elsewhere"
+],
+"second_model": null,
+"votes": "a 945, b 945, third 945",
+"anchor": 945
+},
+{
+"n": "1180a30",
+"before_reread": 1005,
+"chapter": "10.9",
+"i": 1005,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1005,
+1005
+],
+"readers_rule": [
+"R1",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 1005,
+"script_rule": "R1",
+"script_every_stop": 1005,
+"rule_every_stop": "R1",
+"closing": 5,
+"live": 1051,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1005
+},
+{
+"n": "1180a35",
+"before_reread": 1085,
+"chapter": "10.9",
+"i": 1085,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1085,
+1085
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 1085,
+"script_rule": "R7",
+"script_every_stop": 1085,
+"rule_every_stop": "R7",
+"closing": 7,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1085
+},
+{
+"n": "1180b1",
+"before_reread": 1095,
+"chapter": "10.9",
+"i": 1095,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1095,
+1095
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 1101,
+"script_rule": "R3",
+"script_every_stop": 1095,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 1137,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1095
+},
+{
+"n": "1180b5",
+"before_reread": 1153,
+"chapter": "10.9",
+"i": 1153,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1153,
+1152
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 1153,
+"script_rule": "R1",
+"script_every_stop": 1153,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 1200,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1153
+},
+{
+"n": "1180b10",
+"before_reread": 1238,
+"chapter": "10.9",
+"i": 1238,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1238,
+1238
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 1238,
+"script_rule": "R1",
+"script_every_stop": 1238,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 1276,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1238
+},
+{
+"n": "1180b15",
+"before_reread": 1323,
+"chapter": "10.9",
+"i": 1323,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1323,
+1323
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 1323,
+"script_rule": "R1",
+"script_every_stop": 1323,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 1359,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1323
+},
+{
+"n": "1180b20",
+"before_reread": 1413,
+"chapter": "10.9",
+"i": 1413,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1413,
+1413
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 1413,
+"script_rule": "R7",
+"script_every_stop": 1413,
+"rule_every_stop": "R7",
+"closing": 1,
+"live": 1434,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1413
+},
+{
+"n": "1180b25",
+"before_reread": 1495,
+"chapter": "10.9",
+"i": 1495,
+"rule": "R7",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1495,
+1495
+],
+"readers_rule": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"script": 1495,
+"script_rule": "R7",
+"script_every_stop": 1495,
+"rule_every_stop": "R7",
+"closing": 6,
+"live": 1513,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1495
+},
+{
+"n": "1180b30",
+"before_reread": 1585,
+"chapter": "10.9",
+"i": 1585,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1585,
+1585
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 1585,
+"script_rule": "R1",
+"script_every_stop": 1585,
+"rule_every_stop": "R1",
+"closing": 6,
+"live": 1596,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1585
+},
+{
+"n": "1180b35",
+"before_reread": 1651,
+"chapter": "10.9",
+"i": 1651,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1651,
+1651
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 1651,
+"script_rule": "R1",
+"script_every_stop": 1651,
+"rule_every_stop": "R1",
+"closing": null,
+"live": null,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1651
+},
+{
+"n": "1181a1",
+"before_reread": 1663,
+"chapter": "10.9",
+"i": 1663,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1663,
+1663
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+1665,
+null
+],
+"script": 1666,
+"script_rule": "R3",
+"script_every_stop": 1663,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 1675,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": "a 1663, b 1663, a better 1665",
+"anchor": 1663
+},
+{
+"n": "1181a5",
+"before_reread": 1716,
+"chapter": "10.9",
+"i": 1716,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1716,
+1716
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 1716,
+"script_rule": "R1",
+"script_every_stop": 1716,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 1738,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1716
+},
+{
+"n": "1181a10",
+"before_reread": 1780,
+"chapter": "10.9",
+"i": 1780,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1780,
+1780
+],
+"readers_rule": [
+"R2",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 1780,
+"script_rule": "R1",
+"script_every_stop": 1780,
+"rule_every_stop": "R1",
+"closing": 3,
+"live": 1813,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1780
+},
+{
+"n": "1181a15",
+"before_reread": 1858,
+"chapter": "10.9",
+"i": 1858,
+"rule": "R6",
+"how": "third",
+"free": false,
+"better": null,
+"readers": [
+1863,
+1858
+],
+"readers_rule": [
+"R1",
+"R6"
+],
+"objections": [
+null,
+null
+],
+"script": 1861,
+"script_rule": "R7",
+"script_every_stop": 1861,
+"rule_every_stop": "R7",
+"closing": null,
+"live": 1896,
+"first": false,
+"why_third": [
+"differ",
+"R7"
+],
+"second_model": null,
+"votes": "a 1863, b 1858, third 1858",
+"anchor": 1858
+},
+{
+"n": "1181a20",
+"before_reread": 1940,
+"chapter": "10.9",
+"i": 1940,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+1940,
+1940
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 1940,
+"script_rule": "R1",
+"script_every_stop": 1940,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 1974,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 1940
+},
+{
+"n": "1181b1",
+"before_reread": 2006,
+"chapter": "10.9",
+"i": 2006,
+"rule": "R3",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+2006,
+2006
+],
+"readers_rule": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"script": 2006,
+"script_rule": "R3",
+"script_every_stop": 2006,
+"rule_every_stop": "R3",
+"closing": null,
+"live": 2028,
+"first": true,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 2006
+},
+{
+"n": "1181b5",
+"before_reread": 2063,
+"chapter": "10.9",
+"i": 2063,
+"rule": "R2",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+2063,
+2063
+],
+"readers_rule": [
+"R1",
+"R2"
+],
+"objections": [
+null,
+null
+],
+"script": 2063,
+"script_rule": "R1",
+"script_every_stop": 2063,
+"rule_every_stop": "R1",
+"closing": 4,
+"live": 2088,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 2063
+},
+{
+"n": "1181b10",
+"before_reread": 2151,
+"chapter": "10.9",
+"i": 2151,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+2151,
+2151
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 2151,
+"script_rule": "R1",
+"script_every_stop": 2151,
+"rule_every_stop": "R1",
+"closing": null,
+"live": 2164,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 2151
+},
+{
+"n": "1181b15",
+"before_reread": 2216,
+"chapter": "10.9",
+"i": 2216,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+2216,
+2216
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 2216,
+"script_rule": "R1",
+"script_every_stop": 2216,
+"rule_every_stop": "R1",
+"closing": 6,
+"live": 2238,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 2216
+},
+{
+"n": "1181b20",
+"before_reread": 2294,
+"chapter": "10.9",
+"i": 2294,
+"rule": "R1",
+"how": "two",
+"free": false,
+"better": null,
+"readers": [
+2294,
+2294
+],
+"readers_rule": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"script": 2294,
+"script_rule": "R1",
+"script_every_stop": 2294,
+"rule_every_stop": "R1",
+"closing": 4,
+"live": 2311,
+"first": false,
+"why_third": [],
+"second_model": null,
+"votes": null,
+"anchor": 2294
 }
 ]
