@@ -106,12 +106,12 @@ npm run build:public; uv run --project pipeline python docs/bekker-rehearsal/lev
 On 2026-12-24 John was asked "Shall I drop the special rule for column starts and treat them like every other line?" and answered: **"Yeah column starts are just like any other bekker line."**
 A column's first line now follows R1, R2 and R4 to R7. `column-starts/bekker-tick-rules.md` is the rules document so corrected; the original is on `claude/level-space`, which this branch can't push to.
 
-All 3,717 column starts of the 49 translations were taken again. 798 move, 531 of them by more than two words.
+All 3,717 column starts of the 49 translations were taken again. 797 move, 531 of them by more than two words.
 
 | Settled by | Column starts | Move | Over two words |
 |---|---|---|---|
 | The readers' word and the script's, without R3, within two words: the readers' word | 2,954 | 230 | 114 |
-| Two blind readings, one of each model, within two words | 632 | 492 | 357 |
+| Two blind readings, one of each model, within two words | 632 | 491 | 357 |
 | A third reading, where those two differed | 87 | 74 | 58 |
 | John's own taps (15 of them on 24 December) | 37 | 2 | 2 |
 | No English for the line: left alone | 4 | 0 | 0 |
@@ -123,6 +123,7 @@ All 3,717 column starts of the 49 translations were taken again. 798 move, 531 o
   - *Politics 1280b1 (Jowett).* Three readings, three places: "there are no magistrates", "who will enforce", "their engagements". It stays between them, at "parties".
 - **R4 and R5** fix 176 column starts (119 and 57), marked `fixed_by` in `column-starts/settled.json`. 40 of them have a second word, and John's ruling on R4 and R5 will move them with the rest.
 - **Fresh check.** 60 drawn at random were read again blind by the second model: 58 within two words, the others 3 and 4 off (Metaphysics 1051a1, De anima 433a1).
+- **55b1 (Prior Analytics)** stays one word from its readings: there the column break would cut the phrase that places 55a40, and the build would misplace that number.
 - **One change to the build** (`stage1_archive.py`, with two tests). In MA 698a1, Meteorology 354b1, Politics 1287a1 and Soph. Ref. 175a1 a chapter opens the column and the number stands some words in. A first translation stopped the build there; now it may, as the other translations could already.
 - **Tools**, in order: `table.py`, `sort.py`, `settle.py`; `sort.py --sample 60` draws the fresh check. To put the numbers in, only `places.yaml` is needed.
 

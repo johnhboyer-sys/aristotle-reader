@@ -18,6 +18,7 @@ doc, files = A.load_config(vi2=True)
 F = {f['dir']: f for f in files}
 near = lambda x, y: abs(x['i'] - y['i']) <= 2
 differ = []
+KEEP = {('apr-jenkinson', '55b1'): "one word off the readings: there the column break would cut the phrase that places 55a40, and the build would find it elsewhere"}
 for r in rows:
     if r['how'] != 'to read':
         if r['how'] == 'readers and script agree' and r['by'] in ('R4', 'R5'):
@@ -50,6 +51,8 @@ for r in rows:
     lead = 'c' if 'c' in pair else 'a'
     r['to'] = next((lo + v[x]['i'] for x in pair if lo + v[x]['i'] == r['script']), lo + v[lead]['i'])
     r['fixed_by'] = v[lead]['rule']
+    if (r['dir'], r['n']) in KEEP:
+        r['to'], r['note'] = r['file'], KEEP[r['dir'], r['n']]
     if r['fixed_by'] in ('R4', 'R5'):
         better = [lo + v[x]['objection']['i'] for x in v if v[x]['objection']] + [lo + v[x]['i'] for x in v if x not in pair]
         if better and abs(better[0] - r['to']) > 2:
