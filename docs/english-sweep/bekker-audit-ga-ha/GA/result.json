@@ -1932,7 +1932,7 @@
 "chapter": "1.11",
 "i": 360,
 "rule": "R5",
-"how": "third",
+"how": "third, confirmed",
 "why": "four closing words, over 8 earlier words follow; 349 + round(7/11 x 18)",
 "better": {
 "i": 367,
@@ -4742,7 +4742,7 @@
 "chapter": "1.18",
 "i": 3823,
 "rule": "R2",
-"how": "third",
+"how": "third, confirmed",
 "why": "τῷ ἄλλῳ χρόνῳ ἅπαντος = all the rest of life, with its preposition",
 "better": null,
 "r3": null,
@@ -9239,7 +9239,7 @@
 "chapter": "2.3",
 "i": 90,
 "rule": "R1",
-"how": "reread, third",
+"how": "reread, third, confirmed",
 "why": "R7 tested: own 2 (an animal = ζῷον), earlier 2 (is called = λέγεται; 'so' supplied): tie, stays",
 "better": {
 "i": 95,
@@ -12156,15 +12156,11 @@
 {
 "n": "743a20",
 "chapter": "2.6",
-"i": 1482,
-"rule": "R1",
-"how": "reread, third",
-"why": "first words ἐν καμίνῳ ὠπτημένα = baked in an oven; step back blocked by as it were (οἷον, a19); R6 not (clause before is 4 own, 5 earlier); from they have been own 3, earlier 3 would tie, but ἐστὶν is not among the first three",
-"better": {
-"i": 1482,
-"w": "baked in an oven",
-"why": "if they is counted as supplied, own 2, earlier 3: moves"
-},
+"i": 1473,
+"rule": "R6",
+"how": "three of the readings",
+"why": "ὠπτημένα ἐστίν = they have been baked; clause opens with 'for' = γάρ of this line; R7: own 4 (for, they have been), earlier 3 (as it were = οἷον): stays",
+"better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
@@ -12183,8 +12179,8 @@
 "live": 1473,
 "live_chapter": "2.6",
 "greek": "γὰρ ἐν καμίνῳ ὠπτημένα ἐστὶν ὑπὸ τῆς ἐν τῇ γενέσει θερμότητος.",
-"words": "baked in an oven by the",
-"at": "baked in an oven by the heat in"
+"words": "for like it they have been",
+"at": "for like it they have been as it"
 },
 {
 "n": "743a25",
@@ -13030,7 +13026,7 @@
 "chapter": "2.6",
 "i": 3514,
 "rule": "R5",
-"how": "reread, third",
+"how": "reread, third, confirmed",
 "why": "three words (ἔχουσι κατατρίβονται πάμπαν) close the sentence; 11 a29 words stand between R1 (3502) and the next sentence (3521); fraction 3482 + round(18/22 × 39) = 3514",
 "better": null,
 "r3": null,
@@ -14326,15 +14322,11 @@
 {
 "n": "748a30",
 "chapter": "2.8",
-"i": 1037,
-"rule": "R7",
-"how": "reread, third",
-"why": "R1 on for the mothers bear (γὰρ γίγνεται); own 2 (for, bear; the mothers supplied), earlier 4 (at the same season): moves",
-"better": {
 "i": 1029,
-"w": "for the mothers bear",
-"why": "if \"the mothers bear\" is counted whole as γίγνεται, own is 4, earlier 4: tie, stays"
-},
+"rule": "R6",
+"how": "three of the readings",
+"why": "γίγνεται = the mothers bear; clause opens with 'for' = γάρ; R7: own 4, earlier 4 (at the same season): a tie, stays",
+"better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
@@ -14351,8 +14343,8 @@
 "live": 1029,
 "live_chapter": "2.8",
 "greek": "γὰρ γίγνεται ἐν ᾗ ἂν ὀχευθῇ· ἐνιαυτὸν γὰρ κύει καὶ ἵππος",
-"words": "as that in which they are",
-"at": "as that in which they are impregnated, the"
+"words": "for the mothers bear at the",
+"at": "for the mothers bear at the same season"
 },
 {
 "n": "748a35",
@@ -18261,10 +18253,10 @@
 {
 "n": "757b25",
 "chapter": "3.7",
-"i": 595,
+"i": 580,
 "rule": "R4",
-"how": "third",
-"why": "μεταβάλλει πάλιν μετὰ τὴν ὀχείαν is moved to the chapter's end; 31/48 of 558-614, which falls on this line's ᾗ δ' οὐ φυτόν",
+"how": "three of the readings",
+"why": "μεταβάλλει πάλιν μετὰ τὴν ὀχείαν is moved to the end (656 on), after the line's other English; fraction 31/48 of 515-614",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -18285,8 +18277,8 @@
 "live": 594,
 "live_chapter": "3.7",
 "greek": "μεταβάλλει πάλιν μετὰ τὴν ὀχείαν) ᾗ δ' οὐ φυτὸν οὐ",
-"words": "in so far as it is",
-"at": "in so far as it is not a"
+"words": "exist in all birds so that",
+"at": "exist in all birds, so that, considered as"
 },
 {
 "n": "757b30",
@@ -19832,10 +19824,10 @@
 {
 "n": "761a25",
 "chapter": "3.11",
-"i": 153,
-"rule": "R1",
-"how": "third",
-"why": "μικρόν, among the first three words, = but few, where the line's English begins",
+"i": 156,
+"rule": "R4",
+"how": "three of the readings",
+"why": "καὶ τοῖς τοιούτοις = and such places (165), after all the line's other English; fraction 9/26 of 147-173",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -19856,8 +19848,8 @@
 "live": 152,
 "live_chapter": "3.11",
 "greek": "καὶ τοῖς τοιούτοις μικρὸν καὶ πάμπαν ὡς εἰπεῖν οὐθέν,",
-"words": "but few and one may say",
-"at": "but few and one may say practically no"
+"words": "one may say practically no representatives",
+"at": "one may say practically no representatives in the"
 },
 {
 "n": "761a30",
@@ -21572,7 +21564,7 @@
 "chapter": "4.1",
 "i": 1853,
 "rule": "R1",
-"how": "third",
+"how": "third, confirmed",
 "why": "τὸ δυνάμενον πέττειν; 'the male' is ἄρρεν of line 11",
 "better": {
 "i": 1849,
@@ -23240,7 +23232,7 @@
 "chapter": "4.3",
 "i": 2072,
 "rule": "R4",
-"how": "third",
+"how": "third, confirmed",
 "why": "πλεῖστον ἐγγένηται comes last; 6/13 of words 2066-2077",
 "better": {
 "i": 2066,
@@ -23759,10 +23751,10 @@
 {
 "n": "770b15",
 "chapter": "4.4",
-"i": 723,
+"i": 716,
 "rule": "R1",
-"how": "reread, third",
-"why": "first words μὴ τυχόντως (μέντοι skipped); step back stops at b14's always (in a certain way); no R6, clause mostly b14",
+"how": "three of the readings",
+"why": "μέντοι = but still; R7: own 2, earlier 1 (always = ἀεί): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -23782,8 +23774,8 @@
 "live": 716,
 "live_chapter": "4.4",
 "greek": "μέντοι μὴ τυχόντως, ἧττον εἶναι δοκεῖ τέρας διὰ τὸ καὶ τὸ",
-"words": "and not at random the result",
-"at": "and not at random, the result seems to"
+"words": "but still always in a certain",
+"at": "but still always in a certain way and"
 },
 {
 "n": "770b20",
@@ -26875,7 +26867,7 @@
 "chapter": "4.10",
 "i": 609,
 "rule": "R1",
-"how": "third",
+"how": "third, confirmed",
 "why": "Περὶ τῆς τροφῆς; 'We have spoken' is εἴρηται of line 11",
 "better": {
 "i": 605,
@@ -29310,15 +29302,11 @@
 {
 "n": "783b35",
 "chapter": "5.3",
-"i": 1692,
-"rule": "R1",
-"how": "reread, third",
-"why": "the = b34's τὴν τῶν; R7 tested: own 5 (hair, must have still less repeated for the elliptical clause), earlier 3 (than the skin = τούτου): stays",
-"better": {
 "i": 1700,
-"w": "inasmuch as it is",
-"why": "if 'must have still less' counts as b33/b34's, earlier 8 > own 1 up to 'skin': moves"
-},
+"rule": "R7",
+"how": "three of the readings",
+"why": "τριχῶν = hair (1692); own 1 (hair), earlier 7 (must have still less than the skin): moves to ὅσῳ",
+"better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
@@ -29337,8 +29325,8 @@
 "live": 1700,
 "live_chapter": "5.3",
 "greek": "τριχῶν φύσιν ὅσῳ πλεῖστον ἀφέστηκεν, εὐλόγως ἂν δόξειε",
-"words": "hair must have still less than",
-"at": "hair must have still less than the skin"
+"words": "inasmuch as it is the furthest",
+"at": "inasmuch as it is the furthest removed from"
 },
 {
 "n": "784a1",
@@ -30761,10 +30749,10 @@
 {
 "n": "787a10",
 "chapter": "5.7",
-"i": 497,
-"rule": "R7",
-"how": "reread, third",
-"why": "no R5 (4 a9 words between); R1 on and (καὶ); own 1 (and), earlier 4 (the same will be = a9's τὰ αὐτὰ εἶναι, repeated by choice, not asked by this line's list): moves",
+"i": 492,
+"rule": "R1",
+"how": "three of the readings",
+"why": "καὶ ὀξύφωνα = and the same will be high-",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -30784,8 +30772,8 @@
 "live": 492,
 "live_chapter": "5.7",
 "greek": "καὶ ὀξύφωνα καὶ μικρόφωνα. τοῦτο δὲ ψεῦδος.",
-"words": "high- and not loud-voiced but this",
-"at": "high- and not loud-voiced; but this is false."
+"words": "and the same will be high-",
+"at": "and the same will be high- and not"
 },
 {
 "n": "787a15",

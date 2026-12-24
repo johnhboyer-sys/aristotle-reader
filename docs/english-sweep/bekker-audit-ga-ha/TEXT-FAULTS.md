@@ -87,6 +87,18 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | HA 551b3 (Greek) | the Greek prints τρυφήν | τροφήν? | a slip in our Greek text |
 | GA 718b10 (Greek) | the line ends νῦ | νῦν? | a slip in our Greek text |
 | HA and GA throughout (Greek) | ς inside a word: πρεςβυτάτας (546a4), ὥςπερ (546a5, 777b30), πρόςφυσιν (548b9) |  | should be σ; one search would find them all |
+| HA 559a11 | "The circus builds" | Ὁ δὲ κόραξ | "raven" in the Greek; perhaps another reading |
+| HA 562a7 | "the membrane that leads into the yolk" | ὁ δ' (ὀμφαλός) | the Greek has the navel-string |
+| HA 562a19 | "looks up and Chirps" |  | a stray capital |
+| HA 562a26-27 | "the yokes run into one another" | συμψαύουσιν (λέκιθοι) | "yolks" |
+| HA 567a12 | "It looks like a cow" | Ἀφίησι δὲ φωνὴν ὁμοίαν βοΐ | the Greek says its voice is like an ox's; "It lows"? |
+| HA 567a13 | "resembles the female of the ray" | ὅμοιον προβάτῳ | "like a sheep"; another reading or a slip |
+| HA 568b4 | "the fish's eyes become visible for these organs in all fishes" | ὄμματα τοῦ ἰχθύος· τοῦτο γάρ | a stop is missing before "for" |
+| HA 566b3-4 | "(as are also the saw-fish and the ox-ray.)" stands at the end of chapter 11 | ἔτι δὲ πρίστις καὶ βοῦς, in chapter 12 | the words have moved |
+| HA 568a24 | "by reason of its smoothness" | διὰ πλατύτητα | "flatness" in the Greek |
+| HA 573a7 | "a quarter of a pint of liquid or a little less" | ἢ μικρῷ πλέον | "a little more" in the Greek |
+| HA 575a20 | "least salacious of male animals...." |  | stray dots |
+| HA 575b14 | "at the age of four months" | δεκάμηνοι | "ten months" in the Greek |
 
 Left out by the translator, so not faults: GA 719b34-720a3 and 726b24-29 (bracketed in the Greek), 744a18 καὶ τὰ σώματα, 746a28 and
 746a34 (editor's supplements), 748a19-20 and 765a20-21 (bracketed).

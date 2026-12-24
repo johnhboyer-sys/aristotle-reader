@@ -36,9 +36,9 @@ def weigh(n, i, rule, how, y, rd):
     more = [X[q][n] for q in 'de' if n in X[q]]; near = lambda j: sum(abs(j - k) <= 2 for k in rd + [z['i'] for z in more])
     if near(i) >= 3: return i, rule, how + (', confirmed' if more else ''), y
     if n not in X['d']: need['d'].append(n); return i, rule, how, y
-    if n not in X['e']: need['e'].append(n); return i, rule, how, y
-    best = max([i] + [z['i'] for z in more] + rd, key=lambda j: (near(j), j == i))
-    if near(best) < 3 or sum(abs(j - best) > 2 and near(j) >= 3 for j in rd) >= 3: return i, rule, 'unsettled', dict(y, better=dict(i=more[0]['i'], w=more[0]['w'], why=more[0]['why']))
+    pool = [i] + [z['i'] for z in more] + rd; best = max(pool, key=lambda j: (near(j), j == i))
+    if near(best) < 3 and n not in X['e']: need['e'].append(n); return i, rule, how, y
+    if near(best) < 3 or any(abs(j - best) > 2 and near(j) == near(best) for j in pool): return i, rule, 'unsettled', dict(y, better=dict(i=more[-1]['i'], w=more[-1]['w'], why=more[-1]['why']))
     z = next((z for z in more if z['i'] == best), None); moved.append((n, i, best)); return best, z['rule'] if z else rule, 'three of the readings', dict(z or y, better=None)
 rows = []
 for t in T:
