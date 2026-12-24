@@ -1,14 +1,14 @@
 # Second reading of the Ethics and the Rhetoric by Fable
 
-24 December 2026. **Ross's Ethics is finished: read twice and merged.** Fable's weekly limit then stopped the run at 234 of 982 prompts. It resets on 29 December at 03:00 UTC. No other model was put in its place.
+24 December 2026. **Ross's Ethics is finished: read twice and merged.** Rackham's is a third done, through IV.3. Peters and the Rhetoric have no Fable reading yet. The run was stopped at 297 of 982 prompts to keep the week's usage for other work.
 
 | Translation | Fable | Chapters whose words changed | Read anew by Opus |
 |---|---|---|---|
 | Ethics, Ross | 220 of 220 | 13 | all (29 prompts) |
-| Ethics, Rackham | 14 of 220 | 4 | all (7 prompts) |
+| Ethics, Rackham | 77 of 220 | 4 | all (7 prompts) |
 | Ethics, Peters | 0 of 220 | 0 | none needed |
-| Rhetoric, Roberts | 0 of 161 | 17 | @ROB of 64 prompts |
-| Rhetoric, Freese | 0 of 161 | 2 | @FRE of 6 prompts |
+| Rhetoric, Roberts | 0 of 161 | 17 | 29 of 64 prompts |
+| Rhetoric, Freese | 0 of 161 | 2 | 0 of 6 prompts |
 
 `LEFT.md` names every prompt still to read. Every output here passes `validate.py`.
 
@@ -20,7 +20,7 @@ Literal is what both give a unit. Loose, Supplied and the units come from Opus. 
 - **No English at all:** 3,941 Greek words (7.0%). Opus alone leaves 3,559 (6.3%), Fable alone 3,329 (5.9%).
 - **Agreement:** the same Literal words in 86.5% of units, and all three lists the same in 81.5%. They join Greek words into the same unit for 96.3% of words.
 
-Too few of Rackham's chapters have both readings to report on him; `merge.py` prints their figures.
+**Rackham so far** (I.1 to IV.3, 37 chapters, 19,870 Greek words): 966 Literal words dropped (5.1%); no English for 1,641 Greek words (8.3%); the same Literal in 80.0% of units, all three lists in 74.1%. The two readings part more often on Rackham than on Ross.
 
 ## Against John's rulings
 
@@ -29,11 +29,11 @@ Units with Literal exactly right / a wrong word lit / a Literal word missing.
 | | Opus | Fable | Merge |
 |---|---|---|---|
 | Ross, Ethics VI.6 (77 units) | 99 / 0 / 1 | 84 / 10 / 8 | 92 / 0 / 8 |
-| Rackham, Ethics I.2 (150 units) | 81 / 5 / 13 | not read yet | - |
+| Rackham, Ethics I.2 (150 units) | 81 / 5 / 13 | 86 / 5 / 9 | 83 / 1 / 15 |
 
 - **Ross VI.6 favours Opus.** John's page started from Opus's reading, and a word he left alone counts as Opus's being right. So 99 is too high, and Fable's 84 is probably too low.
 - **What it does show:** Fable lit a wrong word in 8 units, and the merge in none. The price is a missing word in 6 units instead of 1.
-- **Rackham I.2** is John's gold of 23 November; the prompt's rules were partly written from it.
+- **Rackham I.2 is the fairer test between the two,** since that page started from neither of these readings. There Fable did a little better than Opus: 129 units exact against 122. The merge cut units with a wrong word from 8 to 2, and units missing a word rose from 20 to 23. It is one chapter, and the prompt's rules were partly written from it.
 - **Peters:** no rulings of John's are in the repository.
 
 ## Thirty disagreements in Ross
@@ -71,6 +71,7 @@ Drawn at random from the 5,339 units where the Literal differs (`sample.py ross`
 
 1. The cuts and prompts are not in git, because they hold the text. Build `EN` and `Rhet` from this branch (`python -m aristotle_pipeline all --work EN --public`), and `Rhet` from 85eb26f3; fetch the live files; copy each set to a folder as `EN-01.json`, and run `python3 -I prep.py <new> <live> <85eb26f3>`. Check the new set against `src-2026-12-24.sha256` first.
 2. `SCRATCH=<folder> ./claim.sh fable f200` prints a worker's message with the next stems; `./claim.sh opus o200` does the same for the changed chapters. `./commit.sh` commits and pushes what validates.
-3. `merge.py`, `score.py` and `sample.py <ross|english|peters|rhet-ross|rhet-english>` when a translation is done.
+3. The Opus prompts left are those of changed chapters in the Rhetoric. A merge of Roberts or Freese needs them.
+4. `merge.py`, `score.py` and `sample.py <ross|english|peters|rhet-ross|rhet-english>` when a translation is done.
 
 A worker read seven to nine prompts in 7 to 14 minutes. Ross's 220 prompts took about half an hour with ten workers at once.
