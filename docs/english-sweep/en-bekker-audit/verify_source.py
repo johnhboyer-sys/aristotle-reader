@@ -11,7 +11,11 @@ def ostwald():
 def ross():
     from aristotle_pipeline.align.reference import default_target
     return default_target('EN')[1]
-for name, f in (('ostwald', ostwald), ('ross', ross)):
+def peters():
+    from aristotle_pipeline import stage1_archive; from aristotle_pipeline.config import Manifest
+    return stage1_archive._load_prose(next(c for c in Manifest.for_work('EN', public=True).data['english']['overlays'] if c['id'] == 'peters'))
+for name, f in (('ostwald', ostwald), ('ross', ross), ('peters', peters)):
+    if not (H / f'anchors-{name}-proposed.yaml').exists(): print(name, 'has no proposed file yet: not examined'); continue
     prose = f(); E = yaml.safe_load(open(H / f'anchors-{name}-proposed.yaml', encoding='utf-8')); bad, last, back = [], (0, 0, -1), []
     for e in E:
         rx = r'\s+'.join(re.escape(w) for w in e['at'].split()); hits = [(k[0], k[1], m.start()) for k, t in prose.items() for m in re.finditer(rx, t)]

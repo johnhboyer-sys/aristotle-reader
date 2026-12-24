@@ -9,6 +9,8 @@ NAME, O, H = sys.argv[1:4]; R = json.load(open(f'{H}/result-{NAME}.json')); C = 
 STRAY = re.compile(r'fulfillment 25|collarbone 30|equitable 35|definitions 1143b|person 30|reaction 20|suchand|together 35')      # margin numbers about to come out of Ostwald's text
 if NAME == 'ostwald':
     prose, *_, titles = stage1_ostwald.parse_ostwald(Path('sources/ostwald/ostwald-ethics.md')); stage1_ostwald.renumber_by_book(prose, titles, {})
+elif NAME == 'peters':
+    prose = stage1_archive._load_prose(next(c for c in Manifest.for_work('EN', public=True).data['english']['overlays'] if c['id'] == 'peters'))
 else:
     from aristotle_pipeline.align.reference import default_target
     prose = default_target('EN')[1]
