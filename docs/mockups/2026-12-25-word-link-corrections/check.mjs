@@ -20,7 +20,7 @@ await Promise.all(setups.map(async ([name, width, height, touch, colorScheme]) =
   // today's behaviour
   await press(tok); ok('first tap lights', await lit() === 'virtue:lit or:lit excellence:lit', await lit()); ok('no dictionary yet', !await p.locator('dialog[open]').count()); await shot('1-lit');
   await press(tok); ok('second tap opens dictionary', /dictionary opens/.test(await p.locator('dialog').innerText()));
-  await p.keyboard.press('Escape'); await p.keyboard.press('Escape'); ok('Esc puts the light out', await lit() === '');
+  await p.keyboard.press('Escape'); if (!touch) await p.mouse.move(2, height - 2); await p.waitForTimeout(150); await p.keyboard.press('Escape'); ok('Esc puts the light out', await lit() === '');
   await press(p.locator('#english .w', { hasText: 'choice' })); ok('English word lights its unit', await lit() === 'involving:loose choice:lit', await lit());
   ok('page not wide', await wide());
   // a correction
