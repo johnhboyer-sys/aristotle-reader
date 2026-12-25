@@ -7,8 +7,9 @@ If it is not ready it goes out later.
 
 ## Where it stands (2026-12-24)
 
-- **Data: done.** All ten books: 91,358 links with Book I's corrections, 91,103 before them, all kept, none moved, none dropped. Ostwald's words have not changed since the
+- **Data: done.** All ten books: 93,009 links with the corrections, 91,103 before them, all kept, none moved, none dropped. Ostwald's words have not changed since the
   alignments were made; 17 Greek words had a final sigma corrected and keep their links.
+- **The switch shows only in books that passed** (`wordLinks` in `works.ts` is a list of books; the table below).
 - **Reader: done behind the switch**, tested in Chromium at 402x714, 714x402 and 1280x800. **Not tested in Safari or
   Firefox**, and John's phone is Safari.
 - **The whole site builds** with this branch: 7,562 pages, 422,079 links checked, 0 broken.
@@ -23,32 +24,58 @@ If it is not ready it goes out later.
 
 ## Reading the links book by book
 
-Asked for by John on 24 December, as the managing session relayed it: "Have the Ostwald session go book by book and let's make
-sure it's good." Books can be released separately. Doubtful cases go to him; his I.3-I.5 are never touched (the converter
-refuses it).
+Asked for by John on 24 December, as the managing session relayed it: "go book by book and let's make sure it's good", then
+"go on with Books II to X, one book at a time, in order, but make no more sample pages or cards for him. The Book I page he has
+now is the last." **A book is ready only when a fresh reader's draw of 100 shows no wrong word lit.** A book that isn't ready
+stays out of `wordLinks` in `shared/lib/works.ts` and shows no switch. Every link of every book has now been read by the
+session doing this work, an AI model of the same family as one of the aligners. **Not every chapter was checked by a person.**
 
-| Book | Units read | Random 50 judged before any correction | Corrections | Ready? |
-|---|---|---|---|---|
-| I (without 3-5) | 3,781, all | 48 right, 2 with a word missing, 0 with a wrong word lit (4 in 100; 95% range 0.5 to 14) | 255 words in 206 units: 246 Literal, 8 Loose, 1 Supplied | Yes, once John has done his sample |
-| II-X | not read | - | - | Not yet |
+| Book | Units | Random 50, uncorrected (right / word missing / wrong) | Correction rows | Fresh readers' draws of 100: wrong words | Ready |
+|---|---|---|---|---|---|
+| I (without 3-5) | 3,781 | 48 / 2 / 0 | 217 | @I@ | @IR@ |
+| II | 3,267 | 47 / 3 / 0 | 162 | 0 | yes |
+| III | 4,924 | 50 / 0 / 0 (late) | 244 | 0 | yes |
+| IV | 4,696 | 45 / 5 / 0 (late) | 331 | 1, then 0 | yes |
+| V | 5,031 | 49 / 1 / 0 (late) | 116 | 0 | yes |
+| VI | 3,312 | 48 / 2 / 0 | 94 | 2, then 1, then 0 | yes |
+| VII | 5,094 | 45 / 5 / 0 | 174 | 0 | yes |
+| VIII | 4,560 | 49 / 1 / 0 | 86 | 0 | yes |
+| IX | 4,228 | 49 / 1 / 0 | 108 | @IX@ | @IXR@ |
+| X | 4,852 | 49 / 1 / 0 | 271 | 0 | yes |
 
-- **What was wrong in Book I was one thing.** A word that one model gave as Literal and the vote did not confirm was dropped
-  altogether, and stood linked to nothing ("the fact that", "important"). Each was read in place and put back. After that no
-  English word in Book I is unlinked. No wrong word was found lit. The reader who judged this is an AI model of the same family
-  as one of the aligners, so John's own sample is the check that counts.
-- **For John to decide:** 1094a13 κατὰ τὸν αὐτὸν … τρόπον: Ostwald has only "and"; it is Loose now, and may be better as no English.
-- **Corrections:** `pipeline/data/word-links/EN/ostwald-corrections.json`, one row a unit, each with a reason. The alignment
-  stays as it was. A row that stops fitting fails the build.
-- **To do a book:** put the cuts in `$WL_WORK/cuts` (see Learned), then from the repo root:
-  `python3 -I docs/word-links/tools/read_book.py sample 2 50` (judge these first), `... read_book.py t 2 1 2 3 …` (read each
-  chapter; « » marks what one model gave and the vote dropped), write the exceptions as in `book-01-exceptions.json`, then
-  `python3 docs/word-links/tools/correct_book.py 2 <exceptions>`. It puts back every dropped word unless an exception says
-  otherwise, so read first.
-- **John's sample is per book**: `python3 -I docs/word-links/tools/sample_page.py build/dist <out.html> <book>` makes the whole page (40 units, seed 20261224 + book; same draw as `sample-site-check.py`). Never commit its output: it holds Ostwald's text. The page now up holds Book I.
-- **The page's format** (John, 24 Dec: he wants the tap to define on every Greek word, and the other words' links): whole sentences, three Greek lines or more each side, Greek left and English right on the phone too. A tap on any Greek word opens its definition at the foot and lights its English; closing it relights the word being judged, which stays red throughout. Taps never save anything. Test it with `sample_page_test.mjs`, which taps every word on every card. For each new book, read what the builder prints: words with no definition go in `word-card-notes.json`.
-- His 19 answers of 18:07 to 18:15 UTC on 24 Dec were given on the older page, without definitions or context.
-- **If only some books go out by Friday,** the switch must be hidden in the others: make `wordLinks` in `works.ts` a list of
-  books and test it in `linksOffered`. Not built yet.
+- **Late:** the 50s for III, IV and V were skipped at first and judged on 24 December after those books were corrected. They are
+  drawn from the uncorrected alignment, but the judge had already read the book.
+- **What a clean draw means:** 0 wrong in 100 puts the true rate below about 3 in 100 (95%), not at zero. Books III to VII and X
+  were corrected a little after their clean draw, when a mistake found in another book was looked for in all ten.
+- **What was wrong, mostly:** a word that one aligner gave as Literal and the vote did not confirm was dropped altogether. Each was
+  read in place and put back. Wrong words were rare, and each kind found was searched for in all ten books:
+
+| Kind | First seen | Tool |
+|---|---|---|
+| an article lighting a relative's word; a verb's prefix as Supplied | VI | `articles.py` |
+| half of ἐάν τε … ἐάν τε lighting both halves | VI | `pairs.py` |
+| a correction that added a word and left the old link | VI | `moved.py` |
+| a form of "to be" lighting another verb's preposition | IX | `be_words.py` |
+| ἄν or another particle lighting the verb's word | IX | `particles.py` |
+| a linking verb cut off from the word that completes it (γένοιτο δῆλον "clarify") | I, IX | `linking_verbs.py` |
+| separate links lighting the same English words | all | `same_english.py` |
+| English far from its Greek neighbours | all | `strays.py` (read through for IV, V, VI and X only) |
+
+- **Doubtful cases did not go to John** (his ruling, relayed): Loose rather than Literal, or no English rather than a guess. Each is
+  a line with its reason in `docs/word-links/tools/fixes/book-NN.txt`. The ones worth a look if he ever wants them: 1094a13 κατὰ τὸν
+  αὐτὸν τρόπον, Loose "and"; 1134b14 εἶναι and 1152a33 εἶναι, now no English; 1133a7 ἐφ' ᾧ four times on one "Let … be"; 1152a34
+  τί ἐστι on "our definitions of"; 1172a22 δεῖ twice on "one should"; 1173a24 καθάπερ … οὕτω, one phrase.
+- **A pronoun replaced by its noun** ("egoist" for αὐτό) is Loose where a reader pointed it out and Supplied in other places. The
+  word lit is right either way; the mark is not consistent.
+- **Corrections:** `pipeline/data/word-links/EN/ostwald-corrections.json`, one row a unit, each with a reason. The alignment stays
+  as it was. A row that stops fitting fails the build. I.3-I.5 stay as John made them: the converter refuses to change them.
+  Book I's rows were written by the older `correct_book.py` and by hand; **do not run `fix_book.py` on Book I**.
+- **To do a book again:** set `WL_WORK` to a folder holding `cuts` (see Learned). From the root: `read_book.py sample <book> 50`;
+  `read_book.py t <book> <ch> <ch> …` (« » marks a word one aligner gave and the vote dropped); write the exceptions in
+  `fixes/book-NN.txt`; `sh docs/word-links/tools/do_book.sh <book> <seed>`; the search tools above; then give the 100 it draws to
+  a fresh reader with `FRESH-READER.md`. **A move needs two lines:** the word added to its new unit, and `none` for the old one.
+- **John's Book I page:** 19 of its 40 answers were in on 24 December (17 right, unsure of 1096b31 and 1101a18), given before the
+  page had definitions and context. It shows Book I as it was before the last nine corrections. No more pages are to be made.
 
 ## The choices on the design page, and what is built now
 
@@ -77,7 +104,7 @@ before settling it.
 - **Positions** are chapter word numbers, so Bekker numbers and column starts can move freely (`claude/bekker-rehearsal`).
 - **Reader:** `shared/lib/word-links.ts` counts the words on the page and checks every one. A changed word loses its links; a
   chapter with a word added or lost inside it goes dark whole until the data is rebuilt.
-- **Only translations with `wordLinks: true`** in `works.ts` and an entry in `CLEARED` in `word_links.py` get links. Never add
+- **Only translations with a `wordLinks` list** in `works.ts` and an entry in `CLEARED` in `word_links.py` get links. Never add
   a gated translation.
 
 ## To release it
