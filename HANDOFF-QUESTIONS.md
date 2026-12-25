@@ -3,6 +3,7 @@
 Trial on the De anima only, 23 December 2026, on `claude/da-questions-trial` (not merged). Everything is in `docs/questions-da/`; start with its README.
 
 ## State
+- **Parked by the owner, 25 December 2026 ("Park for now").** Nothing is running. Do not take it up again until he says so.
 - Done: two independent records of the whole work, one settled list of 149 questions, a check against Aquinas's division, a last hostile check, and the page.
 - Page (private): https://claude.ai/artifact/Naj8E4CTD4hTsJbmK7D9Q1 . It asks one thing: is this worth doing for the rest of Aristotle? The answer is saved in its database, document `verdict/answer` (`answer`, `words`, `at`).
 - Waiting for that answer. Do not start another work before it.
