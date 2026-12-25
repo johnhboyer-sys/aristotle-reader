@@ -271,6 +271,8 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
   .dir-b .b-text .tok[data-wl], .dir-b .b-text .tok.active[data-wl] { background: var(--wl-fill); color: var(--ink); }
   .dir-b .b-text :is(.tok, .wl-w)[data-wl-src], .dir-b .b-text .tok.active[data-wl-src] { box-shadow: inset 0 -2px 0 var(--red-ink); }
 }
+/* A column slid level with a tapped word (word-slide.ts): what goes past the book's end adds no scroll. */
+.dir-b .b-text[data-wl-slid] { overflow-y: clip; }
 .dir-b .wl-edge { position: fixed; z-index: 26; min-height: 44px; max-width: min(60vw, 320px); padding: 0 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; background: var(--wl-fill); color: var(--ink); border: 1px solid var(--ink); font: 500 16px/1 var(--read); cursor: pointer; }
 .dir-b .wl-alone { position: fixed; z-index: 26; margin: 0; max-width: min(60vw, 320px); padding: 9px 12px; background: var(--paper); color: var(--ink); border: 1px solid var(--ink); font: 500 14.5px/1.3 var(--sans); pointer-events: none; }
 .dir-b .wl-key { display: grid; gap: 8px; margin: 0; }
@@ -627,6 +629,7 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
 @media print {
   .dir-b .b-row > .lc-follower { height: auto; clip-path: none; }
   .dir-b .lc-follower > .lc-content { transform: none; }
+  .dir-b .seg-row > *, .dir-b .lc-content { translate: none !important; }
   .dir-b .b-rh, .dir-b .b-toc, .dir-b .b-side, .dir-b .b-note, .dir-b .b-new, .dir-b .wl-edge, .dir-b .wl-alone, .dir-b .skip-to-text { display: none !important; }
   .frame.dir-b.pg-reader { container-type: normal; background: #fff; }
   .dir-b .b-bookh { margin: 0 0 0.9rem; }

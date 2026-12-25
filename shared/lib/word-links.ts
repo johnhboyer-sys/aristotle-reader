@@ -51,6 +51,9 @@ export function wrapWords(html: string): string {
 interface Unit { greek: HTMLElement[]; english: Record<Kind, HTMLElement[]>; }
 interface Lit { unit: Unit; source: HTMLElement; }
 
+/** The box of a word's first line: a word can be divided at a line's end. */
+export const firstLine = (el: Element): DOMRect => el.getClientRects?.()[0] ?? el.getBoundingClientRect();
+
 const quiet = (s: string) => s.replace(/['’‘]/g, '');
 const says = (els: HTMLElement[]) => quiet(els.map((e) => e.textContent).join(''));
 const elision = (s: string) => s.replace(/['\u2018\u2019\u201b\u2032\uff07]/g, '’');
@@ -203,6 +206,17 @@ export class WordLinks {
     if (!this.lit) return [];
     const { unit, source } = this.lit;
     return source.classList.contains('tok') ? KINDS.flatMap((k) => unit.english[k]) : unit.greek;
+  }
+
+  /** The partner a tap brings level: the nearest Literal one, or the nearest of any kind when none is Literal. */
+  nearest(): HTMLElement | null {
+    if (!this.lit) return null;
+    const { unit, source } = this.lit;
+    const all = this.partners();
+    const literal = source.classList.contains('tok') ? unit.english.lit : all;
+    const y = firstLine(source).top;
+    const far = (el: HTMLElement) => Math.abs(firstLine(el).top - y);
+    return (literal.length ? literal : all).reduce<HTMLElement | null>((best, el) => best && far(best) <= far(el) ? best : el, null);
   }
 
   /** The way to the partners when none is between top and bottom; null when one is in sight. */

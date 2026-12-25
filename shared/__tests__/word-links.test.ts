@@ -69,6 +69,26 @@ describe('WordLinks', () => {
     expect(new WordLinks(body, data({ words: [7], units: [[[['1094a1', 1, 'τέχνη']], [[1, 'art']], [[2, 'or']], []]] })).report.links).toBe(2);
   });
 
+  it('names the nearest Literal partner to bring level, or the nearest of any kind when none is Literal', () => {
+    draw(seg('Every art or craft, beyond the activity itself'));
+    const links = new WordLinks(body, data({ units: [
+      [[['1094a1', 1, 'τέχνη']], [[1, 'art'], [6, 'activity']], [[2, 'or']], []],
+      [[['1094a2', 1, 'αὐτὰς']], [], [[4, 'beyond']], [[5, 'the']]],
+    ] }));
+    const place = (el: Element, top: number) => { el.getClientRects = () => [{ top, height: 10 }] as unknown as DOMRectList; };
+    const word = (t: string) => [...body.querySelectorAll('.wl-w')].find((e) => e.textContent === t)!;
+    place(tok('τέχνη'), 100); place(tok('αὐτὰς'), 100);
+    place(word('art'), 400); place(word('or'), 110); place(word('activity'), 300); place(word('beyond'), 50); place(word('the'), 120);
+    links.show(tok('τέχνη'));
+    expect(links.nearest()?.textContent).toBe('activity');        // the Loose "or" is nearer, but it is not Literal
+    links.show(tok('αὐτὰς'));
+    expect(links.nearest()?.textContent).toBe('the');
+    links.show(word('art') as HTMLElement);
+    expect(links.nearest()).toBe(tok('τέχνη'));
+    links.clear();
+    expect(links.nearest()).toBeNull();
+  });
+
   beforeEach(() => {
     body = document.createElement('div');
     draw(seg('Every art or craft. beyond the acti') + seg('vity ends'));

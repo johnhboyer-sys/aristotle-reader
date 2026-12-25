@@ -151,6 +151,42 @@ without every chapter of the source, or a promised book that was not written; "N
 of the English; the light goes out when the pointer leaves by way of the arrow; the text has click and pointer listeners only while
 links are on; four facts in the explainer.
 
+## The slide: a far partner comes level with the tapped word (25 December, its own commit)
+
+John: "When the linked English is far away, tapping on the Greek (or English) makes the linked word scroll to be level with the word clicked."
+`shared/lib/word-slide.ts`, and `bringLevel` in Reader.svelte. It can be dropped alone: the arrow is then as it was.
+
+- **When:** a tap, a click or Enter, never pointing. The partner is the nearest Literal one, or the nearest of any kind. Far is out of
+  sight, behind the phone's word panel, or more than 3.5 lines off (`FAR`). Not 3: with Level columns on the columns mostly stand
+  whole lines apart, and a limit on a whole line moved some words and not others the same distance off.
+- **How:** the partner's column gets a `translate` of its own. Level columns uses `transform`, so the two add up and neither knows of
+  the other. While the tapped word is on screen the offset also makes up for Level columns' waits and catch-ups, so the pair stays
+  level through scrolling. One movement of 320 ms there, one back. The tapped word never moves.
+- **The way out:** letting the word go sends the column home. Scrolling on does too: once the tapped word has left the screen the
+  offset runs out with the scroll, at half the page's speed, and coming back finds the pair level. It is a function of the scroll
+  position, with no timer, so nothing moves by itself while John reads.
+- **It refuses** where text would lie over a heading: the chapter's top is on screen and the English would have to go up, or its end is and
+  it would have to go down. Then nothing moves; the arrow shows if the partner is out of sight. This is common on a computer in
+  short chapters. There is no half-way slide.
+- **`setupColumns` takes the offset off** before it measures and puts it back after (`lift`). Anything new that measures the columns must too.
+- **`overflow-y: clip` on the text while slid** (b.css): without it a column slid down in the book's last chapter made the page longer, and
+  the scroll animation, whose steps are shares of the page's length, put the pair 300 px off.
+- **Compare:** the linked translation's column slides, the other stays. On a phone the second translation stands under the Greek, so nothing slides
+  to it.
+- **Tools:** `slide-check.mjs <base> <book> <WxH> <level 0|1>` (random far words: how level, what moved, whether all goes back);
+  `slide-cases.mjs <base>` (real taps: chains, mid-movement, dictionary, resize, less motion, print, Compare).
+
+**Measured** on Books I, VI and X, 200 random far words a language, screen and setting; share brought level (the rest had no room):
+
+| | Phone, Level columns on | Phone, off | Computer, on | Computer, off |
+|---|---|---|---|---|
+| Greek word tapped | 91% | 96% | 78% | 85% |
+| English word tapped | 96% | 99% | 86% | 95% |
+
+Chromium, 4,800 words; WebKit on Linux agrees on about 4,000. In both the pair ended within 1 px of level, the tapped word moved 0 px,
+and everything went back. With Level columns on, 14 to 54 taps in 100 found a far partner; with it off, 66 to 95. **Not tried on a real iPhone.**
+With word links off, 12 pages are the same as before to the pixel, and the 5,370 pairs of Level columns stand where they stood.
+
 ## The second outside review (25 December, of 5a878837)
 
 Each point was tried before it was changed, and each change has a test that fails without it.
@@ -173,7 +209,7 @@ Each point was tried before it was changed, and each change has a test that fail
 - **Never put a space in a span of its own.** It stops the browser hyphenating the next word and made a phone page 2% longer.
   With words and punctuation wrapped, a book moves by one line at most when links go on.
 - **A word needs a `:hover` rule to take a tap.** Without one, touch browsers hand a tap near a footnote number to the number.
-- **With Level columns on, the arrow is rarely needed:** in Book I, 0 of 1,030 words tried on a computer and 19 of 954 on a phone
+- **With Level columns on, the arrow was rarely needed even before the slide:** in Book I, 0 of 1,030 words tried on a computer and 19 of 954 on a phone
   had their English off the screen.
 - **A fault already on the live site, not touched here:** where a translation breaks exactly at a Bekker column and the Greek
   chapter runs a few words over, the page prints the next chapter's opening twice (`pieceCont` in Reader.svelte falls back to

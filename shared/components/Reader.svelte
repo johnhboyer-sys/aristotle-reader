@@ -4,7 +4,8 @@
   import { rowGroups } from '../lib/row-groups';
   import { lineIndex, runTick } from '../lib/moved-lines';
   import { hitTokens, fetchBook, parseBekker, lineAnchor, lineRef, nearestLineAnchor, fetchSidenotes, fetchFigures, fetchQuotations, fetchLevel, fetchWordLinks, type LevelData, type Segment, type GreekLine, type Token, type BookData, type OverlayPiece, type Quotation, anchorCite, citeOfId, citeLabelOf, isChapterSection, isNonBekker, tickCite } from '../lib/data';
-  import { READ } from '../lib/level-columns';
+  import { curveAt, levelBoxHeight, READ } from '../lib/level-columns';
+  import { planSlide, slidingBoxes, WordSlide } from '../lib/word-slide';
   import { animateLevel, centreTarget, clearLevel, focusIsVisible, levelViewportHeight, scrollToPlace, setupLevel, stopLevelAnimation, updateLevel, watchBekkerTick, type LeveledRow } from '../lib/level-layout';
   import { englishQueryUnits, greekFold } from '../lib/search';
   import { markEnglishHtml, overlayPieces } from '../lib/english-hit';
@@ -12,7 +13,7 @@
   import { curlyEnglish, curlyEnglishHtml, greekElision } from '../lib/typography';
   import { italicTags, markItalics } from '../lib/italics';
   import { sanitizeHtml } from '../lib/html';
-  import { WordLinks, wrapWords, type WordLinkData } from '../lib/word-links';
+  import { firstLine, WordLinks, wrapWords, type WordLinkData } from '../lib/word-links';
   import { lineParts, cellParts, locateToken, type LinePart } from '../lib/line-parts';
   import { getWork, visibleTranslations, plainFull, bookLabel as workBookLabel, type TranslationRef } from '../lib/works';
   import { touchRecent } from '../lib/resume';
@@ -534,6 +535,8 @@
   function setupColumns(scriptDrive = reflowPoint !== null) {
     if (citedJump && !citedJump.isConnected) citedJump = null;
     const mark = scriptDrive || citedJump ? null : leadMark();
+    // A pair of linked words slid level (bringLevel) is no part of the layout.
+    const putBack = slide.active ? slide.lift() : null;
     // Before clearing: an unlevelled .lc-content has no box, and its size change must not read as new content.
     contentObserver?.disconnect();
     // This setup measures afresh: a rebuild queued for an earlier content change is not needed.
@@ -566,6 +569,11 @@
       playLevelAnimation();
     } else {
       updateLevel(leveledRows);
+    }
+    if (putBack) {
+      putBack();
+      // While the word panel's reflow is still under way, pinAcrossReflow does this at its end.
+      if (!scriptDrive && held) bringLevel(true);
     }
   }
 
@@ -948,7 +956,7 @@
   let linksIndex = 0;
   async function indexLinks(on: boolean, data: WordLinkData | null, ..._deps: unknown[]) {
     const mine = ++linksIndex;
-    releaseLight();
+    releaseLight(true);
     links = null;
     if (!on || !data) return;
     await tick();
@@ -970,25 +978,97 @@
     clearTimeout(hoverTimer);
     links?.show(el);
     held = hold;
-    if (hold) spoken = links?.spoken() ?? '';
+    if (hold) { spoken = links?.spoken() ?? ''; bringLevel(); }
     placeEdge();
   }
-  function releaseLight() {
+  // A tap or click whose partner is far away (out of sight, behind the phone's word panel, or more than FAR lines from
+  // level) slides the partner's column until the two are level; the tapped word does not move (John, 25 Dec 2026).
+  // Pointing alone never does. Where the column cannot slide that far nothing moves, and the arrow is there.
+  const FAR = 3.5;     // half a line, because the columns mostly stand whole lines apart
+  const slide = new WordSlide(() => scrollTimelineSupported, () => { if (links?.lit) placeEdge(); },
+    (on) => readerBody?.toggleAttribute('data-wl-slid', on));
+  function linksBottom() {
+    const sheet = popup && vw <= 700 ? document.querySelector('.b-side')?.getBoundingClientRect().top : undefined;
+    return Math.min(window.innerHeight, sheet ?? Infinity);
+  }
+  // What the way out depends on: where the column's chapter begins and ends, and when the tapped word leaves.
+  function slidePlan(boxes: HTMLElement[], offset: number, source: DOMRect) {
+    const scroll = window.scrollY;
+    const last = boxes[boxes.length - 1];
+    const lastCol = last.closest<HTMLElement>('.greek-col, .english-col, .overlay-col')!;
+    // A phone's bars slide away as it scrolls: plan for the tallest window, and a little over.
+    const full = Math.max(window.innerHeight, window.outerHeight && vw <= 700 ? Math.min(window.outerHeight, window.innerHeight + 120) : 0);
+    const spare = vw <= 700 ? 24 : 0;
+    // The chapter's top shows once it is below the bar, which is there whenever the page is scrolled up.
+    const top = boxes[0].closest('.seg-row')!.getBoundingClientRect().top + scroll + spare - (headAway ? 0 : readingTop());
+    const follower = leveledRows.find(({ follower }) => follower === lastCol);
+    const end = (follower ? lastCol : lastCol.parentElement!).getBoundingClientRect().bottom + scroll;
+    const bottom = end - full - spare;
+    let slack: number;
+    if (follower) {
+      // Level columns may take the Greek further down yet before the end: count the blank at its least.
+      const { curve } = follower;
+      const lowest = Math.max(curveAt(curve, bottom), ...curve.s.filter((s) => s > bottom).map((s) => curveAt(curve, s)));
+      slack = levelBoxHeight(follower) - follower.followerHeight - lowest;
+    }
+    else {
+      const text = document.createRange();
+      text.selectNodeContents(last);
+      slack = end - scroll - (text.getBoundingClientRect().bottom - slide.now(last));
+    }
+    // Level columns moves the Greek as the page scrolls. The Greek slid makes up for it; the English slid goes along.
+    const greek = follower ?? leveledRows.find(({ row }) => row === lastCol.parentElement);
+    const sign = follower ? -1 : 1;
+    const sway = greek && { at: (s: number) => sign * curveAt(greek.curve, s), knots: greek.curve.s };
+    return planSlide({ offset, scroll, top, bottom, slack: slack - 8, sway,
+      leaveUp: window.innerHeight - source.top, leaveDown: source.bottom - readingTop() });
+  }
+  /** `again`: the text was laid out afresh under a pair already level. */
+  function bringLevel(again = false) {
+    const partner = links?.nearest();
+    if (!links?.lit || !partner || !readerBody) return;
+    const COLUMN = '.greek-col, .english-col, .overlay-col';
+    const own = links.lit.source.closest<HTMLElement>(COLUMN), other = partner.closest<HTMLElement>(COLUMN);
+    if (!own || !other || own === other) return;
+    const source = firstLine(links.lit.source);
+    // The word itself may be behind the word panel it has opened: the pair stays level there.
+    if (again && (source.bottom <= readingTop() || source.top >= window.innerHeight)) { slide.release(); return; }
+    // The tapped word's own column may be slid already, or on its way home: it stops where it is.
+    const near = slide.active ? slidingBoxes(readerBody, own) ?? [] : [];
+    const ownNow = near.length ? slide.now(near[0]) : 0;
+    if (Math.abs(ownNow) >= 0.5) slide.move(near, slidePlan(near, ownNow, source) ?? [[window.scrollY, ownNow]], { still: true });
+    const boxes = slidingBoxes(readerBody, other);
+    if (!boxes?.length) return;
+    const target = firstLine(partner);
+    const now = slide.now(boxes[0]), rest = slide.rest(boxes[0]);
+    const gap = source.top + source.height / 2 - (target.top + target.height / 2);
+    const at = target.top - now + rest;
+    const seen = at + target.height > readingTop() && at < linksBottom();
+    // The English's own lines: a Greek line's height is part padding.
+    const english = links.lit.source.classList.contains('tok') ? partner : links.lit.source;
+    const line = parseFloat(getComputedStyle(english).lineHeight) || source.height * 1.3;
+    if (!again && seen && Math.abs(gap + now - rest) <= FAR * line) return;
+    const knots = slidePlan(boxes, now + gap, source);
+    if (knots) slide.move(boxes, knots);
+    else if (!seen || again) slide.move(boxes, []);
+  }
+  function releaseLight(atOnce = false) {
     clearTimeout(hoverTimer);
+    slide.release(atOnce);
     links?.clear();
     held = false; still = null; spoken = ''; edge = null; edgeEl = null; alone = null;
   }
   // The arrow, when every lit partner is out of sight: past the head, or below the window or the phone's word panel.
   function placeEdge() {
     const top = readingTop();
-    const sheet = popup && vw <= 700 ? document.querySelector('.b-side')?.getBoundingClientRect().top : undefined;
-    const bottom = Math.min(window.innerHeight, sheet ?? Infinity);
+    const bottom = linksBottom();
     alone = null;
     if (links?.lit && !links.partners().length) {
       const col = links.lit.source.closest('.seg-row')?.querySelector(`:is(.english-col, .overlay-col)[data-trans="${linkTrans}"]`)?.getBoundingClientRect();
       if (col) alone = { text: links.spoken(), left: Math.max(12, Math.round(col.left)), at: window.innerHeight - bottom + 16 };
     }
-    const away = links?.away(top, bottom);
+    // Not while a column is on its way: placed again when it stops.
+    const away = slide.moving ? null : links?.away(top, bottom);
     if (!away) { edge = null; edgeEl = null; return; }
     const col = away.el.closest('.english-col, .overlay-col, .greek-col')!.getBoundingClientRect();
     edgeEl = away.el;
@@ -1003,6 +1083,7 @@
     clearTimeout(hoverTimer);
     still = { x: e.clientX, y: e.clientY };
     suppressArmUntil = Date.now() + 800;
+    slide.release(true);
     centreOn(edgeEl);
     placeEdge();
   }
@@ -1483,6 +1564,7 @@
     unHead?.();
     clearTimeout(hoverTimer);
     if (edgeFrame) cancelAnimationFrame(edgeFrame);
+    slide.release(true);
     spyObserver?.disconnect();
     levelRequest++;
     clearTimeout(levelResizeTimer);
@@ -2189,6 +2271,7 @@
       if (!reflowing) {
         reflowPoint = null;
         playLevelAnimation();
+        if (slide.active && held) bringLevel(true);
       }
     };
     pinFrame = requestAnimationFrame(step);
@@ -3066,7 +3149,7 @@
   />
 {/if}
 
-<svelte:window on:pointerdown={onDocPointerDown} on:pointermove={onLinksMove} on:pointerup={onLinksUp} on:pointercancel={() => { pressed = null; }} on:keydown={onLinksKey} on:scroll|passive={onLinksScroll} on:resize={onLinksScroll} on:beforeprint={releaseLight} />
+<svelte:window on:pointerdown={onDocPointerDown} on:pointermove={onLinksMove} on:pointerup={onLinksUp} on:pointercancel={() => { pressed = null; }} on:keydown={onLinksKey} on:scroll|passive={onLinksScroll} on:resize={onLinksScroll} on:beforeprint={() => releaseLight(true)} />
 
 {#if linksOn}
   <p class="sr-only" aria-live="polite">{spoken}</p>

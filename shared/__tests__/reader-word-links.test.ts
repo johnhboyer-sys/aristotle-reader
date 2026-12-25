@@ -118,6 +118,38 @@ describe('Reader word links', () => {
     } finally { rect.mockRestore(); }
   });
 
+  it('slides the partner level on a tap, never on pointing, and sends it home when the word is let go', async () => {
+    const c = await mount(ON);
+    await vi.waitFor(() => expect(c.querySelector('.wl-w')).toBeTruthy());
+    await new Promise((r) => setTimeout(r, 20));
+    // Side by side in a chapter that runs well past the window both ways; the English lies 300 px above its Greek.
+    const at = (el: Element) => {
+      const english = !!el.closest('.english-col');
+      const offset = parseFloat(el.closest<HTMLElement>('.english-col')?.style.translate.split(' ')[1] ?? '') || 0;
+      if (el.matches('.wl-w, .tok')) return [english ? 100 + offset : 400, 20];
+      return el.matches('.seg-row, .greek-col, .english-col') ? [-5000, 12000] : [0, 0];
+    };
+    const place = function (this: Element) {
+      const [top, height] = at(this), left = this.closest('.english-col') ? 200 : 0;
+      return { top, bottom: top + height, left, right: left + 100, width: 100, height, x: left, y: top, toJSON: () => '' } as DOMRect;
+    };
+    const spies = [vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(place),
+      vi.spyOn(Element.prototype, 'getClientRects').mockImplementation(function (this: Element) { return [place.call(this)] as unknown as DOMRectList; })];
+    const slid = () => c.querySelector<HTMLElement>('.english-col')!.style.translate;
+    try {
+      await fireEvent(greek(c, 1), new MouseEvent('pointerover', { bubbles: true }));
+      expect(lit(c)).toEqual(['τέχνη', 'art']);
+      expect(slid()).toBe('');
+      await fireEvent.click(greek(c, 1));
+      expect(slid()).toBe('0px 300px');
+      expect(c.querySelector<HTMLElement>('.greek-col')!.style.translate).toBe('');
+      expect(body(c).hasAttribute('data-wl-slid')).toBe(true);
+      await fireEvent.click(body(c));
+      await vi.waitFor(() => expect(body(c).hasAttribute('data-wl-slid')).toBe(false));
+      expect(slid()).toBe('');
+    } finally { for (const spy of spies) spy.mockRestore(); }
+  });
+
   it('puts a held light out on a tap on nothing outside the text, but not on a control, a drag or a scroll', async () => {
     const c = await mount(ON);
     await vi.waitFor(() => expect(c.querySelector('.wl-w')).toBeTruthy());
