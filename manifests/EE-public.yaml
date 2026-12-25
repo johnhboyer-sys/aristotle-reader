@@ -26,6 +26,17 @@ chapters:
   grc_tei: "tlg0086.tlg009.perseus-grc2-eebooks.xml"
   chapter_subtype: section
   book_subtype: book
+  extra:
+    # Openings moved on 2026-12-24 to where the translators and the Berlin edition have them: docs/english-sweep/chapter-breaks/.
+    - { book: 2, n: 8, bekker: "1223b38", word: 7 }   # ὅτι δ' οὐδὲ κατὰ προαίρεσιν; was 1223b37
+    - { book: 2, n: 9, bekker: "1225a36", word: 7 }   # ἐπεὶ δὲ τοῦτ' ἔχει τέλος; was 1225a34
+    - { book: 2, n: 10, bekker: "1225b18", word: 1 }   # περὶ δὲ προαιρέσεως μετὰ τοῦτο; was 1225b17
+    - { book: 3, n: 2, bekker: "1230a36", word: 5 }   # περὶ δὲ σωφροσύνης καὶ ἀκολασίας; was 1230a34
+    - { book: 4, n: 5, bekker: "1239b6", word: 1 }   # ἐπεὶ δὲ τὸ φίλον λέγεται; was 1239b3
+    - { book: 4, n: 6, bekker: "1240a8", word: 0 }   # περὶ δὲ αὐτὸν αὑτῷ φίλον; was 1240a5
+    - { book: 4, n: 7, bekker: "1241a1", word: 0 }   # οἰκεῖον δὲ τῇ σκέψει θεωρῆσαι; was 1240b38
+    - { book: 4, n: 8, bekker: "1241a35", word: 0 }   # ἀπορεῖται δὲ διὰ τί μᾶλλον; was 1241a34
+    - { book: 4, n: 9, bekker: "1241b11", word: 4 }   # δοκεῖ δὲ τό τε δίκαιον; was 1241b10
 
 english:
   primary:
@@ -33,6 +44,7 @@ english:
     name: "J. Solomon (Oxford, 1915)"
     model: archive
     dir: ee-solomon
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 5
     chapter_marker: number
     anchors: "ee-solomon/anchors.yaml"   # gloss-aligned Bekker ticks (batch runner, 2026-10-25)

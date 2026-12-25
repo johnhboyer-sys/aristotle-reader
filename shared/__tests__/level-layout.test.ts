@@ -254,6 +254,43 @@ describe('Bekker row setup', () => {
     secondAction?.destroy();
   });
 
+  // The numbers end 10px left of the text, whose left edge is at 700; `near` is the right edge of the column before it.
+  const share = (near: number, numbers: [column: string, line: number, label: string][], widths: Record<string, number>) => {
+    const { body, tick, prose } = row();
+    const ticks = numbers.map(([column, line, label]) => {
+      const el = tick('english', column, line, 150, label);
+      vi.spyOn(el, 'getBoundingClientRect').mockReturnValue(new DOMRect(652, 150, 38, 15));
+      return el;
+    });
+    vi.spyOn(prose, 'getBoundingClientRect').mockReturnValue(new DOMRect(700, 0, 500, 900));
+    vi.spyOn(body.querySelector('.greek-col')!, 'getBoundingClientRect').mockReturnValue(new DOMRect(60, 0, near - 60, 900));
+    let of: Node | undefined;
+    vi.spyOn(Range.prototype, 'selectNodeContents').mockImplementation(node => { of = node; });
+    vi.spyOn(Range.prototype, 'getBoundingClientRect').mockImplementation(() => new DOMRect(0, 0, widths[of!.textContent!], 15));
+    let remeasure = () => {};
+    vi.stubGlobal('ResizeObserver', class {
+      constructor(callback: () => void) { remeasure = callback; }
+      observe = vi.fn(); unobserve = vi.fn(); disconnect = vi.fn();
+    });
+    const actions = ticks.map(el => watchBekkerTick(el));
+    remeasure();
+    const out = ticks.map(el => 'overprinted' in el.dataset ? 'hidden' : el.style.getPropertyValue('--bk-step') || '0');
+    actions.forEach(a => a?.destroy());
+    return out;
+  };
+  it('sets two numbers on one line side by side, in the order of the text', () => {
+    expect(share(610, [['983b', 1, '983b'], ['983b', 5, '5']], { '983b': 34, 5: 8 })).toEqual(['-14px', '0']);
+    expect(share(610, [['755a', 36, '36'], ['755b', 1, '755b']], { 36: 17, '755b': 34 })).toEqual(['-40px', '0']);
+  });
+  it('hides the lesser where the column before leaves no room, and never a column start', () => {
+    expect(share(645, [['983b', 1, '983b'], ['983b', 5, '5']], { '983b': 34, 5: 8 })).toEqual(['0', 'hidden']);
+    expect(share(645, [['755a', 36, '36'], ['755b', 1, '755b']], { 36: 17, '755b': 34 })).toEqual(['hidden', '0']);
+  });
+  it('fits what it can of three', () => {
+    expect(share(630, [['1a', 35, '35'], ['1b', 1, '1b'], ['1b', 5, '5']], { 35: 17, '1b': 17, 5: 8 })).toEqual(['-37px', '-14px', '0']);
+    expect(share(645, [['1a', 35, '35'], ['1b', 1, '1b'], ['1b', 5, '5']], { 35: 17, '1b': 17, 5: 8 })).toEqual(['-23px', '0', 'hidden']);
+  });
+
   it.each([true, false])("keeps a chapter's opening tick over a plain one on the same line (opening first: %s)", openingFirst => {
     const { tick, prose } = row();
     const opening = () => { const t = tick('english', '1a', 16, 150, 'a16'); t.dataset.bekkerOpen = ''; return t; };

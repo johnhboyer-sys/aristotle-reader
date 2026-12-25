@@ -39,6 +39,9 @@ def build(tmp, books=None):
     manifest = copy.deepcopy(config.Manifest.for_work("Rhet"))
     if books:
         manifest.data["books"] = books
+        manifest.data["english"].pop("primary", None)
+        for flag in ("anchors", "anchor_cuts"):   # Roberts's numbers name the right columns and stop this build
+            manifest.data["english"]["secondary"].pop(flag, None)
     with pytest.MonkeyPatch.context() as mp:
         for info in pkgutil.walk_packages(aristotle_pipeline.__path__, "aristotle_pipeline."):
             module = importlib.import_module(info.name)

@@ -1,0 +1,2655 @@
+{
+"meta-ross 982b5": {
+"score": 0.54,
+"earlier_after": 0,
+"own_before": 7,
+"later_before": 5,
+"line": 13,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"meta-ross 994b25": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 17,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"meta-ross 998b25": {
+"score": 0.5,
+"earlier_after": 6,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"meta-ross 999a5": {
+"score": 1.29,
+"earlier_after": 3,
+"own_before": 6,
+"later_before": 3,
+"line": 7,
+"kind": "R1",
+"take": "rule",
+"by": "measure"
+},
+"meta-ross 1055b5": {
+"score": 0.42,
+"earlier_after": 0,
+"own_before": 11,
+"later_before": 1,
+"line": 26,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"meta-ross 1080b5": {
+"score": 0.18,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"meta-ross 1046a5": {
+"score": 0.17,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"meta-ross 1077a35": {
+"score": 0.41,
+"earlier_after": 7,
+"own_before": 0,
+"later_before": 0,
+"line": 17,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"phys-hardie 209a15": {
+"score": 0.18,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 17,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"phys-hardie 211a5": {
+"score": 0.55,
+"earlier_after": 6,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"phys-hardie 211b15": {
+"score": 0.3,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 10,
+"line": 10,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"phys-hardie 213a15": {
+"score": 1.0,
+"earlier_after": 8,
+"own_before": 0,
+"later_before": 0,
+"line": 8,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"phys-hardie 257b25": {
+"score": 0.5,
+"earlier_after": 0,
+"own_before": 9,
+"later_before": 0,
+"line": 18,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"phys-hardie 258b15": {
+"score": 0.35,
+"earlier_after": 0,
+"own_before": 7,
+"later_before": 9,
+"line": 20,
+"kind": "run start",
+"take": "readers",
+"by": "read"
+},
+"phys-hardie 261a30": {
+"score": 0.56,
+"earlier_after": 1,
+"own_before": 9,
+"later_before": 0,
+"line": 18,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"phys-hardie 240a10": {
+"score": 0.68,
+"earlier_after": 4,
+"own_before": 9,
+"later_before": 0,
+"line": 19,
+"kind": "R1",
+"take": "rule",
+"by": "measure"
+},
+"phys-hardie 196b30": {
+"score": 0.42,
+"earlier_after": 0,
+"own_before": 8,
+"later_before": 0,
+"line": 19,
+"kind": "R1",
+"take": "rule",
+"by": "read"
+},
+"phys-hardie 229b5": {
+"score": 0.56,
+"earlier_after": 0,
+"own_before": 5,
+"later_before": 0,
+"line": 9,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"phys-hardie 260a20": {
+"score": 0.11,
+"earlier_after": 0,
+"own_before": 1,
+"later_before": 5,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"cael-stocks 280a15": {
+"score": 0.69,
+"earlier_after": 0,
+"own_before": 11,
+"later_before": 0,
+"line": 16,
+"kind": "R1",
+"take": "rule",
+"by": "measure"
+},
+"cael-stocks 287b30": {
+"score": 1.5,
+"earlier_after": 12,
+"own_before": 0,
+"later_before": 0,
+"line": 8,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"cael-stocks 293b25": {
+"score": 0.31,
+"earlier_after": 5,
+"own_before": 0,
+"later_before": 0,
+"line": 16,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"cael-stocks 276b1": {
+"score": 0.12,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 8,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"top-pickard 100b30": {
+"score": 0.67,
+"earlier_after": 0,
+"own_before": 8,
+"later_before": 1,
+"line": 12,
+"kind": "R1",
+"take": "rule",
+"by": "measure"
+},
+"top-pickard 104a20": {
+"score": 0.18,
+"earlier_after": 0,
+"own_before": 2,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"top-pickard 109a35": {
+"score": 0.7,
+"earlier_after": 0,
+"own_before": 7,
+"later_before": 0,
+"line": 10,
+"kind": "R1",
+"take": "rule",
+"by": "measure"
+},
+"top-pickard 113b25": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 18,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"top-pickard 131a30": {
+"score": 0.65,
+"earlier_after": 0,
+"own_before": 13,
+"later_before": 2,
+"line": 20,
+"kind": "R1",
+"take": "rule",
+"by": "measure"
+},
+"top-pickard 142a5": {
+"score": 0.95,
+"earlier_after": 5,
+"own_before": 16,
+"later_before": 6,
+"line": 22,
+"kind": "R1",
+"take": "rule",
+"by": "measure"
+},
+"top-pickard 149a15": {
+"score": 0.1,
+"earlier_after": 0,
+"own_before": 1,
+"later_before": 0,
+"line": 10,
+"kind": "run start",
+"take": "readers",
+"by": "measure"
+},
+"top-pickard 158b30": {
+"score": 0.47,
+"earlier_after": 0,
+"own_before": 8,
+"later_before": 0,
+"line": 17,
+"kind": "R1",
+"take": "rule",
+"by": "read"
+},
+"top-pickard 154b1": {
+"score": 0.54,
+"earlier_after": 1,
+"own_before": 6,
+"later_before": 0,
+"line": 13,
+"kind": "R1",
+"take": "today",
+"by": "not settled"
+},
+"sr-pickard 165b25": {
+"score": 0.08,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 13,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"sr-pickard 171b30": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"poet-fyfe 1447b8": {
+"score": 0.43,
+"earlier_after": 2,
+"own_before": 1,
+"later_before": 0,
+"line": 7,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"poet-fyfe 1450b15": {
+"score": 0.3,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 10,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"poet-fyfe 1457a5": {
+"score": 0.33,
+"earlier_after": 4,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"poet-fyfe 1459a25": {
+"score": 0.09,
+"earlier_after": 0,
+"own_before": 1,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-jowett 1252a5": {
+"score": 0.92,
+"earlier_after": 11,
+"own_before": 0,
+"later_before": 5,
+"line": 12,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"pol-jowett 1254b20": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 15,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-jowett 1262b30": {
+"score": 0.2,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 10,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-jowett 1263b20": {
+"score": 2.5,
+"earlier_after": 5,
+"own_before": 0,
+"later_before": 0,
+"line": 2,
+"kind": "first own",
+"take": "today",
+"by": "not settled"
+},
+"pol-jowett 1269b30": {
+"score": 0.5,
+"earlier_after": 0,
+"own_before": 3,
+"later_before": 2,
+"line": 6,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"pol-jowett 1270a20": {
+"score": 0.15,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 13,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-jowett 1278b25": {
+"score": 0.56,
+"earlier_after": 0,
+"own_before": 5,
+"later_before": 16,
+"line": 9,
+"kind": "R1",
+"take": "today",
+"by": "not settled"
+},
+"pol-jowett 1287a5": {
+"score": 0.14,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-jowett 1291a30": {
+"score": 0.22,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-jowett 1295a10": {
+"score": 0.57,
+"earlier_after": 4,
+"own_before": 0,
+"later_before": 0,
+"line": 7,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"pol-jowett 1295b20": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 10,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-jowett 1307b25": {
+"score": 0.5,
+"earlier_after": 0,
+"own_before": 4,
+"later_before": 0,
+"line": 8,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"pol-jowett 1308a30": {
+"score": 2.71,
+"earlier_after": 19,
+"own_before": 0,
+"later_before": 0,
+"line": 7,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"pol-jowett 1311b10": {
+"score": 0.14,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 22,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-jowett 1321b25": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-jowett 1324b20": {
+"score": 0.5,
+"earlier_after": 0,
+"own_before": 9,
+"later_before": 0,
+"line": 18,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"pol-jowett 1336a35": {
+"score": 0.38,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 8,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"pol-jowett 1341a30": {
+"score": 0.3,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 10,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"pol-jowett 1299a15": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-jowett 1258a20": {
+"score": 0.43,
+"earlier_after": 0,
+"own_before": 6,
+"later_before": 0,
+"line": 14,
+"kind": "R1",
+"take": "rule",
+"by": "read"
+},
+"pol-jowett 1265b5": {
+"score": 0.2,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 5,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-jowett 1296a5": {
+"score": 0.31,
+"earlier_after": 4,
+"own_before": 0,
+"later_before": 0,
+"line": 13,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"pol-jowett 1334a5": {
+"score": 0.62,
+"earlier_after": 0,
+"own_before": 8,
+"later_before": 0,
+"line": 13,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"pol-ellis 1254b20": {
+"score": 0.5,
+"earlier_after": 0,
+"own_before": 7,
+"later_before": 0,
+"line": 14,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"pol-ellis 1255a10": {
+"score": 0.75,
+"earlier_after": 9,
+"own_before": 0,
+"later_before": 7,
+"line": 12,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"pol-ellis 1255b15": {
+"score": 0.5,
+"earlier_after": 0,
+"own_before": 4,
+"later_before": 0,
+"line": 8,
+"kind": "R1",
+"take": "today",
+"by": "not settled"
+},
+"pol-ellis 1257a20": {
+"score": 0.62,
+"earlier_after": 0,
+"own_before": 8,
+"later_before": 1,
+"line": 13,
+"kind": "R1",
+"take": "rule",
+"by": "read"
+},
+"pol-ellis 1258a20": {
+"score": 0.06,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 17,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-ellis 1269a35": {
+"score": 0.5,
+"earlier_after": 0,
+"own_before": 5,
+"later_before": 2,
+"line": 10,
+"kind": "other",
+"take": "today",
+"by": "not settled"
+},
+"pol-ellis 1271a40": {
+"score": 0.31,
+"earlier_after": 5,
+"own_before": 0,
+"later_before": 0,
+"line": 16,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"pol-ellis 1278b25": {
+"score": 0.18,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-ellis 1283a15": {
+"score": 0.29,
+"earlier_after": 5,
+"own_before": 0,
+"later_before": 0,
+"line": 17,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-ellis 1297a20": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 18,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-ellis 1297b40": {
+"score": 0.09,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-ellis 1326a35": {
+"score": 0.75,
+"earlier_after": 2,
+"own_before": 4,
+"later_before": 0,
+"line": 8,
+"kind": "R1",
+"take": "rule",
+"by": "measure"
+},
+"pol-ellis 1335b40": {
+"score": 0.7,
+"earlier_after": 7,
+"own_before": 0,
+"later_before": 0,
+"line": 10,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"pol-ellis 1336a35": {
+"score": 0.25,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 8,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-ellis 1340a5": {
+"score": 0.27,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-ellis 1342a25": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-ellis 1252a25": {
+"score": 0.4,
+"earlier_after": 0,
+"own_before": 4,
+"later_before": 0,
+"line": 10,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"pol-ellis 1265b5": {
+"score": 0.11,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-ellis 1287a5": {
+"score": 0.5,
+"earlier_after": 2,
+"own_before": 3,
+"later_before": 1,
+"line": 10,
+"kind": "R1",
+"take": "today",
+"by": "not settled"
+},
+"pol-ellis 1298a25": {
+"score": 0.43,
+"earlier_after": 0,
+"own_before": 6,
+"later_before": 0,
+"line": 14,
+"kind": "R1",
+"take": "rule",
+"by": "read"
+},
+"pol-ellis 1308a40": {
+"score": 0.33,
+"earlier_after": 0,
+"own_before": 2,
+"later_before": 0,
+"line": 6,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"pol-ellis 1310a5": {
+"score": 0.14,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-ellis 1314b40": {
+"score": 0.07,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pol-ellis 1318b25": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 7,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"da-wallace 417a15": {
+"score": 0.12,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 8,
+"line": 8,
+"kind": "first own",
+"take": "readers",
+"by": "John"
+},
+"gc-joachim 322a20": {
+"score": 0.08,
+"earlier_after": 0,
+"own_before": 1,
+"later_before": 0,
+"line": 12,
+"kind": "R1",
+"take": "readers",
+"by": "John"
+},
+"gc-joachim 334b10": {
+"score": 0.69,
+"earlier_after": 11,
+"own_before": 0,
+"later_before": 0,
+"line": 16,
+"kind": "first own",
+"take": "today",
+"by": "blind test",
+"measure_says": "rule"
+},
+"gc-joachim 336b15": {
+"score": 0.64,
+"earlier_after": 0,
+"own_before": 9,
+"later_before": 0,
+"line": 14,
+"kind": "R1",
+"take": "rule",
+"by": "John"
+},
+"gc-joachim 318a25": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 17,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"gc-joachim 326b10": {
+"score": 0.29,
+"earlier_after": 5,
+"own_before": 0,
+"later_before": 0,
+"line": 17,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"mete-webster 340a5": {
+"score": 1.44,
+"earlier_after": 13,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "rule",
+"by": "John"
+},
+"mete-webster 341a20": {
+"score": 0.89,
+"earlier_after": 8,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "John"
+},
+"mete-webster 343a5": {
+"score": 0.73,
+"earlier_after": 8,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "rule",
+"by": "John"
+},
+"mete-webster 344a10": {
+"score": 1.0,
+"earlier_after": 10,
+"own_before": 0,
+"later_before": 0,
+"line": 10,
+"kind": "first own",
+"take": "rule",
+"by": "John"
+},
+"mete-webster 349a5": {
+"score": 0.29,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 7,
+"line": 7,
+"kind": "first own",
+"take": "readers",
+"by": "John"
+},
+"mete-webster 357a25": {
+"score": 0.14,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "John"
+},
+"mete-webster 382b5": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "John"
+},
+"mete-webster 356b10": {
+"score": 0.43,
+"earlier_after": 0,
+"own_before": 3,
+"later_before": 3,
+"line": 7,
+"kind": "first own",
+"take": "today",
+"by": "not settled"
+},
+"mete-webster 364b1": {
+"score": 0.1,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 10,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"mete-webster 390b1": {
+"score": 0.43,
+"earlier_after": 0,
+"own_before": 3,
+"later_before": 0,
+"line": 7,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"ross 1095b15": {
+"score": 0.13,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 15,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ross 1104b20": {
+"score": 0.75,
+"earlier_after": 9,
+"own_before": 0,
+"later_before": 1,
+"line": 12,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"ross 1163a30": {
+"score": 0.06,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 17,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ross 1117b1": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 16,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ostwald 1104b20": {
+"score": 0.25,
+"earlier_after": 4,
+"own_before": 0,
+"later_before": 0,
+"line": 16,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ostwald 1108b35": {
+"score": 0.23,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 13,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ostwald 1114a10": {
+"score": 0.53,
+"earlier_after": 0,
+"own_before": 8,
+"later_before": 0,
+"line": 15,
+"kind": "run start",
+"take": "readers",
+"by": "read"
+},
+"ostwald 1121b10": {
+"score": 0.14,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 7,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ostwald 1124a5": {
+"score": 0.1,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 10,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ostwald 1125a35": {
+"score": 0.11,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ostwald 1126b10": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 8,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ostwald 1126b35": {
+"score": 0.57,
+"earlier_after": 8,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"ostwald 1137a10": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 15,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ostwald 1147a20": {
+"score": 0.25,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ostwald 1163a30": {
+"score": 0.04,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 23,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ostwald 1170a25": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 7,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"en-peters 1104b15": {
+"score": 0.09,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "R1",
+"take": "readers",
+"by": "measure"
+},
+"en-peters 1138b5": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"en-peters 1141a30": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"en-peters 1141b30": {
+"score": 0.1,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 20,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"en-peters 1163a30": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 20,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"en-peters 1164b5": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"en-peters 1145a1": {
+"score": 0.28,
+"earlier_after": 5,
+"own_before": 0,
+"later_before": 0,
+"line": 18,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"en-peters 1169a1": {
+"score": 0.12,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 26,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"rhet-roberts 1360b10": {
+"score": 0.91,
+"earlier_after": 10,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"rhet-roberts 1373b20": {
+"score": 0.58,
+"earlier_after": 0,
+"own_before": 11,
+"later_before": 0,
+"line": 19,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"rhet-roberts 1376b5": {
+"score": 0.6,
+"earlier_after": 0,
+"own_before": 9,
+"later_before": 0,
+"line": 15,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"rhet-roberts 1405a5": {
+"score": 0.07,
+"earlier_after": 0,
+"own_before": 1,
+"later_before": 0,
+"line": 14,
+"kind": "R1",
+"take": "readers",
+"by": "measure"
+},
+"rhet-roberts 1397b15": {
+"score": 0.35,
+"earlier_after": 0,
+"own_before": 7,
+"later_before": 0,
+"line": 20,
+"kind": "R1",
+"take": "rule",
+"by": "read"
+},
+"rhet-roberts 1360a1": {
+"score": 0.04,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 23,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"rhet-roberts 1413b1": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 16,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"rhet-freese 1360b10": {
+"score": 0.57,
+"earlier_after": 0,
+"own_before": 4,
+"later_before": 2,
+"line": 7,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"rhet-freese 1373b20": {
+"score": 0.71,
+"earlier_after": 0,
+"own_before": 10,
+"later_before": 0,
+"line": 14,
+"kind": "R1",
+"take": "rule",
+"by": "measure"
+},
+"rhet-freese 1376b5": {
+"score": 0.71,
+"earlier_after": 5,
+"own_before": 0,
+"later_before": 0,
+"line": 7,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"rhet-freese 1405a5": {
+"score": 0.86,
+"earlier_after": 0,
+"own_before": 12,
+"later_before": 0,
+"line": 14,
+"kind": "R1",
+"take": "rule",
+"by": "measure"
+},
+"rhet-freese 1356a35": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "R1",
+"take": "today",
+"by": "not settled"
+},
+"rhet-freese 1419b30": {
+"score": 0.26,
+"earlier_after": 2,
+"own_before": 3,
+"later_before": 0,
+"line": 19,
+"kind": "first own",
+"take": "rule",
+"by": "read"
+},
+"en-rackham 1095b15": {
+"score": 0.13,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 15,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"en-rackham 1104b20": {
+"score": 0.47,
+"earlier_after": 8,
+"own_before": 0,
+"later_before": 0,
+"line": 17,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"en-rackham 1123a15": {
+"score": 0.13,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 15,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"en-rackham 1126b10": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"en-rackham 1126b35": {
+"score": 0.92,
+"earlier_after": 2,
+"own_before": 9,
+"later_before": 0,
+"line": 12,
+"kind": "R1",
+"take": "rule",
+"by": "measure"
+},
+"en-rackham 1136a20": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 18,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"en-rackham 1136b20": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 17,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"en-rackham 1137a10": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"en-rackham 1138a15": {
+"score": 1.07,
+"earlier_after": 16,
+"own_before": 0,
+"later_before": 0,
+"line": 15,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"en-rackham 1141b10": {
+"score": 0.33,
+"earlier_after": 4,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"en-rackham 1109a1": {
+"score": 0.15,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 20,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ee-solomon 1216a20": {
+"score": 0.33,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"ee-solomon 1217a40": {
+"score": 0.06,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 16,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ee-solomon 1222a25": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ee-solomon 1222b10": {
+"score": 0.22,
+"earlier_after": 1,
+"own_before": 1,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ee-solomon 1224b5": {
+"score": 0.27,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "run start",
+"take": "readers",
+"by": "measure"
+},
+"ee-solomon 1227a5": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 6,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ee-solomon 1233a20": {
+"score": 0.17,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 18,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ee-solomon 1248b15": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ee-solomon 1249b25": {
+"score": 0.43,
+"earlier_after": 0,
+"own_before": 3,
+"later_before": 0,
+"line": 7,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"ee-solomon 1230b10": {
+"score": 0.18,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 17,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"mm-stock 1183b5": {
+"score": 0.35,
+"earlier_after": 6,
+"own_before": 0,
+"later_before": 0,
+"line": 17,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"mm-stock 1190b20": {
+"score": 0.4,
+"earlier_after": 4,
+"own_before": 0,
+"later_before": 0,
+"line": 10,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"mm-stock 1190b30": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 13,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"mm-stock 1192b10": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 7,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"mm-stock 1193a5": {
+"score": 0.17,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 6,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"mm-stock 1193a30": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"sens-beare 439b15": {
+"score": 0.05,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 20,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"sens-beare 448a15": {
+"take": "today",
+"by": "not settled"
+},
+"sens-beare 438a1": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "R1",
+"take": "readers",
+"by": "measure"
+},
+"insomn-beare 461a20": {
+"score": 0.17,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 6,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"juv-ross 472b25": {
+"score": 0.55,
+"earlier_after": 0,
+"own_before": 11,
+"later_before": 0,
+"line": 20,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"juv-ross 478b15": {
+"score": 0.88,
+"earlier_after": 2,
+"own_before": 5,
+"later_before": 0,
+"line": 8,
+"kind": "R1",
+"take": "rule",
+"by": "measure"
+},
+"ma-farquharson 698a5": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 10,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ia-farquharson 708a25": {
+"score": 1.0,
+"earlier_after": 6,
+"own_before": 0,
+"later_before": 0,
+"line": 6,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"ia-farquharson 711b30": {
+"score": 0.42,
+"earlier_after": 5,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"pa-ogle 640b25": {
+"score": 0.69,
+"earlier_after": 0,
+"own_before": 9,
+"later_before": 0,
+"line": 13,
+"kind": "run start",
+"take": "rule",
+"by": "measure"
+},
+"pa-ogle 656a35": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 8,
+"kind": "R1",
+"take": "readers",
+"by": "measure"
+},
+"pa-ogle 663a5": {
+"score": 0.13,
+"earlier_after": 0,
+"own_before": 2,
+"later_before": 14,
+"line": 15,
+"kind": "run start",
+"take": "readers",
+"by": "read"
+},
+"pa-ogle 668a10": {
+"score": 0.22,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pa-ogle 671a30": {
+"score": 0.5,
+"earlier_after": 0,
+"own_before": 5,
+"later_before": 5,
+"line": 10,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"pa-ogle 678a10": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 2,
+"line": 13,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pa-ogle 681b25": {
+"score": 0.42,
+"earlier_after": 5,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"pa-ogle 687b20": {
+"score": 0.44,
+"earlier_after": 7,
+"own_before": 0,
+"later_before": 0,
+"line": 16,
+"kind": "first own",
+"take": "today",
+"by": "not settled"
+},
+"pa-ogle 687b30": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 6,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pa-ogle 690b20": {
+"score": 0.27,
+"earlier_after": 4,
+"own_before": 0,
+"later_before": 0,
+"line": 15,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pa-ogle 691b30": {
+"score": 0.38,
+"earlier_after": 2,
+"own_before": 3,
+"later_before": 5,
+"line": 13,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"pa-ogle 697a15": {
+"score": 0.1,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 10,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"pa-ogle 679a35": {
+"score": 0.6,
+"earlier_after": 1,
+"own_before": 5,
+"later_before": 0,
+"line": 10,
+"kind": "R1",
+"take": "today",
+"by": "not settled"
+},
+"ga-platt 716a10": {
+"score": 0.71,
+"earlier_after": 10,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"ga-platt 739b15": {
+"score": 0.12,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 8,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ga-platt 758b20": {
+"score": 0.27,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ga-platt 761a25": {
+"score": 0.31,
+"earlier_after": 3,
+"own_before": 1,
+"later_before": 0,
+"line": 13,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"ga-platt 769a35": {
+"score": 0.44,
+"earlier_after": 4,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"ga-platt 777b30": {
+"score": 1.0,
+"earlier_after": 12,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"ga-platt 746b1": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ga-platt 753a1": {
+"score": 0.67,
+"earlier_after": 6,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"ga-platt 756b1": {
+"score": 0.3,
+"earlier_after": 1,
+"own_before": 2,
+"later_before": 7,
+"line": 10,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"ga-platt 762b1": {
+"score": 0.14,
+"earlier_after": 0,
+"own_before": 2,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ha-thompson 497b20": {
+"score": 0.2,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 15,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ha-thompson 515a35": {
+"score": 0.14,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 7,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ha-thompson 519a15": {
+"score": 0.68,
+"earlier_after": 4,
+"own_before": 9,
+"later_before": 2,
+"line": 19,
+"kind": "other",
+"take": "rule",
+"by": "read"
+},
+"ha-thompson 563a25": {
+"score": 0.56,
+"earlier_after": 5,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"ha-thompson 573b30": {
+"score": 0.29,
+"earlier_after": 5,
+"own_before": 0,
+"later_before": 0,
+"line": 17,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ha-thompson 576a5": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ha-thompson 584a25": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 20,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ha-thompson 586b30": {
+"score": 0.64,
+"earlier_after": 7,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"ha-thompson 588b10": {
+"score": 0.37,
+"earlier_after": 7,
+"own_before": 0,
+"later_before": 0,
+"line": 19,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"ha-thompson 599b5": {
+"score": 1.5,
+"earlier_after": 8,
+"own_before": 13,
+"later_before": 0,
+"line": 14,
+"kind": "other",
+"take": "readers",
+"by": "read"
+},
+"ha-thompson 550b1": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 23,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"ha-thompson 561b1": {
+"score": 0.33,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 6,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"prob-forster 874a10": {
+"score": 0.61,
+"earlier_after": 11,
+"own_before": 0,
+"later_before": 0,
+"line": 18,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"prob-forster 880a5": {
+"score": 0.64,
+"earlier_after": 7,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"prob-forster 881a10": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 8,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"prob-forster 894b35": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 19,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"prob-forster 902b15": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 8,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"prob-forster 903b20": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 6,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"prob-forster 919a15": {
+"score": 0.5,
+"earlier_after": 5,
+"own_before": 0,
+"later_before": 0,
+"line": 10,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"prob-forster 948b30": {
+"score": 2.25,
+"earlier_after": 10,
+"own_before": 8,
+"later_before": 9,
+"line": 8,
+"kind": "other",
+"take": "today",
+"by": "not settled"
+},
+"prob-forster 951a30": {
+"score": 0.17,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"prob-forster 959a40": {
+"score": 0.45,
+"earlier_after": 0,
+"own_before": 5,
+"later_before": 0,
+"line": 11,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"prob-forster 870b1": {
+"score": 0.07,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 15,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"apr-jenkinson 24b15": {
+"score": 0.47,
+"earlier_after": 7,
+"own_before": 0,
+"later_before": 0,
+"line": 15,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"apr-jenkinson 42b40": {
+"score": 0.25,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"apr-jenkinson 57b5": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"apr-jenkinson 33a1": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 20,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"apo-mure 81a20": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"apo-mure 84b5": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"apo-mure 84b20": {
+"score": 0.1,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 10,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"int-edghill 18b35": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"int-edghill 23a35": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"int-edghill 22b1": {
+"take": "readers",
+"by": "read"
+},
+"cat-edghill 13b30": {
+"score": 0.43,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 7,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"rhetal-forster 1424b15": {
+"score": 0.67,
+"earlier_after": 10,
+"own_before": 0,
+"later_before": 0,
+"line": 15,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"rhetal-forster 1426a15": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 7,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"rhetal-forster 1431b40": {
+"score": 0.42,
+"earlier_after": 0,
+"own_before": 5,
+"later_before": 3,
+"line": 12,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"rhetal-forster 1432a15": {
+"score": 0.58,
+"earlier_after": 0,
+"own_before": 7,
+"later_before": 0,
+"line": 12,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"rhetal-forster 1432a30": {
+"score": 0.29,
+"earlier_after": 4,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"rhetal-forster 1436a30": {
+"score": 0.58,
+"earlier_after": 2,
+"own_before": 5,
+"later_before": 0,
+"line": 12,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"rhetal-forster 1439a15": {
+"score": 0.2,
+"earlier_after": 0,
+"own_before": 2,
+"later_before": 0,
+"line": 10,
+"kind": "R1",
+"take": "readers",
+"by": "measure"
+},
+"rhetal-forster 1439a25": {
+"score": 0.5,
+"earlier_after": 0,
+"own_before": 7,
+"later_before": 2,
+"line": 14,
+"kind": "R1",
+"take": "readers",
+"by": "read"
+},
+"rhetal-forster 1442a20": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 16,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"rhetal-forster 1444b20": {
+"score": 0.14,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"rhetal-forster 1435a1": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"oec-forster 1351b35": {
+"score": 1.4,
+"earlier_after": 7,
+"own_before": 0,
+"later_before": 0,
+"line": 5,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+},
+"mech-forster 848a25": {
+"score": 0.38,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 8,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"mech-forster 849b20": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"mech-forster 851a30": {
+"score": 0.5,
+"earlier_after": 5,
+"own_before": 0,
+"later_before": 0,
+"line": 10,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"phgn-loveday-forster 807a10": {
+"score": 0.4,
+"earlier_after": 4,
+"own_before": 2,
+"later_before": 0,
+"line": 15,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"phgn-loveday-forster 813a10": {
+"score": 0.29,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 7,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"mirab-dowdall 839a25": {
+"score": 0.5,
+"earlier_after": 0,
+"own_before": 2,
+"later_before": 0,
+"line": 4,
+"kind": "run start",
+"take": "readers",
+"by": "read"
+},
+"mirab-dowdall 835a1": {
+"score": 0.07,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 14,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"mxg-loveday-forster 976b30": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 16,
+"line": 7,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"col-loveday-forster 799b20": {
+"score": 0.15,
+"earlier_after": 2,
+"own_before": 0,
+"later_before": 0,
+"line": 13,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"lin-joachim 968a20": {
+"score": 0.21,
+"earlier_after": 0,
+"own_before": 5,
+"later_before": 0,
+"line": 24,
+"kind": "other",
+"take": "readers",
+"by": "read"
+},
+"spir-dobson 484a1": {
+"score": 0.67,
+"earlier_after": 0,
+"own_before": 8,
+"later_before": 1,
+"line": 12,
+"kind": "run start",
+"take": "rule",
+"by": "measure"
+},
+"int-owen 24a1": {
+"take": "readers",
+"by": "read"
+},
+"apr-owen 45b30": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 2,
+"line": 13,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"apr-owen 65b15": {
+"score": 0.3,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 10,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"apo-owen 71a25": {
+"score": 0.19,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 16,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"apo-owen 88b35": {
+"score": 0.25,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 12,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"apo-owen 89b15": {
+"score": 0.6,
+"earlier_after": 0,
+"own_before": 6,
+"later_before": 0,
+"line": 10,
+"kind": "R1",
+"take": "rule",
+"by": "read"
+},
+"apo-bouchier 89b15": {
+"score": 0.05,
+"earlier_after": 1,
+"own_before": 0,
+"later_before": 0,
+"line": 21,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"apo-bouchier 98a5": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 16,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"top-owen 100b30": {
+"score": 0.45,
+"earlier_after": 0,
+"own_before": 5,
+"later_before": 0,
+"line": 11,
+"kind": "other",
+"take": "rule",
+"by": "read"
+},
+"top-owen 131a30": {
+"score": 0.36,
+"earlier_after": 4,
+"own_before": 0,
+"later_before": 1,
+"line": 11,
+"kind": "first own",
+"take": "readers",
+"by": "read"
+},
+"top-owen 143b20": {
+"score": 0.27,
+"earlier_after": 3,
+"own_before": 0,
+"later_before": 0,
+"line": 11,
+"kind": "first own",
+"take": "readers",
+"by": "measure"
+},
+"dm-forster 396b25": {
+"score": 0.0,
+"earlier_after": 0,
+"own_before": 0,
+"later_before": 0,
+"line": 9,
+"kind": "R1",
+"take": "readers",
+"by": "measure"
+},
+"en-rackham 1139a10": {
+"score": 1.83,
+"earlier_after": 12,
+"own_before": 10,
+"later_before": 9,
+"line": 12,
+"kind": "first own",
+"take": "rule",
+"by": "measure"
+}
+}

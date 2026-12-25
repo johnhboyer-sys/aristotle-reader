@@ -1,4 +1,5 @@
 import { parseBekker, type ChapterRef, type ColumnRef } from '@shared/lib/data';
+import { tailChapter } from '@shared/lib/moved-lines';
 
 export function updateTouchVerb(root: ParentNode, phone: boolean) {
   const verb = root.querySelector('#touch-verb');
@@ -48,7 +49,8 @@ export function resolveHomePlace(book: number, cite: string | null, chapters: Re
   if (!owner) return { book, cite: null, chapter: undefined };
   book = owner.book;
   const point = citeKey(cite!);
-  const chapter = [...(chapters[String(book)] || [])].reverse().find(c => {
+  const list = chapters[String(book)] || [];
+  const chapter = tailChapter(list, ref!.column, ref!.line) ?? [...list].reverse().find(c => {
     const start = citeKey(`${c.column}${c.line}`);
     return start !== null && point !== null && start <= point;
   });

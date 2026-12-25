@@ -22,6 +22,12 @@ bekker_range:
 chapters:
   source: grc_tei
   grc_tei: "tlg0086.tlg014.1st1K-grc1.xml"
+  extra:
+    # Openings moved on 2026-12-24 to where the translators and the Berlin edition have them: docs/english-sweep/chapter-breaks/.
+    - { book: 8, n: 3, bekker: "592a29", word: 1 }   # Τῶν δ' ὀρνίθων ὅσοι μὲν; was 592a28
+    - { book: 8, n: 7, bekker: "595b5", word: 3 }   # Οἱ δὲ βόες εἰσὶ μὲν; was 595b4
+    - { book: 8, n: 12, bekker: "596b20", word: 0 }   # Αἱ δὲ πράξεις αὐτῶν ἅπασαι; was 596b19
+    - { book: 8, n: 27, bekker: "605b7", word: 1 }   # Τῶν δ' ἐντόμων τὰ πλεῖστα; was 605b6
 
 english:
   primary:
@@ -29,6 +35,7 @@ english:
     name: "D'Arcy Wentworth Thompson (Oxford, 1910)"
     model: archive
     dir: "ha-thompson"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 9
     chapter_marker: part
     anchors: "ha-thompson/anchors.yaml"

@@ -22,6 +22,7 @@ english:
     name: "E. W. Webster (Oxford, 1923)"
     model: archive
     dir: "mete-webster"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 4
     chapter_marker: part
     anchors: "mete-webster/anchors.yaml"

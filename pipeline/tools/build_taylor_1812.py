@@ -82,6 +82,9 @@ NOTE_RUNS_ON = {"n81": "7"}
 # exactly once in the work's prose. Int n172 (p. 157): "univer-/versals" repeats the syllable
 # across the line break (John, 2026-11-07).
 ERRATA = {"int": [("univerversals", "universals")]}
+# Closing words the site puts at the head of the next Part, where our Greek and the Berlin edition
+# open the chapter. Taylor prints them at the end of the Part before (docs/english-sweep/chapter-breaks/).
+OPENS_NEXT = {"cat": [(9, "What has been said, therefore, of the proposed genera is sufficient[^38].")]}
 
 
 def roman(s: str) -> int:
@@ -335,6 +338,15 @@ def build(work: str, data: Path = DATA) -> tuple[str, dict[str, str]]:
         if len(hits) != 1 or parts[hits[0]].count(printed) != 1:
             raise SystemExit(f"{work}: erratum {printed!r} should occur once, not {len(hits)} parts")
         parts[hits[0]] = parts[hits[0]].replace(printed, meant)
+    for n, words in OPENS_NEXT.get(work, []):
+        i = next(j for j, p in enumerate(parts) if p.startswith(f"Part {n}\n\n"))
+        if not parts[i].endswith(" " + words):
+            raise SystemExit(f"{work}: Part {n} should end {words!r}")
+        parts[i] = parts[i].removesuffix(" " + words)
+        head = f"Part {n + 1}\n\n"
+        if not parts[i + 1].startswith(head):
+            raise SystemExit(f"{work}: no Part {n + 1} after Part {n}")
+        parts[i + 1] = head + words + "\n\n" + parts[i + 1].removeprefix(head)
     page = "<HTML><BODY>\nTranslated by Thomas Taylor\n\n" + "\n\n".join(parts) + "\n</BODY></HTML>\n"
     rendered = {i: note_html(n["lines"], f"{work} n{n['leaf']} note [^{n['mark']}]", keep)
                 for i, n in enumerate(notes)}

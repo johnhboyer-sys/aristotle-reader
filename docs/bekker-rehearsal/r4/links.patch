@@ -1,0 +1,24 @@
+--- a/docs/level-columns/apply/rules.py
++++ b/docs/level-columns/apply/rules.py
+@@ -139,6 +139,21 @@
+     return q, rule
+ 
+ 
++_place = place
++_LC = {}
++def _LL(tokw):                       # the words with a literal or loose link; the rest of wline is what the translator supplied
++    if id(tokw) not in _LC: _LC.clear(); _LC[id(tokw)] = {w for v in tokw.values() for w in v}
++    return _LC[id(tokw)]
++def place(c):
++    import os, json as J
++    q, rule = _place(c); F, tokw, wline, toks, prev = ctx(c); o = {l: i for i, l in enumerate(toks)}; me = o[c["bekker"]]; fr = frac(c)
++    at = [x for x in (q, c["old"], c["new"], fr) if x is not None]; lo = max(0, min(at) - 120); hi = min(len(F.W), max(at) + 200)
++    with open(os.environ["DUMP"], "a", encoding="utf-8") as fh:
++        fh.write(J.dumps(dict(n=c["bekker"], label=c["label"], rule=rule, pos=q, old=c["old"], new=c["new"], frac=fr, flag=list(c.get("flag") or []), lo=lo, words=F.W[lo:hi],
++            rel=[sorted({o[l] - me for l in wline.get(x, ()) if l in o}) for x in range(lo, hi)], stop=[int(bool(F.S[x])) for x in range(lo, hi)], linked=[int(x in _LL(tokw)) for x in range(lo, hi)], brk=[int(bool(F.B[x])) for x in range(lo, hi)], texts=[[l, " ".join(w for g, w in toks[l])] for l in list(toks)[max(0, me - 3):me + 4]], ends=[i for i, (g, w) in enumerate(toks[c["bekker"]]) if g in sentence_ends(WORK(c), toks)], mine=[[w, sorted(tokw.get(g, []))] for g, w in toks[c["bekker"]]]), ensure_ascii=False) + "\n")
++    return q, rule
++
++
+ # ---- cases for every tick
+ MAIN = collect.MAIN      # (work, trans, srcdir, label, genre): Cat, Int Edghill; APr Jenkinson; APo Mure
+ 

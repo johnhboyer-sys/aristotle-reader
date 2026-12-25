@@ -33,6 +33,10 @@ chapters:
   extra:
     - { n: 12, book: 4, bekker: "692b3" }
     - { n: 14, book: 4, bekker: "697b14" }
+    # Openings moved on 2026-12-24 to where the translators and the Berlin edition have them: docs/english-sweep/chapter-breaks/.
+    - { book: 3, n: 3, bekker: "664a13", word: 0 }   # ὑπὸ δὲ τὴν κεφαλὴν ὁ; was 664a12
+    - { book: 3, n: 5, bekker: "667b13", word: 0 }   # Ἑπόμενον δ' ἂν εἴη καὶ; was 667b10
+    - { book: 3, n: 11, bekker: "673b4", word: 0 }   # Πάντα δὲ τὰ σπλάγχνα ἐν; was 673a32
 
 english:
   primary:
@@ -40,6 +44,7 @@ english:
     name: "William Ogle (Oxford, 1912)"
     model: archive
     dir: "pa-ogle"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 4
     chapter_marker: number
     anchors: "pa-ogle/anchors.yaml"   # gloss-aligned Bekker ticks (batch runner, 2026-10-25)

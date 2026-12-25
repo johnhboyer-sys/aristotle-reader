@@ -117,11 +117,11 @@ chapters:
     - { n: 62, bekker: "62a1" }
     - { n: 63, bekker: "63a1" }
     - { n: 64, bekker: "64a1" }
-    - { n: 65, bekker: "65a1" }
-    - { n: 66, bekker: "66a1" }
+    - { n: 65, bekker: "65a1", word: 1 }
+    - { n: 66, bekker: "66a1", word: 2 }
     - { n: 67, bekker: "67a1" }
-    - { n: 68, bekker: "68a1" }
-    - { n: 69, bekker: "69a1" }
+    - { n: 68, bekker: "68a1", word: 2 }
+    - { n: 69, bekker: "69a1", word: 2 }
 
 english:
   primary:
