@@ -84,7 +84,7 @@ def question(n, q):
     fold = lambda t, body, c='': f'<details class="fold {c}" open><summary><h3>{t}</h3></summary>{body}</details>'
     obj = fold('The strongest objections', '<dl class="obj">' + ''.join(f'<div><dt>{E(a)}</dt><dd>{rich(b)}</dd></div>' for a, b in q['objections']) + '</dl>') if q.get('objections') else ''
     return f'''<section class="q" id="q-{q['id']}"><header><span class="num">{n}</span><h2>{E(q['q'], quote=False)}</h2></header>
-<p class="brief">{rich(q['brief'])}</p>{C.FRAME if q.get('frame') else ''}
+<p class="brief">{rich(q['brief'])}</p>{C.FRAME.replace('{{CAT}}', '<ul class="lead">'+passage('CAT')+'</ul>') if q.get('frame') else ''}
 {fold(f"The passages it turns on ({len(q['passages'])})", f"""<ul class="pass">{''.join(map(passage, q['passages']))}</ul>""")}
 <h3>The positions</h3><div class="pos">{pos}</div><p class="note sorting"><b>Whose sorting?</b> {rich(q['sorting'])}</p>{obj}
 <div class="two">{fold('How the exchange went', f'<ol class="ex">{ex}</ol><p><b>Talking past each other.</b> {rich(q["past"])}</p>')}

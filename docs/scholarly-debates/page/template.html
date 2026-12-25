@@ -50,6 +50,7 @@ mark{background:var(--hl);color:inherit;font-weight:700;padding:0 .14em;border-r
 summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary h3{display:inline-block}summary::after{content:"";display:inline-block;width:9px;height:9px;margin:0 0 3px 12px;border:solid var(--red);border-width:0 2px 2px 0;transform:rotate(45deg)}details[open]>summary::after{transform:rotate(225deg);margin-bottom:-2px}
 summary h2{display:inline}
 .pass li{padding:14px 0 16px;border-top:1px solid var(--line)}.pass h4{font-size:16.5px;margin-bottom:7px}.pass p{font-size:16px;line-height:1.5}.pass .grc{font:19px/1.5 var(--greek)}.pass .la{font-style:italic}.pass .note{font-size:15px}
+.lead li{display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;margin:18px 0 20px;padding-left:18px;border-left:3px solid var(--red)}.lead h4,.lead .note{grid-column:1/-1}.lead h4{font-size:16.5px}.lead p{margin:0;font-size:17px;line-height:1.5}.lead .grc{font:19px/1.5 var(--greek)}.lead .note{font-size:15px}
 .pos article{padding:18px 0 22px;border-top:1px solid var(--line)}
 blockquote{margin:14px 0 0;padding-left:16px;border-left:3px solid var(--red)}blockquote p{line-height:1.5}blockquote .orig{color:var(--mid);font-size:15.5px;font-style:italic;margin-top:4px}blockquote .orig[lang=grc]{font:17px/1.5 var(--greek)}cite{display:block;margin-top:5px;font:400 15px/1.4 var(--sans);color:var(--mid)}
 .sorting{padding:14px 0;border-block:1px solid var(--line);max-width:none}
@@ -62,7 +63,7 @@ blockquote{margin:14px 0 0;padding-left:16px;border-left:3px solid var(--red)}bl
 .ask{background:var(--ink);color:var(--bg);border:0;margin:56px 0 0;padding:44px 0 52px}.ask h2{font-size:clamp(30px,5vw,46px)}.ask p{margin-top:12px;font-size:19px}
 @media(max-width:900px){.fig{grid-template-columns:1fr 1fr;gap:0 36px}.pat{display:contents}.pat>*{grid-column:1/-1}.pat .names{order:9;margin-top:22px}.fig figure{margin-top:22px}.ap{grid-template-columns:1fr 1fr}.pos,.two,.bib,.miss{display:block;columns:1}}
 @media(max-width:900px){.cuts{grid-template-columns:1fr;max-width:460px}.cuts h4{min-height:0;margin-top:18px}}
-@media(max-width:640px){.fig,.ap{grid-template-columns:1fr}.fig figure{max-width:400px;margin-inline:auto;width:100%}.ap article{margin-top:0}section{margin-top:44px}summary{border-top:1px solid var(--line);margin-top:20px;display:flex;justify-content:space-between;align-items:center;min-height:52px}summary h3{margin:0}summary::after{flex:none;margin:0 6px 0 12px}.fold+h3{margin-top:26px}section>.fold>summary:has(h2){border:0;margin:0}.q header{gap:14px}.ex li{grid-template-columns:4.4em 1fr}}
+@media(max-width:640px){.lead li{grid-template-columns:1fr}.fig,.ap{grid-template-columns:1fr}.fig figure{max-width:400px;margin-inline:auto;width:100%}.ap article{margin-top:0}section{margin-top:44px}summary{border-top:1px solid var(--line);margin-top:20px;display:flex;justify-content:space-between;align-items:center;min-height:52px}summary h3{margin:0}summary::after{flex:none;margin:0 6px 0 12px}.fold+h3{margin-top:26px}section>.fold>summary:has(h2){border:0;margin:0}.q header{gap:14px}.ex li{grid-template-columns:4.4em 1fr}}
 </style></head><body>
 <div class="wrap">
 <div class="top"><a href="https://aristotle.johnhboyer.com">Aristotle Reader</a><span>Scholarly debates · experiment</span></div>

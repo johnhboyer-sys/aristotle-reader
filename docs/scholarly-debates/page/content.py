@@ -43,7 +43,7 @@ APPROACH_NOTE = 'This grouping is ours, made from the works below, and describes
 R = 'https://aristotle.johnhboyer.com'
 P = {  # passages: (reference, url, original, lang, English, note)
  'IV2': ('Metaphysics Γ.2, 1003a33–34', R+'/Meta/book/4?loc=1003a:33', 'Τὸ δὲ ὂν λέγεται μὲν πολλαχῶς, ἀλλὰ πρὸς ἓν καὶ μίαν τινὰ φύσιν καὶ οὐχ ὁμωνύμως', 'grc', 'There are many senses in which a thing may be said to ‘be’, but all that ‘is’ is related to one central point, one definite kind of thing, and is not said to ‘be’ by a mere ambiguity.', 'tr. Ross. “Mere” is Ross’s word; the Greek says only “not homonymously”.'),
- 'CAT': ('Categories 1, 1a1–2', R+'/Cat/book/1?loc=1a:1', 'Ὁμώνυμα λέγεται ὧν ὄνομα μόνον κοινόν, ὁ δὲ κατὰ τοὔνομα λόγος τῆς οὐσίας ἕτερος', 'grc', 'Things are said to be named ‘equivocally’ when, though they have a common name, the definition corresponding with the name differs for each.', 'tr. Edghill. Is “differs” wholly, or at all?'),
+ 'CAT': ('Categories 1, 1a1–8', R+'/Cat/book/1?loc=1a:1', 'Ὁμώνυμα λέγεται ὧν ὄνομα μόνον κοινόν, ὁ δὲ κατὰ τοὔνομα λόγος τῆς οὐσίας ἕτερος, οἷον ζῷον ὅ τε ἄνθρωπος καὶ τὸ γεγραμμένον … συνώνυμα δὲ λέγεται ὧν τό τε ὄνομα κοινὸν καὶ ὁ κατὰ τοὔνομα λόγος τῆς οὐσίας ὁ αὐτός, οἷον ζῷον ὅ τε ἄνθρωπος καὶ ὁ βοῦς', 'grc', 'Things are said to be named ‘equivocally’ when, though they have a common name, the definition corresponding with the name differs for each. Thus, a real man and a figure in a picture can both lay claim to the name ‘animal’ … On the other hand, things are said to be named ‘univocally’ which have both the name and the definition answering to the name in common. A man and an ox are both ‘animal’', 'tr. Edghill. Scholars dispute whether “differs” (ἕτερος) means wholly different, or not entirely the same.'),
  'VII4': ('Metaphysics Ζ.4, 1030b2–3', R+'/Meta/book/7?loc=1030b:2', 'οὐδὲ γὰρ ἰατρικὸν σῶμα καὶ ἔργον καὶ σκεῦος λέγεται οὔτε ὁμωνύμως οὔτε καθ’ ἓν ἀλλὰ πρὸς ἕν', 'grc', 'for a patient and an operation and an instrument are called medical neither by an ambiguity nor with a single meaning, but with reference to a common end.', 'tr. Ross'),
  'EE': ('Eudemian Ethics I.8, 1217b33–35', R+'/EE/book/1?loc=1217b:33', 'ὥσπερ οὖν οὐδὲ τὸ ὂν ἕν τί ἐστι περὶ τὰ εἰρημένα, οὕτως οὐδὲ τὸ ἀγαθόν, οὐδὲ ἐπιστήμη ἐστὶ μία οὔτε τοῦ ὄντος οὔτε τοῦ ἀγαθοῦ', 'grc', 'As then being is not one in all that we have just mentioned, so neither is good; nor is there one science either of being or of the good', 'tr. Solomon'),
  'IV2b': ('Metaphysics Γ.2, 1003b12–15', R+'/Meta/book/4?loc=1003b:12', 'οὐ γὰρ μόνον τῶν καθ’ ἓν λεγομένων ἐπιστήμης ἐστὶ θεωρῆσαι μιᾶς ἀλλὰ καὶ τῶν πρὸς μίαν λεγομένων φύσιν', 'grc', 'For not only in the case of things which have one common notion does the investigation belong to one science, but also in the case of things which are related to one common nature', 'tr. Ross'),
@@ -63,7 +63,7 @@ P = {  # passages: (reference, url, original, lang, English, note)
 
 # the words each passage turns on, marked in the original and in the English
 MARK = {
- 'IV2': ('πρὸς ἓν', 'related to one central point'), 'CAT': ('Ὁμώνυμα', '‘equivocally’'), 'VII4': ('πρὸς ἕν', 'with reference to a common end'),
+ 'IV2': ('πρὸς ἓν', 'related to one central point'), 'CAT': ('Ὁμώνυμα', '‘equivocally’', 'συνώνυμα', '‘univocally’'), 'VII4': ('πρὸς ἕν', 'with reference to a common end'),
  'EE': ('ἐπιστήμη ἐστὶ μία', 'one science'), 'IV2b': ('πρὸς μίαν λεγομένων φύσιν', 'related to one common nature'),
  'MED': ('medius est inter puram aequivocationem et simplicem univocationem', 'a mean between pure equivocation and simple univocity'),
  'EN': ('πρὸς ἓν', 'contributing to one good', 'κατ’ ἀναλογίαν', 'by analogy'), 'V6': ('κατ’ ἀναλογίαν', 'by analogy'), 'XIV6': ('τῷ ἀνάλογον', 'by analogy'),
@@ -74,8 +74,10 @@ MARK = {
 
 # where pros hen falls, drawn as three ways of dividing the things that share a name (static HTML; set before the positions of question 1)
 FRAME = """<div class="frame"><h3>Is pros hen equivocal?</h3>
-<p>Things that share a name are of two plain kinds. <b>Univocal</b> things (synonyms) share the definition too: a human being and an ox are both animals. <b>Equivocal</b> things (homonyms) do not. Some are equivocal by mere chance, like Alexander son of Priam and Alexander the Great.</p>
-<p>Healthy food and a healthy body fit neither plain kind. Aristotle says in Γ.2 only what they are not: “not homonymously”. In Ζ.4 he adds that they are not said by one definition either. Does he exclude all equivocation, or only the chance kind? There are three answers, and the first two were already rivals in antiquity.</p>
+<p>The Categories opens by dividing things that share a name into two kinds: <b>equivocal</b> (homonymous) and <b>univocal</b> (synonymous).</p>
+{{CAT}}
+<p>Some things are equivocal by mere chance, like a baseball bat and a vampire bat, or the bank of a river and a bank for money. Aristotle’s own example is the Greek word <i>kleis</i>, which names both a collarbone and a door key (<a href="https://aristotle.johnhboyer.com/EN/book/5?loc=1129a:29">Ethics V.1</a>).</p>
+<p>Healthy food and a healthy body do not clearly belong to either kind. Aristotle says in Γ.2 only what they are not: “not homonymously”. In Ζ.4 he adds that they are not said by one definition either. Does he exclude all equivocation, or only the chance kind? There are three answers, and the first two were already rivals in antiquity.</p>
 <ol class="cuts">
 <li><h4>A kind of equivocal, not by chance</h4><div class="cut"><span>Univocal</span><div class="in"><b>Equivocal</b><span class="ph">pros hen</span><span>by chance</span></div></div></li>
 <li><h4>Between the two</h4><div class="cut three"><span>Univocal</span><span class="ph">pros hen</span><span>Equivocal</span></div></li>
@@ -86,7 +88,7 @@ QUESTIONS = [
  dict(id='one', short='Pros hen', q='What does pros hen amount to?',
   brief='Many things are called healthy, and many are said to be, in each case by relation to one primary instance. Is that a kind of equivocation, or something between equivocal and univocal? Do the secondary instances depend on the primary one in definition, by a causal relation, or in being? And does being really fit the pattern?',
   frame=True,
-  passages=['IV2', 'CAT', 'VII4', 'MED'],
+  passages=['IV2', 'VII4', 'MED'],
   sorting='The first three positions follow [[tolkiehn2019|Tolkiehn]] (pp. 46–50), who sorts by where each author puts pros hen among the homonymous and the synonymous. Tolkiehn places Alexander, Hintikka, Owen, Owens, Hamlyn, Irwin, Matthews, Shields, Ward, and Brakas. We placed the rest. The last two positions are ours.',
   positions=[
    ('It is equivocal, but not by chance.', ['porphyry300', 'boethius510', 'philoponus520', 'brentano1862', 'owens1951', 'leszl1970', 'hamlyn1977', 'aubenque1981', 'irwin1981', 'shields1999', 'ward2008', 'berti2022', 'zingano2025'], 'Things are equivocal when they share a name and not one whole definition. Healthy things meet that test. So “not homonymously” in Γ.2 must mean “not by mere chance”. The old commentators call such cases equivocal “from thought” or “by design”. Modern names are “linked”, “core-dependent”, and “attenuated” homonymy. The last is Zingano’s, who adds in a new [[zingano2025book|book]] (known here only through the author’s presentation) that pros hen is just one of several such links.',
