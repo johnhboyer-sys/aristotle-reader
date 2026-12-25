@@ -13,6 +13,7 @@ work, are in `notes/part-a.md` to `part-d.md` (the section called "Wanted").
 | 5 | T. H. Irwin | Homonymy in Aristotle | Review of Metaphysics 34.3 (1981), 523–544 | 524–538, esp. 531–532 | Settles two conflicting reports |
 | 6 | G. E. L. Owen | Logic and Metaphysics in Some Earlier Works of Aristotle | in Düring and Owen, Aristotle and Plato in the Mid-Fourth Century, 1960, 163–190; repr. Articles on Aristotle 3 (1979); Logic, Science and Dialectic (1986), 180–199 | 166–169, 179–188 | Starting point, now mostly through critics |
 | 7 | Ralph McInerny | Aquinas and Analogy | CUA Press, 1996 | 3–29, 30–48 "Analogy in Aristotle", 152–164 | The case that only the name differs |
+| 7a | Yves R. Simon | On Order in Analogical Sets | The New Scholasticism 34.1 (1960), 1–42; repr. Philosopher at Work, ed. A. O. Simon (Rowman and Littlefield, 1999), 135–171 | all | John's choice to stand for one Thomist approach (proper proportionality). The page can't yet say what it argues |
 | 8 | Joshua P. Hochschild | Proportionality and Divine Naming: Did St. Thomas Change His Mind about Analogy? | The Thomist 77.4 (2013), 531–558. Browser | all | The case for no change |
 | 9 | Joshua P. Hochschild | Aquinas's Two Concepts of Analogy and a Complex Semantics for Naming the Simple God | The Thomist 83.2 (2019), 155–184. Browser | all | What Aquinas had from Aristotle |
 | 10 | Pierre Aubenque | Le problème de l'être chez Aristote | Paris: PUF, 1962 | 190–206 | The full case against an analogy of being |

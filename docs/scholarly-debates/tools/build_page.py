@@ -22,7 +22,7 @@ for f in sorted(REC.glob('*/works/*.json')):
 REREAD = {w['id'] for f in (REC.parent/'blind').glob('*/works.json') for w in json.loads(f.read_text())}
 
 def die(*a): sys.exit('STOP ' + ' '.join(map(str, a)))
-SURNAME = {'artola1964': 'Artola', 'cajetan1498': 'Cajetan', 'delibera1989': 'de Libera', 'muralt1963': 'de Muralt', 'muralt1966': 'de Muralt', 'vanleeuwen1936': 'van Leeuwen', 'chapa2020': 'Chapa Montes', 'menndraft': 'Menn', 'munoz2023': 'Muñoz', 'owens1951': 'J. Owens', 'guyomarch2022': 'Guyomarc’h', 'mansion1980': 'S. Mansion'}
+SURNAME = {'artola1964': 'Artola', 'cajetan1498': 'Cajetan', 'delibera1989': 'de Libera', 'muralt1963': 'de Muralt', 'muralt1966': 'de Muralt', 'vanleeuwen1936': 'van Leeuwen', 'simon1960': 'Simon', 'chapa2020': 'Chapa Montes', 'menndraft': 'Menn', 'munoz2023': 'Muñoz', 'owens1951': 'J. Owens', 'guyomarch2022': 'Guyomarc’h', 'mansion1980': 'S. Mansion'}
 def surname(i):
     if i in SURNAME: return SURNAME[i]
     a = W[i]['author']; a = a.split(',')[0] if ',' in a else a.split()[-1]
@@ -71,7 +71,11 @@ def passage(k):
     if not find(orig, [gk], 1): die('passage not found', k)
     if ens and not any(find(eng, [t], 1) for t in ens): die('English not found', k)
     done['passages'] += 1
-    return f'<li><h4><a href="{E(url)}">{E(ref)}</a></h4><p class="{lang}" lang="{lang}">{E(orig)}</p><p>{E(eng, quote=False)}</p><p class="note">{E(note, quote=False)}</p></li>'
+    ho, he = E(orig), E(eng, quote=False)
+    for a, z in zip(C.MARK[k][::2], C.MARK[k][1::2]):
+        if a not in orig or z not in eng: die('nothing to mark', k, a, z)
+        ho, he = ho.replace(E(a), f'<mark>{E(a)}</mark>'), he.replace(E(z, quote=False), f'<mark>{E(z, quote=False)}</mark>')
+    return f'<li><h4><a href="{E(url)}">{E(ref)}</a></h4><p class="{lang}" lang="{lang}">{ho}</p><p>{he}</p><p class="note">{E(note, quote=False)}</p></li>'
 
 def question(n, q):
     pos = ''.join(f'<article><h4>{E(h, quote=False)}</h4><ul class="who">{"".join(map(chip, ids))}</ul><p>{rich(t)}</p>{"".join(map(quote, qs))}</article>' for h, ids, t, qs in q['positions'])
@@ -104,7 +108,12 @@ from figures import FIGS
 for i in C.BIB:
     if i not in W: die('bibliography without a record', i)
 qs = ''.join(question(n, q) for n, q in enumerate(C.QUESTIONS, 1))
-ap = ''.join(f'<article><h3>{E(n)}</h3><p>{E(d, quote=False)}</p><ul class="who">{"".join(map(chip, ids))}</ul><p class="note">Reads first: {E(first, quote=False)}</p></article>' for n, d, ids, first in C.APPROACHES)
+card = lambda n, d, ids, first: f'<article><h4>{E(n, quote=False)}</h4><p>{rich(d)}</p><ul class="who">{"".join(map(chip, ids))}</ul><p class="note">Reads first: {E(first, quote=False)}</p></article>'
+ap = ''
+for g, line, cards in C.APPROACHES:
+    ap += f'<div class="grp"><h3>{E(g)}</h3><p>{E(line, quote=False)}</p></div>'
+    for kind in dict.fromkeys(c[0] for c in cards):
+        ap += (f'<h4 class="kind">{E(kind)}</h4>' if kind else '') + '<div class="ap">' + ''.join(card(*c[1:]) for c in cards if c[0] == kind) + '</div>'
 note, reads = rich(C.APPROACH_NOTE), rich(C.READS)
 key = lambda i: unicodedata.normalize('NFKD', re.sub(r'^(J\. |S\. |de |van )', '', surname(i))).encode('ascii', 'ignore').decode().lower() + str(W[i]['year'])
 T = (here.parent/'page'/'template.html').read_text()
@@ -117,6 +126,11 @@ for k, v in (rep | FIGS).items():
     if '{{'+k+'}}' not in T: die('template lacks', k)
     T = T.replace('{{'+k+'}}', v)
 if '{{' in T: die('unfilled', re.search(r'\{\{.*?\}\}', T)[0])
+def italics(t):
+    """Transliterated Greek in italics, everywhere the reader sees text."""
+    head, body = t.split('<body>', 1)
+    return head + '<body>' + ''.join(x if x.startswith('<') else re.sub(r'\b(pros hen|analogia entis|analogia)\b', r'<i>\1</i>', x, flags=re.I) for x in re.split(r'(<script.*?</script>|<i>.*?</i>|<[^>]*>)', body, flags=re.S))
+T = italics(T)
 for i in set(C.BIB) - used: print('in the bibliography but not cited:', i)
 if not done['quotes'] or not done['passages']: die('nothing was checked')
 OUT.write_text(T); OUT.with_name('excerpts.json').write_text(json.dumps(USED, ensure_ascii=False, indent=1)+'\n'); print(done, len(C.BIB), 'works', rep['COUNTS'], len(T)//1000, 'KB')

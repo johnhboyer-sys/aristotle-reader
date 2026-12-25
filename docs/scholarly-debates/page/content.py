@@ -6,21 +6,33 @@ def Q(r, w, i, text=None, tr=None, kind='positions', cite=None, pre=''): return 
 TITLE = 'Said in many ways'
 STAND = 'A guide to the scholarly debates over being, pros hen, and analogy, from Aristotle through Aquinas and Cajetan to now.'
 
-APPROACHES = [
- ('Focal meaning', 'One sense is primary, and its definition turns up inside the definitions of the others. For Owen this is not homonymy but a third thing.',
-  ['owen1960', 'ferejohn1980', 'robert2021', 'tolkiehn2019'], 'Metaphysics Γ.2; Eudemian Ethics I.8'),
- ('Linked homonymy', 'Homonyms need only fail to share one whole definition, so linked cases count too. The question is about things and what they are, not senses of a word.',
-  ['irwin1981', 'shields1999', 'ward2008', 'zingano2025'], 'Categories 1; Metaphysics Γ.2'),
- ('Analogy means proportion', 'Aristotle’s own word is A is to B as C is to D. To call pros hen “analogy” is a later habit, and it changed the doctrine.',
-  ['aubenque1966', 'courtine2005', 'delibera1989', 'berti2022', 'edwards2016'], 'Ethics I.6; Metaphysics Δ.6, Λ.4–5'),
- ('Both are Aristotle’s analogy', 'Proportion and pros hen are two forms of one thing, analogy, and being has both.',
-  ['brentano1862', 'muralt1963', 'wood2013'], 'Metaphysics Γ.2, Δ.6, Λ'),
- ('Analogy as order to a first', 'For Aquinas analogy is chiefly order to a first. McInerny and Rocca find this in Aristotle’s pros hen, under another name. Montagnes and Fabro say Aquinas had to add Plato’s participation. They divide too over whether it concerns names or being.',
-  ['mcinerny1996', 'montagnes1963', 'fabro1960', 'rocca1993', 'contat2017'], 'Metaphysics Γ.2; Contra Gentiles I.34; Summa I q.13 a.5'),
- ('Analogy as proportionality', 'Proportionality is the basic or the only true analogy. Cajetan argues this from Aristotle’s Greek, and because it alone names something found within each thing. Others argue it from Aquinas, or from being itself.',
-  ['cajetan1498', 'penido1931', 'vanleeuwen1936', 'long2011', 'hochschild2013'], 'Ethics I.6; De veritate q.2 a.11'),
+APPROACHES = [  # (group, one line on it, [(kind, name, what it holds, who, what it reads first)])
+ ('To pros hen', 'How are the many things called healthy, or said to be, tied to one?', [
+  ('', 'Focal meaning', 'One sense is primary, and its definition turns up inside the definitions of the others. For Owen this is not homonymy but a third thing.',
+   ['owen1960', 'ferejohn1980', 'robert2021'], 'Metaphysics Γ.2; Eudemian Ethics I.8'),
+  ('', 'Linked homonymy', 'Homonyms need only fail to share one whole definition, so linked cases count too. The question is about things and what they are, not senses of a word.',
+   ['irwin1981', 'shields1999', 'ward2008', 'zingano2025'], 'Categories 1; Metaphysics Γ.2'),
+  ('', 'Many-sensed, not homonymous', 'Aristotle normally means chance homonymy by the word. Being “said in many ways” is wider, and pros hen is one way of it, held together by definition alone.',
+   ['tolkiehn2019'], 'Metaphysics Γ.2, Ζ.4; Topics I.15'),
+ ]),
+ ('To analogy in general', 'Three things have been called analogy: proportion, attribution, and metaphor. Which of them is analogy, and which reaches being?', [
+  ('Proportion', 'Analogy means proportion, and only that', 'Aristotle’s own word is A is to B as C is to D. To call pros hen “analogy” is a later habit, and it changed the doctrine.',
+   ['aubenque1966', 'courtine2005', 'delibera1989', 'berti2022', 'edwards2016'], 'Ethics I.6; Metaphysics Δ.6, Λ.4–5'),
+  ('Proportion', 'Proper proportionality', 'The Thomist line from Cajetan. Proportionality is the basic or the only true analogy, because it alone names something found within each thing. [[simon1960|Yves Simon]] stands for it here: [[cuddy2024|Cuddy]] (n. 68) names Simon’s article among “the best contemporary presentations” of it.',
+   ['cajetan1498', 'simon1960', 'penido1931', 'vanleeuwen1936', 'long2011', 'hochschild2013'], 'Ethics I.6; De veritate q.2 a.11'),
+  ('Attribution', 'Order to a first', 'For Aquinas analogy is chiefly order to a first. McInerny and Rocca find this in Aristotle’s pros hen, under another name. Montagnes and Fabro say Aquinas had to add Plato’s participation. They divide too over whether it concerns names or being.',
+   ['mcinerny1996', 'montagnes1963', 'fabro1960', 'rocca1993', 'contat2017'], 'Metaphysics Γ.2; Contra Gentiles I.34; Summa I q.13 a.5'),
+  ('Attribution', 'Attribution beside proportion', 'Proportion and pros hen are two forms of one thing, analogy, and being has both.',
+   ['brentano1862', 'muralt1963', 'wood2013'], 'Metaphysics Γ.2, Δ.6, Λ'),
+  ('Metaphor', 'Metaphor is improper proportion', 'Aristotle lists metaphor “by analogy”: a cup is to Dionysus as a shield is to Ares, so the cup is Dionysus’s shield. Cajetan (p. 26) sets it beside proper proportionality. A meadow “smiles”, but the word’s one meaning is realized only in a face.',
+   ['cajetan1498', 'vanleeuwen1936'], 'Poetics 21, 1457b16–33; Summa I q.13 a.6'),
+  ('Metaphor', 'All proportionality is metaphor', 'Suárez’s objection to Cajetan’s line, as van Leeuwen reports it (p. 316): every analogy of proportionality has something of metaphor in it, and being is not said by metaphor. Van Leeuwen replies (p. 317) that in proper proportionality the perfection is truly in both.',
+   ['vanleeuwen1936', 'klubertanz1960'], 'Suárez, Disputationes metaphysicae 28'),
+  ('Metaphor', 'Metaphor is not one more sense', 'A word can come to have several proper uses, as “light” has. A metaphor goes against proper use. Klein finds this distinction in Aquinas, and no room for it in Ockham or Burley.',
+   ['klein2023'], 'Summa I q.13 a.6 and q.67 a.1'),
+ ]),
 ]
-APPROACH_NOTE = 'This grouping is ours, made from the works below, and describes readings, not people. Authors cross it: [[owens1951|Joseph Owens]] keeps the name analogy away from pros hen, as Aubenque does, yet makes being lead up to God, as Aubenque does not. [[berti2022|Berti]] and [[edwards2016|Edwards]] hold to proportion and still find it among the categories. [[menndraft|Menn]] thinks pros hen has a much smaller job than most of these readings give it. [[klubertanz1960|Klubertanz]] finds several kinds of analogy in Aquinas and no single theory.'
+APPROACH_NOTE = 'This grouping is ours, made from the works below, and describes readings, not people. Cajetan would strike attribution and metaphor from true analogy; McInerny would strike the division itself. Authors cross it: [[owens1951|Joseph Owens]] keeps the name analogy away from pros hen, as Aubenque does, yet makes being lead up to God, as Aubenque does not. [[berti2022|Berti]] and [[edwards2016|Edwards]] hold to proportion and still find it among the categories. [[menndraft|Menn]] thinks pros hen has a much smaller job than most of these readings give it. [[klubertanz1960|Klubertanz]] finds several kinds of analogy in Aquinas and no single theory.'
 
 R = 'https://aristotle.johnhboyer.com'
 P = {  # passages: (reference, url, original, lang, English, note)
@@ -40,6 +52,16 @@ P = {  # passages: (reference, url, original, lang, English, note)
  'DV': ('Aquinas, De veritate q.2 a.11', 'https://www.corpusthomisticum.org/qdv02.html', 'Prima ergo convenientia est proportionis, secunda autem proportionalitatis … impossibile est aliquid per hunc modum analogiae dici de Deo et creatura … Sed in alio modo analogiae nulla determinata habitudo attenditur', 'la', 'The first agreement, then, is of proportion, the second of proportionality … Nothing can be said of God and a creature by this [first] kind of analogy … But in the other kind of analogy no determinate relation is involved.', 'our translation', 'qdv02'),
  'ST': ('Aquinas, Summa theologiae I q.13 a.5', 'https://www.corpusthomisticum.org/sth1003.html', 'huiusmodi nomina dicuntur de Deo et creaturis secundum analogiam, idest proportionem. … vel quia multa habent proportionem ad unum … vel ex eo quod unum habet proportionem ad alterum … Et hoc modo aliqua dicuntur de Deo et creaturis analogice', 'la', 'Such names are said of God and creatures by analogy, that is, proportion: … either because many have a proportion to one … or because one has a proportion to another … And in this [second] way some things are said of God and creatures analogically.', 'our translation. No proportionality here: is that a change of mind, or a different question?', 'sth1003'),
  'INI': ('Aquinas on Ethics I.6 (In I Ethic. l.7 n.14)', 'https://www.corpusthomisticum.org/ctc0104.html', 'Vel etiam dicuntur omnia bona magis secundum analogiam, id est proportionem eandem … Ideo autem hunc tertium modum praefert, quia accipitur secundum bonitatem inhaerentem rebus', 'la', 'Or again all goods are so called rather by analogy, that is, by the same proportion … He prefers this third way because it is taken from the goodness that is in the things themselves.', 'our translation. “He” is Aristotle.', 'ctc0104'),
+}
+
+# the words each passage turns on, marked in the original and in the English
+MARK = {
+ 'IV2': ('πρὸς ἓν', 'related to one central point'), 'CAT': ('Ὁμώνυμα', '‘equivocally’'), 'VII4': ('πρὸς ἕν', 'with reference to a common end'),
+ 'EE': ('ἐπιστήμη ἐστὶ μία', 'one science'), 'IV2b': ('πρὸς μίαν λεγομένων φύσιν', 'related to one common nature'),
+ 'EN': ('πρὸς ἓν', 'contributing to one good', 'κατ’ ἀναλογίαν', 'by analogy'), 'V6': ('κατ’ ἀναλογίαν', 'by analogy'), 'XIV6': ('τῷ ἀνάλογον', 'by analogy'),
+ 'IX6': ('τῷ ἀνάλογον', 'by analogy'), 'XII5': ('τὸ ἀνάλογον', 'analogous'), 'INV': ('Proportione vero vel analogia', 'by proportion or analogy', 'habitudines ad unum', 'relations to one'),
+ 'INIV': ('analogice', 'analogically'), 'SENT': ('secundum analogiam', 'by analogy'), 'DV': ('proportionalitatis', 'proportionality'),
+ 'ST': ('secundum analogiam, idest proportionem', 'by analogy, that is, proportion'), 'INI': ('secundum analogiam', 'by analogy'),
 }
 
 QUESTIONS = [
@@ -147,7 +169,7 @@ QUESTIONS = [
    ('Against “not trying to report him”', '[[munoz2023|Muñoz]] (p. 46) notes that Cajetan cites the Sentences text expressly.'),
    ('Against Cajetan as a guide to Aquinas', 'Cajetan matches the third kind in the Sentences text to the proportionality of De veritate. Klubertanz (p. 10) and Rocca (p. 651 n. 41), after Ramírez, say the two texts do not match. [[dewan2007|Dewan]], as reported, answers that the Sentences text does favour Cajetan over McInerny.'),
   ],
-  exchange=[('1498', '[[cajetan1498|Cajetan]]: of three kinds, only proportionality is analogy.'), ('1931', '[[penido1931|Penido]] restates Cajetan for modern theology.'), ('1960', '[[klubertanz1960|Klubertanz]] tests him against every text. [[fabro1960|Fabro]] makes order to a first the ground, and proportion its result.'), ('1961', '[[mcinerny1961|McInerny]] rejects the division: it mixes logic with metaphysics.'), ('1963', '[[montagnes1963|Montagnes]] gives the history in three phases; [[artola1964|Artola]] replies.'), ('2001', '[[hochschild2001|Hochschild]] defends Cajetan’s logic against McInerny, and in [[hochschild2013|2013]] denies the change of mind.')],
+  exchange=[('1498', '[[cajetan1498|Cajetan]]: of three kinds, only proportionality is analogy.'), ('1931', '[[penido1931|Penido]] restates Cajetan for modern theology.'), ('1960', '[[klubertanz1960|Klubertanz]] tests him against every text. [[fabro1960|Fabro]] makes order to a first the ground, and proportion its result. [[simon1960|Simon]] speaks for Cajetan’s side.'), ('1961', '[[mcinerny1961|McInerny]] rejects the division: it mixes logic with metaphysics.'), ('1963', '[[montagnes1963|Montagnes]] gives the history in three phases; [[artola1964|Artola]] replies.'), ('2001', '[[hochschild2001|Hochschild]] defends Cajetan’s logic against McInerny, and in [[hochschild2013|2013]] denies the change of mind.')],
   past='“Attribution is extrinsic” is for Cajetan a rule about a name so used (p. 18): he grants that creatures have being and goodness in themselves. Critics often answer it as a claim about creatures.',
   open=['Which comes first, order or proportion? [[fabro1960|Fabro]] and Contat say order, Hochschild and Penido proportion. This is a clean disagreement.', 'Why did Aquinas leave proportionality? Klubertanz (p. 94) says the texts do not tell us, and suggests (p. 97) that a deeper idea of participation made it needless.', 'Is analogy about names, concepts, judgements, or being? Rocca (p. 653) says judgement, and grants that Aquinas nowhere says so.']),
 ]
@@ -203,6 +225,9 @@ BIB = {
 'rocca2004': 'The fuller study, with a chapter “Analogy in Aristotle” (pp. 77–92) that we could not open.',
 'shields1999': 'Homonymy as a method across Aristotle’s philosophy; the causal account; the denial that being is homonymous.',
 'shields2008': 'The author’s own short, free statement, in the Stanford Encyclopedia. It does not repeat the claim that being has one sense.',
+'simon1960': 'A leading modern presentation of proper proportionality in Cajetan’s line. Reprinted in Philosopher at Work (1999), 135–171. Not opened, so its argument is not described here.',
+'cuddy2024': 'Survey of the Thomist tradition on analogy, on the web. The source here for where Simon stands.',
+'klein2023': 'Keeps metaphor apart from words with several proper uses, in Aquinas, Ockham, and Burley.',
 'tolkiehn2019': 'The fullest survey of the English-language debate among the works opened, with a position of its own. Open.',
 'trendelenburg1846': 'Finds a unity of proportion between the categories.',
 'vanleeuwen1936': 'Defends proportionality and warns against the word’s mathematical past.',
@@ -223,14 +248,15 @@ MISSING = [
  ('T. H. Irwin, “Homonymy in Aristotle”', 'Review of Metaphysics 34 (1981), 523–544', 'pp. 524–538', 'settles two conflicting reports'),
  ('G. E. L. Owen, “Logic and Metaphysics in Some Earlier Works of Aristotle”', 'in Aristotle and Plato in the Mid-Fourth Century, 1960, 163–190', 'pp. 166–169, 179–188', 'the starting point, here mostly through critics'),
  ('Ralph McInerny, Aquinas and Analogy', 'Catholic University of America Press, 1996', 'pp. 3–48', '“Where Cajetan Went Wrong” and “Analogy in Aristotle”'),
+ ('Yves R. Simon, “On Order in Analogical Sets”', 'The New Scholasticism 34 (1960), 1–42; repr. in Philosopher at Work, 1999, 135–171', 'all', 'stands on this page for the approach by proper proportionality, but not yet in its own words'),
  ('Joshua Hochschild, “Proportionality and Divine Naming” and “Aquinas’s Two Concepts of Analogy”', 'The Thomist 77 (2013), 531–558; 83 (2019), 155–184', 'all', 'the case for no change of mind'),
  ('Pierre Aubenque, Le problème de l’être chez Aristote', 'Paris, 1962', 'pp. 190–206', 'the full argument against an analogy of being'),
  ('Bernard Montagnes, La doctrine de l’analogie de l’être d’après saint Thomas d’Aquin', 'Louvain, 1963', 'pp. 7–10, 65–93, 150–158', 'the three phases, and what Aquinas took from Aristotle'),
 ]
 CHECK = [
- 'We opened 72 works, whole or in part, and know 52 more only through others or from an abstract. This page uses the ones in the bibliography. Each is marked “read”, “read in part”, “abstract”, or “secondhand”.',
+ 'We opened 74 works, whole or in part, and know 53 more only through others or from an abstract. This page uses the ones in the bibliography. Each is marked “read”, “read in part”, “abstract”, or “secondhand”.',
  'A script checked every quotation against the page it was read from. For secondhand works the quotation was checked in the reporter’s text.',
- 'Second readers, who had not seen the first readers’ notes, reread 30 of the 72 and answered 119 questions about what they hold. The two readings agreed on 117 and in part on the other 2. They gave the same or a near label (agrees, corrects, and so on) to 95 of 102 citations. The questions came from the first readers’ notes, and that makes agreement easier.',
+ 'Second readers, who had not seen the first readers’ notes, reread 30 of the 74 and answered 119 questions about what they hold. The two readings agreed on 117 and in part on the other 2. They gave the same or a near label (agrees, corrects, and so on) to 95 of 102 citations. The questions came from the first readers’ notes, and that makes agreement easier.',
  'Another checker went through the page’s own sentences, about 150 of them, and found 16 to correct. They were corrected.',
  'Every reader and checker, and the judge between them, was Claude. No other AI and no scholar has checked this page.',
  'Translations without a name are ours.',

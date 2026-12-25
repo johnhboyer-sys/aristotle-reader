@@ -4,6 +4,7 @@ BIBTITLE = {
  'mansion1980': 'Review of Joseph Owens, The Doctrine of Being in the Aristotelian “Metaphysics”, 3rd ed.',
 }
 BIBWHERE = {
+ 'klein2023': 'In Metaphysics Through Semantics, ed. J. P. Hochschild and others (Springer), 133–152', 'cuddy2024': 'To Be a Thomist, athomist.com',
  'mcinerny1961': 'The Hague: Martinus Nijhoff', 'shields1999': 'Oxford University Press', 'penido1931': 'Paris: Vrin', 'courtine2005': 'Paris: Vrin', 'owens1951': 'Toronto: Pontifical Institute of Mediaeval Studies', 'klubertanz1960': 'Chicago: Loyola University Press',
  'cajetan1498': 'Pittsburgh: Duquesne University Press, 1953',
  'dewan2007': 'In Laudemus viros gloriosos, ed. R. E. Houser (University of Notre Dame Press), 132–145; repr. in Dewan, Form and Being, 81–95',
@@ -24,6 +25,7 @@ BIBWHERE = {
  'menndraft': 'Draft on the author’s page, Humboldt-Universität zu Berlin',
 }
 VIA = {
+ 'simon1960': 'Cuddy and Muñoz',
  'courtine2005': 'Jaran’s review, Salis, and Berti', 'dewan2007': 'Ashworth and D’Ettore, and Muñoz', 'fabro1960': 'Contat',
  'ferejohn1980': 'Tolkiehn, Robert, and the article’s opening lines', 'frede1987': 'Robert and Menn', 'grenet1970': 'Salis and Aubenque',
  'hochschild2013': 'Ashworth and D’Ettore', 'irwin1981': 'Chapa Montes, Tolkiehn, Zingano, and others', 'long2011': 'the publisher’s description',
