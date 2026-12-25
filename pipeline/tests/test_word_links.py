@@ -171,6 +171,16 @@ def test_a_word_cut_in_two_and_whole_again_keeps_its_links():
     assert (report["kept"], report["rejoined"], report["dropped"]) == (6, 0, 2)
 
 
+def test_halves_that_lost_a_hyphen_between_them_are_rejoined():
+    # Ostwald VII.4, 1148a10: "suchand 10-such" is "such-and-such" again, its margin number moved out.
+    line_up = {0: 0, 3: 2}
+    wl._rejoin(line_up, [wl.word_hash(w) for w in ("to", "suchand", "-such", "eg")], ["to", "such-and-such", "eg"])
+    assert line_up == {0: 0, 1: 1, 2: 1, 3: 2}
+    other = {0: 0, 3: 2}
+    wl._rejoin(other, [wl.word_hash(w) for w in ("to", "suchand", "-such", "eg")], ["to", "so-and-such", "eg"])
+    assert other == {0: 0, 3: 2}
+
+
 def test_a_corrected_sigma_keeps_its_link():
     b = book([[("1", "Every art[^1.1] or craft,")], [("1", " and action.")]], [["Πᾶσα", "τέχνη"], ["καὶ", "πρᾶξισ"]])
     assert convert(b)[0]["groups"][0]["units"][3][0] == [["1094b1", 1, "πρᾶξισ"]]

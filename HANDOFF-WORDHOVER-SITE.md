@@ -187,6 +187,12 @@ Chromium, 4,800 words; WebKit on Linux agrees on about 4,000. In both the pair e
 and everything went back. With Level columns on, 14 to 54 taps in 100 found a far partner; with it off, 66 to 95. **Not tried on a real iPhone.**
 With word links off, 12 pages are the same as before to the pixel, and the 5,370 pairs of Level columns stand where they stood.
 
+## Ostwald's eight margin numbers (25 December, from `claude/ostwald-stray-numbers`)
+
+The numbers left his sentences after the alignment was made. In all ten books only VI.11 (one word fewer from 285) and VII.4 (one fewer from 432)
+shifted: 235 and 645 links moved with their words, none was lost, and every other link is as it was. "suchand" | "-such" is one word again,
+"such-and-such", so its two links are one (`_rejoin`): 93,003 written of 93,005, two pairs of them joined.
+
 ## The second outside review (25 December, of 5a878837)
 
 Each point was tried before it was changed, and each change has a test that fails without it.

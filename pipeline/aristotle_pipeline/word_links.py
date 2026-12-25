@@ -162,14 +162,16 @@ def _line_up(old: list, new: list) -> dict[int, int]:
 
 def _rejoin(line_up: dict[int, int], old: list[str], new: list[str]) -> None:
     """Two old pieces that are one word now: a column once broke inside it ("w" | "ho"). Both go to the whole
-    word, if they stand alone in its place and are its two halves to the letter."""
+    word, if they stand alone in its place and are its two halves to the letter, or were but for a hyphen lost
+    from the first ("suchand" | "-such", where a margin number stood in "such-and-such")."""
     for a in range(len(old) - 1):
         if a in line_up or a + 1 in line_up:
             continue
         n = line_up[a - 1] + 1 if a - 1 in line_up else 0 if a == 0 else None
         if n is None or n >= len(new) or line_up.get(a + 2, len(new)) != n + 1:
             continue
-        if any((word_hash(new[n][:k]), word_hash(new[n][k:])) == (old[a], old[a + 1]) for k in range(1, len(new[n]))):
+        if any(old[a] in (word_hash(new[n][:k]), word_hash(new[n][:k].replace("-", ""))) and old[a + 1] == word_hash(new[n][k:])
+               for k in range(1, len(new[n]))):
             line_up[a] = line_up[a + 1] = n
 
 
