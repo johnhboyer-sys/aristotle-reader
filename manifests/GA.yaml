@@ -26,6 +26,21 @@ bekker_range:
 chapters:
   source: grc_tei
   grc_tei: "tlg0086.tlg012.1st1K-grc1.xml"
+  # Openings the division file misprints, or prints without their first words;
+  # each checked on the page scans of Bekker's Berlin edition (1831).
+  starts:
+    - { book: 1, n: 21, bekker: "729a34" }
+  extra:
+    # Openings moved on 2026-12-24 to where the translators and the Berlin edition have them: docs/english-sweep/chapter-breaks/.
+    - { book: 1, n: 2, bekker: "716a2", word: 0 }   # Περὶ δὲ τῶν ἄλλων ζῴων; was 716a1
+    - { book: 1, n: 4, bekker: "717a12", word: 1 }   # Περὶ δὲ τῆς ἐν τοῖς; was 717a11
+    - { book: 1, n: 9, bekker: "718b27", word: 13 }   # Ἔχει δὲ καὶ τὰ ζῳοτοκοῦντα; was 718b27
+    - { book: 2, n: 7, bekker: "745b22", word: 4 }   # Ἔχει δὲ τὴν αὔξησιν τὰ; was 745b21
+    - { book: 3, n: 2, bekker: "752a10", word: 2 }   # Ἀποκρίνεται δ' ἐν τοῖς ᾠοῖς; was 752a9
+    - { book: 3, n: 4, bekker: "755a7", word: 9 }   # οἱ δὲ πλεῖστοι τῶν ἄλλων; was 755a6
+    - { book: 3, n: 5, bekker: "755b1", word: 3 }   # Ὅτι δ' ᾠοτοκοῦσι καὶ οὗτοι; was 755a36
+    - { book: 4, n: 4, bekker: "769b30", word: 8 }   # Δημόκριτος μὲν οὖν ἔφησε γίγνεσθαι; was 769b30
+    - { book: 4, n: 5, bekker: "773a32", word: 4 }   # Τῶν δὲ ζῴων τὰ μὲν; was 773a30
 
 english:
   primary:
@@ -33,6 +48,7 @@ english:
     name: "Arthur Platt (Oxford, 1910)"
     model: archive
     dir: "ga-platt"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 5
     chapter_marker: number
     anchors: "ga-platt/anchors.yaml"   # gloss-aligned Bekker ticks (batch runner, 2026-10-25)

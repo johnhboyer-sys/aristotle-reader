@@ -1,0 +1,4 @@
+# a ruling by rule, by work, by translation and for one number
+rules: { R4: rule, R5: readers }
+works: { Phys: { R5: rule }, pol-ellis: { R4: today } }
+numbers: { "meta-ross 994b25": readers, "apo-owen 93b20": readers, "cat-owen 6a10": { at: "should say that these" } }

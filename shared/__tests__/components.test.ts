@@ -1007,6 +1007,31 @@ describe('Reader.svelte', () => {
     expect(ticks.filter(t => t === '1b:16')).toHaveLength(1);
   });
 
+  it("adds no tick to a chapter the translator opens in the next column", async () => {
+    window.history.replaceState(null, '', '/EN/book/1?trans=rackham');
+    const book = openingBook('1a', [14, 15, 16, 17], 16, [[14, 0], [16, 11]]);
+    book.segments[0].chapterStarts![1].engOffset = book.segments[0].english!.text.length;
+    book.segments[0].chapterStarts![1].later = true;
+    book.segments.push({
+      id: 'seg2', column: '1b', greek: [1, 2].map(n => ({ n, text: 'λόγος', tokens: [{ t: 'λόγος', o: 0, k: 'logos' }] })),
+      english: { text: 'Delta four. Epsilon five.', notes: [], markers: [], bekker: [{ n: 1, offset: 0, real: true }] },
+    });
+    const { container } = render(Reader, { props: { work: 'EN', bookNum: 1, bookData: book, b: true } });
+    await screen.findByText(/Alpha/);
+    const ticks = [...container.querySelectorAll('.english-col .bk-num')]
+      .map(t => `${t.getAttribute('data-bekker-column')}:${t.getAttribute('data-bekker-line')}`);
+    expect(ticks).toEqual(['1a:14', '1a:16', '1b:1']);
+  });
+
+  it("keeps the opening reference with its own words when moved lines open the chapter", async () => {
+    window.history.replaceState(null, '', '/EN/book/1?trans=rackham');
+    const book = openingBook('1a', [14, 15, 16, 17, 20], 16, [[14, 0], [20, 11], [16, 17]]);
+    book.segments[0].english!.moved = [{ from: 20, to: 20, before: 16 }];
+    const { container } = render(Reader, { props: { work: 'EN', bookNum: 1, bookData: book, b: true } });
+    await screen.findByText(/Alpha/);
+    expect([...container.querySelectorAll('.english-col .bk-num')].map(t => t.textContent)).toEqual(['a14', '20', 'a16']);
+  });
+
   it('shows the lettered form when the chapter opens on a multiple of five', async () => {
     window.history.replaceState(null, '', '/EN/book/1?trans=rackham');
     const book = openingBook('1b', [24, 25, 26], 25, [[24, 0], [25, 11], [26, 21]]);
@@ -1025,6 +1050,16 @@ describe('Reader.svelte', () => {
     expect(container.querySelectorAll('[data-bekker-open]')).toHaveLength(0);
     expect(container.querySelector('#L1b-1 .line-num')?.textContent).toBe('1');
     expect([...container.querySelectorAll('.english-col .bk-num')].map(t => t.textContent)).toEqual(['1', '2', '3']);
+  });
+
+  it('prints no number on an empty line that ends its column, and keeps the others', async () => {
+    window.history.replaceState(null, '', '/APr/book/1');
+    const book = openingBook('1a', [34, 35, 36, 40], 34, [[34, 0]]);
+    for (const n of [35, 40]) Object.assign(book.segments[0].greek.find(l => l.n === n)!, { text: '', tokens: [] });
+    const { container } = render(Reader, { props: { work: 'APr', bookNum: 1, bookData: book, b: true } });
+    await screen.findByText(/Alpha/);
+    expect(container.querySelector('#L1a-35 .line-num')?.textContent).toBe('35');
+    expect(container.querySelector('#L1a-40 .line-num')?.textContent).toBe('');
   });
 
   it('leaves a non-Bekker work alone', async () => {
@@ -1925,6 +1960,27 @@ it.each([
   } finally {
     localStorage.removeItem('reader-view');
   }
+});
+
+// Fyfe's Poetics prints 1456a7-10 in 1455b and numbers only the 10: English only, #1456a7 went to the top of 1456a.
+it('B English view opens a moved line that has no number at its run', async () => {
+  localStorage.setItem('reader-view', 'english');
+  window.history.replaceState(null, '', '/EN/1?trans=rackham#1094b7');
+  const line = (n: number) => ({ n, text: 'λόγος', tokens: [] });
+  const book: BookData = { book: 1, segments: [
+    { ...fixtureBook.segments[0], greek: [line(1), line(33)], english: { text: 'First. Moved words. Then.', notes: [], markers: [],
+      bekker: [{ n: 1, offset: 0, real: true }, { n: 10, offset: 7, real: true, column: '1094b' }], moved: [{ from: 7, to: 10, before: 33, column: '1094b' }] } },
+    { id: 'seg2', column: '1094b', greek: [line(1), line(7), line(10), line(11)], english: { text: 'Next column.', notes: [], markers: [],
+      bekker: [{ n: 1, offset: 0, real: true }], moved: [], away: [{ from: 7, to: 10, column: '1094a' }] } },
+  ] };
+  const went: (string | undefined)[] = [];
+  const spy = vi.spyOn(Element.prototype, 'scrollIntoView').mockImplementation(function (this: Element) { went.push((this as HTMLElement).dataset.cite ?? this.id); });
+  // The test page has no layout: the Greek is hidden in this view, the English is not.
+  Object.defineProperty(HTMLElement.prototype, 'offsetParent', { configurable: true, get(this: HTMLElement) { return this.closest('.greek-col') ? null : document.body; } });
+  try {
+    render(Reader, { props: { work: 'EN', bookData: book, b: true } });
+    await vi.waitFor(() => expect(went).toEqual(['1094b10']));
+  } finally { spy.mockRestore(); delete (HTMLElement.prototype as { offsetParent?: unknown }).offsetParent; localStorage.removeItem('reader-view'); window.history.replaceState(null, '', '/'); }
 });
 
 it.each([false, true])('B Compare breaks when an overlay starts a paragraph (%s)', async (para) => {

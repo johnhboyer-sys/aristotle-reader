@@ -41,7 +41,7 @@ chapters:
     - { n: 7,  bekker: "6a36" }
     - { n: 8,  bekker: "8b25" }
     - { n: 9,  bekker: "11b1" }
-    - { n: 10, bekker: "11b15" }
+    - { n: 10, bekker: "11b15", word: 3 }
     - { n: 11, bekker: "13b36" }
     - { n: 12, bekker: "14a26" }
     - { n: 13, bekker: "14b24" }
@@ -54,6 +54,7 @@ english:
     name: "E. M. Edghill (Oxford, 1928)"
     model: archive
     dir: "cat-edghill"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 1
     chapter_marker: part
     anchors: "cat-edghill/anchors.yaml"
@@ -82,6 +83,8 @@ english:
       name: "O. F. Owen (Bohn, 1853)"
       model: archive
       dir: "cat-owen"
+      anchors: "cat-owen/anchors.yaml"
+      anchor_cuts: true   # the anchors file places the column starts too
       books: 1
       chapter_marker: part
 

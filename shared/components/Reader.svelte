@@ -2,6 +2,7 @@
   import { onMount, onDestroy, tick } from 'svelte';
   import { fade } from 'svelte/transition';
   import { rowGroups } from '../lib/row-groups';
+  import { lineIndex, runTick } from '../lib/moved-lines';
   import { hitTokens, fetchBook, parseBekker, lineAnchor, lineRef, nearestLineAnchor, fetchSidenotes, fetchFigures, fetchQuotations, fetchLevel, type LevelData, type Segment, type GreekLine, type Token, type BookData, type OverlayPiece, type Quotation, anchorCite, citeOfId, citeLabelOf, isChapterSection, isNonBekker, tickCite } from '../lib/data';
   import { READ } from '../lib/level-columns';
   import { animateLevel, centreTarget, clearLevel, focusIsVisible, levelViewportHeight, scrollToPlace, setupLevel, stopLevelAnimation, updateLevel, watchBekkerTick, type LeveledRow } from '../lib/level-layout';
@@ -791,8 +792,10 @@
   function chitLabel(column: string, line: RLine): string {
     return nonBekker ? lineRef(line.n, line.sub) : `${column.slice(-1)}${lineRef(line.n, line.sub)}`;
   }
-  function lineLabel(column: string, line: RLine, first: boolean): string {
-    if (line.cont) return '';
+  // An empty line that ends its column (Prior Analytics 30b40) prints no number:
+  // it is a sliver of a line, and its number would lie on the next column's label.
+  function lineLabel(column: string, line: RLine, first: boolean, last?: RLine): string {
+    if (line.cont || (b && last && !line.text.trim() && line.n === last.n && line.sub === last.sub)) return '';
     if (!b || nonBekker) return showLineNum(line.n, line.sub);
     if (first || (line.n === 1 && !line.sub)) return `${column}${line.n === 1 && !line.sub ? '' : lineRef(line.n, line.sub)}`;
     return showLineNum(line.n, line.sub);
@@ -1058,10 +1061,19 @@
             // flow, numbered 1 or not: some columns' English starts at a later
             // line. A column with no tick here gets a bare anchor (anchorless).
             const opens = source.bi === 0 && source.seg.column !== first.seg.column;
-            const firstTick = opens ? flow.findIndex(p => p.text === null && p.n !== null && !p.para) : -1;
-            const marked = flow.map((p, j) => ({ ...p, sourceColumn: source.seg.column,
-              ...(p.n === 1 && !p.para ? { column: source.seg.column } : {}),
+            const isTick = (p: FlowPart) => p.text === null && p.n !== null && !p.para;
+            const firstTick = opens ? flow.findIndex(p => isTick(p) && !p.home) : -1;
+            // A number that is not its neighbour's column's names its own (a10),
+            // and so does the next one after it (b40).
+            const strayed = (j: number) => isTick(flow[j]) && flow[j].n !== 1
+              && (!!flow[j].home || !!flow.slice(0, j).filter(isTick).at(-1)?.home);
+            const marked = flow.map((p, j) => ({ ...p, sourceColumn: p.home ?? source.seg.column,
+              ...(p.n === 1 && !p.para ? { column: p.home ?? source.seg.column } : {}),
               ...(j === firstTick ? { anchor: source.seg.column } : {}),
+              // A column that opens on a moved line names itself there (b3), as
+              // no line 1 stands at its head to do it.
+              ...((j === firstTick && source.seg.english?.moved && p.n !== 1) || strayed(j)
+                ? { open: `${(p.home ?? source.seg.column).slice(-1)}${p.n}`, openRef: String(p.n) } : {}),
             }));
             // A paragraph start inside a joined row keeps its break in the English.
             const join: FlowPart = source.paragraph ? { text: null, n: null, real: false, para: true } : { text: ' ', n: null, real: false };
@@ -1276,7 +1288,10 @@
       return;
     }
     // English view, rows joined: the English tick for that line, if it has one.
-    const tickEl = sub ? null : document.querySelector<HTMLElement>(`.bk-num[data-cite="${column}${line}"]`);
+    const tickAt = (n: number) => document.querySelector<HTMLElement>(`.bk-num[data-cite="${column}${n}"]`);
+    // A line the primary prints elsewhere is not down its column: go to its run's own number (1456a7 to 1456a10).
+    const run = sub || (trans === 'compare' ? compareLeft : trans) !== engSlot?.id ? null : runTick(segments, column, line);
+    const tickEl = sub ? null : tickAt(line) ?? (run === null ? null : tickAt(run));
     if (lineEl && (lineEl as HTMLElement).offsetParent !== null) {
       centreOn(lineEl as HTMLElement);
     } else if (tickEl && tickEl.offsetParent !== null) {
@@ -1413,7 +1428,7 @@
   interface EnrichedBlock extends Block { currentChapter: string; }
   // A flowing-prose part: either a text run (n null) or a Bekker margin marker
   // (text null) placed at an exact mid-sentence offset — no row break.
-  interface FlowPart { text: string | null; n: number | null; real: boolean; para?: boolean; column?: string; sourceColumn?: string; anchor?: string; open?: string; openRef?: string; }
+  interface FlowPart { text: string | null; n: number | null; real: boolean; para?: boolean; column?: string; sourceColumn?: string; anchor?: string; open?: string; openRef?: string; home?: string; }
 
   // The char position where token `w` begins in a line's text (0 at the start,
   // text.length at/after the end), so a cut preserves the verbatim
@@ -1466,10 +1481,10 @@
   // Flowing prose with Bekker numbers floated into the margin at their EXACT
   // offsets (no row break, no in-text number, no sentence-boundary snapping).
   // Used for precisely-placed translations like the gloss-aligned Ross.
-  function flowParts(text: string, ticks: { n: number; real: boolean; off: number }[], paraOffsets: number[] = []): FlowPart[] {
+  function flowParts(text: string, ticks: { n: number; real: boolean; off: number; home?: string }[], paraOffsets: number[] = []): FlowPart[] {
     const ts = [
       ...ticks.map(t => ({ ...t, para: false })),
-      ...paraOffsets.map(off => ({ n: 0, real: false, off, para: true })),
+      ...paraOffsets.map(off => ({ n: 0, real: false, off, para: true, home: undefined })),
     ].sort((a, b) => a.off - b.off || Number(a.para) - Number(b.para));
     const parts: FlowPart[] = [];
     let cur = 0;
@@ -1486,7 +1501,7 @@
       if (t.para) {
         parts.push({ text: null, n: null, real: false, para: true });
       } else {
-        parts.push({ text: null, n: t.n, real: t.real });
+        parts.push({ text: null, n: t.n, real: t.real, ...(t.home ? { home: t.home } : {}) });
       }
     }
     if (cur < text.length) addText(text.slice(cur));
@@ -1572,7 +1587,7 @@
     const flowFor = (a: number, b: number): FlowPart[] => {
       const slice = text.slice(a, b);
       const ticks = allTicks
-        .map(t => ({ n: t.n, real: t.real, off: snapPastMarker(text, t.offset) }))
+        .map(t => ({ n: t.n, real: t.real, off: snapPastMarker(text, t.offset), home: t.column }))
         .filter(t => t.off >= a && (t.off < b || (b === text.length && a < b)))
         .map(t => ({ ...t, off: t.off - a }))
         .sort((x, y) => x.off - y.off);
@@ -1618,15 +1633,11 @@
       .sort((a, b) => a.beforeLine - b.beforeLine || (a.wordIndex || 0) - (b.wordIndex || 0));
     if (!starts.length) return [{ chapter: null, bekker: '', lines: greek, flow: flowFor(0, text.length), sidenotes: sidesIn(0, text.length), figs: figsIn(0, text.length), ...overlaysFor(null) }];
 
-    const lineIdx = (beforeLine: number) => {
-      const i = greek.findIndex(l => l.n >= beforeLine);
-      return i === -1 ? greek.length : i;
-    };
     // Each chapter boundary is a cut at (line index, word index within the line),
     // and in the English at an offset kept clear of any marker.
     const bounds = starts.map(s => ({
       chapter: s.chapter, bekker: s.bekker, engOffset: snapPastMarker(text, s.engOffset),
-      idx: lineIdx(s.beforeLine), word: s.wordIndex || 0,
+      idx: lineIndex(greek, s.beforeLine), word: s.wordIndex || 0,
     }));
 
     // The Greek lines spanning a block from cut (idxA,wA) to cut (idxB,wB),
@@ -2066,14 +2077,22 @@
   // English has none at the chapter's first word. A later tick for the same
   // line of the same column is dropped: the column has one line of that
   // number. A joined chapter's next column keeps its own.
-  function openFlow(flow: FlowPart[], column: string, block: Block): FlowPart[] {
+  function openFlow(flow: FlowPart[], column: string, block: Block, primary: boolean): FlowPart[] {
     const o = chapterOpen(column, block);
     if (!o) return flow;
+    // A translator who opens the chapter a column later (an anchors file's
+    // `cut: true` on his first word) has this line's English before the heading.
+    if (primary && block.sources?.[0].seg.chapterStarts?.some(c => c.chapter === block.chapter && c.later)) return flow;
     const isTick = (p: FlowPart) => p.text === null && p.n !== null && !p.para;
     const firstText = flow.findIndex(p => p.text !== null && p.text !== '\n');
     const lead = firstText === -1 ? flow.length : firstText;
     const at = flow.findIndex((p, i) => i < lead && isTick(p) && p.n === o.n);
     const mark = { open: o.label, openRef: o.ref, real: true };
+    // Moved lines can open the chapter before its first line (Poetics 1452b30
+    // before 28): the reference stays with that line's own words.
+    if (primary && block.sources?.[0].seg.english?.moved?.some(r => r.before === o.n)) {
+      return flow.map(p => isTick(p) && p.n === o.n && (!p.sourceColumn || p.sourceColumn === column) ? { ...p, ...mark } : p);
+    }
     if (at !== -1) return flow.map((p, i) => i === at ? { ...p, ...mark } : p);
     const dup = flow.findIndex((p, i) => i >= lead && isTick(p) && p.n === o.n && (!p.sourceColumn || p.sourceColumn === column));
     const rest = flow.filter((_, i) => i !== dup);
@@ -2239,7 +2258,7 @@
                   </tbody></table>
                 {:else}
                   {@const opening = li === 0 ? chapterOpen(seg.column, block) : null}
-                  {@const num = opening?.label ?? lineLabel(seg.column, item.line, bi === 0 && li === 0)}
+                  {@const num = opening?.label ?? lineLabel(seg.column, item.line, bi === 0 && li === 0, seg.greek[seg.greek.length - 1])}
                   <!-- No whitespace between the parts below: with Running Greek the
                        lines are inline, and a space between the margin number, the
                        chit and the text would let a line break land between them,
@@ -2304,7 +2323,7 @@
   {/snippet}
 
   {#snippet transFlow(block: Block, transId: string, column: string)}
-    {@const flow = openFlow(transId === engSlot?.id ? block.flow : (block.oflows[transId] ?? []), column, block)}
+    {@const flow = openFlow(transId === engSlot?.id ? block.flow : (block.oflows[transId] ?? []), column, block, transId === engSlot?.id)}
     {#if flow.length}
       <!-- B heads the chapter with the title instead (chapterTitleB). -->
       {@const chTitle = b ? '' : importChapterTitle(transId, block.chapter)}

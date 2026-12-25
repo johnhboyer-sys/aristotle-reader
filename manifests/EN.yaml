@@ -27,16 +27,26 @@ bekker_range:
 chapters:
   grc_tei: "tlg0086.tlg010.perseus-grc2.xml"
   chapter_subtype: section
+  # VI.2 opens at 1139a17, not at 1138b35 as the TEI has it. Bywater prints two sets of
+  # chapter numbers: his own in Roman numerals, which this site follows in every other
+  # chapter, have II. at 1139a17; the "2" at 1138b35 is Bekker's. Rackham, Ostwald and
+  # Peters open chapter 2 at 1139a17, Ross one sentence before. Evidence:
+  # docs/english-sweep/en-vi2-start/.
+  extra:
+    - { book: 6, n: 2, bekker: "1139a17", word: 6 }   # Τρία δή ἐστιν ἐν τῇ ψυχῇ
 
 # Second (unmarked) translation: W. D. Ross from the MIT Internet Classics
 # Archive, distributed across the Bekker columns. It carries no Bekker
 # milestones, so the aligner maps it onto the spine via the Bekker-milestoned
 # Rackham primary as reference; this block tells the pipeline where to read it.
 english:
+  primary: { id: rackham, anchors: "en-rackham/anchors.yaml", anchor_cuts: true }
   secondary:
     id: ross
     name: "W. D. Ross (Oxford, 1925)"
     dir: ross
+    anchors: "ross/anchors.yaml"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 10
     marker: number
   # Third translation: Martin Ostwald (Bobbs-Merrill, 1962; public domain by
@@ -49,6 +59,8 @@ english:
     id: ostwald
     name: "Martin Ostwald (Bobbs-Merrill, 1962)"
     dir: ostwald
+    anchors: "ostwald/anchors.yaml"
+    anchor_cuts: true   # the anchors file places the column starts too
     file: ostwald-ethics.md
   # Fourth translation: F. H. Peters, his revised text (Kegan Paul, 5th ed. 1893
   # and later printings, not the 1881 first edition), public domain (Standard Ebooks).
@@ -61,6 +73,8 @@ english:
       name: "F. H. Peters (Kegan Paul, rev. ed. 1893)"
       model: archive
       dir: "en-peters"
+      anchors: "en-peters/anchors.yaml"
+      anchor_cuts: true   # the anchors file places the column starts too
       books: 10
       chapter_marker: number
 

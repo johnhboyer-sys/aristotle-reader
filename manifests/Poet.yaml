@@ -30,9 +30,16 @@ english:
     name: "W. H. Fyfe (Loeb, 1932)"
     model: archive
     dir: "poet-fyfe"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 1
     chapter_marker: part
     anchors: "poet-fyfe/anchors.yaml"
+    # Lines Fyfe prints in another column (see manifests/Meta-public.yaml):
+    # 1456a7-10, on plot and denouement, come before the four kinds of tragedy.
+    # Chapter 13 opens on the words of 1452b30, before those of 28.
+    moved_lines:
+      - { column: "1452b", from: 30, to: 30, before: 28 }
+      - { column: "1456a", from: 7, to: 10, into: "1455b", before: 33 }
   # Second translation: S. H. Butcher (Macmillan, 4th ed. 1907: the revised text
   # of 1902, not the 1895 first edition), public domain. Sourced
   # from the MIT Internet Classics Archive (poetics.mb.txt), one book of 26
@@ -44,6 +51,8 @@ english:
     name: "S. H. Butcher (Macmillan, 4th ed. 1907)"
     model: archive
     dir: "poet-butcher"
+    anchors: "poet-butcher/anchors.yaml"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 1
     chapter_marker: part_roman
 
