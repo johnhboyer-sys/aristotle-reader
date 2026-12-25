@@ -2009,3 +2009,30 @@ it.each([false, true])('B Compare breaks when an overlay starts a paragraph (%s)
     localStorage.removeItem('reader-cmpr-EN');
   }
 });
+
+// EN 1144b and 1158a: the Greek of the old chapter runs a few words into the column, and the translator
+// opens the new one at its first word. The column's only piece is the new chapter's, printed once.
+it.each([true, false])('prints a chapter opening once when the translation breaks at the column and the Greek runs over (levelling %s)', async (level) => {
+  window.history.replaceState(null, '', '/EN/1');
+  localStorage.setItem('reader-trans-EN', 'ostwald');
+  if (!level) localStorage.setItem('reader-level', '0');
+  const tok = (t: string, o: number) => ({ t, o, k: t });
+  const book: BookData = { book: 1, segments: [
+    { ...fixtureBook.segments[0], third: [{ chapter: '1', cont: false, text: 'The old chapter ends here.', bekker: [{ n: 1, offset: 0, real: true }] }] },
+    { id: 'seg2', column: '1094b', greek: [{ n: 1, text: 'πέρας ἀρχή', tokens: [tok('πέρας', 0), tok('ἀρχή', 6)] }],
+      chapterStarts: [{ chapter: '2', beforeLine: 1, wordIndex: 1, engOffset: 4, bekker: '1094b1' }],
+      english: { text: 'End. Start.', notes: [], markers: [], bekker: [{ n: 1, offset: 0, real: true }] },
+      third: [{ chapter: '2', cont: false, text: 'The new chapter opens here.', bekker: [{ n: 1, offset: 0, real: true }] }],
+    } as BookData['segments'][number],
+  ] };
+  try {
+    const { container } = render(Reader, { props: { work: 'EN', bookData: book, b: true } });
+    await screen.findAllByText(/The new chapter opens here\./);
+    const text = [...container.querySelectorAll('.english-col .bk-seg, .overlay-col .bk-seg')].map(e => e.textContent).join(' ');
+    expect(text.match(/The new chapter opens here\./g)).toHaveLength(1);
+    expect(text).toContain('The old chapter ends here.');
+    expect(container.querySelector('.seg-row[data-chapter="2"]')?.textContent).toContain('The new chapter opens here.');
+    // The Greek is whole: the run-over words stand with the old chapter.
+    expect([...container.querySelectorAll('.greek-col .tok')].filter(e => /πέρας|ἀρχή/.test(e.textContent ?? ''))).toHaveLength(2);
+  } finally { localStorage.removeItem('reader-level'); localStorage.removeItem('reader-trans-EN'); }
+});

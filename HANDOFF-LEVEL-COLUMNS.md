@@ -8,6 +8,34 @@ The sister track, **where the English Bekker numbers sit**, has its own handoff:
 folder). Most pairs the Greek still misses are English ticks placed lines off (column starts above all), so check
 that file before blaming the motion code.
 
+## 25 December: the pairs after the new Bekker numbers
+
+Measured on the release build, 13 books at 402x714 and 1280x800, word links off (`docs/level-columns/tools/pairs.mjs`).
+
+| | Pairs | Level | Within a line | Further off |
+|---|---|---|---|---|
+| Main before | 5,303 | 65% | 28% | 7% |
+| Now | 5,370 | 67% | 29% | 4% (220) |
+
+**The 220, by cause** (`pair-geometry.mjs`, then `miss-causes.mjs`; its model gives the page's own figure at every pair):
+
+| | Pairs |
+|---|---|
+| The English really comes in another order, or runs ahead or behind for one number, and rule 3 below ("no up-down-up") leaves it | 185: 161 lone, 19 where the move costs more than it gains, 5 in reversed order |
+| Out of reach: a chapter's top or end, or no room at the speed limits | 35 |
+| Misplaced numbers | none found; 189 of the 212 different numbers were checked against the word links, and the ten doubtful ones read |
+
+- After the big ones the columns are level again at the next number or the one after: Poetics 1456a10 (32 lines, a line Fyfe moved), 1458b15, Posterior
+  Analytics 79b30, Parts of Animals 641b5, On the Soul 409b30.
+- **Nothing in the motion was changed.** Closing these needs more turns, or a sharper start at a chapter's top; both are John's to feel (below).
+- **Scrolling** (`scroll-check.mjs`, Ethics VI, Metaphysics VII, Poetics I, On the Soul II, both screens): never backward, never over 2.2x, no jolts.
+- **WebKit on Linux** (2.52) keeps them as level as Chromium or better, and the same without scroll-driven animation.
+- **No level columns at all,** on the live site either, for want of data in `pipeline/data/level`: AthPol, MM, Plant, Prob, RhetAl, Spir.
+- **Fixed: a chapter's opening printed twice** (`pieceCont` in Reader.svelte) at Ethics 1144b in Ross, Ostwald and Peters and 1158a in Ross and
+  Peters. Every book of the Ethics and the Rhetoric, in each translation, now prints the data's words exactly once.
+- **An older fault, left alone:** in a phone-width window with a mouse, pressing one of a page's first Greek words can scroll the page 30 to 85 px under
+  the pointer (`revealFocus`), so the click misses. A tap isn't affected in Chromium's phone emulation.
+
 ## The goal John confirmed (12-08, "great. you understand.")
 
 1. The Greek is locked to the page most of the time. It adjusts only in short waits or catch-ups.

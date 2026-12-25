@@ -1790,7 +1790,10 @@
     const secPieces = secondaries.map((t) => ({ t, pieces: piecesFor(seg, t) }));
     const flowOf = (p: OverlayPiece | undefined): FlowPart[] =>
       (!p || !p.text) ? [] : flowParts(p.text, (p.bekker ?? []).map(t => ({ n: t.n, real: t.real, off: t.offset })));
-    const pieceCont = (pieces: OverlayPiece[]) => pieces.find(p => p.cont) ?? pieces[0];
+    // Without a continuation, a column whose first piece opens a chapter has none of the chapter before:
+    // the translator broke at the column where the Greek runs a few words over (EN 1144b, 1158a).
+    const pieceCont = (pieces: OverlayPiece[]) => pieces.find(p => p.cont)
+      ?? pieces.find(p => !seg.chapterStarts?.some(c => c.chapter === p.chapter));
     const pieceFor = (pieces: OverlayPiece[], chapter: string | null) =>
       pieces.find(p => !p.cont && p.chapter === chapter);
     // {transId: flow} + {transId: tables} for a block, picking each overlay's
