@@ -10,7 +10,7 @@ import path from 'node:path';
 
 import {
   CACHE_CONTROL, DATA_ROOT, builtDataRoot, headUrl, contentTypeFor, countSitemapPages, groupByContentType,
-  parseArgs, planUploads, remoteOnlyKeys, tagCommits, tagDeploy, tagPlan, uncleanFiles,
+  parseArgs, planUploads, promisedWordLinks, remoteOnlyKeys, scanWordLinks, tagCommits, tagDeploy, tagPlan, uncleanFiles,
 } from '../deploy-cloudflare.mjs';
 
 test('parseArgs: defaults, flags, trailing slashes, and refusals', () => {
@@ -230,4 +230,32 @@ test('uncleanFiles: an untracked page counts even where git is set to hide untra
     writeFileSync(path.join(c.work, '.gitignore'), 'build/\nmore/\n');
     assert.deepEqual(uncleanFiles(c.work).sort(), ['.gitignore', 'pages/new.astro']);
   } finally { c.done(); }
+});
+
+test('word links: a book the reader offers them in must have its file in the data', () => {
+  const promised = [{ work: 'EN', translation: 'ostwald', books: [1, 2] }];
+  const file = (n, over = {}) => ({ path: `data/EN/word-links/ostwald-0${n}.json`, text: JSON.stringify({ v: 1, work: 'EN', book: n, translation: 'ostwald', groups: [{ chapters: ['1'], units: [[]] }], ...over }) });
+  // Live's data before this feature: books and no links at all.
+  const none = scanWordLinks([{ path: 'data/EN/book-01.json', text: '{}' }], promised);
+  assert.equal(none.ok, false);
+  assert.equal(none.problems.length, 2);
+  assert.match(none.problems[0], /EN book 1 \(ostwald\).*ostwald-01\.json is not there/);
+  assert.match(scanWordLinks([file(1)], promised).problems.join(), /ostwald-02\.json is not there/);
+  for (const bad of [{ groups: [] }, { book: 3 }, { translation: 'ross' }, { groups: [{ chapters: ['1'], units: [] }] }]) {
+    assert.deepEqual(scanWordLinks([file(1), file(2, bad)], promised).problems, ['data/EN/word-links/ostwald-02.json does not hold the links of that book']);
+  }
+  assert.equal(scanWordLinks([file(1), { ...file(2), text: '{' }], promised).ok, false);
+  assert.deepEqual(scanWordLinks([file(1), file(2)], promised), { ok: true, promised: 2, problems: [] });
+  // Nothing offered, nothing asked for.
+  assert.equal(scanWordLinks([], []).ok, true);
+  assert.equal(scanWordLinks([], [{ work: 'EN', translation: 'ostwald', books: [] }]).ok, true);
+});
+
+test('word links: the list is read from works.ts, and one that cannot be read is an error', () => {
+  const works = readFileSync(new URL('../../shared/lib/works.ts', import.meta.url), 'utf8');
+  assert.deepEqual(promisedWordLinks(works), [{ work: 'EN', translation: 'ostwald', books: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] }]);
+  assert.deepEqual(promisedWordLinks("  wordLinks?: number[];\n    id: 'EN',\n      { id: 'ross', name: 'x' },\n      // { id: 'old', wordLinks: [1] },\n"), []);
+  assert.deepEqual(promisedWordLinks("    id: 'EN',\n      { id: 'a', wordLinks: [1] },\n    id: 'Pol',\n      { id: 'b', wordLinks: [2, 3] },\n"),
+    [{ work: 'EN', translation: 'a', books: [1] }, { work: 'Pol', translation: 'b', books: [2, 3] }]);
+  assert.throws(() => promisedWordLinks("    id: 'EN',\n      { id: 'ross', wordLinks: ALL },\n"), /cannot read/);
 });

@@ -83,7 +83,50 @@ export function dataGates(served) {
     ['held works', scanHeldWorks(served(() => true))],
     ['search indexes', scanTranslationIndexes(json())],
     ['search shards', scanSearchShards(json())],
+    ['word links', scanWordLinks(json(), promisedWordLinks(readFileSync(path.join(ROOT, 'shared/lib/works.ts'), 'utf8')))],
   ];
+}
+
+// The books in which the reader offers word links: `wordLinks` in works.ts, as
+// [{ work, translation, books }]. Read as text, because the file needs Vite's
+// import.meta.env to run. A list that cannot be read is an error, not a pass.
+export function promisedWordLinks(source) {
+  const code = source.replace(/^\s*\/\/.*$/gm, '');
+  const out = [];
+  let work = null, id = null;
+  for (const m of code.matchAll(/^\s*id: '([^']+)'|\{ id: '([^']+)'|\bwordLinks: *(\[[^\]]*\])?/gm)) {
+    if (m[1]) { work = m[1]; id = null; } else if (m[2]) id = m[2];
+    else {
+      const books = m[3]?.slice(1, -1).split(',').map((n) => n.trim()).filter(Boolean).map(Number);
+      if (!work || !id || !books || books.some((n) => !Number.isInteger(n))) throw new Error(`works.ts: cannot read the wordLinks list of ${work} ${id}`);
+      out.push({ work, translation: id, books });
+    }
+  }
+  return out;
+}
+
+// The switch shows in every promised book, and without its file the reader is
+// told the links could not be loaded. So each must be in the data.
+export function scanWordLinks(files, promised) {
+  const have = new Map();
+  if (promised.some((p) => p.books.length)) {
+    for (const { path: filePath, text } of files) {
+      const m = /^data\/([^/]+)\/word-links\/(.+)-(\d+)\.json$/.exec(filePath);
+      if (!m) continue;
+      let d;
+      try { d = JSON.parse(text); } catch { /* reported below as unreadable */ }
+      have.set(`${m[1]} ${m[2]} ${Number(m[3])}`, d?.work === m[1] && d.translation === m[2] && d.book === Number(m[3])
+        && d.groups?.length > 0 && d.groups.every((g) => g.units?.length));
+    }
+  }
+  const problems = promised.flatMap(({ work, translation, books }) => books.flatMap((n) => {
+    const file = `${work}/word-links/${translation}-${String(n).padStart(2, '0')}.json`;
+    const fits = have.get(`${work} ${translation} ${n}`);
+    if (fits) return [];
+    return [fits === false ? `data/${file} does not hold the links of that book`
+      : `works.ts offers word links in ${work} book ${n} (${translation}), and data/${file} is not there — run \`uv run python -m aristotle_pipeline.word_links\` in pipeline/, then build the app again.`];
+  }));
+  return { ok: problems.length === 0, promised: promised.reduce((n, p) => n + p.books.length, 0), problems };
 }
 
 export function contentTypeFor(key) {

@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { hitTokens, fetchAnalyses, fetchBekkerIndex, fetchBook, fetchColumns, fetchFootnotes, fetchLemmata, fetchLsjShard, invalidateBookCache, lineAnchor, lineRef, lookupWord, lsjShard, parseBekker, resolveBekker, anchorCite, citeOfId } from '../lib/data';
+import { hitTokens, fetchAnalyses, fetchBekkerIndex, fetchBook, fetchColumns, fetchFootnotes, fetchLemmata, fetchWordLinks, fetchLsjShard, invalidateBookCache, lineAnchor, lineRef, lookupWord, lsjShard, parseBekker, resolveBekker, anchorCite, citeOfId } from '../lib/data';
 
 function mockFetch(map: Record<string, unknown>) {
   vi.spyOn(globalThis, 'fetch').mockImplementation((url) => {
@@ -256,5 +256,18 @@ describe('hitTokens', () => {
 
   it('is empty for a column the book does not have', () => {
     expect(hitTokens(segs, '99a', [0]).size).toBe(0);
+  });
+});
+
+describe('fetchWordLinks', () => {
+  it('takes only a file that says it is for this work, book and translation', async () => {
+    const file = { v: 1, work: 'EN', book: 1, translation: 'ostwald', groups: [] };
+    for (const wrong of [{ work: 'EE' }, { book: 2 }, { translation: 'ross' }, { v: 2 }]) {
+      mockFetch({ 'word-links/ostwald-01.json': { ...file, ...wrong } });
+      expect(await fetchWordLinks('EN', 'ostwald', 1)).toBeNull();
+      vi.restoreAllMocks();
+    }
+    mockFetch({ 'word-links/ostwald-01.json': file });
+    expect(await fetchWordLinks('EN', 'ostwald', 1)).toEqual(file);
   });
 });

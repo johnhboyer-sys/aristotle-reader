@@ -201,7 +201,9 @@ const breadcrumbLd = Astro.site
                 <dt>Open Greek and English with</dt><dd>{editions.map(t => {
                   const revised = /, rev\. (?:\S+ )*\S+ \(/.test(t.name);
                   const imprint = t.name.match(/\(.*\)$/)?.[0];
-                  return <a class="b-edition-row" href={readHref(`?trans=${t.id}`)}><span><span class="b-translator">{t.short}</span>{revised && ', rev.'}{imprint && ` ${yearOnly(imprint)}`}</span>{editions.length > 1 && primary?.id === t.id && <small class="b-opens-first">opens first</small>}</a>;
+                  const row = <a class="b-edition-row" href={readHref(`?trans=${t.id}`)}><span><span class="b-translator">{t.short}</span>{revised && ', rev.'}{imprint && ` ${yearOnly(imprint)}`}</span>{editions.length > 1 && primary?.id === t.id && <small class="b-opens-first">opens first</small>}</a>;
+                  // Beside the translation, never under it (John, 5 Dec 2026).
+                  return t.wordLinks?.length ? <div class="b-edition-line">{row}<a class="b-wl-about" href={`${base}/word-links/`} aria-label={`About ${t.short}’s Greek–English word links`}>Word links</a></div> : row;
                 })}
                 <div class="b-edition-tools">
                   {editions.length >= 2 && <a class="b-compare-tool" href={readHref('?trans=compare')}>Compare translations</a>}
