@@ -1,22 +1,24 @@
 # Handoff: the divisions made by those who finished Aquinas's commentaries
 
-Written 2026-12-23. Branch `claude/aquinas-continuators-divisions`, on top of `claude/gifted-hawking-miqo0s` (the divisions of Aquinas's own eleven, `HANDOFF-DIVISIONS.md`). No merge, no pull request, no deploy, and no change to the site. Everything is in `sources/aquinas-divisions/continuators/`; its README says what each file is.
+Written 2026-12-23, brought up to date 2026-12-25. Branch `claude/aquinas-continuators-divisions`, on top of `claude/gifted-hawking-miqo0s` (the divisions of Aquinas's own eleven, `HANDOFF-DIVISIONS.md`). No merge, no pull request, no deploy, and no change to the site. Everything is in `sources/aquinas-divisions/continuators/`; its README says what each file is.
 
 ## Where it stands
 
-- **All five are drafted**: 2,770 parts, every one with its author named (`by`), its Latin found by script, and a Bekker reference. `check.py` passes. Aquinas's outlines are not changed.
-- **John has read none of it.** Only Claude models have worked on it. Grok and Codex could not be reached from the cloud. A model of another family must check it before it is called done.
+- **All five are drafted**: 2,787 parts, every one with its author named (`by`), its Latin found by script, and a Bekker reference. `check.py` passes. Aquinas's outlines are not changed.
+- **John has read none of it**, but he has answered the first question (below). Only Claude models have worked on it. Grok and Codex could not be reached from the cloud. A model of another family must check it before it is called done.
 - **Two blind readers agree closely.** Pilot: 147 parts each, all the same. Then 22 lectures taken at random (one in six): 478 and 476 parts, 471 the same by script, and 4 more that are the same when read (each reader quoted other words). All begin in the same paragraph. The three left over are small steps in Cajetan (II, 14). Both readers are one model, so this shows that the instructions are clear. It does not show that the parts are right.
 - **A second reader judged every part against the Latin.** 99 headings were changed on its word, two missing parts were added (Politics IV, 15), and one misplaced list was moved (Peri hermeneias II, 12). Another 35 headings were changed to keep one English word for one Latin word, or because "these" or "this" had no noun.
 - **All 21 parts that Aquinas announced and never reached are taken up** by a part here, with the Latin that shows it (`joins.json`).
 
-## The question for John
+## Answered: steps the author never announced
 
-**When the author goes on with "Deinde cum dicit ..." to a step he never announced, is it a part?** By the rule so far (only announced parts, and his De anima ruling of 2026-12-23) it is not. That leaves 55 such steps in the notes, each with its heading and place ready. It matters most in Meteora IV, whose lectures often have no plan at all: there "What can be softened" is a part because a lecture opens with it, and "What can be bent", "What can be broken", and fifteen others like them are not. **Recommended: make them parts in Meteora IV (17), and leave the other 38 inside the part before them.** 24 parts that were not announced are kept already, because something is counted or divided beneath them; they are marked `unannounced`.
+**John, 2026-12-25, in this track's session: "Make them parts."** The question was put for the 17 steps of Meteora IV that open with a bare "Deinde cum dicit ...", where many lectures announce no plan. They are now parts (`joins.json`, `add`), marked `unannounced`, and the doubt is taken off the five parts that a lecture merely opens with (`settled`). "Imperfect boiling" and "Imperfect roasting" stand beside boiling and roasting, not beneath them.
+
+He was told that the other 38 such steps, in the five works, would stay inside the part before them, and they do. Each is still in the notes (`pointer`) with its heading (`en`) and place (`under`). 41 parts in all are marked `unannounced`.
 
 ## What else is doubtful
 
-The whole list is `DOUBTFUL.md`, 122 parts. The ones that matter most:
+The whole list is `DOUBTFUL.md`, 117 parts. The ones that matter most:
 - **Who the unnamed authors were.** No source read says that the two are one man, and they worked from different books, so tell them apart. The De generatione is mostly drawn from Albert, though the Leonine excepts its divisions of the text. Meteora II and III are nearly all drawn from Peter of Auvergne, so the division there may be Peter's. Book IV divides in another manner. `lectures.json` calls both "Anonymous".
 - **Where Aquinas stops in the Peri hermeneias.** The three manuscripts the Leonine of 1882 ranks highest break off at 19b26, in II, lect. 2, n. 14; the print goes on to 19b31. So two paragraphs now given to Aquinas may not be his. The 1989 Leonine would settle it and was not read. `lectures.json` agrees with the print and was not changed.
 - **The Politics is not in Peter's own words.** The print, and so our text, is a rewriting of 1492. Its divisions seem whole, but lemmas are often wrong. Lanza's edition (2021) is the critical text.
@@ -30,8 +32,8 @@ The whole list is `DOUBTFUL.md`, 122 parts. The ones that matter most:
 
 ## Next
 
-1. John's answer to the question. The headings and places are in the `pointer` notes, `en` and `under`.
-2. He may want to see a page. None is made.
+1. He may want to see a page. None is made.
+2. **The headings may all have to be redone.** Since these were written, John has chosen shorter headings for Aquinas's outlines, and whether a heading asks or answers is open there (`HANDOFF-DIVISIONS.md` on `claude/gifted-hawking-miqo0s`). Wait for the manner to be settled, then bring these into it.
 3. **Answers on the other track bear on this one.** "Enunciation" (question 5) stands in 43 headings here. "Intention: ..." follows the wording proposed for Aquinas's headings, not yet approved; `FORMS` in `assemble.py` changes it.
 4. A check by a model of another family.
 5. The display: John's rule is that the main mark goes on commentary text by another author, and that such an author's divisions may stand in the rail, marked as his. `by` carries that.

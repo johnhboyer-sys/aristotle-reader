@@ -238,12 +238,93 @@
    {
     "k": "4.6.2",
     "old": "Scorching (stateusis), the opposite of roasting",
-    "en": "Imperfect roasting (stateusis), the opposite of roasting"
+    "en": "Imperfect roasting (stateusis), the opposite of roasting",
+    "drop": true
    },
    {
     "k": "3.3.8",
     "old": "Other accidents of the rainbow: its appearing by day and by night",
     "under": "A:3.2.1.1.2.1"
+   },
+   {
+    "k": "4.5.2",
+    "old": "Imperfect boiling (molynsis), the opposite of boiling",
+    "drop": true
+   },
+   {
+    "k": "4.9.2",
+    "old": "What can be liquefied",
+    "drop": true
+   },
+   {
+    "k": "4.9.3",
+    "old": "What cannot be coagulated or liquefied",
+    "drop": true
+   },
+   {
+    "k": "4.9.4",
+    "old": "What can be thickened and what cannot",
+    "drop": true
+   },
+   {
+    "k": "4.9.5",
+    "old": "What can be softened and what cannot",
+    "drop": true
+   },
+   {
+    "k": "4.11.2",
+    "old": "What can be soaked and what cannot",
+    "drop": true
+   },
+   {
+    "k": "4.11.3",
+    "old": "What can be bent and what can be straightened",
+    "drop": true
+   },
+   {
+    "k": "4.11.4",
+    "old": "What can be broken and what can be shattered",
+    "drop": true
+   },
+   {
+    "k": "4.12.2",
+    "old": "What can be molded by hand and what cannot",
+    "drop": true
+   },
+   {
+    "k": "4.12.3",
+    "old": "What can be squeezed and what cannot",
+    "drop": true
+   },
+   {
+    "k": "4.12.4",
+    "old": "What can be drawn out",
+    "drop": true
+   },
+   {
+    "k": "4.12.5",
+    "old": "What is ductile and what is not",
+    "drop": true
+   },
+   {
+    "k": "4.12.6",
+    "old": "What can be split and what can be cut",
+    "drop": true
+   },
+   {
+    "k": "4.12.7",
+    "old": "What can be compressed without keeping its shape",
+    "drop": true
+   },
+   {
+    "k": "4.13.2",
+    "old": "What gives off exhalation and what gives off vapor",
+    "drop": true
+   },
+   {
+    "k": "4.13.3",
+    "old": "What can be set aflame and what cannot",
+    "drop": true
    }
   ],
   "unannounced": [
@@ -259,6 +340,294 @@
    "A:5.2.2.1.1.1",
    "A:5.2.2.1.2.2.1.1.1.1",
    "A:5.2.2.1.2.2.2.1",
+   "A:5.2.2.1.2.3.2.1",
+   "A:5.2.2.1.2.3.2.2",
+   "A:5.2.2.1.2.3.2.3",
+   "A:5.2.1.2.2.2.p1",
+   "A:5.2.1.2.2.2.p2",
+   "A:5.2.2.1.2.2.2.p1",
+   "A:5.2.2.1.2.2.2.p2",
+   "A:5.2.2.1.2.2.2.p3",
+   "A:5.2.2.1.2.2.2.p4",
+   "A:5.2.2.1.2.3.2.p1",
+   "A:5.2.2.1.2.3.2.p2",
+   "A:5.2.2.1.2.3.2.p3",
+   "A:5.2.2.1.2.3.2.p4",
+   "A:5.2.2.1.2.3.2.p5",
+   "A:5.2.2.1.2.3.2.p6",
+   "A:5.2.2.1.2.3.2.p7",
+   "A:5.2.2.1.2.3.2.p8",
+   "A:5.2.2.1.2.3.2.p9",
+   "A:5.2.2.1.2.3.2.p10",
+   "A:5.2.2.1.2.3.2.p11"
+  ],
+  "add": [
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.1.2.2.2.p1",
+     "parent": "A:5.2.1.2.2.2",
+     "en": "Imperfect boiling (molynsis), the opposite of boiling",
+     "la": "determinat de specie indigestionis opposita hepsesi, quae dicitur molynsis",
+     "said": "4.5.2",
+     "first": "4.5.2",
+     "ibi": "molynsis autem",
+     "lectio": "4.5",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.1.2.2.2.p2",
+     "parent": "A:5.2.1.2.2.2",
+     "en": "Imperfect roasting (stateusis), the opposite of roasting",
+     "la": "determinat finaliter de indigestione opposita optesi, quae dicitur stateusis",
+     "said": "4.6.2",
+     "first": "4.6.2",
+     "ibi": "molynsis quidem igitur",
+     "lectio": "4.6",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.2.1.2.2.2.p1",
+     "parent": "A:5.2.2.1.2.2.2",
+     "en": "What can be liquefied",
+     "la": "determinat de liquabili",
+     "said": "4.9.2",
+     "first": "4.9.2",
+     "ibi": "quaecumque quidem",
+     "lectio": "4.9",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.2.1.2.2.2.p2",
+     "parent": "A:5.2.2.1.2.2.2",
+     "en": "What cannot be coagulated or liquefied",
+     "la": "ostendit quae sint incoagulabilia et illiquefactibilia",
+     "said": "4.9.3",
+     "first": "4.9.3",
+     "ibi": "quaecumque autem",
+     "lectio": "4.9",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.2.1.2.2.2.p3",
+     "parent": "A:5.2.2.1.2.2.2",
+     "en": "What can be thickened and what cannot",
+     "la": "determinat de ingrossabili et non ingrossabili",
+     "said": "4.9.4",
+     "first": "4.9.4",
+     "ibi": "quaecumque autem mixta",
+     "lectio": "4.9",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.2.1.2.2.2.p4",
+     "parent": "A:5.2.2.1.2.2.2",
+     "en": "What can be softened and what cannot",
+     "la": "agit de mollificabili et non mollificabili",
+     "said": "4.9.5",
+     "first": "4.9.5",
+     "ibi": "adhuc autem haec",
+     "lectio": "4.9",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.2.1.2.3.2.p1",
+     "parent": "A:5.2.2.1.2.3.2",
+     "en": "What can be soaked and what cannot",
+     "la": "prosequitur de intingibili et non intingibili",
+     "said": "4.11.2",
+     "first": "4.11.2",
+     "ibi": "sunt autem liquabilium",
+     "lectio": "4.11",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.2.1.2.3.2.p2",
+     "parent": "A:5.2.2.1.2.3.2",
+     "en": "What can be bent and what can be straightened",
+     "la": "ostendit quae sint flexibilia et quae dirigibilia",
+     "said": "4.11.3",
+     "first": "4.11.3",
+     "ibi": "sunt autem et haec quidem",
+     "lectio": "4.11",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.2.1.2.3.2.p3",
+     "parent": "A:5.2.2.1.2.3.2",
+     "en": "What can be broken and what can be shattered",
+     "la": "determinat de frangibili et comminuibili",
+     "said": "4.11.4",
+     "first": "4.11.4",
+     "ibi": "et haec quidem frangibilia",
+     "lectio": "4.11",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.2.1.2.3.2.p4",
+     "parent": "A:5.2.2.1.2.3.2",
+     "en": "What can be molded by hand and what cannot",
+     "la": "determinat de formabili manu et non formabili",
+     "said": "4.12.2",
+     "first": "4.12.2",
+     "ibi": "impressibilium autem",
+     "lectio": "4.12",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.2.1.2.3.2.p5",
+     "parent": "A:5.2.2.1.2.3.2",
+     "en": "What can be squeezed and what cannot",
+     "la": "agit de capibili et non capibili",
+     "said": "4.12.3",
+     "first": "4.12.3",
+     "ibi": "sunt autem capibilia",
+     "lectio": "4.12",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.2.1.2.3.2.p6",
+     "parent": "A:5.2.2.1.2.3.2",
+     "en": "What can be drawn out",
+     "la": "determinat de trahibili",
+     "said": "4.12.4",
+     "first": "4.12.4",
+     "ibi": "trahibilia autem",
+     "lectio": "4.12",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.2.1.2.3.2.p7",
+     "parent": "A:5.2.2.1.2.3.2",
+     "en": "What is ductile and what is not",
+     "la": "ostendit quae sint ductilia et quae non",
+     "said": "4.12.5",
+     "first": "4.12.5",
+     "ibi": "sunt autem et haec quidem ductilia",
+     "lectio": "4.12",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.2.1.2.3.2.p8",
+     "parent": "A:5.2.2.1.2.3.2",
+     "en": "What can be split and what can be cut",
+     "la": "determinat de scissibili et detruncabili simul",
+     "said": "4.12.6",
+     "first": "4.12.6",
+     "ibi": "sunt autem et haec quidem scissibilia",
+     "lectio": "4.12",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.2.1.2.3.2.p9",
+     "parent": "A:5.2.2.1.2.3.2",
+     "en": "What can be compressed without keeping its shape",
+     "la": "determinat de commassabilibus",
+     "said": "4.12.7",
+     "first": "4.12.7",
+     "ibi": "commassabilia autem",
+     "lectio": "4.12",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.2.1.2.3.2.p10",
+     "parent": "A:5.2.2.1.2.3.2",
+     "en": "What gives off exhalation and what gives off vapor",
+     "la": "determinat de exhalabilibus et vaporabilibus simul",
+     "said": "4.13.2",
+     "first": "4.13.2",
+     "ibi": "exhalabilia autem",
+     "lectio": "4.13",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   },
+   {
+    "why": "John, in this session, 2026-12-25: \"Make them parts\", of the 17 unannounced steps of Meteora IV.",
+    "node": {
+     "id": "A:5.2.2.1.2.3.2.p11",
+     "parent": "A:5.2.2.1.2.3.2",
+     "en": "What can be set aflame and what cannot",
+     "la": "ostendit quae sunt inflammabilia, et quae non",
+     "said": "4.13.3",
+     "first": "4.13.3",
+     "ibi": "ustibilia autem",
+     "lectio": "4.13",
+     "broad": false,
+     "by": "Anonymous"
+    }
+   }
+  ],
+  "within": [
+   {
+    "part": "A:5.2.2.1.2.2.2.1",
+    "under": "A:5.2.2.1.2.2.2.p1",
+    "why": "The three signs belong to what can be liquefied (4.9.2), now a part."
+   }
+  ],
+  "settled": [
+   "A:5.2.1.2.2.2.1",
+   "A:5.2.1.2.2.2.2",
    "A:5.2.2.1.2.3.2.1",
    "A:5.2.2.1.2.3.2.2",
    "A:5.2.2.1.2.3.2.3"

@@ -478,14 +478,6 @@
   "note": "On boiling by nature."
  },
  {
-  "k": "4.5.2",
-  "kind": "pointer",
-  "la": "determinat de specie indigestionis opposita hepsesi, quae dicitur molynsis",
-  "note": "Lemma \"molynsis autem\".",
-  "en": "Imperfect boiling (molynsis), the opposite of boiling",
-  "under": "A:5.2.1.2.2.2.1"
- },
- {
   "k": "4.6.1",
   "kind": "corollary",
   "la": "Deducit autem corollarie ex dictis, quod animalia, id est vermes, non generantur in superiori ventre",
@@ -496,14 +488,6 @@
   "kind": "exposition",
   "la": "Sciendum tamen est quod id quod hic dicitur, intelligi debet ut in pluribus",
   "note": "Worms are sometimes generated in the stomach also."
- },
- {
-  "k": "4.6.2",
-  "kind": "pointer",
-  "la": "determinat finaliter de indigestione opposita optesi, quae dicitur stateusis",
-  "note": "The lemma he quotes is \"molynsis quidem igitur\".",
-  "en": "Imperfect roasting (stateusis), the opposite of roasting",
-  "under": "A:5.2.1.2.2.2.2"
  },
  {
   "k": "4.6.2",
@@ -542,38 +526,6 @@
   "note": "His own doubt, from boiled honey, with two answers."
  },
  {
-  "k": "4.9.2",
-  "kind": "pointer",
-  "la": "determinat de liquabili",
-  "note": "Lemma \"quaecumque quidem\". The numbered signs in it are listed under A:5.2.2.1.2.2.2.1, which would stand beneath this.",
-  "en": "What can be liquefied",
-  "under": "A:5.2.2.1.2.2.2"
- },
- {
-  "k": "4.9.3",
-  "kind": "pointer",
-  "la": "ostendit quae sint incoagulabilia et illiquefactibilia",
-  "note": "Lemma \"quaecumque autem\".",
-  "en": "What cannot be coagulated or liquefied",
-  "under": "A:5.2.2.1.2.2.2"
- },
- {
-  "k": "4.9.4",
-  "kind": "pointer",
-  "la": "determinat de ingrossabili et non ingrossabili",
-  "note": "Lemma \"quaecumque autem mixta\".",
-  "en": "What can be thickened and what cannot",
-  "under": "A:5.2.2.1.2.2.2"
- },
- {
-  "k": "4.9.5",
-  "kind": "pointer",
-  "la": "agit de mollificabili et non mollificabili",
-  "note": "Lemma \"adhuc autem haec\".",
-  "en": "What can be softened and what cannot",
-  "under": "A:5.2.2.1.2.2.2"
- },
- {
   "k": "4.9.5",
   "kind": "closing",
   "la": "sed de coagulatione et liquefactione, de ingrossatione, et de mollificabili, inquantum mollificatio est via ad liquefactionem, dictum est in superioribus",
@@ -587,25 +539,9 @@
  },
  {
   "k": "4.11.2",
-  "kind": "pointer",
-  "la": "prosequitur de intingibili et non intingibili",
-  "note": "Lemma \"sunt autem liquabilium\". It is on a level with \"What can be softened\", not beneath it.",
-  "en": "What can be soaked and what cannot",
-  "under": "A:5.2.2.1.2.3.2"
- },
- {
-  "k": "4.11.2",
   "kind": "exposition",
   "la": "Ad cuius evidentiam sciendum est, quod intingibile hic dicitur, quod est susceptivum humidi extrinseci per poros amplos et duros",
   "note": "His account, with two reasons why earth is soaked but nitre and salt are not."
- },
- {
-  "k": "4.11.3",
-  "kind": "pointer",
-  "la": "ostendit quae sint flexibilia et quae dirigibilia",
-  "note": "Lemma \"sunt autem et haec quidem\".",
-  "en": "What can be bent and what can be straightened",
-  "under": "A:5.2.2.1.2.3.2"
  },
  {
   "k": "4.11.3",
@@ -615,79 +551,15 @@
  },
  {
   "k": "4.11.4",
-  "kind": "pointer",
-  "la": "determinat de frangibili et comminuibili",
-  "note": "Lemma \"et haec quidem frangibilia\".",
-  "en": "What can be broken and what can be shattered",
-  "under": "A:5.2.2.1.2.3.2"
- },
- {
-  "k": "4.11.4",
   "kind": "exposition",
   "la": "Considerandum est autem ad evidentiam praedictorum, quod porus hic vocatur illa pars rei porosae",
   "note": "What a pore is."
- },
- {
-  "k": "4.12.2",
-  "kind": "pointer",
-  "la": "determinat de formabili manu et non formabili",
-  "note": "Lemma \"impressibilium autem\".",
-  "en": "What can be molded by hand and what cannot",
-  "under": "A:5.2.2.1.2.3.2"
- },
- {
-  "k": "4.12.3",
-  "kind": "pointer",
-  "la": "agit de capibili et non capibili",
-  "note": "Lemma \"sunt autem capibilia\".",
-  "en": "What can be squeezed and what cannot",
-  "under": "A:5.2.2.1.2.3.2"
- },
- {
-  "k": "4.12.4",
-  "kind": "pointer",
-  "la": "determinat de trahibili",
-  "note": "Lemma \"trahibilia autem\".",
-  "en": "What can be drawn out",
-  "under": "A:5.2.2.1.2.3.2"
  },
  {
   "k": "4.12.4",
   "kind": "exposition",
   "la": "Non dicitur etiam hic trahibile secundum usum vocabuli apud nos",
   "note": "On the use of the word among the Latins."
- },
- {
-  "k": "4.12.5",
-  "kind": "pointer",
-  "la": "ostendit quae sint ductilia et quae non",
-  "note": "Lemma \"sunt autem et haec quidem ductilia\".",
-  "en": "What is ductile and what is not",
-  "under": "A:5.2.2.1.2.3.2"
- },
- {
-  "k": "4.12.6",
-  "kind": "pointer",
-  "la": "determinat de scissibili et detruncabili simul",
-  "note": "Lemma \"sunt autem et haec quidem scissibilia\".",
-  "en": "What can be split and what can be cut",
-  "under": "A:5.2.2.1.2.3.2"
- },
- {
-  "k": "4.12.7",
-  "kind": "pointer",
-  "la": "determinat de commassabilibus",
-  "note": "Lemma \"commassabilia autem\".",
-  "en": "What can be compressed without keeping its shape",
-  "under": "A:5.2.2.1.2.3.2"
- },
- {
-  "k": "4.13.2",
-  "kind": "pointer",
-  "la": "determinat de exhalabilibus et vaporabilibus simul",
-  "note": "Lemma \"exhalabilia autem\".",
-  "en": "What gives off exhalation and what gives off vapor",
-  "under": "A:5.2.2.1.2.3.2"
  },
  {
   "k": "4.13.2",
@@ -700,14 +572,6 @@
   "kind": "exposition",
   "la": "Non est autem intelligendum quod tempus sit, illud quod per se facit sive segregat exhalationem",
   "note": "Time as measure, not cause."
- },
- {
-  "k": "4.13.3",
-  "kind": "pointer",
-  "la": "ostendit quae sunt inflammabilia, et quae non",
-  "note": "Lemma \"ustibilia autem\".",
-  "en": "What can be set aflame and what cannot",
-  "under": "A:5.2.2.1.2.3.2"
  },
  {
   "k": "4.14.1",

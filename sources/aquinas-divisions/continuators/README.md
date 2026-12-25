@@ -8,7 +8,7 @@ Aquinas left five commentaries on Aristotle unfinished. The parts written by oth
 | `Cael.json` | III, 302b10 | Peter of Auvergne | 241 | 28 | 55 | 67 |
 | `Pol.json` | III, lect. 7 | Peter of Auvergne | 1,794 | 176 | 369 | 257 |
 | `GC.json` | I, lect. 18 | unnamed | 295 | 47 | 48 | 86 |
-| `Mete.json` | II, end of 10, 11-12, 16 on | unnamed, perhaps another man | 252 | 54 | 86 | 118 |
+| `Mete.json` | II, end of 10, 11-12, 16 on | unnamed, perhaps another man | 269 | 54 | 86 | 101 |
 
 `AUTHORSHIP.md` has the boundaries and the authors, with the sources read, and what is disputed. `DOUBTFUL.md` has every place a reader doubted.
 
@@ -17,7 +17,7 @@ Aquinas left five commentaries on Aristotle unfinished. The parts written by oth
 As in Aquinas's outlines (`../BRIEF.md`, `../README.md`), and:
 - `by`: whose division it is, spelled as in `../lectures.json`. It is on every part.
 - `takes_up`: ids of parts Aquinas announced and did not reach (`unreached` in `../<Work>.json`) that this part takes up. All 21 such parts of the five works are taken up. `joins.json` has the Latin that shows it (`takes_up`), and where the continuator's plan differs from Aquinas's, both quoted (`differs`).
-- `unannounced: true`: a part the author does not announce, kept because he counts or divides something beneath it, or because a lecture opens with it (24 in all).
+- `unannounced: true`: a part the author does not announce, kept because he counts or divides something beneath it, because a lecture opens with it, or because John ruled so for Meteora IV (41 in all).
 - `from`, `from_how`: the Bekker reference (`anchor.py`). "greek" is the real line. "cue" is the start of the block of Moerbeke's Latin that holds the lemma, so approximate. "near" is the last lemma placed before it.
 - `unsure`: the drafter's doubt. `en_draft`: the heading before the second reader.
 

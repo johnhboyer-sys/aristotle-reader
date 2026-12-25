@@ -11,7 +11,10 @@ for w, name in NAMES.items():
     review = {r['id']: r for f in sorted((HERE / 'review').glob(f'{w}*.json')) for r in json.load(open(f, encoding='utf-8')) if r.get('id')}
     parts = json.load(open(HERE / f'{w}.json', encoding='utf-8'))
     rows = []
+    settled = set(json.load(open(HERE / 'joins.json', encoding='utf-8')).get(w, {}).get('settled', []))
     for n in parts:
+        if n['id'] in settled:   # by a ruling of John's
+            continue
         r = review.get(n['id'], {})
         says = [f"Drafter: {n['unsure']}"] if n.get('unsure') else []
         if r.get('verdict') == 'doubtful':

@@ -7,7 +7,9 @@ runs check.py over the whole, and adds Bekker references (anchor.py). Writes not
 
 joins.json, for each work:
   notes:    [{k, old, en, under}]              a pointer's proposed heading, or its place, corrected (or `drop`)
-  unannounced: [id]                            parts the author does not announce, kept to carry what he counts or divides beneath them
+  unannounced: [id]                            parts the author does not announce, kept to carry what he counts or divides beneath
+                                               them, or (Meteora IV) because John ruled that such steps are parts
+  settled:  [id]                               parts whose doubt a ruling of John's has settled
   within:   [{part, under, why, la, k}]        part of a later run, and the part it hangs under
   add:      [{node, before}]                   a part announced in one run whose members lie in others
   takes_up: [{part, aquinas, la, k, note}]     `la` is found in paragraph `k`; aquinas must be one he announced and left unreached
@@ -88,6 +90,8 @@ def one(work, joins, heads):
             n.update({f: x[f] for f in ('en', 'under') if f in x})
             if x.get('drop'):
                 notes.remove(n)
+    for i in j.get('settled', []):
+        ids[i].pop('unsure', None)
     for i in j.get('unannounced', []):
         if i not in ids:
             bad.append(f'{work}: unannounced {i}: no such part')

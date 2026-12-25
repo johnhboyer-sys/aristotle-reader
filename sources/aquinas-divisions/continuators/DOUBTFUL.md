@@ -223,7 +223,7 @@ Made by `doubtful.py`. "Drafter" is the reader who drafted the part, "second rea
 - **2.8.1, 334a15** · The true opinion on the elements: one common matter, and transmutation (`A:2.2.2.1.2.1.1.1`)
   - Drafter: he then says "dividitur in quatuor partes", and the first of the four opens where the second opinion does; so the first opinion stands before the four
 
-## Meteora (unnamed): 27 of 252 parts
+## Meteora (unnamed): 22 of 269 parts
 
 - **2.16.2, 369a10** · First supposition (`A:2.2.1.a1`)
   - Drafter: His word is "tria"; "supposition" is taken from 2.16.3 ("iuxta primum suppositum").
@@ -250,11 +250,7 @@ Made by `doubtful.py`. "Drafter" is the reader who drafted the part, "second rea
   - Drafter: Added only to carry the two numbered arguments.
 - **4.2.2, 379a11** · Proof that putrefaction is from the heat of the surrounding body (`A:5.2.1.1.2.1`)
   - Drafter: Added only to carry the five signs; two other proofs in the paragraph have no number.
-- **4.5.1, 380b13** · Boiling (hepsesis), digestion by moist heat (`A:5.2.1.2.2.2.1`)
-  - Drafter: A bare lecture opening: "aliis speciebus" (4.4.1) announces the species together, not one by one.
-- **4.6.1, 380b13** · Roasting (optesis), digestion by dry heat (`A:5.2.1.2.2.2.2`)
-  - Drafter: A bare lecture opening, as at 4.5.1.
-- **4.6.1, 380b13** · Proof that boiling and roasting are by nature as well as by art (`A:5.2.1.2.2.2.2.1`)
+- **4.6.1, 381a4** · Proof that boiling and roasting are by nature as well as by art (`A:5.2.1.2.2.2.2.1`)
   - Drafter: Added only to carry the two numbered arguments.
 - **4.7.1, 381b23** · Proof that water is primarily moist and earth primarily dry (`A:5.2.2.1.1.1`)
   - Drafter: Added only to carry the two numbered arguments.
@@ -266,19 +262,10 @@ Made by `doubtful.py`. "Drafter" is the reader who drafted the part, "second rea
   - Drafter: Added only to carry the two numbered ways.
 - **4.9.2, 382b29** · Signs that coagulation separates the moist and liquefaction the earthy dry (`A:5.2.2.1.2.2.2.1`)
   - Drafter: Added only to carry the three signs; it lies inside the bare pointer "quaecumque quidem".
-- **4.10.1, 382b29** · The less principal species of the passive qualities (`A:5.2.2.1.2.3`)
+- **4.10.1, 384a33** · The less principal species of the passive qualities (`A:5.2.2.1.2.3`)
   - Second reader: Place. At 4.8.1 the second member is "de ipsa coagulatione et liquefactione et aliis speciebus"; 4.10.1 opens "nunc determinat de aliis speciebus minus principalibus". So 4.10-13 may be the end of A:5.2.2.1.2.2.2 ("... and the other species"), not a third member beside A:5.2.2.1.2.2. Against this, 4.8.1 may mean only thickening and softening (4.9.4-5). Nothing at 4.7.2 or 4.8.1 announces a third member.
 - **4.10.2, 384b34** · The less principal species one by one, beginning again from the coagulable (`A:5.2.2.1.2.3.2`)
   - Drafter: Taken to run to 4.13, as the second of "duo facit"; his words at 4.10.2 speak only of coagulable and liquefiable.
-- **4.11.1, 384b34** · What can be softened, more in particular (`A:5.2.2.1.2.3.2.1`)
-  - Drafter: A bare lecture opening; nothing announced it by number.
-  - Second reader: Begins at a bare lecture opening, on a level with the pointers that follow it in the lecture. With those only in the notes, this heading seems to cover the whole lecture, which it does not. Either widen it as proposed (then the six conditions need a part "What can be softened" to stand under), or make the pointers of 4.11 parts beside it. Proposes: "What can be softened, soaked, bent or straightened, and broken or shattered".
-- **4.12.1, 384b34** · What can take an impression and what cannot (`A:5.2.2.1.2.3.2.2`)
-  - Drafter: A bare lecture opening; nothing announced it by number.
-  - Second reader: Begins at a bare lecture opening, on a level with the pointers that follow it in the lecture. With those only in the notes, this heading seems to cover the whole lecture, which it does not. Either widen it as proposed, or make the pointers of 4.12 parts beside it. Proposes: "What can take an impression, be molded, squeezed, drawn out, hammered, split, or compressed".
-- **4.13.1, 384b34** · What can be burnt and what cannot (`A:5.2.2.1.2.3.2.3`)
-  - Drafter: A bare lecture opening; nothing announced it by number.
-  - Second reader: Begins at a bare lecture opening, on a level with the pointers that follow it in the lecture. With those only in the notes, this heading seems to cover the whole lecture, which it does not. Either widen it as proposed, or make the pointers of 4.13 parts beside it. Proposes: "What can be burnt, give off exhalation or vapor, and be set aflame".
 - **4.14.1, 388a10** · The passive and active qualities by comparison to bodies (`A:5.2.2.2`)
   - Drafter: At 4.7.1 "de eis" is the passive qualities alone; 4.14.1 takes in the active ones too.
 - **4.16.1, 389b23** · Things needed beforehand: whence homogeneous bodies are known (`A:5.2.3.1`)
