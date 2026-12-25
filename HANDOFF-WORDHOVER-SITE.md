@@ -7,7 +7,7 @@ If it is not ready it goes out later.
 
 ## Where it stands (2026-12-25)
 
-- **Data: done.** All ten books: 93,005 links with the corrections, 91,103 before them, all kept, none moved, none dropped. Ostwald's words have not changed since the
+- **Data: done.** All ten books: 92,904 links with the corrections (1,977 rows), 91,103 before them; none dropped, 92,902 written, two pairs joined in one word each. Ostwald's words have not changed since the
   alignments were made; 17 Greek words had a final sigma corrected and keep their links.
 - **The switch shows only in books that passed**, now all ten (`wordLinks` in `works.ts` is a list of books; the table below).
 - **Reader: done behind the switch**, tested in Chromium at 402x714, 714x402 and 1280x800. **Not tested in Safari or
@@ -35,16 +35,16 @@ session doing this work, an AI model of the same family as one of the aligners. 
 
 | Book | Units | Random 50, uncorrected (right / word missing / wrong) | Correction rows | Fresh readers' draws of 100: wrong words | Ready |
 |---|---|---|---|---|---|
-| I (without 3-5) | 3,781 | 48 / 2 / 0 | 228 | 1, 1, 1, 0 with one mark I counted against it, 1, then 0 | yes; John's own sample unfinished |
-| II | 3,267 | 47 / 3 / 0 | 162 | 0 | yes |
-| III | 4,924 | 50 / 0 / 0 (late) | 244 | 0 | yes |
-| IV | 4,696 | 45 / 5 / 0 (late) | 331 | 1, then 0 | yes |
-| V | 5,031 | 49 / 1 / 0 (late) | 117 | 0 | yes |
-| VI | 3,312 | 48 / 2 / 0 | 94 | 2, then 1, then 0 | yes |
-| VII | 5,094 | 45 / 5 / 0 | 175 | 0 | yes |
-| VIII | 4,560 | 49 / 1 / 0 | 89 | 0 | yes |
-| IX | 4,228 | 49 / 1 / 0 | 112 | 1, 1, 1, 1, 1, then 0 | yes |
-| X | 4,852 | 49 / 1 / 0 | 271 | 0 | yes |
+| I (without 3-5) | 3,781 | 48 / 2 / 0 | 240 | 1, 1, 1, 0 with one mark I counted against it, 1, then 0 | yes; John's own sample unfinished |
+| II | 3,267 | 47 / 3 / 0 | 172 | 0 | yes |
+| III | 4,924 | 50 / 0 / 0 (late) | 265 | 0 | yes |
+| IV | 4,696 | 45 / 5 / 0 (late) | 344 | 1, then 0 | yes |
+| V | 5,031 | 49 / 1 / 0 (late) | 150 | 0 | yes |
+| VI | 3,312 | 48 / 2 / 0 | 101 | 2, then 1, then 0 | yes |
+| VII | 5,094 | 45 / 5 / 0 | 203 | 0 | yes |
+| VIII | 4,560 | 49 / 1 / 0 | 103 | 0 | yes |
+| IX | 4,228 | 49 / 1 / 0 | 118 | 1, 1, 1, 1, 1, then 0 | yes |
+| X | 4,852 | 49 / 1 / 0 | 281 | 0 | yes |
 
 - **Late:** the 50s for III, IV and V were skipped at first and judged on 24 December after those books were corrected. They are
   drawn from the uncorrected alignment, but the judge had already read the book.
@@ -187,11 +187,18 @@ Chromium, 4,800 words; WebKit on Linux agrees on about 4,000. In both the pair e
 and everything went back. With Level columns on, 14 to 54 taps in 100 found a far partner; with it off, 66 to 95. **Not tried on a real iPhone.**
 With word links off, 12 pages are the same as before to the pixel, and the 5,370 pairs of Level columns stand where they stood.
 
+## The small words read again (25 December, its own commit)
+
+The managing session had all 3,421 small Greek words with Loose or Supplied English reread in the ten books, then 1,000 fresh links drawn and judged.
+John said yes to the result: 154 rows changing 147 units (I 12, II 10, III 21, IV 11, V 32, VI 7, VII 28, VIII 13, IX 6, X 7), at the end of
+`ostwald-corrections.json`. Most take an English word off the Greek beside it and give it to its own; the rest take off words the Greek does not
+say, or Ostwald's own (a), (b), (c). 0 dropped, and no unit changed that a row does not name. The draws in the table above are from before this.
+
 ## Ostwald's eight margin numbers (25 December, from `claude/ostwald-stray-numbers`)
 
 The numbers left his sentences after the alignment was made. In all ten books only VI.11 (one word fewer from 285) and VII.4 (one fewer from 432)
 shifted: 235 and 645 links moved with their words, none was lost, and every other link is as it was. "suchand" | "-such" is one word again,
-"such-and-such", so its two links are one (`_rejoin`): 93,003 written of 93,005, two pairs of them joined.
+"such-and-such", so its two links are one (`_rejoin`): 93,003 written of the 93,005 there were then, two pairs of them joined.
 
 ## The second outside review (25 December, of 5a878837)
 
