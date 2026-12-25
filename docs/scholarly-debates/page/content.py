@@ -7,18 +7,18 @@ TITLE = 'Said in many ways'
 STAND = 'A guide to the scholarly debates over being, pros hen, and analogy, from Aristotle through Aquinas and Cajetan to now.'
 
 APPROACHES = [  # (group, one line on it, [(kind, name, what it holds, who, what it reads first)])
- ('To pros hen', 'Two questions divide the readings: whether it is a kind of equivocation, and what does the tying.', [
+ ('To pros hen', 'Readings of pros hen differ on two questions: whether it is a kind of equivocation, and what relates the other things to the first.', [
   ('Is it equivocal?', 'Yes, but not by chance', 'The many things share a name and not one definition, so they are equivocals. But the name is shared for a reason. Later authors say “linked”, “intentional”, or “core-dependent” homonymy.',
    ['porphyry300', 'boethius510', 'brentano1862', 'owens1951', 'irwin1981', 'shields1999', 'ward2008', 'zingano2025'], 'Categories 1; Topics I.15; Ethics I.6'),
   ('Is it equivocal?', 'Between equivocal and univocal', 'The things share more than a name and less than one definition, so they make a third class. Owen’s “focal meaning” belongs here.',
    ['alexander200', 'asclepius550', 'ross1924', 'owen1960'], 'Metaphysics Γ.2, Ζ.4'),
   ('Is it equivocal?', 'No, but said in many ways', 'Aristotle normally keeps “equivocal” for chance cases. Being “said in many ways” is the wider class, and pros hen is one kind of it.',
    ['hintikka1959', 'matthews1995', 'tolkiehn2019'], 'Metaphysics Γ.2; Θ.1'),
-  ('What ties the rest to the first?', 'A definition', 'The definition of the first turns up inside the definitions of the others.',
+  ('What relates the others to the first?', 'A definition', 'The definition of the first turns up inside the definitions of the others.',
    ['owen1960', 'ferejohn1980', 'tolkiehn2019'], 'Metaphysics Γ.2, Ζ.1; Eudemian Ethics VII.2'),
-  ('What ties the rest to the first?', 'A cause', 'Food is healthy because it makes health, and a complexion because health makes it. One of the four causes joins each case to the first.',
+  ('What relates the others to the first?', 'A cause', 'Food is healthy because it makes health, and a complexion because health makes it. One of the four causes joins each case to the first.',
    ['shields1999', 'ward2008'], 'Metaphysics Γ.2'),
-  ('What ties the rest to the first?', 'Dependence in being', 'Without the first, the others would not be what they are. Hamlyn rests the tie on this. Robert asks for it together with priority in definition.',
+  ('What relates the others to the first?', 'Dependence in being', 'Without the first, the others would not be what they are. Hamlyn bases the relation on this. Robert asks for it together with priority in definition.',
    ['hamlyn1977', 'robert2021'], 'Metaphysics Γ.2, Ζ.1'),
  ]),
  ('To analogy in general', 'Three things have been called analogy: proportion, attribution, and metaphor. Which of them is analogy, and which reaches being?', [
@@ -84,7 +84,7 @@ FRAME = """<div class="frame"><h3>Is pros hen equivocal?</h3>
 
 QUESTIONS = [
  dict(id='one', short='Pros hen', q='What does pros hen amount to?',
-  brief='Many things are called healthy, and many are said to be, all with an eye to one. Is that a kind of equivocation, or something between equivocal and univocal? What ties the rest to the first: a definition, a cause, or their being? And does being really fit the pattern?',
+  brief='Many things are called healthy, and many are said to be, in each case by relation to one first thing. Is that a kind of equivocation, or something between equivocal and univocal? What relates the others to the first: a definition, a cause, or dependence in being? And does being really fit the pattern?',
   frame=True,
   passages=['IV2', 'CAT', 'VII4', 'MED'],
   sorting='The first three positions follow [[tolkiehn2019|Tolkiehn]] (pp. 46–50), who sorts by where each author puts pros hen among the homonymous and the synonymous. Tolkiehn places Alexander, Hintikka, Owen, Owens, Hamlyn, Irwin, Matthews, Shields, Ward, and Brakas. We placed the rest. The last two positions are ours.',
@@ -95,7 +95,7 @@ QUESTIONS = [
     [Q('e', 'alexander200', 0, None, 'It is between homonyms and synonyms; for between them are the things said from one and toward one, and being is among these.'), Q('e', 'ross1924', 0, pre='Terms which are pros hen … ')]),
    ('It is not equivocal at all, only said in many ways.', ['hintikka1959', 'matthews1995', 'brakas2011', 'tolkiehn2019'], 'These authors ask which class is wider. “Said in many ways” is the wide one, and “equivocal” normally means the chance cases inside it. Then “not homonymously” means just what it says. Brakas, as reported, thinks the early works still used the two phrases for the same thing.',
     [Q('e', 'matthews1995', 0, 'a looser classification – one that includes, but is not restricted to, cases of genuine homonymy.', cite='Matthews 1995, 235, quoted in Tolkiehn 2019, 58', pre='[Being said in many ways is] '), Q('a', 'tolkiehn2019', 0)]),
-   ('What makes the tie: cause, or definition?', ['owen1960', 'hamlyn1977', 'ferejohn1980', 'shields1999', 'ward2008', 'zingano2013', 'tolkiehn2019', 'robert2021'], 'For Owen the definition of the first recurs in the rest. Hamlyn, as reported, rests the tie on existence: no healthy things without health. Shields requires one of the four causes, and takes the idea from Cajetan. Ward keeps it, with changes. Tolkiehn finds only dependence in definition. Robert asks for priority in definition and in being. Zingano says a cause explains a thing and does not settle what a word signifies.',
+   ('What relates the others to the first: a cause, or a definition?', ['owen1960', 'hamlyn1977', 'ferejohn1980', 'shields1999', 'ward2008', 'zingano2013', 'tolkiehn2019', 'robert2021'], 'For Owen the definition of the first recurs in the rest. Hamlyn, as reported, bases the relation on existence: no healthy things without health. Shields requires one of the four causes, and takes the idea from Cajetan. Ward keeps it, with changes. Tolkiehn finds only dependence in definition. Robert asks for priority in definition and in being. Zingano says a cause explains a thing and does not settle what a word signifies.',
     [Q('a', 'tolkiehn2019', 0, 'I think the causal analysis is a good neo-Aristotelian theory but not Aristotle’s.', None, 'links'), Q('a', 'robert2021', 1, 'Only a conceptual, definitional dependence of the non-substantial categories upon substance can guarantee this possibility.')]),
    ('Does being itself fit?', ['shields1999', 'ward2008', 'tolkiehn2019'], 'Shields, who defends the pattern for other notions, says no: being has one sense. Ward and Tolkiehn both reply that it fits.',
     [Q('a', 'shields1999', 3, 'The problem with the doctrine that being is homonymous, Shields argues, is that being as such is univocal', cite='publisher’s abstract of Shields 1999, ch. 9'), Q('a', 'tolkiehn2019', 4)]),
@@ -111,7 +111,7 @@ QUESTIONS = [
    ('1960', '[[owen1960|Owen]] names it “focal meaning”: one sense is primary, and its definition recurs in the rest.'),
    ('1970', '[[leszl1970|Leszl]] objects that most readers, Owen and Owens among them, make it a hidden univocity.'),
    ('1981', '[[irwin1981|Irwin]] keeps the structure and moves it from senses of words to things and what they are.'),
-   ('1999', '[[shields1999|Shields]] makes the tie causal, with Cajetan’s help, and denies that being qualifies.'),
+   ('1999', '[[shields1999|Shields]] makes the relation causal, with Cajetan’s help, and denies that being qualifies.'),
    ('2008', '[[ward2008|Ward]] builds on Shields’s causes and rejects his verdict on being.'),
    ('2013', '[[zingano2013|Zingano]] answers that one scheme for every link hides the differences between them.'),
    ('2019', '[[tolkiehn2019|Tolkiehn]] rejects the word homonymy, the causes, and the verdict on being.')],
@@ -266,7 +266,7 @@ BIB = {
 'hintikka1959': 'Among the first modern authors to separate being said in many ways from homonymy.',
 'matthews1995': 'Being said in many ways is a looser class that includes true homonymy.',
 'leszl1970': 'A long book against readings of pros hen that make it a hidden univocity.',
-'hamlyn1977': 'The tie holds between things, and is one of existence.',
+'hamlyn1977': 'Pros hen is a relation between things, not meanings: the others depend on the first for their existence.',
 'brakas2011': 'What “is said in many ways” means, and how its relation to homonymy changed.',
 'simon1960': 'A leading modern presentation of proper proportionality in Cajetan’s line. Reprinted in Philosopher at Work (1999), 135–171. Not opened, so its argument is not described here.',
 'cuddy2024': 'Survey of the Thomist tradition on analogy, on the web. The source here for where Simon stands.',
