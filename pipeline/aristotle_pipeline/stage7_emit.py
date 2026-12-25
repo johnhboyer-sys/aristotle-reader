@@ -26,6 +26,7 @@ from .config import BUILD_DIR, REPO_ROOT, SOURCES_DIR, Manifest
 from .parse_filter import apply_morphology_override, filter_parses
 from .refs import line_place
 from .stage6_search import emit_translation_indexes
+from .word_links import emit_word_links
 
 
 def _load(rel: str):
@@ -738,4 +739,6 @@ def run(manifest: Manifest) -> Path:
     # reports/: a missing file is silence, not an error.
     copy_quotations(work_id=manifest.work_id, out_dir=out_dir)
     copy_level(work_id=manifest.work_id, out_dir=out_dir)
+    # Last: it reads the book files this run has just written.
+    emit_word_links(work_id=manifest.work_id, out_dir=out_dir)
     return out_dir

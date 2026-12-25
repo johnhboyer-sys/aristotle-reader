@@ -528,7 +528,7 @@ const gates = {
                 assert(/^['"]?Gentium Book Plus/.test(family),`lemma .b-wp font-family=${family}`);n++;
             } finally {await close(p);}
         }
-        const remaining = ['/404.html','/about/','/attribution/','/phrases/','/support/','/desktop/','/advanced/','/EN/glossary/', ...(stage >= 5 ? ['/lemma/'] : [])];
+        const remaining = ['/404.html','/about/','/word-links/','/attribution/','/phrases/','/support/','/desktop/','/advanced/','/EN/glossary/', ...(stage >= 5 ? ['/lemma/'] : [])];
         for (const path of remaining) {
             const p = await open('D1440', 'light', path);
             try {

@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Word links check</title>
+<meta name="claude:search" content="A checking page with forty Greek words or phrases, one at a time, each in its passage with its lit English. Any Greek word can be tapped for its definition and its links. The reader taps Right, Wrong or Unsure, and the answers are saved on the page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Sofia+Sans:wght@400;500;650&family=Gentium+Book+Plus&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ebeae4,#121211);--paper:light-dark(#f1f0eb,#171716);--ink:light-dark(#141413,#e0dfd9);--mid:light-dark(#5d5c57,#a7a59e);--line:light-dark(#c9c8c1,#3a3935);--red:light-dark(#b42419,#ff7b70);--fill:light-dark(#f1dc98,#5a4917);--gold:light-dark(#a87c10,#d9ad3c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.45 "Sofia Sans",system-ui,sans-serif;min-height:100dvh;display:flex;flex-direction:column}
+main{flex:1;width:100%;max-width:1000px;margin:0 auto;padding:14px 14px 24px}
+h1{font:700 30px/1.1 Oswald,sans-serif;text-transform:uppercase;margin:4px 0 12px}p{margin:0 0 12px;max-width:62ch}
+#top{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--mid)}#top b{color:var(--ink);font-weight:500}
+.t{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,4vw,48px);margin-top:10px;font:400 18px/1.8 "Gentium Book Plus",serif}
+@media(min-width:760px){.t{font-size:21px}}
+.t p{margin:0;max-width:none;overflow-wrap:break-word}
+.ln{font:500 12px/1 "Sofia Sans",sans-serif;color:var(--mid);margin-right:3px;user-select:none}
+.w{cursor:pointer;padding:6px 1px;border-radius:2px;-webkit-tap-highlight-color:transparent}.w:focus-visible{outline:2px solid var(--red)}
+@media(hover:hover){.w:hover{background:var(--line)}}
+.w.mate{background:var(--fill);padding:2px 1px}.w.on{background:var(--fill);padding:2px 1px;box-shadow:0 0 0 1.5px var(--ink)}
+.w.src{color:var(--red);-webkit-text-stroke:.45px currentColor;text-decoration:underline solid var(--red) 3px;text-underline-offset:5px}
+.l{background:var(--fill);border-radius:2px;padding:2px 0}.o{box-shadow:inset 0 -2px 0 var(--gold)}.s{text-decoration:underline dashed var(--gold) 2px;text-underline-offset:4px}
+#none{font:500 17px/1.4 "Sofia Sans",sans-serif;color:var(--red);margin:8px 0 0}
+#bar{position:sticky;bottom:0;background:var(--paper);border-top:1px solid var(--ink);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.r{display:flex;gap:8px;max-width:1000px;margin:auto}.r+.r{margin-top:8px}button{flex:1;min-height:56px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);font:650 19px/1.1 "Sofia Sans",sans-serif;cursor:pointer;padding:4px 8px}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper)}#why button{min-height:48px;font-size:16px;font-weight:500}#nav button{min-height:46px;font-weight:500;font-size:16px;border-color:var(--line)}button:disabled{opacity:.4}button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media(max-height:480px){#bar{display:flex;flex-wrap:wrap;gap:8px}.r+.r{margin-top:0}.r{margin:0}#go{flex:1}#ans{flex:3}#nav{flex:1.4}#why{order:3;flex:1 0 100%}button{min-height:46px}}
+#pop{position:fixed;z-index:3;left:0;right:0;bottom:0;max-width:1000px;margin:auto;max-height:40dvh;overflow:auto;overscroll-behavior:contain;background:var(--bg);border-top:3px solid var(--ink);padding:0 14px calc(12px + env(safe-area-inset-bottom));box-shadow:0 -6px 22px #0003}
+@media(min-width:760px) and (min-height:600px){#pop{bottom:var(--bar,0);border:1px solid var(--ink);border-top-width:3px}}
+#ph{position:sticky;top:0;background:var(--bg);display:flex;align-items:center;justify-content:space-between;gap:12px}#ph b{font:400 24px/1.2 "Gentium Book Plus",serif}
+#ph button{flex:none;min-width:88px;min-height:48px;border:0;background:none;font-size:17px;text-align:right;padding-right:0}
+#pn{color:var(--red);font-weight:500;margin:0 0 8px}
+.c{padding:8px 0;border-top:1px solid var(--line)}.c h3{font:400 21px/1.25 "Gentium Book Plus",serif;margin:0;display:inline}.c h3 small{font:500 14px "Sofia Sans",sans-serif}.c i{font-style:normal;font-weight:650}.c p{margin:2px 0 0;color:var(--mid)}.less{color:var(--mid);margin:8px 0 0;font-weight:500}
+[hidden]{display:none!important}#msg{color:var(--red);font-weight:500}
+</style></head><body><main>
+<div id="intro"><h1>Word links: Book {{BOOK}}</h1>
+<p>Forty Greek words or phrases, drawn at random from the {{FRAME}} in Book {{BOOK}}{{SCOPE}}. Nothing was left out for being hard, so some are particles, and some have no English.</p>
+<p>The one to judge is <span class="w src" style="cursor:auto">red and underlined</span>. Its English is lit.</p>
+<p>Tap any Greek word for its definition and to light its English. Close the definition, and the word you are judging lights again.</p>
+<p><b>Right</b> means the lit English is what renders the Greek, with the right marks. <b>Wrong</b> means a word lit that should not be, a word missing, or a wrong mark.</p>
+<p><span class="l">Filled</span> is Literal, <span class="o">underlined</span> is Loose, <span class="s">dashed</span> is Supplied.</p>
+<p>You can stop and come back. If 2 of the 40 are wrong, the true rate for Book {{BOOK}} is between 1 and 17 in 100. If none is wrong, it is under 9 in 100. Seed {{SEED}}.</p></div>
+<div id="item" hidden><div id="top"><b id="ref"></b><span id="n"></span></div><p id="none" hidden>No English is linked to this word.</p><div class="t"><p id="g" lang="grc"></p><p id="e"></p></div></div>
+<p id="msg" role="status"></p></main>
+<div id="bar"><div class="r" id="go"><button id="start">Start</button></div>
+<div class="r" id="ans" hidden><button id="right" data-v="right">Right</button><button id="wrong" data-v="wrong">Wrong</button><button id="unsure" data-v="unsure">Unsure</button></div>
+<div class="r" id="why" hidden><button id="w-lit" data-w="wrong word lit">Wrong word lit</button><button id="w-miss" data-w="word missing">Word missing</button><button id="w-mark" data-w="wrong mark">Wrong mark</button></div>
+<div class="r" id="nav" hidden><button id="back">Back</button><button id="next">Next</button></div></div>
+<div id="pop" role="dialog" aria-label="Definition" hidden><div id="ph"><b id="pw" lang="grc"></b><button id="px">Close</button></div><p id="pn" hidden></p><div id="pc"></div></div>
+<script type="application/json" id="d">{{DATA}}</script>
+<script>{
+const $=i=>document.getElementById(i),D=JSON.parse($('d').textContent),I=D.items,A={};let k=-1,db=null,busy=false,cur=-1,drawn=-1;
+const mk=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+const msg=t=>{$('msg').textContent=t||''};
+// Lights one unit: its English in the three marks, its Greek words together.
+const light=u=>{const x=I[k],U=x.u[u],kind={};[1,2,3].forEach(c=>U[c].forEach(w=>{kind[w]=['l','o','s'][c-1]}));
+ const p=$('e');p.replaceChildren();x.e.forEach((w,i)=>{const c=kind[i],join=c&&kind[i+1]===c&&/^\s+$/.test(w[1]);if(c)p.append(mk('span',c,w[0]+(join?w[1]:'')));else p.append(w[0]);if(!join)p.append(w[1])});
+ document.querySelectorAll('#g .w').forEach((e,i)=>{e.classList.toggle('mate',cur>=0&&i!==cur&&U[0].includes(i));e.classList.toggle('on',i===cur)});return U};
+// Moves the page only as far as the lit English needs, and to show the Greek word too when both fit.
+const reveal=greek=>{const top=8,bottom=($('pop').hidden?$('bar'):$('pop')).getBoundingClientRect().top-8,box=l=>{const r=l.flatMap(e=>[...e.getClientRects()]);return r.length?[Math.min(...r.map(q=>q.top)),Math.max(...r.map(q=>q.bottom))]:null};
+ const lit=box([...$('e').querySelectorAll('span')]),gr=box(greek);let b=lit&&gr?[Math.min(lit[0],gr[0]),Math.max(lit[1],gr[1])]:lit||gr;if(!b)return;if(lit&&b[1]-b[0]>bottom-top)b=lit;
+ if(b[0]<top||b[1]-b[0]>bottom-top)scrollBy(0,b[0]-top);else if(b[1]>bottom)scrollBy(0,b[1]-bottom)};
+const own=()=>{cur=-1;$('pop').hidden=true;document.querySelector('main').style.paddingBottom='';light(I[k].k)};
+const close=()=>{if($('pop').hidden)return;const f=$('pop').contains(document.activeElement)?cur:-1;own();if(f>=0)$('g').querySelectorAll('.w')[f].focus({preventScroll:true});reveal([...document.querySelectorAll('.src')])};
+const open=i=>{if(i===cur){close();return}cur=i;const w=I[k].g[i],U=light(w[2]);$('pw').textContent=w[0];
+ const n=U[1].length+U[2].length+U[3].length,m=!n&&U[4]?'Its English is outside the passage shown.':!n?'No English is linked to this word.':U[4]?'Some of its English is outside the passage shown.':'';$('pn').textContent=m;$('pn').hidden=!m;
+ const p=$('pc');p.replaceChildren();const L=D.lex[w[3]];let less=false;if(!L.length)p.append(mk('p','','The dictionary has no analysis of this form.'));
+ L.forEach(c=>{if(c[5]&&!less){less=true;p.append(mk('p','less','Less likely'))}const d=mk('div','c'),h=mk('h3','',c[0]);h.lang='grc';if(c[1])h.append(mk('small','',' ('+c[1]+')'));d.append(h);if(c[2])d.append('  ',mk('i','',c[2]));if(c[3])d.append(mk('p','',c[3]));c[4].forEach(r=>{if(r)d.append(mk('p','',r))});p.append(d)});
+ const P=$('pop');P.style.maxHeight='';P.hidden=false;P.scrollTop=0;const hs=[...$('e').querySelectorAll('span')].flatMap(e=>[...e.getClientRects()]),need=hs.length?Math.max(...hs.map(q=>q.bottom))-Math.min(...hs.map(q=>q.top))+20:0,room=innerHeight-(parseFloat(getComputedStyle(P).bottom)||0);
+ if(need>room-P.offsetHeight){if(need<=room-130)P.style.maxHeight=room-need+'px';else{$('pn').hidden=false;$('pn').textContent='Its English runs past the screen. Scroll the text to see the rest.'}}
+ document.querySelector('main').style.paddingBottom=$('pop').offsetHeight+24+'px';reveal([$('g').querySelectorAll('.w')[i]])};
+const draw=()=>{const on=k>=0&&k<I.length;$('intro').hidden=k>=0;$('item').hidden=!on;$('go').hidden=k>=0;$('ans').hidden=!on;$('nav').hidden=k<0;const done=I.filter(x=>A[x.id]).length;
+ if(k>=I.length){const c=v=>I.filter(x=>A[x.id]?.v===v).length;msg(`${done} of ${I.length} answered and saved: ${c('right')} right, ${c('wrong')} wrong, ${c('unsure')} unsure.`+(done<I.length?' Go back to finish the rest.':' Done, thank you.'))}
+ if(on){const x=I[k],a=A[x.id];document.querySelectorAll('#ans button').forEach(b=>b.setAttribute('aria-pressed',a?.v===b.dataset.v));$('why').hidden=a?.v!=='wrong';document.querySelectorAll('#why button').forEach(b=>b.setAttribute('aria-pressed',!!a?.why?.includes(b.dataset.w)))}
+ else $('why').hidden=true;$('back').disabled=k<=0;$('next').disabled=k>=I.length;$('start').textContent=done?`Go on (${done} of ${I.length} done)`:'Start';
+ document.documentElement.style.setProperty('--bar',$('bar').offsetHeight+'px');
+ if(k===drawn)return;drawn=k;$('pop').hidden=true;if(!on)return;
+ const x=I[k],U=x.u[x.k],g=$('g');$('ref').textContent=x.ref;$('n').textContent=`${k+1} of ${I.length}`;$('none').hidden=!!(U[1].length+U[2].length+U[3].length);g.replaceChildren();
+ x.g.forEach((w,i)=>{if(w[4])g.append(mk('span','ln',w[4]));const e=mk('span','w'+(w[2]===x.k?' src':''),w[0]);e.tabIndex=0;e.setAttribute('role','button');e.onclick=v=>{v.stopPropagation();open(i)};e.onkeydown=v=>{if(v.key==='Enter'||v.key===' '){v.preventDefault();open(i)}};g.append(e,w[1])});
+ own();scrollTo(0,0);reveal([...document.querySelectorAll('.t .src')])};
+const save=async(x,a)=>{if(!db){msg('Not saved: this page cannot reach its database. Open it signed in.');return false}const old=A[x.id];A[x.id]=a;draw();try{await db.doc('checks/'+x.id).set({...a,ref:x.ref,at:new Date().toISOString()});msg('');return true}catch{A[x.id]=old;draw();msg('That answer did not save. Please tap it again.');return false}};
+const move=d=>{k+=d;msg('');draw();if(k>=I.length)scrollTo(0,0)};
+$('px').onclick=close;document.querySelector('main').addEventListener('click',close);addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+$('start').onclick=()=>{const n=I.findIndex(x=>!A[x.id]);k=n<0?I.length:n;draw()};$('back').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+document.querySelectorAll('#ans button').forEach(b=>b.onclick=async()=>{if(busy)return;busy=true;const at=k;const v=b.dataset.v;const okd=await save(I[k],v==='wrong'?{v,why:A[I[k].id]?.why||[]}:{v});busy=false;if(okd&&v!=='wrong'&&k===at)move(1)});
+document.querySelectorAll('#why button').forEach(b=>b.onclick=async()=>{if(busy)return;busy=true;const a=A[I[k].id],w=b.dataset.w;await save(I[k],{v:'wrong',why:a.why.includes(w)?a.why.filter(y=>y!==w):[...a.why,w]});busy=false});
+document.fonts?.ready.then(()=>{if(k>=0&&k<I.length&&$('pop').hidden)reveal([...document.querySelectorAll('.t .src')])});
+draw();(async()=>{db=self.claude?await claude.use('db'):null;if(!db){msg('Answers cannot be saved here. Open the page signed in on claude.ai.');return}try{const s=await db.collection('checks').get();s.docs.forEach(d=>{A[d.id]=d.data()});draw()}catch{msg('Your saved answers could not be read. Reload the page.')}})();
+}</script></body></html>

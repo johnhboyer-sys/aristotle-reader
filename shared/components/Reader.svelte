@@ -3,7 +3,7 @@
   import { fade } from 'svelte/transition';
   import { rowGroups } from '../lib/row-groups';
   import { lineIndex } from '../lib/moved-lines';
-  import { hitTokens, fetchBook, parseBekker, lineAnchor, lineRef, nearestLineAnchor, fetchSidenotes, fetchFigures, fetchQuotations, fetchLevel, type LevelData, type Segment, type GreekLine, type Token, type BookData, type OverlayPiece, type Quotation, anchorCite, citeOfId, citeLabelOf, isChapterSection, isNonBekker, tickCite } from '../lib/data';
+  import { hitTokens, fetchBook, parseBekker, lineAnchor, lineRef, nearestLineAnchor, fetchSidenotes, fetchFigures, fetchQuotations, fetchLevel, fetchWordLinks, type LevelData, type Segment, type GreekLine, type Token, type BookData, type OverlayPiece, type Quotation, anchorCite, citeOfId, citeLabelOf, isChapterSection, isNonBekker, tickCite } from '../lib/data';
   import { READ } from '../lib/level-columns';
   import { animateLevel, centreTarget, clearLevel, focusIsVisible, levelViewportHeight, scrollToPlace, setupLevel, stopLevelAnimation, updateLevel, watchBekkerTick, type LeveledRow } from '../lib/level-layout';
   import { englishQueryUnits, greekFold } from '../lib/search';
@@ -12,6 +12,7 @@
   import { curlyEnglish, curlyEnglishHtml, greekElision } from '../lib/typography';
   import { italicTags, markItalics } from '../lib/italics';
   import { sanitizeHtml } from '../lib/html';
+  import { WordLinks, wrapWords, type WordLinkData } from '../lib/word-links';
   import { lineParts, cellParts, locateToken, type LinePart } from '../lib/line-parts';
   import { getWork, visibleTranslations, plainFull, bookLabel as workBookLabel, type TranslationRef } from '../lib/works';
   import { touchRecent } from '../lib/resume';
@@ -890,7 +891,8 @@
   let headAway = false;
   let headMenuOpen = false;
   let noticeAt = { top: 68, right: 12, arrow: 14 };
-  $: showLevelNotice = b && !levelNoticeSeen && !settingsOpen && !headAway && !headMenuOpen && view === 'both' && !!levelAnchors?.length;
+  $: showLevelNotice = (linksNoticeDue || levelNoticeDue) && !settingsOpen && !headAway && !headMenuOpen;
+  $: noticeText = `New in Aa: ${[linksNoticeDue && LINKS_SHORT, levelNoticeDue && 'Level columns'].filter(Boolean).join(', ')}`;
   $: if (showLevelNotice) placeNotice();
   function placeNotice() {
     const btn = document.querySelector('[data-aa]')?.getBoundingClientRect();
@@ -904,8 +906,149 @@
     try { localStorage.setItem(LEVEL_NOTICE_KEY, '1'); } catch {}
   }
   function closeLevelNotice() {
-    dismissLevelNotice();
+    dismissNotice();
     document.querySelector<HTMLElement>('[data-aa]')?.focus();
+  }
+
+  // ── Greek–English word links ─────────────────────────────────────────────
+  // Off until the reader turns them on (Aa). With them off, or in a translation without them, nothing here runs
+  // and the text is drawn exactly as before. Pointing at a word lights its partners; the first tap or click on a
+  // Greek word holds the light and the second opens the dictionary (John, 5 Dec 2026).
+  const LINKS_KEY = 'reader-word-links';
+  const LINKS_SHORT = 'Word links';
+  const LINKS_LONG = 'Greek–English word links';
+  let linksEnabled = false;
+  function saveLinks() {
+    try { if (linksEnabled) localStorage.setItem(LINKS_KEY, '1'); else localStorage.removeItem(LINKS_KEY); } catch {}
+  }
+  const linksAbout = `${(import.meta.env?.BASE_URL ?? '/').replace(/\/$/, '')}/word-links/`;
+  let linkData: WordLinkData | null = null;
+  let linksFailed = false;
+  let links: WordLinks | null = null;
+  // The translation on screen that has links for this book: in Compare, whichever column shows it.
+  $: linkTrans = b ? (trans === 'compare' ? [compareLeft, compareRight] : [trans]).find((id) => transById(id)?.wordLinks?.includes(bookNum)) ?? '' : '';
+  $: linksOffered = !!linkTrans && view === 'both';
+  $: linksWanted = mounted && linksOffered && linksEnabled;
+  $: if (linksWanted) loadLinks(work, linkTrans, bookNum);
+  $: linksOn = linksWanted && linkData?.translation === linkTrans && linkData.book === bookNum;
+  let linksAsked = '';
+  async function loadLinks(w: string, id: string, n: number) {
+    const key = `${w}:${id}:${n}`;
+    if (linksAsked === key && !linksFailed) return;
+    linksAsked = key;
+    linksFailed = false;
+    const data = await fetchWordLinks(w, id, n);
+    if (linksAsked !== key) return;
+    linkData = data;
+    linksFailed = !data;
+  }
+  const linkHtml = (html: string, id: string, on: boolean) => on && id === linkTrans ? wrapWords(html) : html;
+  // Redrawn text is new elements: read them again.
+  $: if (mounted) indexLinks(linksOn, linkData, linkTrans, displaySegments, engMarks);
+  let linksIndex = 0;
+  async function indexLinks(on: boolean, data: WordLinkData | null, ..._deps: unknown[]) {
+    const mine = ++linksIndex;
+    releaseLight();
+    links = null;
+    if (!on || !data) return;
+    await tick();
+    if (mine !== linksIndex || !readerBody) return;
+    links = new WordLinks(readerBody, data);
+  }
+
+  let held = false;                  // by a tap or click; pointing alone holds nothing
+  let spoken = '';
+  let edge: { up: boolean; text: string; left: number; at: number } | null = null;
+  let edgeEl: HTMLElement | null = null;
+  let edgeFrame = 0;
+  let hoverTimer: ReturnType<typeof setTimeout> | undefined;
+  let still: { x: number; y: number } | null = null;   // after the arrow's jump: the light stays until the pointer moves
+  function light(el: HTMLElement, hold: boolean) {
+    clearTimeout(hoverTimer);
+    links?.show(el);
+    held = hold;
+    if (hold) spoken = links?.spoken() ?? '';
+    placeEdge();
+  }
+  function releaseLight() {
+    clearTimeout(hoverTimer);
+    links?.clear();
+    held = false; still = null; spoken = ''; edge = null; edgeEl = null;
+  }
+  // The arrow, when every lit partner is out of sight: past the head, or below the window or the phone's word panel.
+  function placeEdge() {
+    const top = readingTop();
+    const sheet = popup && vw <= 700 ? document.querySelector('.b-side')?.getBoundingClientRect().top : undefined;
+    const bottom = Math.min(window.innerHeight, sheet ?? Infinity);
+    const away = links?.away(top, bottom);
+    if (!away) { edge = null; edgeEl = null; return; }
+    const col = away.el.closest('.english-col, .overlay-col, .greek-col')!.getBoundingClientRect();
+    edgeEl = away.el;
+    edge = { up: away.up, text: away.text, left: Math.max(12, Math.round(col.left)), at: away.up ? top + 12 : window.innerHeight - bottom + 16 };
+  }
+  function onLinksScroll() {
+    if (!links?.lit || edgeFrame) return;
+    edgeFrame = requestAnimationFrame(() => { edgeFrame = 0; if (links?.lit) placeEdge(); });
+  }
+  function followEdge(e: MouseEvent) {
+    if (!edgeEl) return;
+    clearTimeout(hoverTimer);
+    still = { x: e.clientX, y: e.clientY };
+    suppressArmUntil = Date.now() + 800;
+    centreOn(edgeEl);
+    placeEdge();
+  }
+  // Pointing (a mouse or pen, never a finger). While the arrow shows, the light waits before it moves, so that
+  // the way to the arrow across other words does not change it.
+  const EDGE_WAIT = 450;
+  function onLinksOver(e: PointerEvent) {
+    if (!links || held || still || e.pointerType === 'touch' || e.buttons) return;
+    clearTimeout(hoverTimer);
+    const el = links.wordAt(e.target);
+    if (el && links.lit?.source === el) return;
+    // Between two words the light stays, and goes when the pointer rests off the text.
+    const act = () => { if (held) return; if (el) light(el, false); else releaseLight(); };
+    if (edge) hoverTimer = setTimeout(act, EDGE_WAIT); else if (el) act(); else hoverTimer = setTimeout(act, 120);
+  }
+  function onLinksLeave(e: PointerEvent) {
+    if (!links || held || still || e.pointerType === 'touch') return;
+    clearTimeout(hoverTimer);
+    if ((e.relatedTarget as HTMLElement | null)?.closest?.('.wl-edge')) return;
+    hoverTimer = setTimeout(() => { if (!held) releaseLight(); }, edge ? EDGE_WAIT : 0);
+  }
+  function onLinksMove(e: PointerEvent) {
+    if (still && Math.hypot(e.clientX - still.x, e.clientY - still.y) > 6) still = null;
+  }
+  // A click on the text that no Greek word took (those stop it): an English word, or nothing.
+  function onLinksClick(e: MouseEvent) {
+    if (!links) return;
+    if (window.getSelection()?.toString()) return;
+    const el = links.wordAt(e.target);
+    if (el && !(held && links.lit?.source === el)) light(el, true); else releaseLight();
+  }
+  // The first tap or click on a Greek word: light it and stop there. False lets the dictionary open.
+  function takesFirstTap(el: HTMLElement): boolean {
+    if (!links?.wordAt(el)) { releaseLight(); return false; }
+    const again = held && links.lit?.source === el;
+    light(el, true);
+    return !again && !popup;
+  }
+  function onLinksKey(e: KeyboardEvent) {
+    if (e.key === 'Escape' && links?.lit && !popup && !footnote && !e.defaultPrevented) releaseLight();
+  }
+
+  // ── The note at Aa about word links ── once a device, in a translation that has them. It names Level columns too
+  // while that notice is due, and ending the note ends both.
+  const LINKS_NOTICE_KEY = 'reader-word-links-notice';
+  let linksNoticeSeen = true;  // until onMount has read the storage
+  $: linksNoticeDue = b && !linksNoticeSeen && linksOffered;
+  $: levelNoticeDue = b && !levelNoticeSeen && view === 'both' && !!levelAnchors?.length;
+  function dismissNotice() {
+    if (linksNoticeDue) {
+      linksNoticeSeen = true;
+      try { localStorage.setItem(LINKS_NOTICE_KEY, '1'); } catch {}
+    }
+    if (levelNoticeDue) dismissLevelNotice();
   }
 
   function closeSettings() {
@@ -913,7 +1056,7 @@
     window.dispatchEvent(new CustomEvent('settings-state', { detail: { open: false } }));
   }
   function openSettings() {
-    if (showLevelNotice) dismissLevelNotice();
+    if (showLevelNotice) dismissNotice();
     if (b) { vw = window.innerWidth; placeMenu('[data-aa]'); pickerOpen = false; }
     settingsOpen = true;
     window.dispatchEvent(new CustomEvent('settings-state', { detail: { open: true } }));
@@ -922,10 +1065,10 @@
   function saveLh() { try { localStorage.setItem(LH_KEY, String(lhScale)); } catch {} }
   function saveColw() { try { localStorage.setItem(COLW_KEY, String(colScale)); } catch {} }
   function resetSettings() {
-    fsScale = 1.0; lhScale = 1.0; colScale = 1.0; citeCopy = true; levelEnabled = levelDefault();
+    fsScale = 1.0; lhScale = 1.0; colScale = 1.0; citeCopy = true; levelEnabled = levelDefault(); linksEnabled = false;
     try {
       localStorage.removeItem(FS_KEY); localStorage.removeItem(LH_KEY);
-      localStorage.removeItem(COLW_KEY); localStorage.removeItem(CITE_KEY); localStorage.removeItem(LEVEL_KEY);
+      localStorage.removeItem(COLW_KEY); localStorage.removeItem(CITE_KEY); localStorage.removeItem(LEVEL_KEY); localStorage.removeItem(LINKS_KEY);
     } catch {}
     if (b) { setGFont('gentium'); setEFont('gentium'); setWp(false); fullGreek = false; saveFullGreek(); runningGreek = false; saveRunningGreek(); }
   }
@@ -1303,6 +1446,8 @@
 
   onDestroy(() => {
     unHead?.();
+    clearTimeout(hoverTimer);
+    if (edgeFrame) cancelAnimationFrame(edgeFrame);
     spyObserver?.disconnect();
     levelRequest++;
     clearTimeout(levelResizeTimer);
@@ -1784,6 +1929,8 @@
     // Storage that cannot be read would show the notice on every visit: then it stays hidden.
     levelNoticeSeen = Date.now() >= LEVEL_NOTICE_END
       || (() => { try { return localStorage.getItem(LEVEL_NOTICE_KEY) === '1'; } catch { return true; } })();
+    try { linksEnabled = localStorage.getItem(LINKS_KEY) === '1'; } catch {}
+    linksNoticeSeen = linksEnabled || (() => { try { return localStorage.getItem(LINKS_NOTICE_KEY) === '1'; } catch { return true; } })();
     if (savedCite !== null) citeCopy = savedCite === 'true';
     try { const saved = localStorage.getItem(LEVEL_KEY); levelEnabled = saved === null ? levelDefault() : saved !== '0'; } catch { levelEnabled = levelDefault(); }
     try { motionQuery = matchMedia('(prefers-reduced-motion: reduce)'); motionQuery.addEventListener?.('change', onMotionChange); } catch {}
@@ -2039,6 +2186,7 @@
     if (!token) return;
     e.stopPropagation();
     const el = e.currentTarget as HTMLElement;
+    if (links && takesFirstTap(el)) { if (b) rove(el); return; }
     const rect = el.getBoundingClientRect();
     // Only the first open reflows the body (adds .word-open); switching words
     // while the sidebar is already open changes nothing about the layout.
@@ -2047,6 +2195,7 @@
     if (!popup) { pinnedTok = el; if (leveledRows.length || !b || window.scrollY > 0) pinAcrossReflow(el); }
     if (b) { popupPlace = wordPlace(el); rove(el); }
     popup = { token, anchor: { x: rect.left, y: rect.bottom } };
+    if (links?.lit) tick().then(placeEdge);
   }
 
   function closePopup() {
@@ -2054,6 +2203,7 @@
     const word = b ? document.querySelector<HTMLElement>('.reader-body .tok.active') : null;
     popup = null;
     pinnedTok = null;
+    if (links) releaseLight();
     // Escape returns focus to the word the panel was showing (R-A4), after
     // the panel has handed focus back to where it opened.
     if (word) tick().then(() => word.focus({ preventScroll: true }));
@@ -2355,7 +2505,7 @@
               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
             {:else if part.text !== null}
               <span class="bk-seg"
-                >{#if part.tick}{@render bekkerNum(part.tick, transId, column)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html renderThird(part.text, transId, engMarks)}</span>
+                >{#if part.tick}{@render bekkerNum(part.tick, transId, column)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html linkHtml(renderThird(part.text, transId, engMarks), transId, linksOn)}</span>
             {:else if part.para}
               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
             {:else}
@@ -2377,7 +2527,7 @@
               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
             {:else if part.text !== null}
               <span class="bk-seg"
-                >{#if part.tick}{@render bekkerNum(part.tick, transId, column)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html highlightEng(part.text, engMarks)}</span>
+                >{#if part.tick}{@render bekkerNum(part.tick, transId, column)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html linkHtml(highlightEng(part.text, engMarks), transId, linksOn)}</span>
             {:else if part.para}
               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
             {:else}
@@ -2405,6 +2555,9 @@
     data-gfont={b ? gfont : undefined}
     data-efont={b ? efont : undefined}
     on:keydown={onTextKey}
+    on:pointerover={onLinksOver}
+    on:pointerleave={onLinksLeave}
+    on:click={onLinksClick}
     class:busse={busse}
     class:chapter-section={chapterSection}
     class:word-open={!!popup}
@@ -2608,7 +2761,7 @@
 {#snippet transList()}
   <ul class="b-pick">
     {#each translations as t (t.id)}
-      <li><button type="button" aria-pressed={primaryId === t.id} on:click={() => pickPrimary(t.id)}><span>{whoOf(t.name)}</span>{#if pubOf(t.name)}<small>{pubOf(t.name)}</small>{/if}</button></li>
+      <li><button type="button" aria-pressed={primaryId === t.id} on:click={() => pickPrimary(t.id)}><span>{whoOf(t.name)}</span>{#if pubOf(t.name)}<small>{pubOf(t.name)}</small>{/if}{#if b && t.wordLinks?.includes(bookNum)}<small class="wl-n">{LINKS_LONG} (experimental)</small>{/if}</button></li>
     {/each}
   </ul>
   {#if canCompare}
@@ -2626,7 +2779,7 @@
   {/if}
   {#if showLevelNotice}
     <div class="b-new" style="top:{noticeAt.top}px;right:{noticeAt.right}px;--b-new-arrow:{noticeAt.arrow}px">
-      <button type="button" class="b-new-go" on:click={openSettings}>New in Aa: Level columns</button>
+      <button type="button" class="b-new-go" on:click={openSettings}>{noticeText}</button>
       <button type="button" class="b-new-x" aria-label="Dismiss" on:click={closeLevelNotice}>✕</button>
     </div>
   {/if}
@@ -2637,6 +2790,20 @@
           <button type="button" aria-pressed={view === v} on:click={() => setView(v as View)}>{v[0].toUpperCase() + v.slice(1)}</button>
         {/each}
       </div>
+      {#if linksOffered}
+        <div class="wl-set">
+          <label class="b-chk"><input type="checkbox" bind:checked={linksEnabled} on:change={saveLinks} /><span>{LINKS_SHORT}</span></label>
+          {#if linksEnabled}
+            <dl class="wl-key">
+              <div><dt data-wl="lit">art</dt><dd>Literal: the Greek word’s own meaning</dd></div>
+              <div><dt data-wl="loose">or applied science</dt><dd>Loose: the translator’s phrasing</dd></div>
+              <div><dt data-wl="sup">the activity</dt><dd>Supplied: added in English</dd></div>
+            </dl>
+            {#if linksFailed}<p class="wl-fail" role="status">The links could not be loaded. Turn this off and on to try again.</p>{/if}
+            <a class="wl-more" href={linksAbout}>About {LINKS_LONG}</a>
+          {/if}
+        </div>
+      {/if}
       <p class="b-mk">Greek font</p>
       <div class="b-seg wide b-gf" role="group" aria-label="Greek font">
         {#each GFONTS as [id, label, fam] (id)}
@@ -2860,7 +3027,16 @@
   />
 {/if}
 
-<svelte:window on:pointerdown={onDocPointerDown} />
+<svelte:window on:pointerdown={onDocPointerDown} on:pointermove={onLinksMove} on:keydown={onLinksKey} on:scroll|passive={onLinksScroll} on:resize={onLinksScroll} on:beforeprint={releaseLight} />
+
+{#if linksOn}
+  <p class="sr-only" aria-live="polite">{spoken}</p>
+  {#if edge}
+    <button type="button" class="wl-edge" style="left:{edge.left}px;{edge.up ? 'top' : 'bottom'}:{edge.at}px"
+      aria-label="{edge.up ? 'Up' : 'Down'} to {edge.text}" on:click={followEdge}
+      on:pointerenter={() => clearTimeout(hoverTimer)}>{edge.up ? '↑' : '↓'} {edge.text}</button>
+  {/if}
+{/if}
 
 {#if footnote}
   <FootnotePopup

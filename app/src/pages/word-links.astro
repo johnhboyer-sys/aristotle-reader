@@ -1,0 +1,118 @@
+---
+// What word links are, for the link beside a translation on its work page and the one in Aa.
+// A draft for John to reword (24 Dec 2026). Never let it suggest that every chapter was checked by hand.
+import ThemeInit from '../components/ThemeInit.astro';
+import Pwa from '../components/Pwa.astro';
+import BFonts from '../components/BFonts.astro';
+import BNav from '../components/BNav.astro';
+import BFoot from '../components/BFoot.astro';
+import '@shared/styles/global.css';
+import '@shared/styles/b.css';
+import { WORKS } from '@shared/lib/works';
+import { jsonLdSafe } from '../lib/jsonld';
+import { shareCard } from '../lib/og';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+// The books that have links, as the registry lists them: "all ten books", "Book I", "Books I–IV and VI".
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+const ready = WORKS.find((w) => w.id === 'EN')?.translations.find((t) => t.id === 'ostwald')?.wordLinks ?? [];
+const runs = ready.reduce<number[][]>((r, n) => (r.at(-1)?.at(-1) === n - 1 ? r.at(-1)!.push(n) : r.push([n]), r), []);
+const named = runs.map((r) => ROMAN[r[0] - 1] + (r.length > 1 ? `–${ROMAN[r.at(-1)! - 1]}` : ''));
+const books = ready.length === 10 ? 'all ten books' : `${ready.length === 1 ? 'Book' : 'Books'} ${named.length > 1 ? `${named.slice(0, -1).join(', ')} and ${named.at(-1)}` : named[0]}`;
+const pageTitle = 'Greek–English word links — The Aristotle Reader';
+const metaDescription =
+  'In Martin Ostwald’s Nicomachean Ethics, tap a Greek word and the English that renders it lights up.' +
+  ' How to turn word links on, what the three marks mean, and how the links were made.';
+const canonical = Astro.site ? new URL(`${base}/word-links/`, Astro.site).href : undefined;
+const ogImage = Astro.site ? new URL(`${base}/${shareCard()}`, Astro.site).href : undefined;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: pageTitle,
+  description: metaDescription,
+  ...(canonical ? { url: canonical } : {}),
+};
+---
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <ThemeInit />
+  <Pwa />
+  <title>{pageTitle}</title>
+  <meta name="description" content={metaDescription} />
+  {canonical && <link rel="canonical" href={canonical} />}
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={metaDescription} />
+  <meta property="og:site_name" content="The Aristotle Reader" />
+  {canonical && <meta property="og:url" content={canonical} />}
+  {ogImage && <meta property="og:image" content={ogImage} />}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={pageTitle} />
+  <meta name="twitter:description" content={metaDescription} />
+  {ogImage && <meta name="twitter:image" content={ogImage} />}
+  <script type="application/ld+json" set:html={jsonLdSafe(jsonLd)} />
+  <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+  <BFonts />
+</head>
+<body>
+  <!-- pg-support carries the shared info-page styles in b.css. -->
+  <div class="frame dir-b pg-word-links pg-support"><div class="b-page">
+  <BNav active="" />
+
+  <main class="b-info wl-page">
+    <h1 class="b-pc-h">Greek–English word links</h1>
+    <p>
+      In some translations the Greek and the English are linked word by word.
+      Choose a Greek word and the English that renders it lights up. Choose an
+      English word and its Greek lights up. For now the links cover one
+      translation: Martin Ostwald’s <a href={`${base}/EN/`}><em>Nicomachean Ethics</em></a>, {books}.
+    </p>
+
+    <h2 class="b-h2">The three marks</h2>
+    <dl class="wl-key">
+      <div><dt data-wl="lit">art</dt><dd><b>Literal.</b> The English means what the Greek word means: τέχνη, “art” (1094a1).</dd></div>
+      <div><dt data-wl="loose">or applied science</dt><dd><b>Loose.</b> The translator’s own phrasing for the Greek. Ostwald renders τέχνη as “art or applied science”.</dd></div>
+      <div><dt data-wl="sup">the activity</dt><dd><b>Supplied.</b> Words the translator adds where the Greek leaves them understood: παρ’ αὐτάς, “beyond the activity” (1094a4–5).</dd></div>
+    </dl>
+
+    <h2 class="b-h2">Turning them on</h2>
+    <p>
+      Word links are off until you turn them on. Open {ready.length === 10 ? 'a book' : 'one of these books'} of the
+      <em>Ethics</em> in Ostwald with Greek and English side by side, open
+      <b>Aa</b>, and tick <b>Word links</b>. The same box turns them off.
+    </p>
+    <ul>
+      <li><b>On a phone,</b> the first tap on a Greek word lights its English. A second tap on the same word opens the dictionary.</li>
+      <li><b>On a computer,</b> pointing at a word lights its partners. A click holds the light, and a second click on a Greek word opens the dictionary.</li>
+      <li>When the matching words are off the screen, an arrow shows the way to them.</li>
+      <li>A tap on an empty part of the page, or the Esc key, puts the light out.</li>
+    </ul>
+
+    <h2 class="b-h2">How the links were made</h2>
+    <p>
+      AI models linked every passage, each working on its own under the same
+      written rules: three models for about half the passages, two for the rest.
+      An English word was first marked Literal only where at least two of them
+      agreed; the Loose and Supplied marks came from one model. An AI model then
+      read every link in its sentence, put back words that had been dropped, and
+      corrected the mistakes it found.
+    </p>
+    <p>
+      The links in Book I, chapters 3 to 5, were corrected by hand, word by
+      word. <b>The other chapters have not been checked by a person.</b> Chapters 4
+      and 5 also served to test the first step. Out of every 100 Greek words or phrases there, it lit
+      exactly the right Literal English for 83 to 92, missed a word for 5 to 17,
+      and lit a wrong one for 3 at most. Those are two chapters out of 116, and
+      other chapters may do better or worse.
+    </p>
+    <p>
+      The links are experimental for that reason. If one looks wrong, please
+      send it with <b>Report an error</b>, at the foot of this page.
+    </p>
+  </main>
+  <BFoot />
+  </div></div>
+</body>
+</html>
