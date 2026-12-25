@@ -5,13 +5,16 @@ f2b5ca73 (which is also what `deploy/2026-12-24` put live). **Not merged, not de
 own yes. He would like it in an update he announces on Saturday 26 December 2026; the cutoff is Friday evening, Central.
 If it is not ready it goes out later.
 
-## Where it stands (2026-12-24)
+## Where it stands (2026-12-25)
 
-- **Data: done.** All ten books: 93,009 links with the corrections, 91,103 before them, all kept, none moved, none dropped. Ostwald's words have not changed since the
+- **Data: done.** All ten books: 93,005 links with the corrections, 91,103 before them, all kept, none moved, none dropped. Ostwald's words have not changed since the
   alignments were made; 17 Greek words had a final sigma corrected and keep their links.
-- **The switch shows only in books that passed** (`wordLinks` in `works.ts` is a list of books; the table below).
+- **The switch shows only in books that passed**, now all ten (`wordLinks` in `works.ts` is a list of books; the table below).
 - **Reader: done behind the switch**, tested in Chromium at 402x714, 714x402 and 1280x800. **Not tested in Safari or
   Firefox**, and John's phone is Safari.
+- **The explainer page** says how the links were made, and was corrected on 25 December to say that an AI model read every link
+  afterwards and that no person has checked the chapters outside I.3-I.5. The wording is John's to finish.
+- **The private preview is older than all this:** it holds the links as they were before Books II to X were corrected.
 - **The whole site builds** with this branch: 7,562 pages, 422,079 links checked, 0 broken.
 - **Waiting for John:** the design choices, the sample check, a try of the preview, the explainer's wording, and an outside
   review (`docs/word-links/REVIEW-PROMPT.md`), which his process requires before this is called done.
@@ -32,21 +35,23 @@ session doing this work, an AI model of the same family as one of the aligners. 
 
 | Book | Units | Random 50, uncorrected (right / word missing / wrong) | Correction rows | Fresh readers' draws of 100: wrong words | Ready |
 |---|---|---|---|---|---|
-| I (without 3-5) | 3,781 | 48 / 2 / 0 | 217 | @I@ | @IR@ |
+| I (without 3-5) | 3,781 | 48 / 2 / 0 | 228 | 1, 1, 1, 0 with one mark I counted against it, 1, then 0 | yes; John's own sample unfinished |
 | II | 3,267 | 47 / 3 / 0 | 162 | 0 | yes |
 | III | 4,924 | 50 / 0 / 0 (late) | 244 | 0 | yes |
 | IV | 4,696 | 45 / 5 / 0 (late) | 331 | 1, then 0 | yes |
-| V | 5,031 | 49 / 1 / 0 (late) | 116 | 0 | yes |
+| V | 5,031 | 49 / 1 / 0 (late) | 117 | 0 | yes |
 | VI | 3,312 | 48 / 2 / 0 | 94 | 2, then 1, then 0 | yes |
-| VII | 5,094 | 45 / 5 / 0 | 174 | 0 | yes |
-| VIII | 4,560 | 49 / 1 / 0 | 86 | 0 | yes |
-| IX | 4,228 | 49 / 1 / 0 | 108 | @IX@ | @IXR@ |
+| VII | 5,094 | 45 / 5 / 0 | 175 | 0 | yes |
+| VIII | 4,560 | 49 / 1 / 0 | 89 | 0 | yes |
+| IX | 4,228 | 49 / 1 / 0 | 112 | 1, 1, 1, 1, 1, then 0 | yes |
 | X | 4,852 | 49 / 1 / 0 | 271 | 0 | yes |
 
 - **Late:** the 50s for III, IV and V were skipped at first and judged on 24 December after those books were corrected. They are
   drawn from the uncorrected alignment, but the judge had already read the book.
-- **What a clean draw means:** 0 wrong in 100 puts the true rate below about 3 in 100 (95%), not at zero. Books III to VII and X
-  were corrected a little after their clean draw, when a mistake found in another book was looked for in all ten.
+- **What a clean draw means:** 0 wrong in 100 puts the true rate below about 3 in 100 (95%), not at zero. Drawing again until a draw is
+  clean also flatters a book. Taking every draw of Books I and IX together, about 1 link in 100 was wrong, most of them small words,
+  and each was fixed where found and looked for in all ten books. Books III to VIII and X were corrected a little after their clean draw for
+  that reason, and were not drawn again.
 - **What was wrong, mostly:** a word that one aligner gave as Literal and the vote did not confirm was dropped altogether. Each was
   read in place and put back. Wrong words were rare, and each kind found was searched for in all ten books:
 
@@ -58,6 +63,9 @@ session doing this work, an AI model of the same family as one of the aligners. 
 | a form of "to be" lighting another verb's preposition | IX | `be_words.py` |
 | ἄν or another particle lighting the verb's word | IX | `particles.py` |
 | a linking verb cut off from the word that completes it (γένοιτο δῆλον "clarify") | I, IX | `linking_verbs.py` |
+| a form of "to be", or a plain word, lighting a neighbour's words | I, IX | `borrowed.py` |
+| a Supplied "it", "he", "they" hung on the wrong noun | I, IX | `pronouns.py` |
+| καί lighting an "even" from another clause | I | `kai.py` |
 | separate links lighting the same English words | all | `same_english.py` |
 | English far from its Greek neighbours | all | `strays.py` (read through for IV, V, VI and X only) |
 
@@ -75,7 +83,7 @@ session doing this work, an AI model of the same family as one of the aligners. 
   `fixes/book-NN.txt`; `sh docs/word-links/tools/do_book.sh <book> <seed>`; the search tools above; then give the 100 it draws to
   a fresh reader with `FRESH-READER.md`. **A move needs two lines:** the word added to its new unit, and `none` for the old one.
 - **John's Book I page:** 19 of its 40 answers were in on 24 December (17 right, unsure of 1096b31 and 1101a18), given before the
-  page had definitions and context. It shows Book I as it was before the last nine corrections. No more pages are to be made.
+  page had definitions and context. It shows Book I as it was before its last twenty corrections. No more pages are to be made.
 
 ## The choices on the design page, and what is built now
 
