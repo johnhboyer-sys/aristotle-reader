@@ -55,7 +55,7 @@ def quote(q):
     if w['access'] == 'reported' and not q['cite']: die('secondhand quotation needs its own citation', q['w'])
     o = f'<p lang="{lang}">“{E(q["pre"] + text, quote=False)}”</p>'
     if q['tr']: o = f'<p>“{E(q["tr"], quote=False)}”</p><p class="orig" lang="{lang}">{E(text, quote=False)}</p>'
-    return f'<blockquote>{o}<cite><a href="#b-{to}">{E(cite)}</a>{" · our translation" if q["tr"] else ""}</cite></blockquote>'
+    return f'<blockquote>{o}<cite><a href="#b-{to}">{E(cite)}</a>{" · AI translation (Claude)" if q["tr"] else ""}</cite></blockquote>'
 
 def passage(k):
     p = C.P[k]; ref, url, orig, lang, eng, note = p[:6]
