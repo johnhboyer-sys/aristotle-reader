@@ -32,6 +32,7 @@ reading stay out of this public repository.
 - Say pros hen, not "toward one" or "reference to one"; gloss it once or twice.
 - No ad-copy style, in headings above all: no slogans, no paired fragments, no teasing questions. Name the topic
   plainly ("Pros hen and proportion", not "Two patterns, and one name for both").
+- For pros hen, speak of the primary and secondary instances (or senses, for Owen), not "the first" and "the others".
 - Italicize every transliteration (the builder does it: `italics()` in `tools/build_page.py`).
 - Make the key phrase stand out in each passage, Greek or Latin and English (`MARK` in `page/content.py`).
 - Approaches come in two groups: to pros hen, and to analogy in general (proportion, attribution, metaphor).
