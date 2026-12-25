@@ -1,6 +1,6 @@
 # HANDOFF: scholarly debates (pilot on analogy)
 
-State on 23 December 2026. Branch `claude/scholarly-debates-analogy`. No merge, no deploy, no change to the site's data.
+State on 25 December 2026. Branch `claude/scholarly-debates-analogy`. No merge, no deploy, no change to the site's data.
 
 ## What this is
 
@@ -30,6 +30,15 @@ reading stay out of this public repository.
 - Thomist authors stand as interpreters of Aristotle on equal terms with the rest, with the same scrutiny.
   Thomists disagree with each other, so no single Thomist view.
 - Say pros hen, not "toward one" or "reference to one"; gloss it once or twice.
+- Italicize every transliteration (the builder does it: `italics()` in `tools/build_page.py`).
+- Make the key phrase stand out in each passage, Greek or Latin and English (`MARK` in `page/content.py`).
+- Approaches come in two groups: to pros hen, and to analogy in general (proportion, attribution, metaphor).
+  Yves Simon, "On Order in Analogical Sets", stands for one Thomist approach. It is not opened yet, so the page
+  does not say what it argues.
+- Open each question with the basic frame. For question 1: is pros hen equivocal but not by chance, between
+  equivocal and univocal, or only said in many ways? (`FRAME` in `page/content.py`.)
+- Each position needs a representative list of authors across the whole history, not only recent ones. Question 1
+  now runs from Alexander (c. 200). Questions 2 to 5 have not been widened the same way.
 - Cite the Metaphysics by Greek book letters (Γ.2, Ν.6). A quotation keeps its own numbering.
 - Describe readings. Don't label a living scholar unless they do so in print or a cited source does.
 - Guides: Shields, *Order in Multiplicity*; Zingano's 2025 book; Joseph Owens's footnotes; Rocca's 2004 book.

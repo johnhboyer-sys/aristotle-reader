@@ -80,6 +80,34 @@
       "page": "Hayduck 241 (Padova 2020, p. 48)"
      }
     ]
+   },
+   {
+    "reader": "e",
+    "access": "part",
+    "read_extent": "the comment on Γ.2",
+    "reported_by": "",
+    "opened_url": "https://www.padovauniversitypress.it/system/files/download-count/attachments/2023-09/9788869382079.pdf",
+    "why_open": "ancient text in an open access volume (CC BY-NC-ND)",
+    "thesis": "Between the two; elsewhere, more loosely, under homonyms.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.2",
+     "Cat. 1"
+    ],
+    "changed_position": "",
+    "remarks": "",
+    "positions": [
+     {
+      "question": "Is pros hen equivocal?",
+      "claim": "Between.",
+      "page": "Hayduck 241"
+     },
+     {
+      "question": "Is pros hen equivocal?",
+      "claim": "Elsewhere under homonyms, more loosely.",
+      "page": "Hayduck 241"
+     }
+    ]
    }
   ]
  },
@@ -212,6 +240,42 @@
       "question": "Is Cajetan's split of a logical from a real order a mistake?",
       "claim": "No; Montagnes forgets that analogy belongs to concepts, though with a real ground.",
       "page": "610"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "asclepius550",
+  "author": "Asclepius",
+  "title": "On Aristotle, Metaphysics Γ.2",
+  "year": 550,
+  "container": "CAG VI.2, ed. Hayduck, 228–229; read in L’analogia dell’essere (Padova, 2020), 58–59",
+  "volume": "",
+  "pages": "",
+  "doi": "",
+  "catalogue": "https://www.padovauniversitypress.it/en/publications/9788869382079",
+  "readings": [
+   {
+    "reader": "e",
+    "access": "part",
+    "read_extent": "pp. 228–229",
+    "reported_by": "",
+    "opened_url": "https://www.padovauniversitypress.it/system/files/download-count/attachments/2023-09/9788869382079.pdf",
+    "why_open": "ancient text in an open access volume (CC BY-NC-ND)",
+    "thesis": "Between.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.2",
+     "Cat. 1"
+    ],
+    "changed_position": "",
+    "remarks": "",
+    "positions": [
+     {
+      "question": "Is pros hen equivocal?",
+      "claim": "Between.",
+      "page": "Hayduck 229"
      }
     ]
    }
@@ -885,6 +949,29 @@
       "page": "PL 64, 166 (Padova 2020, p. 72)"
      }
     ]
+   },
+   {
+    "reader": "e",
+    "access": "part",
+    "read_extent": "on chapter 1",
+    "reported_by": "",
+    "opened_url": "https://www.padovauniversitypress.it/system/files/download-count/attachments/2023-09/9788869382079.pdf",
+    "why_open": "ancient text in an open access volume (CC BY-NC-ND)",
+    "thesis": "Equivocals by chance or by design; relation to one is by design.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.2",
+     "Cat. 1"
+    ],
+    "changed_position": "",
+    "remarks": "",
+    "positions": [
+     {
+      "question": "Is pros hen equivocal?",
+      "claim": "Equivocal, by design.",
+      "page": "PL 64, 166"
+     }
+    ]
    }
   ]
  },
@@ -987,6 +1074,11 @@
       "question": "Which kind matters most for the science of being?",
       "claim": "Analogy to one terminus: Aristotle stresses it, and proves from it that there is one science of being.",
       "page": "97"
+     },
+     {
+      "question": "Is being a homonym?",
+      "claim": "Yes, but not by chance.",
+      "page": "85"
      }
     ]
    }
@@ -2627,6 +2719,42 @@
   ]
  },
  {
+  "id": "hintikka1959",
+  "author": "Jaakko Hintikka",
+  "title": "Aristotle and the Ambiguity of Ambiguity",
+  "year": 1959,
+  "container": "Inquiry 2",
+  "volume": "",
+  "pages": "137–151",
+  "doi": "",
+  "catalogue": "",
+  "readings": [
+   {
+    "reader": "e",
+    "access": "reported",
+    "read_extent": "",
+    "reported_by": "Tolkiehn 2019, 58",
+    "opened_url": "",
+    "why_open": "",
+    "thesis": "Many-sensedness is wider than homonymy.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.2",
+     "Cat. 1"
+    ],
+    "changed_position": "",
+    "remarks": "",
+    "positions": [
+     {
+      "question": "Is pros hen equivocal?",
+      "claim": "Many-sensedness is wider than homonymy.",
+      "page": "Tolkiehn 2019, 58"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "hochschild2001",
   "author": "Joshua P. Hochschild",
   "title": "Logic or Metaphysics in Cajetan's Theory of Analogy: Can Extrinsic Denomination be a Semantic Property?",
@@ -3756,6 +3884,42 @@
   ]
  },
  {
+  "id": "matthews1995",
+  "author": "Gareth B. Matthews",
+  "title": "Aristotle on Existence",
+  "year": 1995,
+  "container": "Bulletin of the Institute of Classical Studies 40",
+  "volume": "",
+  "pages": "233–238",
+  "doi": "",
+  "catalogue": "",
+  "readings": [
+   {
+    "reader": "e",
+    "access": "reported",
+    "read_extent": "",
+    "reported_by": "Tolkiehn 2019, 58",
+    "opened_url": "",
+    "why_open": "",
+    "thesis": "Being said in many ways need not be homonymous.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.2",
+     "Cat. 1"
+    ],
+    "changed_position": "",
+    "remarks": "",
+    "positions": [
+     {
+      "question": "Is pros hen equivocal?",
+      "claim": "Being said in many ways need not be homonymous.",
+      "page": "Tolkiehn 2019, 58"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "maurelli2020",
   "author": "Chiara Maurelli",
   "title": "Giovanni Duns Scoto",
@@ -4409,6 +4573,36 @@
   ]
  },
  {
+  "id": "philoponus520",
+  "author": "Philoponus, John",
+  "title": "On Aristotle, Categories",
+  "year": 520,
+  "container": "CAG XIII.1, ed. Busse; read in L’analogia dell’essere (Padova, 2020), 56–57",
+  "volume": "",
+  "pages": "",
+  "doi": "",
+  "catalogue": "https://www.padovauniversitypress.it/en/publications/9788869382079",
+  "readings": [
+   {
+    "reader": "e",
+    "access": "part",
+    "read_extent": "on chapter 1",
+    "reported_by": "",
+    "opened_url": "https://www.padovauniversitypress.it/system/files/download-count/attachments/2023-09/9788869382079.pdf",
+    "why_open": "ancient text in an open access volume (CC BY-NC-ND)",
+    "thesis": "Being is said homonymously; from-one and toward-one are homonyms by choice.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.2",
+     "Cat. 1"
+    ],
+    "changed_position": "",
+    "remarks": "",
+    "positions": []
+   }
+  ]
+ },
+ {
   "id": "pickstock2005",
   "author": "Catherine Pickstock",
   "title": "Duns Scotus: His Historical and Contemporary Significance",
@@ -4471,6 +4665,47 @@
       "question": "Is pros hen enough for a science of being?",
       "claim": "No.",
       "page": "abstract"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "porphyry300",
+  "author": "Porphyry",
+  "title": "On Aristotle, Categories, by question and answer",
+  "year": 300,
+  "container": "CAG IV.1, ed. Busse, 65–66; First1KGreek",
+  "volume": "",
+  "pages": "",
+  "doi": "",
+  "catalogue": "",
+  "readings": [
+   {
+    "reader": "e",
+    "access": "part",
+    "read_extent": "pp. 65–66",
+    "reported_by": "",
+    "opened_url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg2034/tlg007/tlg2034.tlg007.opp-grc1.xml",
+    "why_open": "First1KGreek, open licence",
+    "thesis": "Pros hen is homonymy from thought; others put it between.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.2",
+     "Cat. 1"
+    ],
+    "changed_position": "",
+    "remarks": "",
+    "positions": [
+     {
+      "question": "Is pros hen equivocal?",
+      "claim": "Homonymy, from thought.",
+      "page": "65 Busse"
+     },
+     {
+      "question": "Is pros hen equivocal?",
+      "claim": "Others: between.",
+      "page": "66 Busse"
      }
     ]
    }
@@ -4746,6 +4981,42 @@
       "question": "Is 'knowledge' of God and man pros hen for Averroes?",
       "claim": "Yes, following Flynn (Druart's report).",
       "page": "42 (Druart)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ross1924",
+  "author": "W. D. Ross",
+  "title": "Aristotle’s Metaphysics: A Revised Text with Introduction and Commentary",
+  "year": 1924,
+  "container": "Oxford: Clarendon Press, vol. I",
+  "volume": "",
+  "pages": "",
+  "doi": "",
+  "catalogue": "",
+  "readings": [
+   {
+    "reader": "e",
+    "access": "part",
+    "read_extent": "p. 256, on 1003a33",
+    "reported_by": "",
+    "opened_url": "https://archive.org/details/aristotlesmetaph0001aris",
+    "why_open": "text file served openly by the Internet Archive",
+    "thesis": "Intermediate; close to paronyms.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.2",
+     "Cat. 1"
+    ],
+    "changed_position": "",
+    "remarks": "",
+    "positions": [
+     {
+      "question": "Is pros hen equivocal?",
+      "claim": "Intermediate.",
+      "page": "I, 256"
      }
     ]
    }
@@ -5159,6 +5430,42 @@
   ]
  },
  {
+  "id": "simplicius540",
+  "author": "Simplicius",
+  "title": "On Aristotle, Categories",
+  "year": 540,
+  "container": "CAG VIII, ed. Kalbfleisch, 31–32; read in L’analogia dell’essere (Padova, 2020), 58–61",
+  "volume": "",
+  "pages": "",
+  "doi": "",
+  "catalogue": "https://www.padovauniversitypress.it/en/publications/9788869382079",
+  "readings": [
+   {
+    "reader": "e",
+    "access": "part",
+    "read_extent": "pp. 31–32",
+    "reported_by": "",
+    "opened_url": "https://www.padovauniversitypress.it/system/files/download-count/attachments/2023-09/9788869382079.pdf",
+    "why_open": "ancient text in an open access volume (CC BY-NC-ND)",
+    "thesis": "Reports both views.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.2",
+     "Cat. 1"
+    ],
+    "changed_position": "",
+    "remarks": "",
+    "positions": [
+     {
+      "question": "Is pros hen equivocal?",
+      "claim": "Some put it between.",
+      "page": "Kalbfleisch 32"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "stefanczyk2025",
   "author": "Andrzej P. Stefańczyk",
   "title": "Naming the Ineffable: St. Thomas Aquinas's Teaching on the Divine Names",
@@ -5201,6 +5508,42 @@
       "question": "Names or being?",
       "claim": "Naming cannot stand alone.",
       "page": "82"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syrianus430",
+  "author": "Syrianus",
+  "title": "On Aristotle, Metaphysics Γ.2",
+  "year": 430,
+  "container": "CAG VI.1, ed. Kroll, 56; read in L’analogia dell’essere (Padova, 2020), 55",
+  "volume": "",
+  "pages": "",
+  "doi": "",
+  "catalogue": "https://www.padovauniversitypress.it/en/publications/9788869382079",
+  "readings": [
+   {
+    "reader": "e",
+    "access": "part",
+    "read_extent": "p. 56",
+    "reported_by": "",
+    "opened_url": "https://www.padovauniversitypress.it/system/files/download-count/attachments/2023-09/9788869382079.pdf",
+    "why_open": "ancient text in an open access volume (CC BY-NC-ND)",
+    "thesis": "Neither synonymous nor homonymous.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.2",
+     "Cat. 1"
+    ],
+    "changed_position": "",
+    "remarks": "",
+    "positions": [
+     {
+      "question": "Is pros hen equivocal?",
+      "claim": "Neither.",
+      "page": "Kroll 56"
      }
     ]
    }

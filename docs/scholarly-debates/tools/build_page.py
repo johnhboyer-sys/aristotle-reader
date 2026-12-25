@@ -22,15 +22,16 @@ for f in sorted(REC.glob('*/works/*.json')):
 REREAD = {w['id'] for f in (REC.parent/'blind').glob('*/works.json') for w in json.loads(f.read_text())}
 
 def die(*a): sys.exit('STOP ' + ' '.join(map(str, a)))
-SURNAME = {'artola1964': 'Artola', 'cajetan1498': 'Cajetan', 'delibera1989': 'de Libera', 'muralt1963': 'de Muralt', 'muralt1966': 'de Muralt', 'vanleeuwen1936': 'van Leeuwen', 'simon1960': 'Simon', 'chapa2020': 'Chapa Montes', 'menndraft': 'Menn', 'munoz2023': 'Muñoz', 'owens1951': 'J. Owens', 'guyomarch2022': 'Guyomarc’h', 'mansion1980': 'S. Mansion'}
+SURNAME = {'alexander200': 'Alexander', 'hintikka1959': 'Hintikka', 'artola1964': 'Artola', 'cajetan1498': 'Cajetan', 'delibera1989': 'de Libera', 'muralt1963': 'de Muralt', 'muralt1966': 'de Muralt', 'vanleeuwen1936': 'van Leeuwen', 'simon1960': 'Simon', 'chapa2020': 'Chapa Montes', 'menndraft': 'Menn', 'munoz2023': 'Muñoz', 'owens1951': 'J. Owens', 'guyomarch2022': 'Guyomarc’h', 'mansion1980': 'S. Mansion'}
 def surname(i):
     if i in SURNAME: return SURNAME[i]
     a = W[i]['author']; a = a.split(',')[0] if ',' in a else a.split()[-1]
     return a
 def label(i):
-    y = {'menndraft': 'draft', 'zingano2025book': '2025, book'}.get(i, str(W[i]['year']))
+    y = {'menndraft': 'draft', 'zingano2025book': '2025, book', **YEAR}.get(i, str(W[i]['year']))
     if i in ('landry1922b',): y = '1922'
     return f'{surname(i)} {y}'
+YEAR = {'alexander200': 'c. 200', 'porphyry300': 'c. 300', 'syrianus430': 'c. 430', 'boethius510': 'c. 510', 'philoponus520': 'c. 520', 'simplicius540': 'c. 540', 'asclepius550': 'c. 550'}
 STATUS = {'read': 'read', 'part': 'read in part', 'abstract': 'abstract', 'reported': 'secondhand'}
 used = set()
 def link(i, words=None):
@@ -40,7 +41,7 @@ def link(i, words=None):
 def rich(s): return re.sub(r'\[\[([a-z0-9]+)(?:\|([^\]]+))?\]\]', lambda m: link(m[1], html.unescape(m[2]) if m[2] else None), E(s, quote=False))
 def chip(i):
     st = W[i]['access']; return f'<li class="{st}">{link(i)}' + (f' <small>{STATUS[st]}</small>' if st in ('reported', 'abstract') else '') + '</li>'
-LANG = {'it': 'Italian', 'fr': 'French', 'de': 'German', 'pt': 'Portuguese', 'es': 'Spanish'}
+LANG = {'grc': 'Greek', 'it': 'Italian', 'fr': 'French', 'de': 'German', 'pt': 'Portuguese', 'es': 'Spanish'}
 def quote(q):
     w = BY[q['r'], q['w']]; x = w[q['kind']][q['i']]; text = q['text'] or x['quote']
     t = REC/q['r']/'txt'/(x.get('txt') or w['txt'])
@@ -83,14 +84,14 @@ def question(n, q):
     fold = lambda t, body, c='': f'<details class="fold {c}" open><summary><h3>{t}</h3></summary>{body}</details>'
     obj = fold('The strongest objections', '<dl class="obj">' + ''.join(f'<div><dt>{E(a)}</dt><dd>{rich(b)}</dd></div>' for a, b in q['objections']) + '</dl>') if q.get('objections') else ''
     return f'''<section class="q" id="q-{q['id']}"><header><span class="num">{n}</span><h2>{E(q['q'], quote=False)}</h2></header>
-<p class="brief">{rich(q['brief'])}</p>
+<p class="brief">{rich(q['brief'])}</p>{C.FRAME if q.get('frame') else ''}
 {fold(f"The passages it turns on ({len(q['passages'])})", f"""<ul class="pass">{''.join(map(passage, q['passages']))}</ul>""")}
 <h3>The positions</h3><div class="pos">{pos}</div><p class="note sorting"><b>Whose sorting?</b> {rich(q['sorting'])}</p>{obj}
 <div class="two">{fold('How the exchange went', f'<ol class="ex">{ex}</ol><p><b>Talking past each other.</b> {rich(q["past"])}</p>')}
 <div><h3>Still open</h3><ul class="open">{''.join(f'<li>{rich(o)}</li>' for o in q['open'])}</ul></div></div></section>'''
 
 def bib(i):
-    w = W[i]; st = w['access']; year = {'menndraft': 'draft', 'cajetan1498': '1498'}.get(i, w['year'])
+    w = W[i]; st = w['access']; year = {'menndraft': 'draft', 'cajetan1498': '1498', **YEAR}.get(i, w['year'])
     a = w['author']; a = ' '.join(reversed(a.split(', ', 1))) if re.fullmatch(r"[^,]+, [^,]+", a) and i != 'cajetan1498' else a
     if i == 'klubertanz1960': pass
     url = 'https://doi.org/'+w['doi'] if w.get('doi') else (w.get('opened_url') or w.get('catalogue') or '')

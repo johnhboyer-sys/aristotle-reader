@@ -25,6 +25,7 @@ BIBWHERE = {
  'menndraft': 'Draft on the author’s page, Humboldt-Universität zu Berlin',
 }
 VIA = {
+ 'hintikka1959': 'Tolkiehn', 'matthews1995': 'Tolkiehn', 'hamlyn1977': 'Tolkiehn', 'brakas2011': 'its abstract, and Tolkiehn', 'leszl1970': 'reviews by S. Mansion and Granger, and Ward and Tolkiehn',
  'simon1960': 'Cuddy and Muñoz',
  'courtine2005': 'Jaran’s review, Salis, and Berti', 'dewan2007': 'Ashworth and D’Ettore, and Muñoz', 'fabro1960': 'Contat',
  'ferejohn1980': 'Tolkiehn, Robert, and the article’s opening lines', 'frede1987': 'Robert and Menn', 'grenet1970': 'Salis and Aubenque',

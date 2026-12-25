@@ -7,13 +7,19 @@ TITLE = 'Said in many ways'
 STAND = 'A guide to the scholarly debates over being, pros hen, and analogy, from Aristotle through Aquinas and Cajetan to now.'
 
 APPROACHES = [  # (group, one line on it, [(kind, name, what it holds, who, what it reads first)])
- ('To pros hen', 'How are the many things called healthy, or said to be, tied to one?', [
-  ('', 'Focal meaning', 'One sense is primary, and its definition turns up inside the definitions of the others. For Owen this is not homonymy but a third thing.',
-   ['owen1960', 'ferejohn1980', 'robert2021'], 'Metaphysics Γ.2; Eudemian Ethics I.8'),
-  ('', 'Linked homonymy', 'Homonyms need only fail to share one whole definition, so linked cases count too. The question is about things and what they are, not senses of a word.',
-   ['irwin1981', 'shields1999', 'ward2008', 'zingano2025'], 'Categories 1; Metaphysics Γ.2'),
-  ('', 'Many-sensed, not homonymous', 'Aristotle normally means chance homonymy by the word. Being “said in many ways” is wider, and pros hen is one way of it, held together by definition alone.',
-   ['tolkiehn2019'], 'Metaphysics Γ.2, Ζ.4; Topics I.15'),
+ ('To pros hen', 'Two questions divide the readings: whether it is a kind of equivocation, and what does the tying.', [
+  ('Is it equivocal?', 'Yes, but not by chance', 'The many things share a name and not one definition, so they are equivocals. But the name is shared for a reason. Later authors say “linked”, “intentional”, or “core-dependent” homonymy.',
+   ['porphyry300', 'boethius510', 'brentano1862', 'owens1951', 'irwin1981', 'shields1999', 'ward2008', 'zingano2025'], 'Categories 1; Topics I.15; Ethics I.6'),
+  ('Is it equivocal?', 'Between equivocal and univocal', 'The things share more than a name and less than one definition, so they make a third class. Owen’s “focal meaning” belongs here.',
+   ['alexander200', 'asclepius550', 'ross1924', 'owen1960'], 'Metaphysics Γ.2, Ζ.4'),
+  ('Is it equivocal?', 'No: just said in many ways', 'Aristotle normally keeps “equivocal” for chance cases. Being “said in many ways” is the wider class, and pros hen is one kind of it.',
+   ['hintikka1959', 'matthews1995', 'tolkiehn2019'], 'Metaphysics Γ.2; Θ.1'),
+  ('What ties the rest to the first?', 'A definition', 'The definition of the first turns up inside the definitions of the others.',
+   ['owen1960', 'ferejohn1980', 'tolkiehn2019'], 'Metaphysics Γ.2, Ζ.1; Eudemian Ethics VII.2'),
+  ('What ties the rest to the first?', 'A cause', 'Food is healthy because it makes health, and a complexion because health makes it. One of the four causes joins each case to the first.',
+   ['shields1999', 'ward2008'], 'Metaphysics Γ.2'),
+  ('What ties the rest to the first?', 'Dependence in being', 'Without the first, the others would not be what they are. Hamlyn rests the tie on this. Robert asks for it together with priority in definition.',
+   ['hamlyn1977', 'robert2021'], 'Metaphysics Γ.2, Ζ.1'),
  ]),
  ('To analogy in general', 'Three things have been called analogy: proportion, attribution, and metaphor. Which of them is analogy, and which reaches being?', [
   ('Proportion', 'Analogy means proportion, and only that', 'Aristotle’s own word is A is to B as C is to D. To call pros hen “analogy” is a later habit, and it changed the doctrine.',
@@ -51,6 +57,7 @@ P = {  # passages: (reference, url, original, lang, English, note)
  'SENT': ('Aquinas, On the Sentences I d.19 q.5 a.2 ad 1', 'https://www.corpusthomisticum.org/snp1019.html', 'aliquid dicitur secundum analogiam tripliciter: vel secundum intentionem tantum, et non secundum esse … Vel secundum esse et non secundum intentionem … Vel secundum intentionem et secundum esse', 'la', 'A thing is said by analogy in three ways: in notion only and not in being … or in being and not in notion … or both in notion and in being.', 'our translation. Cajetan matches these to three kinds of analogy.', 'snp1019'),
  'DV': ('Aquinas, De veritate q.2 a.11', 'https://www.corpusthomisticum.org/qdv02.html', 'Prima ergo convenientia est proportionis, secunda autem proportionalitatis … impossibile est aliquid per hunc modum analogiae dici de Deo et creatura … Sed in alio modo analogiae nulla determinata habitudo attenditur', 'la', 'The first agreement, then, is of proportion, the second of proportionality … Nothing can be said of God and a creature by this [first] kind of analogy … But in the other kind of analogy no determinate relation is involved.', 'our translation', 'qdv02'),
  'ST': ('Aquinas, Summa theologiae I q.13 a.5', 'https://www.corpusthomisticum.org/sth1003.html', 'huiusmodi nomina dicuntur de Deo et creaturis secundum analogiam, idest proportionem. … vel quia multa habent proportionem ad unum … vel ex eo quod unum habet proportionem ad alterum … Et hoc modo aliqua dicuntur de Deo et creaturis analogice', 'la', 'Such names are said of God and creatures by analogy, that is, proportion: … either because many have a proportion to one … or because one has a proportion to another … And in this [second] way some things are said of God and creatures analogically.', 'our translation. No proportionality here: is that a change of mind, or a different question?', 'sth1003'),
+ 'MED': ('Aquinas, Summa theologiae I q.13 a.5', 'https://www.corpusthomisticum.org/sth1003.html', 'Et iste modus communitatis medius est inter puram aequivocationem et simplicem univocationem. Neque enim in his quae analogice dicuntur, est una ratio, sicut est in univocis; nec totaliter diversa, sicut in aequivocis', 'la', 'And this way of being common is a mean between pure equivocation and simple univocity. For in things said analogically there is not one account, as in univocals, nor a wholly different one, as in equivocals.', 'our translation. The example that follows is “healthy”. Is “pure” equivocation all of equivocation?', 'sth1003'),
  'INI': ('Aquinas on Ethics I.6 (In I Ethic. l.7 n.14)', 'https://www.corpusthomisticum.org/ctc0104.html', 'Vel etiam dicuntur omnia bona magis secundum analogiam, id est proportionem eandem … Ideo autem hunc tertium modum praefert, quia accipitur secundum bonitatem inhaerentem rebus', 'la', 'Or again all goods are so called rather by analogy, that is, by the same proportion … He prefers this third way because it is taken from the goodness that is in the things themselves.', 'our translation. “He” is Aristotle.', 'ctc0104'),
 }
 
@@ -58,34 +65,57 @@ P = {  # passages: (reference, url, original, lang, English, note)
 MARK = {
  'IV2': ('πρὸς ἓν', 'related to one central point'), 'CAT': ('Ὁμώνυμα', '‘equivocally’'), 'VII4': ('πρὸς ἕν', 'with reference to a common end'),
  'EE': ('ἐπιστήμη ἐστὶ μία', 'one science'), 'IV2b': ('πρὸς μίαν λεγομένων φύσιν', 'related to one common nature'),
+ 'MED': ('medius est inter puram aequivocationem et simplicem univocationem', 'a mean between pure equivocation and simple univocity'),
  'EN': ('πρὸς ἓν', 'contributing to one good', 'κατ’ ἀναλογίαν', 'by analogy'), 'V6': ('κατ’ ἀναλογίαν', 'by analogy'), 'XIV6': ('τῷ ἀνάλογον', 'by analogy'),
  'IX6': ('τῷ ἀνάλογον', 'by analogy'), 'XII5': ('τὸ ἀνάλογον', 'analogous'), 'INV': ('Proportione vero vel analogia', 'by proportion or analogy', 'habitudines ad unum', 'relations to one'),
  'INIV': ('analogice', 'analogically'), 'SENT': ('secundum analogiam', 'by analogy'), 'DV': ('proportionalitatis', 'proportionality'),
  'ST': ('secundum analogiam, idest proportionem', 'by analogy, that is, proportion'), 'INI': ('secundum analogiam', 'by analogy'),
 }
 
+# where pros hen falls, drawn as three ways of dividing the things that share a name (static HTML; set before the positions of question 1)
+FRAME = """<div class="frame"><h3>Is pros hen equivocal?</h3>
+<p>Things that share a name are of two plain kinds. <b>Univocal</b> things (synonyms) share the definition too: a human being and an ox are both animals. <b>Equivocal</b> things (homonyms) do not. Some are equivocal by mere chance, like Alexander son of Priam and Alexander the Great.</p>
+<p>Healthy food and a healthy body fit neither plain kind. Aristotle says in Γ.2 only what they are not: “not homonymously”. In Ζ.4 he adds that they are not said by one definition either. Does he exclude all equivocation, or only the chance kind? There are three answers, and the first two were already rivals in antiquity.</p>
+<ol class="cuts">
+<li><h4>A kind of equivocal, not by chance</h4><div class="cut"><span>Univocal</span><div class="in"><b>Equivocal</b><span class="ph">pros hen</span><span>by chance</span></div></div></li>
+<li><h4>Between the two</h4><div class="cut three"><span>Univocal</span><span class="ph">pros hen</span><span>Equivocal</span></div></li>
+<li><h4>Not equivocal, but said in many ways</h4><div class="cut"><span>Univocal</span><div class="in"><b>Said in many ways</b><span class="ph">pros hen</span><span>Equivocal</span></div></div></li>
+</ol></div>"""
+
 QUESTIONS = [
  dict(id='one', short='Pros hen', q='What does pros hen amount to?',
-  brief='Being, Aristotle says, is said in many ways, but pros hen, “toward one”. Is that a kind of homonymy, or something else? What ties the other cases to the first: a definition, their being, or a cause? And does being really fit the pattern?',
-  passages=['IV2', 'CAT', 'VII4'],
-  sorting='The first two positions follow [[tolkiehn2019|Tolkiehn]] (pp. 43–50), who sorts by whether an author counts these cases as homonymy. Tolkiehn has three groups, and we join the last two (a third thing; not homonymy at all). The third and fourth are ours. Sorted by the kind of tie, the groups change.',
+  brief='Many things are called healthy, and many are said to be, all with an eye to one. Is that a kind of equivocation, or something between equivocal and univocal? What ties the rest to the first: a definition, a cause, or their being? And does being really fit the pattern?',
+  frame=True,
+  passages=['IV2', 'CAT', 'VII4', 'MED'],
+  sorting='The first three positions follow [[tolkiehn2019|Tolkiehn]] (pp. 46–50), who sorts by where each author puts pros hen among the homonymous and the synonymous. Tolkiehn places Alexander, Hintikka, Owen, Owens, Hamlyn, Irwin, Matthews, Shields, Ward, and Brakas. We placed the rest. The last two positions are ours.',
   positions=[
-   ('It is homonymy, of a linked kind.', ['irwin1981', 'shields1999', 'ward2008', 'zingano2025'], 'Things are homonyms when their definitions are not wholly the same. “Not homonymously” in Γ.2 then means “not by mere chance”. Zingano, in a new [[zingano2025book|book]] known here only through the author’s presentation of it, adds that pros hen is only one of several such links, with ordered series, likeness, and proportion.',
-    [Q('a', 'shields2008', 1), Q('a', 'zingano2025', 0, 'attenuated homonymy: a form of homonymy mitigated by definitional overlap, which allows for conceptual unity without recourse to the genus-species model')]),
-   ('It is not homonymy.', ['owen1960', 'tolkiehn2019'], 'For Owen it is a third thing between homonymy and synonymy. For Tolkiehn, Aristotle normally means chance homonymy by the word, and being “said in many ways” is the wider idea.',
-    [Q('a', 'tolkiehn2019', 0)]),
-   ('What makes the tie: cause, or definition?', ['shields1999', 'ward2008', 'tolkiehn2019', 'robert2021', 'zingano2013'], 'Shields requires one of the four causes, and takes the idea from Cajetan. Ward keeps it, with changes. Tolkiehn finds only dependence in definition. Robert asks for priority in definition and in being. Zingano says a cause explains a thing and does not settle what a word signifies.',
+   ('It is equivocal, but not by chance.', ['porphyry300', 'boethius510', 'philoponus520', 'brentano1862', 'owens1951', 'leszl1970', 'hamlyn1977', 'aubenque1981', 'irwin1981', 'shields1999', 'ward2008', 'berti2022', 'zingano2025'], 'Things are equivocal when they share a name and not one whole definition. Healthy things meet that test. So “not homonymously” in Γ.2 must mean “not by mere chance”. The old commentators call such cases equivocal “from thought” or “by design”. Modern names are “linked”, “core-dependent”, and “attenuated” homonymy. The last is Zingano’s, who adds in a new [[zingano2025book|book]] (known here only through the author’s presentation) that pros hen is just one of several such links.',
+    [Q('e', 'porphyry300', 0, None, 'Dividing also the homonymy that comes from thought, into that by likeness, that from analogy, and that from one and toward one, we shall have all the kinds.'), Q('b', 'brentano1862', 5, None, 'that being, though homonymous for the different categories, is still not a merely accidental sameness of name (a homonym by chance)'), Q('a', 'shields2008', 1)]),
+   ('It is between the equivocal and the univocal.', ['alexander200', 'syrianus430', 'asclepius550', 'ross1924', 'owen1960'], 'Equivocals share only a name. Univocals share a name and a definition, all equally. Healthy things do neither: they share a nature, though not equally. So they are a third class. Aquinas says the same of analogy (Summa I q.13 a.5, above). Alexander adds that Aristotle elsewhere, speaking more loosely, puts these cases under the equivocal.',
+    [Q('e', 'alexander200', 0, None, 'It is between homonyms and synonyms; for between them are the things said from one and toward one, and being is among these.'), Q('e', 'ross1924', 0, pre='Terms which are pros hen … ')]),
+   ('It is not equivocal at all, only said in many ways.', ['hintikka1959', 'matthews1995', 'brakas2011', 'tolkiehn2019'], 'These authors ask which class is wider. “Said in many ways” is the wide one, and “equivocal” normally means the chance cases inside it. Then “not homonymously” means just what it says. Brakas, as reported, thinks the early works still used the two phrases for the same thing.',
+    [Q('e', 'matthews1995', 0, 'a looser classification – one that includes, but is not restricted to, cases of genuine homonymy.', cite='Matthews 1995, 235, quoted in Tolkiehn 2019, 58', pre='[Being said in many ways is] '), Q('a', 'tolkiehn2019', 0)]),
+   ('What makes the tie: cause, or definition?', ['owen1960', 'hamlyn1977', 'ferejohn1980', 'shields1999', 'ward2008', 'zingano2013', 'tolkiehn2019', 'robert2021'], 'For Owen the definition of the first recurs in the rest. Hamlyn, as reported, rests the tie on existence: no healthy things without health. Shields requires one of the four causes, and takes the idea from Cajetan. Ward keeps it, with changes. Tolkiehn finds only dependence in definition. Robert asks for priority in definition and in being. Zingano says a cause explains a thing and does not settle what a word signifies.',
     [Q('a', 'tolkiehn2019', 0, 'I think the causal analysis is a good neo-Aristotelian theory but not Aristotle’s.', None, 'links'), Q('a', 'robert2021', 1, 'Only a conceptual, definitional dependence of the non-substantial categories upon substance can guarantee this possibility.')]),
    ('Does being itself fit?', ['shields1999', 'ward2008', 'tolkiehn2019'], 'Shields, who defends the pattern for other notions, says no: being has one sense. Ward and Tolkiehn both reply that it fits.',
     [Q('a', 'shields1999', 3, 'The problem with the doctrine that being is homonymous, Shields argues, is that being as such is univocal', cite='publisher’s abstract of Shields 1999, ch. 9'), Q('a', 'tolkiehn2019', 4)]),
   ],
-  exchange=[('1960', '[[owen1960|Owen]] names it “focal meaning”: one sense is primary, and its definition recurs in the rest.'),
+  exchange=[('c. 200', '[[alexander200|Alexander]] puts pros hen between the equivocal and the univocal.'),
+   ('c. 300', '[[porphyry300|Porphyry]] lists it as equivocation “from thought”, and notes that others put it in the middle.'),
+   ('c. 510', '[[boethius510|Boethius]] gives Porphyry’s list to the Latin schools: equivocal by chance, or by design.'),
+   ('c. 540', '[[simplicius540|Simplicius]] still reports both sides.'),
+   ('c. 1267', 'Aquinas calls analogy a mean between pure equivocation and simple univocity.'),
+   ('1862', '[[brentano1862|Brentano]]: being is a homonym, though not by chance.'),
+   ('1924', '[[ross1924|Ross]] returns to Alexander’s “intermediate”.'),
+   ('1951', '[[owens1951|Owens]] speaks of equivocals by reference.'),
+   ('1960', '[[owen1960|Owen]] names it “focal meaning”: one sense is primary, and its definition recurs in the rest.'),
+   ('1970', '[[leszl1970|Leszl]] objects that most readers, Owen and Owens among them, make it a hidden univocity.'),
    ('1981', '[[irwin1981|Irwin]] keeps the structure and moves it from senses of words to things and what they are.'),
    ('1999', '[[shields1999|Shields]] makes the tie causal, with Cajetan’s help, and denies that being qualifies.'),
    ('2008', '[[ward2008|Ward]] builds on Shields’s causes and rejects his verdict on being.'),
    ('2013', '[[zingano2013|Zingano]] answers that one scheme for every link hides the differences between them.'),
    ('2019', '[[tolkiehn2019|Tolkiehn]] rejects the word homonymy, the causes, and the verdict on being.')],
-  past='Part of this is about a word. [[chapa2020|Chapa Montes]] (p. 52) points out that Owen and the critics agree that there are linked cases, and differ over whether Aristotle calls them homonymy.',
+  past='Much of this is about a word. All sides agree that healthy things are not equivocal by chance and not univocal. [[chapa2020|Chapa Montes]] (p. 52) points out that Owen and the critics agree that there are linked cases, and differ over whether Aristotle calls them homonymy. Reports of Leszl conflict too: Ward (p. 2 n. 1) and Tolkiehn (p. 45) say Leszl makes pros hen a type of synonymy, but two reviewers of the book, Mansion and Granger, say Leszl defends the opposite.',
   open=['Do Ward’s and Tolkiehn’s replies answer Shields on being? Ward’s chapter and Shields’s could not be opened for this guide.', 'Does one pattern cover every linked case? Chapa Montes says it does not fit soul.', 'Is “healthy” a good model at all? [[evans2008|Evans]] notes that health is not itself healthy.']),
 
  dict(id='change', short='A change of mind', q='Did Aristotle change his mind about a science of being?',
@@ -225,6 +255,19 @@ BIB = {
 'rocca2004': 'The fuller study, with a chapter “Analogy in Aristotle” (pp. 77–92) that we could not open.',
 'shields1999': 'Homonymy as a method across Aristotle’s philosophy; the causal account; the denial that being is homonymous.',
 'shields2008': 'The author’s own short, free statement, in the Stanford Encyclopedia. It does not repeat the claim that being has one sense.',
+'alexander200': 'The oldest surviving comment on Γ.2, and the source of the “between” reading.',
+'porphyry300': 'Four kinds of homonymy “from thought”, with pros hen among them. Reports the other view.',
+'syrianus430': 'Neither synonymous nor homonymous, but toward one and from one.',
+'boethius510': 'Passed on to the Latin schools the division of equivocals into those by chance and those by design.',
+'philoponus520': 'Being is said of the categories homonymously; from-one and toward-one are homonyms by choice.',
+'simplicius540': 'Sets out the kinds of homonyms and reports that some put pros hen in the middle.',
+'asclepius550': 'Follows Alexander: between homonyms and synonyms.',
+'ross1924': 'The standard English commentary. Pros hen terms are intermediate, and close to the paronyms of the Categories.',
+'hintikka1959': 'Among the first modern authors to separate being said in many ways from homonymy.',
+'matthews1995': 'Being said in many ways is a looser class that includes true homonymy.',
+'leszl1970': 'A long book against readings of pros hen that make it a hidden univocity.',
+'hamlyn1977': 'The tie holds between things, and is one of existence.',
+'brakas2011': 'What “is said in many ways” means, and how its relation to homonymy changed.',
 'simon1960': 'A leading modern presentation of proper proportionality in Cajetan’s line. Reprinted in Philosopher at Work (1999), 135–171. Not opened, so its argument is not described here.',
 'cuddy2024': 'Survey of the Thomist tradition on analogy, on the web. The source here for where Simon stands.',
 'klein2023': 'Keeps metaphor apart from words with several proper uses, in Aquinas, Ockham, and Burley.',
@@ -254,9 +297,9 @@ MISSING = [
  ('Bernard Montagnes, La doctrine de l’analogie de l’être d’après saint Thomas d’Aquin', 'Louvain, 1963', 'pp. 7–10, 65–93, 150–158', 'the three phases, and what Aquinas took from Aristotle'),
 ]
 CHECK = [
- 'We opened 74 works, whole or in part, and know 53 more only through others or from an abstract. This page uses the ones in the bibliography. Each is marked “read”, “read in part”, “abstract”, or “secondhand”.',
+ 'We opened 81 works, whole or in part, and know 55 more only through others or from an abstract. This page uses the ones in the bibliography. Each is marked “read”, “read in part”, “abstract”, or “secondhand”.',
  'A script checked every quotation against the page it was read from. For secondhand works the quotation was checked in the reporter’s text.',
- 'Second readers, who had not seen the first readers’ notes, reread 30 of the 74 and answered 119 questions about what they hold. The two readings agreed on 117 and in part on the other 2. They gave the same or a near label (agrees, corrects, and so on) to 95 of 102 citations. The questions came from the first readers’ notes, and that makes agreement easier.',
+ 'Second readers, who had not seen the first readers’ notes, reread 30 of the 81 and answered 119 questions about what they hold. The two readings agreed on 117 and in part on the other 2. They gave the same or a near label (agrees, corrects, and so on) to 95 of 102 citations. The questions came from the first readers’ notes, and that makes agreement easier.',
  'Another checker went through the page’s own sentences, about 150 of them, and found 16 to correct. They were corrected.',
  'Every reader and checker, and the judge between them, was Claude. No other AI and no scholar has checked this page.',
  'Translations without a name are ours.',
