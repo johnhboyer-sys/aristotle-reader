@@ -29,6 +29,7 @@ reading stay out of this public repository.
 - Proportion gets its own full treatment beside reference to one.
 - Thomist authors stand as interpreters of Aristotle on equal terms with the rest, with the same scrutiny.
   Thomists disagree with each other, so no single Thomist view.
+- Say pros hen, not "toward one" or "reference to one"; gloss it once or twice.
 - Cite the Metaphysics by Greek book letters (Γ.2, Ν.6). A quotation keeps its own numbering.
 - Describe readings. Don't label a living scholar unless they do so in print or a cited source does.
 - Guides: Shields, *Order in Multiplicity*; Zingano's 2025 book; Joseph Owens's footnotes; Rocca's 2004 book.
