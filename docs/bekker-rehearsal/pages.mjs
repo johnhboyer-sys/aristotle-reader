@@ -35,6 +35,10 @@ export const PLACES = [
   ['HA', 6, '564b', 15, 'VI.10 opens one sentence later'],
   ['Cat', 1, '11b', 15, 'chapter 10 opens in mid line; Owen beside Taylor'],
   ['Pol', 8, '1337b', 25, 'the Greek of VIII.3 opens in mid line; Jowett beside Ellis', ['jowett', 'ellis']],
+  // Lines that begin with the end of a sentence (r5/README.md, johns-places.yaml)
+  ['Top', 6, '139b', 1, 'a column start, moved to the clean break'],
+  ['SE', 1, '168a', 1, 'a column start, on his own place'],
+  ['GC', 2, '329a', 5, 'moved to the clean break, over 25 words'],
 ];
 const browser = await chromium.launch();
 const jobs = [];

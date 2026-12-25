@@ -4,13 +4,14 @@
 
 **This is the full version:** all 59 translations, with `claude/ross-moved-lines` (e4124e05) in, and with 76 chapter breaks put right first, as John asked on 24 December: `docs/english-sweep/chapter-breaks/APPLIED.md`.
 
-**What the branch puts on the site:** 34,028 numbers in 59 translations. 22,346 move, 17,256 of them by more than two words; 159 are new. 222 of them wait for John and stay at today's place, but for six.
+**What the branch puts on the site:** 34,028 numbers in 59 translations. 22,379 move, 17,286 of them by more than two words; 159 are new. 156 of them wait for John and stay at today's place, but for six.
 
 | | |
 |---|---|
 | Placed by John's ruling on R4, provisional | 244 |
-| Placed by John himself, line by line, on 24 December | 36 |
-| Still waiting on R4; on R5 | 12; 179 |
+| Placed by John himself, line by line, on 24 December | 48 |
+| Settled by the first steps on R5, provisional | 54 |
+| Still waiting on R4; on R5 | 12; 113 |
 
 **It needs no other branch merged first,** and it brings `claude/ross-moved-lines` with it. If that branch is merged before this one, merge main in here and build again.
 **Merge by squash:** the history holds several versions of the same work. An ordinary merge gives the same files, but brings all of them along. A smaller version, 42 translations without `ross-moved-lines` and without these chapter breaks, is commit 5da5370a16. Don't merge that one in the ordinary way: Git would think `ross-moved-lines` is in when it isn't.
@@ -22,18 +23,18 @@
 | Waits on | Numbers | Stand |
 |---|---|---|
 | R4 | 12 | at today's place |
-| R5 | 179 | at today's place; 3 can't |
+| R5 | 113 | at today's place; 3 can't |
 | Open, from the audit's `LIST.md` (34, with 3 in Taylor's Categories) | 31 | at today's place; 3 can't |
 
-- **John's own places** are in `johns-places.yaml`, and outrank every rule: 34 lines he tapped in Wallace, Joachim and Webster, and two chapter openings. 18 stood there already; 18 moved. Twenty of them were on this list and are off it.
+- **John's own places** are in `johns-places.yaml`, and outrank every rule: 46 lines he tapped, and two chapter openings. 22 stood there already; 26 moved. Of them 32 were on this list and are off it.
 - **Where a Meteorology chapter opens with words that aren't in its first Greek line,** the number goes on the chapter's first word (John). That moved 354b1 and 388a10. Every other chapter of the work had its number there already.
 - **R4 is settled for now.** John ruled on it on 2026-12-24, with the words "Basically yes" and "Best we have so far that is". 254 numbers went in by it, marked "R4, provisional"; the wording, the measure and the close calls are in `r4/README.md`. Ten of them are among his own places now. The 12 couldn't be settled.
-- **R5 is open.** John, the same day: "I don't know on this. It depends doesn't it". Its numbers don't move.
-- **Three newer rules, "based on clear cases"**, are to replace both. They were tested on his taps and not applied, because one of them does worse than the present rules: `r4/clear-cases/README.md`.
+- **R5 is partly settled, provisionally.** John, the same day: "I don't know on this. It depends doesn't it"; that evening he let the managing session go ahead from his taps. Where the English divides cleanly the number is at the break, and where it is wholly reordered at the percentage: 25 moved, 29 stood there already. The step for the rest failed its test and isn't applied, so 113 wait: `r5/README.md`.
+- **Three newer rules, "based on clear cases"**, were tested on his taps. The first and third are now used for R5 only; the second does worse than the present rules and is dropped. R4 keeps its own measure: `r4/clear-cases/README.md`.
 - *Waiting* means that the rule's word and the readers' differ. Where both agree the number is in, whatever its rule.
 - The few that can't stay would stand at or past a neighbour that moves (`why_not_today`). They take whichever of their two words is nearer.
 - Five records don't say which word is the rule's (`unclear`): Physics 196b30, Parts of Animals 679a35, Meteorology 389a10, Freese 1356a35 and 1419b30.
-- R6's 28 pairs are listed too, but not held back.
+- R6's 26 pairs are listed too, but not held back.
 - **Taylor's Categories** is left out whole (`wait: true`): John placed those numbers by hand.
 - **Ethics VI.2 opens at 1139a17** since 24 December ("Sure"), and five of Ross's and Peters's chapter breaks moved to match the Greek: `docs/english-sweep/en-chapter-breaks/README.md`. The sixteen numbers at 1139a1-15 go in with the rest of the Ethics.
 
@@ -97,7 +98,7 @@ python3 -m http.server 4401 -d app/dist &   NODE_PATH=$(npm root -g) node docs/b
 
 `try-text.sh` runs the text stage alone, in a minute. One full build at a time: three at once run out of memory. On Linux, `mkdir -p /private/tmp` first.
 
-Run on 2026-12-24, before John's own places went in. After that: the data stage of the three works, `landed.py`, `level_check.py` and the pipeline tests, all clean; no full build yet.
+Run on 2026-12-25 (UTC), with John's own places and the steps on R5 in:
 
 | | |
 |---|---|
@@ -107,7 +108,7 @@ Run on 2026-12-24, before John's own places went in. After that: the data stage 
 | Held numbers that left today's place | 0 |
 | Level-column words that slipped, after `--write` | 0 |
 | The five data gates (`make-bundle.mjs`) | pass |
-| 158 page views, Chromium, phone and desktop: numbers printed over each other, sideways scroll, errors | 0 |
+| 176 page views, Chromium, phone and desktop: numbers printed over each other, sideways scroll, errors | 0 |
 
 The level columns' own page test (pairs given up) was not run on this version. Before the chapter breaks moved it gave 8 on desktop and 66 on a phone, against 38 and 108 on the site.
 
