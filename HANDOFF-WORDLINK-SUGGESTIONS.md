@@ -1,7 +1,8 @@
 # Handoff: suggested corrections to word links
 
-Track: readers suggest corrections to the Greek–English word links, and John reviews them. **Exploration only (25 December 2026).**
-Nothing is built into the site, no service is set up, and John has not chosen anything yet. Branch
+Track: readers suggest corrections to the Greek–English word links, and John reviews them. **Explored, not built.**
+John saw the mockup and the recommendation on 25 December 2026 and said "Looks good": build the reader's panel and the review page
+together, **after the word-links release is out**. No service is set up. Setting one up, merging and deploying each still need his own yes. Branch
 `claude/word-link-corrections-explore`. Nothing here belongs in the 26 December release.
 
 ## The mockup
