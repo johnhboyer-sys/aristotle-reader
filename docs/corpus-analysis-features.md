@@ -37,6 +37,7 @@ Not a lawyer's opinion. The licence governs.
 | **6. Contextual sense** | *"here: responsible, answerable — the moral sense"* instead of LSJ's full sense list | Medium–high | Demonstrated on αἴτιος: *EN* 1114b (moral) vs *Phys.* 197a (efficient cause), identical grammar. See §Limits — the machine groups, a scholar labels |
 | **7. Parallel passages** | Same doctrine in different words, across works | Medium | *EN* 1114b / *EE* 1223a on responsibility surfaced with nothing asked for. String search cannot do this; the corpus is very self-referential |
 | **8. Text-quality gate** | — (pipeline QA) | **Low** | **Shipped** — PR #82, armed in PR #85 (`spec-text-quality-gate.md`). Breathing marks in orthographically illegal positions: **First1K 3.00/10k vs Perseus 0.92/10k**. Catches run-together words (`ποιοῦσιναἱ`, `τὴνφορὰνἔφαμεν`) and displaced glyphs. Worth a build gate regardless of any feature here |
+| **9. Aristotle's questions** | Every question he raises in a work: where he raises it, whose views he weighs, where he answers it, and which he never answers, linked across the books | **High** | **Parked** (owner, 2026-12-25). Trial done on the *De anima* only: 149 questions, on the unmerged branch `claude/da-questions-trial` (`HANDOFF-QUESTIONS.md`, `docs/questions-da/`). Checked by Claude only; a Grok or Codex check of that list comes before any second work. The rest of the corpus is about 45 times as long |
 
 ## Limits any of these inherit
 
@@ -133,3 +134,5 @@ Everything below cost real time this session. All verified against the data.
 
 (6) and (7) are the interesting ones and the least certain; they want a prototype
 before a plan.
+
+(9) has its prototype and is parked; do not start another work until the owner says so.
