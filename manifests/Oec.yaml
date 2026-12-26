@@ -30,6 +30,7 @@ english:
     name: "E. S. Forster (Oxford, 1920)"
     model: archive
     dir: "oec-forster"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 2
     chapter_marker: part
     anchors: "oec-forster/anchors.yaml"   # gloss-aligned Bekker ticks (batch runner, 2026-10-25)

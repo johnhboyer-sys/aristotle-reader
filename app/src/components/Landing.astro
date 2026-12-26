@@ -201,7 +201,9 @@ const breadcrumbLd = Astro.site
                 <dt>Open Greek and English with</dt><dd>{editions.map(t => {
                   const revised = /, rev\. (?:\S+ )*\S+ \(/.test(t.name);
                   const imprint = t.name.match(/\(.*\)$/)?.[0];
-                  return <a class="b-edition-row" href={readHref(`?trans=${t.id}`)}><span><span class="b-translator">{t.short}</span>{revised && ', rev.'}{imprint && ` ${yearOnly(imprint)}`}</span>{editions.length > 1 && primary?.id === t.id && <small class="b-opens-first">opens first</small>}</a>;
+                  const row = <a class="b-edition-row" href={readHref(`?trans=${t.id}`)}><span><span class="b-translator">{t.short}</span>{revised && ', rev.'}{imprint && ` ${yearOnly(imprint)}`}</span>{editions.length > 1 && primary?.id === t.id && <small class="b-opens-first">opens first</small>}</a>;
+                  // Beside the translation, never under it (John, 5 Dec 2026).
+                  return t.wordLinks?.length ? <div class="b-edition-line">{row}<a class="b-wl-about" href={`${base}/word-links/`} aria-label={`About ${t.short}’s Greek–English word links`}>Word links</a></div> : row;
                 })}
                 <div class="b-edition-tools">
                   {editions.length >= 2 && <a class="b-compare-tool" href={readHref('?trans=compare')}>Compare translations</a>}
@@ -255,6 +257,7 @@ const breadcrumbLd = Astro.site
     import { initPosters } from '../lib/poster-fit';
     import { resumeFor } from '@shared/lib/resume';
     import { parseBekker } from '@shared/lib/data';
+    import { tailChapter } from '@shared/lib/moved-lines';
     initPosters();
     // Phone furniture lives in the client so desktop markup stays unchanged.
     const phoneBand = matchMedia('(max-width: 960px)');
@@ -342,7 +345,8 @@ const breadcrumbLd = Astro.site
       const book = Math.max(1,Math.min(labels.length,saved.book));
       const ref = saved.cite ? parseBekker(saved.cite) : null;
       const index = (column: string,line: number) => Number(column.slice(0,-1))*100000+(column.endsWith('b')?10000:0)+line;
-      const chapter = ref ? [...(chapters[String(book)] || [])].reverse().find(c => {
+      const list = chapters[String(book)] || [];
+      const chapter = ref ? tailChapter<any>(list, ref.column, ref.line) ?? [...list].reverse().find(c => {
         const endText = String(c.bekker).split(/[–—]/).pop()!.trim();
         const end = parseBekker(/^\d+[ab]\d/.test(endText) ? endText : `${c.column}${endText}`);
         return end && index(c.column,Number(c.line)) <= index(ref.column,ref.line) && index(ref.column,ref.line) <= index(end.column,end.line);

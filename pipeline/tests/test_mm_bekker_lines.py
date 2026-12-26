@@ -10,6 +10,7 @@ map. The relineation tests read the committed line file, corpus/greek/MM.tsv.
 from __future__ import annotations
 
 import copy
+import json
 import re
 import sys
 import unicodedata
@@ -133,6 +134,14 @@ def test_manifest_chapters_follow_the_map():
     index = {(t["loc"], t["w"]): i for i, t in enumerate(tokens)}
     starts = [(str(e["bekker"]), index[(e["loc"], e["w"])]) for e in _entries()]
     want = tool.chapter_list(tokens, starts)
+    # Four openings were moved by hand on 2026-12-24, each from where the map has it.
+    moved = json.loads((ROOT / "docs/english-sweep/chapter-breaks/proposed-changes.json").read_text(encoding="utf-8"))
+    moved = [c for c in moved["changes"] if c["work"] == "MM" and c["change"] == "greek start"]
+    assert len(moved) == 4
+    for c in moved:
+        [row] = [w for w in want if (w["book"], str(w["n"])) == (c["book"], c["chapter"])]
+        assert (row["bekker"], row["word"]) == (c["from"]["bekker"], c["from"]["word"])
+        row.update(bekker=c["to"]["bekker"], word=c["to"]["word"])
     got = [{"book": c["book"], "n": c["n"], "bekker": str(c["bekker"]), "word": c["word"]}
            for c in MANIFEST["chapters"]["list"]]
     assert got == want

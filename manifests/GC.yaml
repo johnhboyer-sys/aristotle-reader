@@ -22,6 +22,7 @@ english:
     name: "H. H. Joachim (Oxford, 1922)"
     model: archive
     dir: "gc-joachim"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 2
     chapter_marker: part
     anchors: "gc-joachim/anchors.yaml"

@@ -110,7 +110,7 @@ def test_every_column_has_its_first_line():
     cols = [f"{n}{c}" for n in range(481, 487) for c in "ab"]
     for col in cols:
         assert f"{col}1" in refs, col
-    text = _text()
+    text = re.sub(r"\s+", " ", _text())       # a phrase may run over a note mark or a paragraph's end
     for a in anchors:
         assert text.count(a["at"]) == 1, a
 

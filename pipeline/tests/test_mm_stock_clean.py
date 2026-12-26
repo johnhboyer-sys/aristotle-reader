@@ -157,7 +157,8 @@ def test_anchors_cover_every_column_in_order():
              2: "\n".join(v for (b, _), v in sorted(prose.items()) if b == 2)}
     for e in entries:
         book = 1 if (e["bekker"][:5], int(e["bekker"][5:])) < ("1198b", 24) else 2
-        pat = r"(?<!\S)" + r"\s+".join(re.escape(w) for w in e["at"].split()) + r"(?!\S)"
+        # a dash with no space may stand before the first word (1208a25)
+        pat = r"(?<![^\s—])" + r"\s+".join(re.escape(w) for w in e["at"].split()) + r"(?!\S)"
         assert len(re.findall(pat, books[book])) == 1, e
 
 

@@ -1,0 +1,67 @@
+---
+// What is new on the site: dated posts, newest first (../data/updates.json).
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import ThemeInit from '../components/ThemeInit.astro';
+import Pwa from '../components/Pwa.astro';
+import BFonts from '../components/BFonts.astro';
+import BNav from '../components/BNav.astro';
+import BFoot from '../components/BFoot.astro';
+import '@shared/styles/global.css';
+import '@shared/styles/b.css';
+import { shareCard } from '../lib/og';
+import { bodyHtml, inlineHtml, longDate, updates } from '../lib/updates';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const pageTitle = 'Updates to the Aristotle Reader';
+const metaDescription =
+  'What is new on the Aristotle Reader: new features, corrected texts, and announcements.';
+const canonical = Astro.site ? new URL(`${base}/updates/`, Astro.site).href : undefined;
+const ogImage = Astro.site ? new URL(`${base}/${shareCard()}`, Astro.site).href : undefined;
+// A PNG keeps its width and height in bytes 16 to 23. The build runs from app/.
+const size = (path: string): [number, number] => {
+  const png = readFileSync(join(process.cwd(), 'public', path));
+  return [png.readUInt32BE(16), png.readUInt32BE(20)];
+};
+---
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <ThemeInit />
+  <Pwa />
+  <title>{pageTitle}</title>
+  <meta name="description" content={metaDescription} />
+  {canonical && <link rel="canonical" href={canonical} />}
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={metaDescription} />
+  {canonical && <meta property="og:url" content={canonical} />}
+  <meta property="og:site_name" content="The Aristotle Reader" />
+  {ogImage && <meta property="og:image" content={ogImage} />}
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={pageTitle} />
+  <meta name="twitter:description" content={metaDescription} />
+  {ogImage && <meta name="twitter:image" content={ogImage} />}
+  <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+  <BFonts />
+</head>
+<body>
+  <!-- pg-support carries the shared info-page styles in b.css. -->
+  <div class="frame dir-b pg-updates pg-support"><div class="b-page">
+  <BNav active="" />
+
+  <main class="b-info">
+    <h1 class="b-pc-h">Updates</h1>
+    {updates.map(u => <article id={u.date} class="up-post">
+      <p class="up-date"><a href={`#${u.date}`} aria-label={`Link to the post of ${longDate(u.date)}`}><time datetime={u.date}>{longDate(u.date)}</time></a></p>
+      <h2 class="b-h2" set:html={inlineHtml(u.title, base)} />
+      <Fragment set:html={bodyHtml(u.body, base, size)} />
+    </article>)}
+  </main>
+  <BFoot />
+  </div></div>
+</body>
+</html>

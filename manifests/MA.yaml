@@ -29,6 +29,7 @@ english:
     name: "A. S. L. Farquharson (Oxford, 1912)"
     model: archive
     dir: "ma-farquharson"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 1
     chapter_marker: part
     anchors: "ma-farquharson/anchors.yaml"   # gloss-aligned Bekker ticks (batch runner, 2026-10-25)

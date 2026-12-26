@@ -48,7 +48,8 @@ const sourceModules = new Map();
 async function loadSource(file) {
     file = resolve(file);
     if (sourceModules.has(file)) return sourceModules.get(file);
-    let source = readFileSync(file, 'utf8').replaceAll('import.meta.env.PUBLIC_SHOW_PRIVATE', "'0'").replaceAll('import.meta.env.BASE_URL', "'/'");
+    let source = readFileSync(file, 'utf8').replaceAll('import.meta.env.PUBLIC_SHOW_PRIVATE', "'0'").replaceAll('import.meta.env.BASE_URL', "'/'")
+        .replaceAll('import.meta.env.PUBLIC_DATA_ROOT', 'undefined');
     source = source.replace(/import (\w+) from ['"]([^'"]+\?raw)['"];?/g, (_, name, path) =>
         `const ${name} = ${JSON.stringify(readFileSync(resolve(file, '..', path.replace(/\?raw$/, '')), 'utf8'))};`);
     let js = ts.transpileModule(source, {compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ESNext,removeComments:true}}).outputText;
@@ -527,7 +528,9 @@ const gates = {
                 assert(/^['"]?Gentium Book Plus/.test(family),`lemma .b-wp font-family=${family}`);n++;
             } finally {await close(p);}
         }
-        const remaining = ['/404.html','/about/','/attribution/','/phrases/','/support/','/desktop/','/advanced/','/EN/glossary/', ...(stage >= 5 ? ['/lemma/'] : [])];
+        // The page about word links is built only while works.ts offers them.
+        const offersLinks = /^(?!\s*\/\/).*\bwordLinks: \[\d/m.test(readFileSync(fileURLToPath(new URL('../../shared/lib/works.ts', import.meta.url)), 'utf8'));
+        const remaining = ['/404.html','/about/','/updates/',...(offersLinks ? ['/word-links/'] : []),'/attribution/','/phrases/','/support/','/desktop/','/advanced/','/EN/glossary/', ...(stage >= 5 ? ['/lemma/'] : [])];
         for (const path of remaining) {
             const p = await open('D1440', 'light', path);
             try {
@@ -583,24 +586,23 @@ const gates = {
         for(const path of (stage>=3?[...publicPages,READER,...(stage>=4?[SEARCH]:[]),...(stage>=5?[LEMMA,'/lemma/']:[])]:publicPages)){
         const p = await open('D1440','light',path);
         try {
-            if (prove)
+            if (prove && proofCase === 'two-sheets') await p.evaluate(() => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/fonts/other.css'; document.head.append(l); });
+            else if (prove)
                 await p.evaluate(() => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Anton'; document.head.append(l); });
-            const links = await p.locator('link[rel="stylesheet"]:not([media="print"])').evaluateAll(els => els.map(l => l.href).filter(h => h.includes('fonts.googleapis.com')));
-            // The reader's print masthead fonts (media="print") are not screen fonts;
-            // the loaded-font check below still fails them if they reach the screen.
-            const requested = await p.evaluate(() => {
-                const print = new Set([...document.querySelectorAll('link[rel="stylesheet"][media="print"]')].map(l => l.href));
-                return performance.getEntriesByType('resource').map(r => r.name).filter(n => n.includes('fonts.googleapis.com') && !print.has(n));
-            });
+            // The site serves its own fonts since 23 Nov 2026 (#232): one sheet, /fonts/fonts.css,
+            // for screen and print, and no font host. The sheet also names the print masthead's and
+            // the reader's other faces; the loaded-font check below fails them on a fresh screen.
+            const links = await p.locator('link[rel="stylesheet"]').evaluateAll(els => els.map(l => l.href).filter(h => /googleapis|\/fonts\//.test(h)));
+            const requested = await p.evaluate(() => performance.getEntriesByType('resource').map(r => r.name).filter(n => /fonts\.(googleapis|gstatic)\.com/.test(n)));
             const urls = [...new Set([...links, ...requested])];
             const families = urls.flatMap(u => new URL(u).searchParams.getAll('family').map(f => f.split(':')[0]));
             const allowed = ['Oswald', 'Sofia Sans', 'Literata', 'Gentium Book Plus'];
             for (const family of families) assert(allowed.includes(family), `screen font ${family}`);
-            assert(links.length === 1, `screen font links=${links.length}`);
-            for (const family of allowed) assert(families.includes(family), `missing font ${family}`);
+            assert(links.length === 1 && links[0] === new URL('/fonts/fonts.css', p.url()).href, `font sheets=${JSON.stringify(links)}, expected the site's own /fonts/fonts.css alone`);
             await settleFonts(p);
             const fontState = await p.evaluate(() => ({status: document.fonts.status, faces: [...document.fonts].map(f => ({family: f.family.replace(/^['"]|['"]$/g, ''), status: f.status}))}));
             const loaded = fontState.faces.filter(f => f.status === 'loaded').map(f => f.family);
+            for (const family of allowed) assert(fontState.faces.some(f => f.family === family), `missing font ${family}`);
             console.log(`R-F1 ${path} D1440 status=${fontState.status} registered=${fontState.faces.length} loaded=${JSON.stringify([...new Set(loaded)])} failures=${JSON.stringify(p.fontFailures)}`);
             assert(loaded.length > 0, `examined=0 loaded font families; fonts=${JSON.stringify(fontState)} failures=${JSON.stringify(p.fontFailures)}`);
             for (const family of loaded) assert(allowed.includes(family), `loaded screen font ${family}`);
@@ -618,8 +620,9 @@ const gates = {
                 const family = fileFamilies.get(url);
                 assert(family, `unmapped font-file request ${url}`);
                 assert(allowed.includes(family), `font-file request family ${family}: ${url}`);
+                assert(new URL(url).origin === new URL(p.url()).origin, `font file from another host: ${url}`);
             }
-            n += families.length + loaded.length + p.fontFileRequests.length;
+            n += links.length + loaded.length + p.fontFileRequests.length;
         } finally { await close(p); }
         }return n;
     },
@@ -1000,7 +1003,7 @@ const gates = {
         for(const path of publicPages){
         const p = await open('D1440','light',path);
         const links = await p.locator('.b-foot a').evaluateAll(els => els.map(a => [a.textContent, new URL(a.href).href]));
-        const expected = [['The Plato Reader', 'https://plato.johnhboyer.com/'], ['The Homer Reader', 'https://homer.johnhboyer.com/'], ['The Greek Drama Reader', 'https://greekdrama.johnhboyer.com/'], ['Grammata', 'https://grammata.pages.dev/'], ['About', BASE + '/about/'], ['Texts & licences', BASE + '/attribution'], ['Picture credits', BASE + '/picture-credits/'], ['Support', BASE + '/support'], ['Desktop app', BASE + '/desktop'], ['Report an error', 'mailto:jhboyer@loyno.edu?subject=Aristotle%20Reader%3A%20Bug%20Report'], ['Play a game', BASE + '/game/']];
+        const expected = [['The Plato Reader', 'https://plato.johnhboyer.com/'], ['The Homer Reader', 'https://homer.johnhboyer.com/'], ['The Greek Drama Reader', 'https://greekdrama.johnhboyer.com/'], ['Grammata', 'https://grammata.pages.dev/'], ['About', BASE + '/about/'], ['Updates', BASE + '/updates/'], ['Texts & licences', BASE + '/attribution'], ['Picture credits', BASE + '/picture-credits/'], ['Support', BASE + '/support'], ['Desktop app', BASE + '/desktop'], ['Report an error', 'mailto:jhboyer@loyno.edu?subject=Aristotle%20Reader%3A%20Bug%20Report'], ['Play a game', BASE + '/game/']];
         assert(JSON.stringify(links) === JSON.stringify(expected), `footer destinations ${JSON.stringify(links)}`);
         assert(await p.locator('[data-feedback-open]').count() === 1, 'feedback footer link missing');
         await p.locator('[data-feedback-open]').click();
@@ -1343,19 +1346,29 @@ const gates = {
         for (const size of (stage>=4 ? ['D1440','S844','P390'] : ['D1440', 'P390']))
             for (const path of (stage>=2?['/','/Cat/','/EN/book/1','/picture-credits/',...(stage>=4?[SEARCH]:[]),...(stage>=5?[LEMMA,'/lemma/']:[])]:['/','/Cat/','/EN/book/1'])) {
                 const p = await open(size, 'light', path, false, true);
-                if (prove && (proofCase!=='search-toast'||path===SEARCH))
+                if (prove && proofCase === 'other-notice') await p.evaluate(() => { const el = document.querySelector('.b-new-go'); if (el) el.textContent = 'New in Aa: something else'; });
+                else if (prove && proofCase === 'third-caret') await p.evaluate(() => { const el = document.querySelector('.lc-caret'); if (el) el.after(el.cloneNode()); });
+                else if (prove && (proofCase!=='search-toast'||path===SEARCH))
                     // A real first-visit toast sits in view (fixed), as the old .reader-tip did.
                     await p.evaluate(() => { const el = document.createElement('div'); el.className = 'reader-tip'; el.role = 'status'; el.textContent = 'First visit tip'; el.style.cssText = 'position:fixed;left:16px;bottom:16px;padding:12px;background:#fff'; document.body.append(el); });
                 await p.waitForTimeout(3000);
-                const bad = await p.evaluate(() => {
+                const bad = await p.evaluate(reader => {
+                    // Two things the reader shows on purpose since December 2026, and only the reader:
+                    // the pair of carets of the Level columns mode (11 Dec), and John's notice about it
+                    // under Aa (6 Dec), which ends on 6 January 2027. Each is held to its own form.
+                    const carets = [...document.querySelectorAll('.lc-caret')];
+                    const pair = reader && carets.length === 2 && carets.every(el => !el.textContent.trim() && el.getAttribute('aria-hidden') === 'true' && getComputedStyle(el).pointerEvents === 'none');
+                    const notices = [...document.querySelectorAll('.b-new')];
+                    const notice = reader && Date.now() < Date.UTC(2027, 0, 6) && notices.length === 1 && notices[0].textContent.replace(/\s+/g, ' ').trim() === 'New in Aa: Level columns ✕';
+                    const meant = el => pair && carets.includes(el) || notice && notices.includes(el);
                     // A closed <details> keeps its content's boxes in Chrome but draws none of it.
                     const visible = el => { const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0 && r.bottom > 0 && r.right > 0 && r.top < innerHeight && r.left < innerWidth && getComputedStyle(el).visibility !== 'hidden' && !el.closest('details:not([open]) > :not(summary)'); };
                     const alerts = [...document.querySelectorAll('[role="status"],[role="alert"],[role="dialog"],[aria-live],.reader-tip')].filter(el => visible(el) && getComputedStyle(el).clip !== 'rect(0px, 0px, 0px, 0px)' && el.textContent.trim());
                     // These are the existing reader header, its contents bar and the site's nav.
                     const allow = ['.page-header', '.simple-header', '.reader-controls', '.b-nav', '.b-rh', '.pg-search .sx-forms .fx-head']; // Search's sticky form heads, in the rail's own scrolling Forms box, are page content.
-                    const fixed = [...document.querySelectorAll('body *')].filter(el => visible(el) && ['fixed', 'sticky'].includes(getComputedStyle(el).position) && !allow.some(s => el.matches(s)));
+                    const fixed = [...document.querySelectorAll('body *')].filter(el => visible(el) && ['fixed', 'sticky'].includes(getComputedStyle(el).position) && !allow.some(s => el.matches(s)) && !meant(el));
                     return [...alerts, ...fixed].map(el => el.tagName + '.' + el.className + ' ' + el.textContent.replace(/\s+/g, ' ').trim().slice(0, 70));
-                });
+                }, path === READER);
                 await close(p);
                 if (bad.length) fails.push(`${path} ${size} unsolicited overlay: ${bad.join('; ')}`);
                 n++;
@@ -1967,6 +1980,7 @@ if (stage >= 3) Object.assign(gates, {
       // numbers' right edge and their baseline (12 Nov: numbers 15px sans).
       // Both are read from the page's own numbers, not a pinned x.
       if (prove && proofCase === 'ln-margin' && size === 'D1440') await style(p, '.dir-b .b-ln.col{left:-70px!important}');
+      if (prove && proofCase === 'cont-shift' && size === 'D1440') await style(p, '.dir-b .b-gl.cont > .b-ln{left:-70px!important}');
       if (prove && proofCase === 'ln-shift' && size === 'D1440') await style(p, '.dir-b .b-ln{left:-70px!important}');
       if (prove && proofCase === 'ln-col-low' && size === 'D1440') await style(p, '.dir-b .b-ln.col{top:calc(var(--b-number-top) + 4px)!important}');
       const ln = await p.evaluate(() => {
@@ -1975,7 +1989,11 @@ if (stage >= 3) Object.assign(gates, {
        const col = nums.find(el => el.classList.contains('col'));
        const plain = nums.filter(el => !el.classList.contains('col')).map(ink);
        // Each number's gutter: its right ink to the left edge of its own line's Greek.
-       const gaps = nums.map(el => el.parentElement.querySelector(':scope > .b-lt')?.getBoundingClientRect().left - ink(el)).filter(Number.isFinite);
+       // A chapter that opens inside a line prints that line's number (John, 7 Dec 2026:
+       // always on a chapter's first line) and indents its text by the 2em such a line
+       // hangs at; its gutter is measured without that indent, and no other line's is.
+       const indent = el => el.parentElement.classList.contains('cont') ? 2 * parseFloat(getComputedStyle(el.parentElement).fontSize) : 0;
+       const gaps = nums.map(el => el.parentElement.querySelector(':scope > .b-lt')?.getBoundingClientRect().left - ink(el) - indent(el)).filter(Number.isFinite);
        return col ? {text: col.textContent, right: ink(col), plain: plain.length, lo: Math.min(...plain), hi: Math.max(...plain), gapLo: Math.min(...gaps), gapHi: Math.max(...gaps), gaps: gaps.length} : null;
       });
       assert(ln && ln.text && ln.plain > 0, `EN ${size} examined=0 red Bekker margin numbers or plain line numbers`);
@@ -2270,10 +2288,12 @@ if (stage >= 3) Object.assign(gates, {
  'R-R10': async () => {
   // 12 Nov: Greek Literata, Gentium, Cardo; English Literata, EB Garamond.
   // Cardo and EB Garamond load only when picked; GFS Didot is gone.
+  // Since 23 Nov (#232) the files are the site's own, /fonts/cardo-*.woff2 and
+  // /fonts/eb-garamond-*.woff2; a request to Google's hosts still counts as one.
   // 15 Nov (reader round 2 BASE, kept through final4): Gentium Book Plus is the
   // default for Greek and English, and leads the English row.
   let n = 0;
-  const FACES = {Cardo: /family=Cardo\b|\/s\/cardo\//i, 'EB Garamond': /family=EB\+Garamond|\/s\/ebgaramond\//i, 'GFS Didot': /gfsdidot|GFS\+Didot/i};
+  const FACES = {Cardo: /family=Cardo\b|\/s\/cardo\/|\/fonts\/cardo-/i, 'EB Garamond': /family=EB\+Garamond|\/s\/ebgaramond\/|\/fonts\/eb-garamond-/i, 'GFS Didot': /gfs-?didot|GFS\+Didot/i};
   const watch = p => { p.requests = []; p.on('request', r => p.requests.push(r.url())); };
   const fetched = async (p, face) => p.requests.some(u => FACES[face].test(u)) || p.evaluate(src => performance.getEntriesByType('resource').some(r => new RegExp(src, 'i').test(r.name)), FACES[face].source);
   const family = (p, sel) => p.locator(sel).first().evaluate(e => getComputedStyle(e).fontFamily);
@@ -2332,7 +2352,7 @@ if (stage >= 3) Object.assign(gates, {
    if (prove && proofCase === 'didot-kept') await saved.locator('.reader-body').evaluate(e => { e.dataset.gfont = 'didot'; });
    const g = await saved.locator('.reader-body').evaluate(e => [e.dataset.gfont, getComputedStyle(e.querySelector('.b-gc')).fontFamily]);
    assert(g[0] === 'gentium' && /^"?Gentium Book Plus/.test(g[1]), `saved reader-gfont=didot: data-gfont=${g[0]} Greek in ${g[1]}, expected Gentium`);
-   assert(!(await saved.evaluate(() => performance.getEntriesByType('resource').some(r => /gfsdidot|GFS\+Didot/i.test(r.name)))), 'saved reader-gfont=didot requested GFS Didot');
+   assert(!(await saved.evaluate(() => performance.getEntriesByType('resource').some(r => /gfs-?didot|GFS\+Didot/i.test(r.name)))), 'saved reader-gfont=didot requested GFS Didot');
    n++;
   } finally { await close(saved); }
   const phone = await openReader('P390');
@@ -2860,7 +2880,9 @@ if (stage >= 2) Object.assign(gates, {
   const logic = registry.CATEGORIES[0];
   assert(registry.DIVISION_NAMES[logic.title] === 'Logic' && logic.works.length === 6, `works.ts: first division is ${registry.DIVISION_NAMES[logic.title]} with ${logic.works?.length} works, expected Logic with 6`);
   let n = 0;
-  for (const [label, seed, want] of [['new', false, 453], ['returning', r9Seed(), 361], ['two saved', r9SeedTwo(), 361]]) {
+  // The line for the newest post (.b-news, 26 December) stands above the strip: 44 px and 10 under it.
+  const NEWS = 54;
+  for (const [label, seed, want] of [['new', false, 453 + NEWS], ['returning', r9Seed(), 361 + NEWS], ['two saved', r9SeedTwo(), 361 + NEWS]]) {
    const p = await open('D1152', 'light', '/', seed);
    try {
     if (seed) await resumeReady(p);
@@ -2875,8 +2897,8 @@ if (stage >= 2) Object.assign(gates, {
     assert(r.head === 'Logic' && r.rows === logic.works.length, `D1152 ${label} reader first division ${r.head} lists ${r.rows} works, works.ts has Logic with ${logic.works.length}`);
     assert(r.returning === Boolean(seed), `D1152 ${label} reader returning masthead=${r.returning}`);
     assert(r.scrollY === 0, `D1152 ${label} reader scrollY=${r.scrollY}, must be 0`);
-    assert(near(r.top, want, 6), `D1152 ${label} reader works list top=${f1(r.top)}, round 9 draws ${want}±6`);
-    console.log(`R-H4 D1152 ${label} reader list top=${f1(r.top)} (round 9: ${want})`);
+    assert(near(r.top, want, 6), `D1152 ${label} reader works list top=${f1(r.top)}, round 9 and the news line make ${want}±6`);
+    console.log(`R-H4 D1152 ${label} reader list top=${f1(r.top)} (round 9 and the news line: ${want})`);
     n++;
    } finally { await close(p); }
   }
@@ -3960,11 +3982,11 @@ if(stage>=4) Object.assign(gates, {
         });
         // The rows under the count: chapters with both languages, Greek only, English only (John, 16 Nov),
         // lit where the and | and/or | or switch lists them. Counted from the books by
-        // docs/search-counting/brute.mjs: 229, 23, 186.
+        // docs/search-counting/brute.mjs: 230, 23, 185. Rhetoric II from 1377b16 (23 Dec) gave II.1 one ἀρετή; Ethics VI.2 from 1139a17 (26 Dec) gave VI.1 its three.
         const readSplit=p=>p.evaluate(()=>[...document.querySelectorAll('main.search-page .sx-split .i')].filter(el=>el.checkVisibility())
             .map(el=>`${el.querySelector('.i-t')?.textContent.trim()} ${el.querySelector('small')?.textContent.trim()}${el.classList.contains('off')?' off':''}`));
         const expectSplit=(size,label,rows,lit)=>{
-            const want=[['Greek and English',229],['Greek only',23],['English only',186]].map(([t,k],i)=>`${t} ${k}${lit[i]?'':' off'}`);
+            const want=[['Greek and English',230],['Greek only',23],['English only',185]].map(([t,k],i)=>`${t} ${k}${lit[i]?'':' off'}`);
             assert(rows.length,`${size} ${label} examined=0 split rows`);
             assert(JSON.stringify(rows)===JSON.stringify(want),`${size} ${label} split reads ${JSON.stringify(rows)}, expected ${JSON.stringify(want)}`);
         };
@@ -3986,7 +4008,7 @@ if(stage>=4) Object.assign(gates, {
                 if(prove&&proofCase==='passages'&&size==='D1440')await p.locator('main.search-page .rc-w').first().evaluate(el=>{el.textContent='passages';});
                 if(prove&&proofCase==='unlabelled'&&size==='D1440')await p.locator('main.search-page .rc-hits').first().evaluate(el=>el.remove());
                 const bar=await readBar(p);
-                expectBar(size,'Both',bar,229,940);
+                expectBar(size,'Both',bar,230,941);
                 n++;
                 if(prove&&proofCase==='split-number'&&size==='P390')await p.locator('main.search-page .sx-split .i small').nth(1).evaluate(el=>{el.textContent='22';});
                 if(prove&&proofCase==='split-lit'&&size==='D1440')await p.locator('main.search-page .sx-split .i').nth(2).evaluate(el=>el.classList.remove('off'));
@@ -3996,7 +4018,7 @@ if(stage>=4) Object.assign(gates, {
                     await p.locator('.sx-filter').click();
                     const show=p.locator('.sx-panel.open .sx-show');
                     await show.waitFor({timeout:5000});
-                    if(prove&&proofCase==='foot-passages'&&size==='P390')await show.evaluate(el=>{el.textContent='Show 229 passages';});
+                    if(prove&&proofCase==='foot-passages'&&size==='P390')await show.evaluate(el=>{el.textContent='Show 230 passages';});
                     const foot=(await show.textContent()).replace(/\s+/g,' ').trim();
                     assert(foot===`Show ${bar.n} ${bar.n===1?'chapter':'chapters'}`,`${size} Filter sheet foot reads "${foot}", expected "Show ${bar.n} chapters" as the results bar counts`);
                     await p.keyboard.press('Escape');
@@ -4059,7 +4081,7 @@ if(stage>=4) Object.assign(gates, {
                 if(prove&&proofCase==='xor-inclusive')await p.locator('main.search-page .rc-n').first().evaluate(el=>{el.textContent='438';});
                 if(prove&&proofCase==='xor-label')await p.locator('main.search-page details.opt.join summary b').first().evaluate(el=>{el.firstChild.textContent='and/or';});
                 const bar=await readBar(p);
-                expectBar('D1440','One language',bar,209,null);
+                expectBar('D1440','One language',bar,208,null);
                 n++;
                 expectSplit('D1440','One language',await readSplit(p),[false,true,true]);
                 n++;
@@ -4186,9 +4208,9 @@ if(stage>=4) Object.assign(gates, {
                 const split=[...where].filter(([,at])=>at.length>1);
                 const bad=split.filter(([,at])=>at.length>2||at[1].page!==at[0].page+1||!at[0].last||!at[1].first);
                 assert(!bad.length,`D1440 Both search draws ${bad.length} chapters on pages apart: ${bad.slice(0,3).map(([key,at])=>`${key} (pages ${at.map(a=>a.page+1).join(', ')})`).join('; ')}`);
-                assert(where.size===229,`D1440 Both search draws ${where.size} chapters over its ${total} pages, expected the 229 it counts`);
+                assert(where.size===230,`D1440 Both search draws ${where.size} chapters over its ${total} pages, expected the 230 it counts`);
                 const hits=pages.reduce((h,pg)=>h+pg.hits,0);
-                assert(hits===940,`D1440 Both search's work headings count ${hits} hits over its ${total} pages, expected the 940 it counts`);
+                assert(hits===941,`D1440 Both search's work headings count ${hits} hits over its ${total} pages, expected the 941 it counts`);
                 n+=total;
                 const rows=pages.reduce((r,pg)=>r+pg.rows,0);
                 console.log(`R-S7 D1440 pages=${total} rows=${rows} last page=${pages.at(-1).rows} chapters drawn=${where.size} split across pages=${split.length} hits drawn=${hits}`);
@@ -4420,8 +4442,9 @@ function finalLayout(size, view, C) {
   : {l: 54, r: 18, why: 'round 5 L 54px left'};
  if (k === 'side') return {
   l: view === 'both' ? 60 : view === 'greek' ? Math.max(52, (C - 600) / 2) : Math.max(60, (C - 664) / 2),
-  r: 16, gap: 48, cap: view === 'greek' ? 600 : view === 'english' ? 664 : 1240,
-  why: view === 'both' ? 'round 5 E/round 6: 60/16, gap 48' : view === 'greek' ? 'round 6 G: 600px Greek centred' : 'round 7 H: 664px English centred'};
+  // Both: 52px on the right since 11 Dec 2026 (c7f02c80), when the English numbers moved out of the gap to that margin.
+  r: view === 'both' ? 52 : 16, gap: 48, cap: view === 'greek' ? 600 : view === 'english' ? 664 : 1240,
+  why: view === 'both' ? 'round 5 E/round 6: 60 left, gap 48; 11 Dec: 52 right' : view === 'greek' ? 'round 6 G: 600px Greek centred' : 'round 7 H: 664px English centred'};
  const mid = W >= 1100 && W <= 1399;
  return {
   l: view === 'both' ? (W >= 1400 ? Math.max(72, (C - 1240) / 2) : 72) : view === 'greek' ? Math.max(52, (C - 600) / 2 + 40) : Math.max(72, (C - 720) / 2 + 28),
@@ -4466,7 +4489,9 @@ function readFinalLayout(lineStartsSrc) {
  const ecs = [...b.querySelectorAll('.b-ec')].filter(shown);
  const nums = [...b.querySelectorAll('.b-ec .bk-num')].filter(n => n.textContent.trim());
  const gls = [...b.querySelectorAll('.b-gl')].filter(shown);
- const lnGaps = gls.map(gl => { const ln = gl.querySelector(':scope > .b-ln'), lt = gl.querySelector(':scope > .b-lt'); return ln?.textContent.trim() && shown(ln) && lt ? {col: ln.classList.contains('col'), gap: lt.getBoundingClientRect().left - ink(ln), glGap: gl.getBoundingClientRect().left - ink(ln)} : null; }).filter(Boolean).slice(0, 60);
+ // A chapter's first line inside a line (.cont) is numbered since 7 Dec 2026 and
+ // indented 2em: its gap is taken without that indent.
+ const lnGaps = gls.map(gl => { const ln = gl.querySelector(':scope > .b-ln'), lt = gl.querySelector(':scope > .b-lt'); return ln?.textContent.trim() && shown(ln) && lt ? {col: ln.classList.contains('col'), gap: lt.getBoundingClientRect().left - ink(ln) - (gl.classList.contains('cont') ? 2 * parseFloat(getComputedStyle(gl).fontSize) : 0), glGap: gl.getBoundingClientRect().left - ink(ln)} : null; }).filter(Boolean).slice(0, 60);
  const hangs = [];
  for (const gl of gls) {
   if (hangs.length >= 12 || gl.classList.contains('cont')) continue;
@@ -5448,7 +5473,7 @@ const stageThreeProofs = {
     'R-R2': {'kit-wrap': /EN S844 reader head breaks into two rows/, 'pad-overflow': /EN S844 reader head runs \d+\.\dpx into its right padding/},
     'R-R3': {'i-book-i': /EN contents book head "I Book I"/},
     'R-R4': {'stack-s844': /S844 English below Greek: row stacks/, 'stack-p390': /P390 English below Greek: row stacks/},
-    'R-R5': {'nothing-unwrapped': /examined nothing unwrapped/, 'no-nowrap': /EN D1440 Greek column width=80 expected/, 'narrow-column': /EN D1440 Greek column width=80 expected/, 'late-overlap': /EN D1440 \d+ English line boxes overlap Greek words/, 'small-descendant': /EN D1440 reading text under 18px: .*span\.gate-small 12px/, 'small-table': /\/EN\/book\/1 D1440 eng-table fixture reading text under 18px: .*table\.eng-table.*td /, 'table-overflow': /\/EN\/book\/1 P390 eng-table fixture (horizontal page overflow:|table does not contain horizontal scrolling:)/, 'ln-margin': /EN D1440 column label "1094a" right ink x[\d.]+ is 10\.0px off the line numbers' right edge/, 'ln-col-low': /EN D1440 column label "1094a" baseline below its line by [34]\.\dpx/, 'round-eight':/EN W1200 panel open (Greek column width=|examined nothing unwrapped)/, 'phone-shrink': /EN P390 both reading text under 18px:/, 'ln-shift': /EN D1440 line numbers' gutter to the Greek is [\d.]+–[\d.]+px, expected 12\.\d+±1px/},
+    'R-R5': {'nothing-unwrapped': /examined nothing unwrapped/, 'no-nowrap': /EN D1440 Greek column width=80 expected/, 'narrow-column': /EN D1440 Greek column width=80 expected/, 'late-overlap': /EN D1440 \d+ English line boxes overlap Greek words/, 'small-descendant': /EN D1440 reading text under 18px: .*span\.gate-small 12px/, 'small-table': /\/EN\/book\/1 D1440 eng-table fixture reading text under 18px: .*table\.eng-table.*td /, 'table-overflow': /\/EN\/book\/1 P390 eng-table fixture (horizontal page overflow:|table does not contain horizontal scrolling:)/, 'ln-margin': /EN D1440 column label "1094a" right ink x[\d.]+ is 10\.0px off the line numbers' right edge/, 'ln-col-low': /EN D1440 column label "1094a" baseline below its line by [34]\.\dpx/, 'round-eight':/EN W1200 panel open (Greek column width=|examined nothing unwrapped)/, 'phone-shrink': /EN P390 both reading text under 18px:/, 'cont-shift': /EN D1440 (line numbers' gutter to the Greek is 12\.\d+–2\d\.\d+px|plain Greek line numbers do not share a right edge)/, 'ln-shift': /EN D1440 line numbers' gutter to the Greek is [\d.]+–[\d.]+px, expected 12\.\d+±1px/},
     'R-R6': {'no-rerun': /panel open did not re-lay the columns/},
     'R-R7': {'late-panel': /D1440 \d+ English line boxes under the panel/, 'round-eight-compare': /D1440 Compare \d+ English line boxes under the panel/},
     'R-R8': {'bottom-sheet': /S844 panel anchored to the bottom/},
@@ -5474,12 +5499,13 @@ const stageFourProofs = {
     'R-S4': {'split':/D1152 Accents and Lemma are split/,'three-rows':/D961 Greek options take [3-9] rows, expected 2 at most/,'phone-wrap':/P390 Greek options take 2 rows, expected 1/,'no-phone-menus':/P390 phone Match and Form menus: found \[\]/,'clipped':/P360 Greek options clipped: /},
     'R-S5': {'english-low':/D1152 English options row top=[\d.]+ is not level with Greek options row 1/},
     'R-S6': {'fixed-field':/S844 Greek field row is position: fixed/,'over-header':/S844 Greek field [-\d.]+–[-\d.]+ lies over the site header/,'gap':/S844 Greek field sits 2[89](\.\d)?px above the key sheet, expected 8±2/,'live-under':/S844 \d+ of \d+ controls under the key sheet are not inert/,'inert-clear':/S844 Clear Greek shown=true inert=true/},
-    'R-S7': {'hits-as-count':/D1440 Both count reads 940 chapters and 940 hits, expected 229 and 940/,'off-by-one':/S844 Both count reads 228 chapters and 940 hits, expected 229 and 940/,'passages':/D1440 Both count reads ".*": the big number is not counted in chapters/,'unlabelled':/D1440 Both count shows no hit total labelled as hits/,'foot-passages':/P390 Filter sheet foot reads "Show 229 passages", expected "Show 229 chapters"/,'or-counts-english':/D1440 Either count shows a hit total, "967 hits", where translators would be counted/,'phys-greek-only':/D1440 Physics and\/or count reads 31 chapters and 13 hits, expected 31 and 67/,'english-hits':/D1440 English count shows a hit total, "2394 hits"/,'short-page':/D1440 Both search page 2 of \d+ draws 39 rows, expected 40/,'twice':/D1440 Both search draws .* twice on page 2/,'phrase-count':/D1440 phrase list reads \["in virtue of 335","virtue of the 107".*, expected/,'phrase-order':/P390 phrase list reads .*"the virtue of 97","virtue of a 68".*"virtue of the 108".*|P390 phrase list reads \["in virtue of 335","virtue of the 108","virtue of a 68","the virtue of 97".*, expected/,'phrase-after':/D1440 phrase list with "in virtue of" excluded reads \["in virtue of 335 x","virtue of the 108".*, expected/,'phrase-badge':/P390 Filter with a phrase excluded reads "Filter, 1 chosen" badge="", expected/,'cmp-unmarked':/D1440 the 100 page draws 100 rows with no hit marked in the summary/,'cmp-nolink':/D1440 the 100 page's first row opens with reader link href="" /,'split-number':/P390 Both split reads .*"Greek only 22 off".*, expected/,'split-lit':/D1440 Both split reads .*"English only 186"\].*, expected/,'xor-inclusive':/D1440 One language count reads 438 chapters and null hits, expected 209 and null/,'xor-label':/D1440 One language switch reads "and\/or", expected "or"/,'default-and':/D1440 New search count shows a hit total, "940 hits", where translators would be counted/,'nest-order':/D1440 English nested list opens .*"  Ostwald 298","  Rackham 315".*, expected/,'nest-hits':/P390 English nested list opens \["Nicomachean Ethics 1171",.*, expected/,'nest-click':/D1440 Ross in the Nicomachean Ethics count reads 81 chapters and 385 hits, expected 81 and 294/,'works-bounce':/P390 w=EN Works screen falls back to the menu/,'cross-on':/P390 w=EN&t=ostwald marks \[\] on, expected \["Ostwald"\]/},
+    'R-S7': {'hits-as-count':/D1440 Both count reads 941 chapters and 941 hits, expected 230 and 941/,'off-by-one':/S844 Both count reads 228 chapters and 941 hits, expected 230 and 941/,'passages':/D1440 Both count reads ".*": the big number is not counted in chapters/,'unlabelled':/D1440 Both count shows no hit total labelled as hits/,'foot-passages':/P390 Filter sheet foot reads "Show 230 passages", expected "Show 230 chapters"/,'or-counts-english':/D1440 Either count shows a hit total, "967 hits", where translators would be counted/,'phys-greek-only':/D1440 Physics and\/or count reads 31 chapters and 13 hits, expected 31 and 67/,'english-hits':/D1440 English count shows a hit total, "2394 hits"/,'short-page':/D1440 Both search page 2 of \d+ draws 39 rows, expected 40/,'twice':/D1440 Both search draws .* twice on page 2/,'phrase-count':/D1440 phrase list reads \["in virtue of 335","virtue of the 107".*, expected/,'phrase-order':/P390 phrase list reads .*"the virtue of 97","virtue of a 68".*"virtue of the 108".*|P390 phrase list reads \["in virtue of 335","virtue of the 108","virtue of a 68","the virtue of 97".*, expected/,'phrase-after':/D1440 phrase list with "in virtue of" excluded reads \["in virtue of 335 x","virtue of the 108".*, expected/,'phrase-badge':/P390 Filter with a phrase excluded reads "Filter, 1 chosen" badge="", expected/,'cmp-unmarked':/D1440 the 100 page draws 100 rows with no hit marked in the summary/,'cmp-nolink':/D1440 the 100 page's first row opens with reader link href="" /,'split-number':/P390 Both split reads .*"Greek only 22 off".*, expected/,'split-lit':/D1440 Both split reads .*"English only 185"\].*, expected/,'xor-inclusive':/D1440 One language count reads 438 chapters and null hits, expected 208 and null/,'xor-label':/D1440 One language switch reads "and\/or", expected "or"/,'default-and':/D1440 New search count shows a hit total, "941 hits", where translators would be counted/,'nest-order':/D1440 English nested list opens .*"  Ostwald 298","  Rackham 315".*, expected/,'nest-hits':/P390 English nested list opens \["Nicomachean Ethics 1171",.*, expected/,'nest-click':/D1440 Ross in the Nicomachean Ethics count reads 81 chapters and 385 hits, expected 81 and 294/,'works-bounce':/P390 w=EN Works screen falls back to the menu/,'cross-on':/P390 w=EN&t=ostwald marks \[\] on, expected \["Ostwald"\]/},
     'R-S8': {'stray-book':/D1440 page 1 of ἀρετή \+ virtue read 8 books, at most 7; 1 it does not draw: EN\/book-02\.json/,'heavy':/D1440 page 1 of ἀρετή \+ virtue read \d+\.\d+ MB of data, at most 10 MB/},
     'R-A2': {...stageThreeProofs['R-A2'],'search-query':/focus missing <textarea[^>]*id="grk-input"/},
     'R-A3': {...stageThreeProofs['R-A3'],'search-small-red':/light BUTTON\.advanced-trigger.*"Proximity" ratio=.*color=rgb\(226, 56, 46\)/,'separator-word':/SPAN\.tr-dot "Owen" ratio=/},
     'R-E1': {...stageThreeProofs['R-E1'],'search-copy':/search\?q=ἀρετή D1440 closed explainer text: In this mockup/},
-    'R-E2': {'reader-tip':/unsolicited overlay:.*reader-tip/,'search-toast':/search\?q=ἀρετή D1440 unsolicited overlay:.*reader-tip/},
+    'R-F1': {'default': /screen font Anton/, 'two-sheets': /font sheets=\[.*other\.css/},
+    'R-E2': {'other-notice': /EN\/book\/1 D1440 unsolicited overlay: DIV\.b-new New in Aa: something else/, 'third-caret': /EN\/book\/1 D1440 unsolicited overlay: I\.lc-caret/, 'reader-tip':/unsolicited overlay:.*reader-tip/,'search-toast':/search\?q=ἀρετή D1440 unsolicited overlay:.*reader-tip/},
 };
 const stageFiveProofs = {
     ...stageFourProofs,

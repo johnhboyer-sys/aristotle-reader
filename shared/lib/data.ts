@@ -1,3 +1,4 @@
+import type { WordLinkData } from './word-links';
 import { schemeFor } from './citation';
 // Data-fetch helpers. All paths relative to /data (public symlink to
 // build/dist/ne). Every fetcher is memoised through lib/memo.ts so a single
@@ -35,9 +36,16 @@ export interface EnglishChunk {
   markers: { kind: string; n: string; offset: number }[];
   // Bekker line ticks for the English gutter; `real` = a true TEI milestone
   // (column start / ~line 20), otherwise a proportional estimate.
-  bekker?: { n: number; offset: number; real: boolean }[];
+  // `column` is given where it is not the segment's own: a line printed here
+  // out of its column (lib/moved-lines.ts).
+  bekker?: { n: number; offset: number; real: boolean; column?: string }[];
   // [start, end) of each run the print sets in italics (lib/italics.ts).
   italics?: [number, number][];
+  // Lines printed out of the order of their numbers (lib/moved-lines.ts).
+  // A run with a `column` is that column's; `away` is this column's own lines
+  // that the translation prints in another.
+  moved?: { from: number; to: number; before?: number; column?: string }[];
+  away?: { from: number; to: number; column: string }[];
 }
 
 export interface ChapterStart {
@@ -47,6 +55,8 @@ export interface ChapterStart {
                        // (>0 means the chapter starts mid-line → split the line)
   engOffset: number;   // char offset in the English chunk where the chapter begins
   bekker: string;      // Bekker span, e.g. "1097a–1098b" (single column if equal)
+  later?: true;        // the translator opens it in the next column: this one's
+                       // English, and this line's number, end the chapter before
 }
 
 // A slice of an overlay translation paired to a chapter block in this column.
@@ -94,6 +104,8 @@ export interface ChapterRef {
   column: string;
   line: string;
   bekker: string;
+  // Its last lines, where their numbers pass the next chapter's first (tailChapter).
+  tail?: { column: string; from: number; to: number };
 }
 
 export interface BookData {
@@ -536,6 +548,29 @@ export function fetchLevel(work: string, n: number): Promise<LevelData | null> {
   }
   levelCache.set(key, hit);
   while (levelCache.size > 3) levelCache.delete(levelCache.keys().next().value!);
+  return hit;
+}
+
+// Word links (lib/word-links.ts): fetched only while the reader has them on. A failed fetch is not kept.
+const wordLinkCache = new Map<string, Promise<WordLinkData | null>>();
+export function fetchWordLinks(work: string, trans: string, n: number): Promise<WordLinkData | null> {
+  const key = `${work}:${trans}:${n}`;
+  let hit = wordLinkCache.get(key);
+  if (!hit) {
+    hit = (async () => {
+      try {
+        const response = await fetch(`${workBase(work)}/word-links/${trans}-${String(n).padStart(2, '0')}.json`);
+        const data = response.ok ? await response.json() : null;
+        return data?.v === 1 && data.work === work && data.book === n && data.translation === trans && Array.isArray(data.groups) ? data as WordLinkData : null;
+      } catch {
+        return null;
+      }
+    })();
+    const request = hit;
+    void request.then((data) => { if (!data && wordLinkCache.get(key) === request) wordLinkCache.delete(key); });
+    wordLinkCache.set(key, hit);
+    while (wordLinkCache.size > 3) wordLinkCache.delete(wordLinkCache.keys().next().value!);
+  }
   return hit;
 }
 

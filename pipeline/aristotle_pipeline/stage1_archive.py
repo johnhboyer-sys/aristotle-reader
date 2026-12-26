@@ -20,6 +20,7 @@ import yaml
 
 from . import stage1_italics, stage1_perseus
 from .config import BUILD_DIR, SOURCES_DIR, Manifest
+from .refs import FOREIGN, printed_order, runs_back
 from .stage1_english import add_bekker_gutter, build_alignment
 from .stage1_common import write_json
 from .stage1_ross import build_chunks, parse_translation
@@ -40,12 +41,17 @@ def _load_prose(cfg: dict) -> dict[tuple[int, int], str]:
     )
 
 
-def _resolve_anchors(rel: str, chunks: list[dict]) -> dict[str, list]:
+def _resolve_anchors(rel: str, chunks: list[dict],
+                     orders: dict[str, list[int]] | None = None,
+                     moved: dict[str, dict] | None = None) -> dict[str, list]:
     """Hand-keyed Bekker anchors → {chunk_id: [(line, offset), ...]}.
 
     anchors file is a YAML list of {bekker: "412a10", at: "verbatim phrase"}.
     Each phrase is located in the chunk(s) of its Bekker column; the resulting
     (line, offset) becomes a real gutter tick. Unresolved anchors are reported.
+    `orders` holds the printed order of each column with moved lines, `moved` the
+    moves: an anchor of a line printed in another column is looked for there. One
+    with `number: false` only places a column break.
     """
     path = SOURCES_DIR / rel
     if not path.exists():
@@ -63,9 +69,19 @@ def _resolve_anchors(rel: str, chunks: list[dict]) -> dict[str, list]:
         column = ref[: len(ref) - len(line)] if line else ref
         n = int(line) if line.isdigit() else None
         phrase = e["at"].strip()
+        if e.get("number") is False:
+            continue
+        for r in ((moved or {}).get(column) or {}).get("away", []):
+            if n is not None and r["from"] <= n <= r["to"]:
+                column, n = r["column"], n + FOREIGN
+                break
         hit = None
-        for i in by_col.get(column, []):
-            off = _find_phrase(chunks[i]["text"], phrase)
+        # A column that ends one book and opens the next has a chunk for each, and
+        # a phrase cut short can stand in the wrong one: "Why is it that" (Problems).
+        own = by_col.get(column, [])
+        find = _find_phrase if len(own) == 1 else _find_whole
+        for i in own:
+            off = find(chunks[i]["text"], phrase)
             if off >= 0:
                 hit = (chunks[i]["id"], off)
                 break
@@ -86,7 +102,9 @@ def _resolve_anchors(rel: str, chunks: list[dict]) -> dict[str, list]:
     # offset (the gutter would keep one), or that puts the lines out of order.
     for cid, n, off, ref in pinned:
         found = line_ms.get(cid, [])
-        if any(m == n or o == off or (m < n) != (o < off) for m, o in found):
+        order = (orders or {}).get(cid.split(":")[-1])
+        at = (lambda x: order.index(x) if x in order else x) if order else (lambda x: x)
+        if any(m == n or o == off or (at(m) < at(n)) != (o < off) for m, o in found):
             missing.append(ref)
         else:
             line_ms.setdefault(cid, []).append((n, off))
@@ -128,6 +146,12 @@ def _pin_across_cut(chunks: list[dict], i: int, phrase: str, n: int) -> int | No
 _BEKKER = re.compile(r"^(\d{1,4}[ab])(\d{1,3})$")
 
 
+def _find_whole(text: str, phrase: str) -> int:
+    """Offset of the whole of `phrase` in `text`, across line ends, or -1."""
+    m = re.search(r"\s+".join(re.escape(w) for w in phrase.split()), text)
+    return m.start() if m else -1
+
+
 def _find_phrase(text: str, phrase: str) -> int:
     """Offset of `phrase` in `text`, falling back to progressively shorter
     word-prefixes when the full phrase isn't found verbatim — e.g. when the
@@ -166,6 +190,7 @@ def _inject_real_ticks(chunks: dict[str, list[dict]], anchors_rel: str,
     _resolve_anchors. Pieces with no anchor render as a single un-numbered row."""
     path = SOURCES_DIR / anchors_rel
     entries = yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else []
+    _no_number_twice(anchors_rel, entries or [])
     for pieces in chunks.values():           # drop the proportional interpolation
         for p in pieces:
             p["bekker"] = []
@@ -239,8 +264,14 @@ def build_overlay(spine: dict, chapters: list[dict], cfg: dict,
     """A secondary/third translation as chapter-anchored overlay pieces
     ({seg_id: [{chapter, text, cont, bekker, tables?}]}), with a dense real-anchor
     gutter. Prefers a gloss-aligner map (every-5-line ticks) when one exists for
-    this work/version; falls back to the hand-keyed anchors.yaml."""
+    this work/version; falls back to the hand-keyed anchors.yaml. With
+    `anchor_cuts: true` the anchors file places both the column breaks and the
+    numbers, whatever map exists (cut_at_anchors)."""
     from .stage1_ross import _load_align_map
+    if cfg.get("anchor_cuts"):
+        chunks = cut_at_anchors(spine, chapters, _load_prose(cfg), cfg["anchors"])
+        _attach_tables(chunks, cfg)
+        return chunks
     align_map = _load_align_map(work_id, cfg["id"]) if work_id else {}
     chunks = build_chunks(spine, chapters, _load_prose(cfg), align_map or None)
     if cfg.get("anchors") and not align_map:
@@ -249,7 +280,68 @@ def build_overlay(spine: dict, chapters: list[dict], cfg: dict,
     return chunks
 
 
-def _column_starts(rel: str, prose: dict[tuple[int, int], str]) -> tuple[dict, list]:
+def _moved_lines(entries: list[dict]) -> dict[str, dict]:
+    """The manifest's `moved_lines` by column, {column: {runs, away}}: the runs
+    printed in it out of order, and its own lines printed in another column.
+      {column, from, to, before}        the run stands before that line
+      {column, from, to, into, before}  the same, in the column `into`, or at its
+                                        end without a `before`
+      {column, by_number: true}         only the Greek is out of order"""
+    moved: dict[str, dict] = {}
+
+    def at(col: str) -> dict:
+        return moved.setdefault(col, {"runs": [], "away": []})
+
+    for r in entries:
+        home = at(r["column"])
+        if r.get("by_number") is True:
+            continue
+        run = {k: r[k] for k in ("from", "to", "before") if k in r or not r.get("into")}
+        if into := r.get("into"):
+            at(into)["runs"].append({**run, "column": r["column"]})
+            home["away"].append({"from": r["from"], "to": r["to"], "column": into})
+        else:
+            home["runs"].append(run)
+    return moved
+
+
+def _moved_orders(moved: dict[str, dict], spine: dict) -> dict[str, list[int]]:
+    """{column: its lines in the order the translation prints them} for the
+    manifest's `moved_lines`; a column the work lacks raises."""
+    lines = {s["column"]: [l["n"] for l in s["lines"]] for s in spine["segments"]}
+    if unknown := sorted(set(moved) - set(lines)):
+        raise ValueError(f"moved lines: no such column: {unknown}")
+    if idle := [col for col, m in moved.items() if not m["runs"] and not m["away"]
+                and lines[col] == sorted(lines[col])]:
+        raise ValueError(f"moved lines: by_number, but the Greek keeps the numbers too: {idle}")
+    for col, m in moved.items():
+        foreign = [r for r in m["runs"] if r.get("column")]
+        if len(home := {r["column"] for r in foreign}) > 1:
+            raise ValueError(f"moved lines: {col} takes lines from {sorted(home)}; one column is the most")
+        for r in foreign:
+            if gap := set(range(r["from"], r["to"] + 1)) - set(lines[r["column"]]):
+                raise ValueError(f"moved lines: {r['column']} has no line {sorted(gap)}")
+    return {col: printed_order(lines[col], **m) for col, m in moved.items()}
+
+
+def _check_moved(english: dict, spine: dict, moved: dict[str, dict]) -> None:
+    """Every declared run holds a placed number, and in a column with moved
+    lines the numbers run in the declared order and no other."""
+    lines = {s["id"]: [l["n"] for l in s["lines"]] for s in spine["segments"]}
+    for c in english["chunks"]:
+        if (m := moved.get(c["column"])) is None:
+            continue
+        for r in m["runs"]:
+            if not any(t["real"] and r["from"] <= t["n"] <= r["to"] and t.get("column") == r.get("column")
+                       for t in c["bekker"]):
+                raise ValueError(f"moved lines: no anchor in {c['column']}{r['from']}-{r['to']}")
+        if back := runs_back(c["bekker"], lines[c["id"]], **m):
+            raise ValueError(f"moved lines: {c['column']} runs back at {back}")
+
+
+def _column_starts(rel: str, prose: dict[tuple[int, int], str],
+                   opens: dict[str, int] | None = None,
+                   every: bool = True) -> tuple[dict, list]:
     """The `{column}1` (and `cut: true`) entries of an anchors file as the align-map build_chunks
     cuts on ({"book:chapter": {"anchors": [...]}}): each phrase is located in the
     chapter prose, so a column's English begins where its first Bekker line does
@@ -261,15 +353,32 @@ def _column_starts(rel: str, prose: dict[tuple[int, int], str]) -> tuple[dict, l
     A column that opens below line 1 (Rh. Al. 1420b5, De Plantis 815b10) has no
     `{column}1` entry; its break is the entry marked `cut: true`, which keeps its
     own citation and the flag build_chunks looks for. An unmarked entry there
-    only places a tick."""
+    only places a tick.
+
+    `opens` ({column: line}) names the columns that open on a moved line (Ross's
+    1029b opens at line 3): the break is that line's entry, and line 1, which
+    stands further down, is none. With `every` false only those columns, and
+    the entries marked `cut: true`, are cut."""
+    opens = opens or {}
     entries = yaml.safe_load((SOURCES_DIR / rel).read_text(encoding="utf-8")) or []
+    listed = {str(e["bekker"]).strip() for e in entries}
+    if lacking := [f"{col}{n}" for col, n in opens.items() if f"{col}{n}" not in listed]:
+        raise ValueError(f"anchor cuts: {rel}: no entry for {lacking}, the first line moved lines "
+                         "leave in its column")
     amap: dict[str, dict] = {}
     breaks, bad = [], []
     for e in entries:
         m = _BEKKER.match(str(e["bekker"]).strip())
         # line 1, or an entry marked `cut: true`: the first line of a column
         # that opens below line 1 (Rh. Al. 1420b5, under the end of the Rhetoric)
-        if not m or (m.group(2) != "1" and e.get("cut") is not True):
+        if not m:
+            continue
+        cut = e.get("cut") is True
+        if (first := opens.get(m.group(1))) is not None:
+            cut = int(m.group(2)) == first
+        elif not cut and not (every and m.group(2) == "1"):
+            continue
+        if first is not None and not cut:
             continue
         pattern = r"\s+".join(re.escape(w) for w in e["at"].split())
         hits = [(key, h.start()) for key, text in prose.items()
@@ -280,11 +389,105 @@ def _column_starts(rel: str, prose: dict[tuple[int, int], str]) -> tuple[dict, l
         (book, chap), off = hits[0]
         amap.setdefault(f"{book}:{chap}", {"anchors": []})["anchors"].append(
             {"citation": m.group(0), "offset": off, "confidence": "certain",
-             "cut": e.get("cut") is True})
+             "cut": cut})
         breaks.append((book, m.group(1), pattern, m.group(0)))
     if bad:
         raise ValueError(f"anchor cuts: {rel}: phrase not found exactly once: {bad}")
     return amap, breaks
+
+
+def _numbers_inside(rel: str) -> set[str]:
+    """The entries marked `inside: true`: a column's line 1 that stands some words into
+    the chapter that opens the column, because the translator opens the chapter with a
+    later line's words (MA 698a1: "Elsewhere we have investigated in detail | the
+    movement of animals")."""
+    entries = yaml.safe_load((SOURCES_DIR / rel).read_text(encoding="utf-8")) or []
+    return {str(e["bekker"]).strip() for e in entries if e.get("inside") is True}
+
+
+def _inside_opening_chapter(chunks: list[dict], book: int, col: str, pattern: str) -> bool:
+    """Does the column open with a chapter, and hold the phrase in that chapter?"""
+    c = next((c for c in chunks if (c["book"], c["column"]) == (book, col)), None)
+    heads = [m["offset"] for m in c["markers"] if m["kind"] == "section"] if c else []
+    if not heads or heads[0] != 0:
+        return False
+    end = heads[1] if len(heads) > 1 else len(c["text"])
+    return re.search(pattern, c["text"][:end]) is not None
+
+
+def _no_number_twice(rel: str, entries: list[dict]) -> None:
+    """A citation given twice in an overlay's anchors file would print its number
+    twice. (A primary prints a line once, whatever its file says: _resolve_anchors.)"""
+    seen: set[str] = set()
+    refs = [str(e["bekker"]).strip() for e in entries if e.get("number") is not False]
+    if twice := sorted({r for r in refs if r in seen or seen.add(r)}):
+        raise ValueError(f"anchors: {rel}: numbered twice: {twice}")
+
+
+def anchor_places(rel: str, prose: dict) -> list[tuple]:
+    """(key, offset, column, line) of every numbered entry of an anchors file, by
+    the whole phrase in `prose` ({key: text}). A phrase that is not there exactly
+    once raises; one with `number: false` only places a break."""
+    places, bad = [], []
+    entries = yaml.safe_load((SOURCES_DIR / rel).read_text(encoding="utf-8")) or []
+    _no_number_twice(rel, entries)
+    for e in entries:
+        m = _BEKKER.match(str(e["bekker"]).strip())
+        pattern = r"\s+".join(re.escape(w) for w in e["at"].split())
+        hits = [(key, h.start()) for key, text in prose.items() for h in re.finditer(pattern, text)]
+        if not m or len(hits) != 1:
+            bad.append(f"{e['bekker']} ({len(hits)} matches)")
+        elif e.get("number") is not False:
+            places.append((*hits[0], m.group(1), int(m.group(2))))
+    if bad:
+        raise ValueError(f"anchor cuts: {rel}: phrase not found exactly once: {bad}")
+    return places
+
+
+def cut_at_anchors(spine: dict, chapters: list[dict], prose: dict[tuple[int, int], str],
+                   rel: str) -> dict[str, list[dict]]:
+    """Overlay pieces (build_chunks' shape) with `anchor_cuts: true`: each
+    column's English begins at its line-1 entry in the anchors file, and every
+    entry is a real tick where its phrase stands in the prose. A phrase that is
+    not there exactly once, or a break that did not take, raises; a column that
+    opens with the anchor's chapter needs no break. An entry whose
+    words fall in another column's English is reported and gets no tick."""
+    amap, breaks = _column_starts(rel, prose)
+    chunks = build_chunks(spine, chapters, prose, amap)
+    column = {s["id"]: (s["book"], s["column"]) for s in spine["segments"]}
+    opens: dict[tuple[int, str], dict] = {}
+    spans: dict[tuple[int, int], list[tuple]] = {}   # chapter -> (start, end, column, piece)
+    for seg in spine["segments"]:                    # reading order
+        for p in chunks.get(seg["id"], []):
+            p["bekker"] = []
+            body = p["text"].lstrip()
+            if not body:
+                continue
+            opens.setdefault(column[seg["id"]], p)
+            done = spans.setdefault((seg["book"], int(p["chapter"])), [])
+            start = prose[seg["book"], int(p["chapter"])].index(body, done[-1][1] if done else 0)
+            done.append((start, start + len(body), seg["column"], p))
+    if missed := [ref for book, col, pattern, ref in breaks
+                  if not (p := opens.get((book, col)))
+                  or not (re.match(pattern, p["text"].lstrip()) if p["cont"] else re.search(pattern, p["text"]))]:
+        raise ValueError(f"anchor cuts: {rel}: {missed} did not become column breaks")
+
+    astray, placed = [], 0
+    for key, off, column_, n in anchor_places(rel, prose):
+        for start, end, col, p in spans.get(key, []):
+            if start <= off < end and col == column_:
+                lead = len(p["text"]) - len(p["text"].lstrip())
+                p["bekker"].append({"n": n, "offset": lead + off - start, "real": True})
+                placed += 1
+                break
+        else:
+            astray.append(f"{column_}{n}")
+    for pieces in chunks.values():
+        for p in pieces:
+            p["bekker"].sort(key=lambda t: t["offset"])
+    print(f"  {rel}: {len(breaks)} column breaks, {placed} numbers"
+          + (f"; {len(astray)} outside their column: {astray}" if astray else ""))
+    return chunks
 
 
 def _load_paragraphs(cfg: dict, prose: dict[tuple[int, int], str]) -> dict[tuple[int, int], list[dict]]:
@@ -327,7 +530,15 @@ def build_english(manifest: Manifest, spine: dict, chapters: list[dict],
     prose = _load_prose(cfg)
     # `anchor_cuts: true` (Lin): column breaks come from the anchors file's
     # line-1 entries rather than from the proportional estimate.
-    amap, breaks = _column_starts(cfg["anchors"], prose) if cfg.get("anchor_cuts") else (None, [])
+    # `moved_lines`: runs of lines this translation prints out of order, and,
+    # as {column, by_number: true}, columns where the Greek does and it does not.
+    moved = _moved_lines(cfg.get("moved_lines", []))
+    orders = _moved_orders(moved, spine)
+    lowest = {s["column"]: min(l["n"] for l in s["lines"]) for s in spine["segments"]}
+    opens = {col: order[0] for col, order in orders.items() if order[0] != lowest[col]}
+    cuts = bool(cfg.get("anchor_cuts"))
+    amap, breaks = (_column_starts(cfg["anchors"], prose, opens, cuts)
+                    if cuts or moved else (None, []))
     pieces = build_chunks(spine, chapters, prose, amap)
     paragraphs = _load_paragraphs(cfg, prose)
     placed = 0
@@ -342,7 +553,8 @@ def build_english(manifest: Manifest, spine: dict, chapters: list[dict],
             if text and not text.endswith(" "):
                 text += " "
             if not p["cont"]:  # a chapter that begins in this column → heading anchor
-                markers.append({"kind": "section", "n": p["chapter"], "offset": len(text)})
+                markers.append({"kind": "section", "n": p["chapter"], "offset": len(text),
+                                **({"later": True} if p.get("later") else {})})
             # Pieces are slices of the chapter's prose in order, so a chapter
             # offset rebases through where this piece starts in that prose. One
             # that falls on a column cut opens the column's row: count it, no marker.
@@ -379,8 +591,10 @@ def build_english(manifest: Manifest, spine: dict, chapters: list[dict],
     # advance (out of text order, or its column is not in that chapter), so
     # confirm each column really begins at its anchor.
     by_col = {(c["book"], c["column"]): c["text"] for c in chunks}
+    inside = _numbers_inside(cfg["anchors"]) if breaks else set()
     missed = [ref for book, col, pattern, ref in breaks
-              if not re.match(pattern, by_col.get((book, col), "").lstrip())]
+              if not re.match(pattern, by_col.get((book, col), "").lstrip())
+              and not (ref in inside and _inside_opening_chapter(chunks, book, col, pattern))]
     if missed:
         raise ValueError(f"anchor cuts: {cfg['anchors']}: {missed} did not become "
                          "column breaks")
@@ -391,12 +605,13 @@ def build_english(manifest: Manifest, spine: dict, chapters: list[dict],
         "translation": cfg["name"],
         "chunks": [c for c in chunks if c["text"].strip()],
         "chapters": chapters,
-        "_line_ms": _resolve_anchors(cfg["anchors"], chunks) if cfg.get("anchors") else {},
+        "_line_ms": _resolve_anchors(cfg["anchors"], chunks, orders, moved) if cfg.get("anchors") else {},
     }
     # Dense gutter (tick at every resolved anchor line) when the translation is
     # hand-anchored per Bekker segment; otherwise the plain 5-line cadence.
-    add_bekker_gutter(english, spine, dense=bool(cfg.get("anchors")))
+    add_bekker_gutter(english, spine, dense=bool(cfg.get("anchors")), moved=moved)
     english.pop("_line_ms", None)
+    _check_moved(english, spine, moved)
     return english
 
 

@@ -42,6 +42,7 @@ english:
     name: "G. R. G. Mure (Oxford, 1928)"
     model: archive
     dir: "apo-mure"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 2
     chapter_marker: part
     # Real per-line Bekker ticks for Mure, from the gloss/verifier aligner
@@ -58,6 +59,8 @@ english:
     name: "E. S. Bouchier (Blackwell, 1901)"
     model: archive
     dir: "apo-bouchier"
+    anchors: "apo-bouchier/anchors.yaml"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 2
     chapter_marker: part
   # Third translation: O. F. Owen (Bohn, 1853), public domain. Curated Wikisource
@@ -68,6 +71,8 @@ english:
     name: "O. F. Owen (Bohn, 1853)"
     model: archive
     dir: "apo-owen"
+    anchors: "apo-owen/anchors.yaml"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 2
     chapter_marker: part
 

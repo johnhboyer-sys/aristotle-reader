@@ -55,7 +55,7 @@ chapters:
     - { book: 1, n: 18, bekker: "1189b32", word: 2 }
     - { book: 1, n: 19, bekker: "1190a28", word: 4 }
     - { book: 1, n: 20, bekker: "1190b9", word: 0 }
-    - { book: 1, n: 21, bekker: "1191a36", word: 2 }
+    - { book: 1, n: 21, bekker: "1191a37", word: 0 }
     - { book: 1, n: 22, bekker: "1191b23", word: 0 }
     - { book: 1, n: 23, bekker: "1191b39", word: 0 }
     - { book: 1, n: 24, bekker: "1192a8", word: 5 }
@@ -66,18 +66,18 @@ chapters:
     - { book: 1, n: 29, bekker: "1193a1", word: 0 }
     - { book: 1, n: 30, bekker: "1193a11", word: 0 }
     - { book: 1, n: 31, bekker: "1193a20", word: 0 }
-    - { book: 1, n: 32, bekker: "1193a27", word: 5 }
+    - { book: 1, n: 32, bekker: "1193a28", word: 0 }
     - { book: 1, n: 33, bekker: "1193a39", word: 0 }
     - { book: 1, n: 34, bekker: "1196b4", word: 0 }
     - { book: 2, n: 1, bekker: "1198b24", word: 0 }
     - { book: 2, n: 2, bekker: "1198b34", word: 0 }
     - { book: 2, n: 3, bekker: "1199a4", word: 0 }
-    - { book: 2, n: 4, bekker: "1200a34", word: 8 }
+    - { book: 2, n: 4, bekker: "1200a36", word: 0 }
     - { book: 2, n: 5, bekker: "1200b8", word: 6 }
     - { book: 2, n: 6, bekker: "1200b20", word: 0 }
     - { book: 2, n: 7, bekker: "1204a19", word: 0 }
     - { book: 2, n: 8, bekker: "1206b30", word: 0 }
-    - { book: 2, n: 9, bekker: "1207b19", word: 0 }
+    - { book: 2, n: 9, bekker: "1207b20", word: 0 }
     - { book: 2, n: 10, bekker: "1208a5", word: 0 }
     - { book: 2, n: 11, bekker: "1208b3", word: 0 }
     - { book: 2, n: 12, bekker: "1211b18", word: 0 }
@@ -93,6 +93,7 @@ english:
     name: "St. G. Stock (Oxford, 1915)"
     model: archive
     dir: "mm-stock"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 2
     chapter_marker: part
     anchors: "mm-stock/anchors.yaml"   # Stock's printed margin numbers

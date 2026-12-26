@@ -22,6 +22,9 @@ bekker_range:
 chapters:
   source: grc_tei
   grc_tei: "tlg0086.tlg015.1st1K-grc1.xml"
+  extra:
+    # Openings moved on 2026-12-24 to where the translators and the Berlin edition have them: docs/english-sweep/chapter-breaks/.
+    - { book: 1, n: 7, bekker: "707a16", word: 7 }   # δῆλον οὖν ὡς ἢ μόνοις; was 707a16
 
 english:
   primary:
@@ -29,6 +32,7 @@ english:
     name: "A. S. L. Farquharson (Oxford, 1912)"
     model: archive
     dir: "ia-farquharson"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 1
     chapter_marker: part
     anchors: "ia-farquharson/anchors.yaml"   # gloss-aligned Bekker ticks (batch runner, 2026-10-25)

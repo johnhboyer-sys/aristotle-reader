@@ -141,10 +141,10 @@ def test_paragraph_openings_and_anchors_fall_on_words():
         for e in es:
             assert e["at"][0].isupper() or e["at"][0] in "[‘(⟨", e
     anchors = yaml.safe_load((ROOT / "sources" / eng["anchors"]).read_text(encoding="utf-8"))
-    assert len(anchors) == 472   # an empty file would pass the loop below
+    assert len(anchors) == 471   # an empty file would pass the loop below
     text = re.sub(r"\s+", " ", _text())
     for a in anchors:
-        assert re.search(r"(?:^| )" + re.escape(a["at"]), text), a
+        assert re.search(r"(?:^|[ ⟨])" + re.escape(a["at"]), text), a
 
 
 def test_anchors_run_in_bekker_order_and_name_distinct_places():
@@ -154,5 +154,6 @@ def test_anchors_run_in_bekker_order_and_name_distinct_places():
             (re.fullmatch(r"(\d{4})([ab])(\d+)", a["bekker"]) for a in anchors)]
     assert keys == sorted(keys) and len(set(keys)) == len(keys)
     assert len({a["at"] for a in anchors}) == len(anchors)
-    # 1426a35 opens on words that recur three lines on ("…a great good")
-    assert any(a["bekker"] == "1426a35" and a["at"].endswith("a great evil,") for a in anchors)
+    # 1426a35's line opens on words that recur three lines on ("…a great good")
+    text = re.sub(r"\s+", " ", _text())
+    assert [text.count(a["at"]) for a in anchors if a["bekker"] == "1426a35"] == [1]

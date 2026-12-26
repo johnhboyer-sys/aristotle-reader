@@ -349,7 +349,11 @@ def run(manifest, spine: dict, english: dict) -> Path:
         n = apply_corrections(prose, align, json.loads(corr_path.read_text(encoding="utf-8")))
         print(f"  ostwald: applied {n} Bekker-marker corrections from {corr_path.name}")
 
-    chunks = build_chunks(spine, english.get("chapters", []), prose, align)
+    if cfg.get("anchor_cuts"):   # the anchors file replaces the printed marks
+        from .stage1_archive import cut_at_anchors
+        chunks = cut_at_anchors(spine, english.get("chapters", []), prose, cfg["anchors"])
+    else:
+        chunks = build_chunks(spine, english.get("chapters", []), prose, align)
 
     # Ostwald's chapter titles, keyed for the reader by the translation that
     # owns them: they are his editorial headings, so they belong over his

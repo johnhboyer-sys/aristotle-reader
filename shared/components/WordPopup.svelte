@@ -286,7 +286,7 @@
   const KEEP_OPEN =
     '.word-sidebar, .b-side, .tok, .cp-backdrop, .footnote-popup, '
     + '.settings-sidebar, .settings-backdrop, '
-    + '.help-modal, .help-backdrop, .copy-cite-btn';
+    + '.help-modal, .help-backdrop, .copy-cite-btn, .wl-edge';
   function onOutsideClick(e: MouseEvent) {
     if (rail) return;
     const t = e.target as HTMLElement | null;

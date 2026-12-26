@@ -2,8 +2,11 @@
   import { onMount, onDestroy, tick } from 'svelte';
   import { fade } from 'svelte/transition';
   import { rowGroups } from '../lib/row-groups';
-  import { hitTokens, fetchBook, parseBekker, lineAnchor, lineRef, nearestLineAnchor, fetchSidenotes, fetchFigures, fetchQuotations, fetchLevel, type LevelData, type Segment, type GreekLine, type Token, type BookData, type OverlayPiece, type Quotation, anchorCite, citeOfId, citeLabelOf, isChapterSection, isNonBekker, tickCite } from '../lib/data';
-  import { READ } from '../lib/level-columns';
+  import { lineIndex, runTick } from '../lib/moved-lines';
+  import { hitTokens, fetchBook, parseBekker, lineAnchor, lineRef, nearestLineAnchor, fetchSidenotes, fetchFigures, fetchQuotations, fetchLevel, fetchWordLinks, type LevelData, type Segment, type GreekLine, type Token, type BookData, type OverlayPiece, type Quotation, anchorCite, citeOfId, citeLabelOf, isChapterSection, isNonBekker, tickCite } from '../lib/data';
+  import { curveAt, levelBoxHeight, READ } from '../lib/level-columns';
+  import { planSlide, slidingBox, slidingBoxes, WordSlide } from '../lib/word-slide';
+  import { scrollPlacing, tapScroll, type Placed } from '../lib/tap-scroll';
   import { animateLevel, centreTarget, clearLevel, focusIsVisible, levelViewportHeight, scrollToPlace, setupLevel, stopLevelAnimation, updateLevel, watchBekkerTick, type LeveledRow } from '../lib/level-layout';
   import { englishQueryUnits, greekFold } from '../lib/search';
   import { markEnglishHtml, overlayPieces } from '../lib/english-hit';
@@ -11,6 +14,7 @@
   import { curlyEnglish, curlyEnglishHtml, greekElision } from '../lib/typography';
   import { italicTags, markItalics } from '../lib/italics';
   import { sanitizeHtml } from '../lib/html';
+  import { firstLine, WordLinks, wrapWords, type WordLinkData } from '../lib/word-links';
   import { lineParts, cellParts, locateToken, type LinePart } from '../lib/line-parts';
   import { getWork, visibleTranslations, plainFull, bookLabel as workBookLabel, type TranslationRef } from '../lib/works';
   import { touchRecent } from '../lib/resume';
@@ -196,7 +200,7 @@
   const TRANS_KEY = `reader-trans-${work}`;
   const CITE_KEY  = 'reader-cite-copy';
   const LEVEL_KEY = 'reader-level';
-  // The "ℹ︎ Bekker numbers" popover (upright = fixed, italic = estimate).
+  // The "ℹ︎ Bekker numbers" popover (upright = placed, italic = estimate).
   let bekkerInfoOpen = false;
   let citeCopy = true;
   function saveCiteCopy() { try { localStorage.setItem(CITE_KEY, String(citeCopy)); } catch {} }
@@ -418,7 +422,8 @@
   let levelFrame = 0;
   let levelResizeTimer: ReturnType<typeof setTimeout>;
   let pinFrame = 0;
-  let reflowPoint: { pointY: () => number; startY: number } | null = null;
+  // `goal`: a place the point is brought to meanwhile, instead of being held where it is.
+  let reflowPoint: { pointY: () => number; startY: number; goal?: { from: number; to: number; begun: number } } | null = null;
 
   let levelBook = '';
   async function loadLevel(workId: string, book: number) {
@@ -470,12 +475,18 @@
   // The reader taking over the scroll (wheel, touch, keys, or a press such as on the scrollbar) drops a cited jump
   // still in flight, and a scroll ends the word panel's pin, whose steps would otherwise scroll back against it.
   const SCROLL_KEYS = new Set([' ', 'PageUp', 'PageDown', 'Home', 'End', 'ArrowUp', 'ArrowDown']);
+  const onPanel = (e: Event) => e.target instanceof Element && !!e.target.closest('.b-side');
+  const panelScrolls = () => { const body = document.querySelector('.b-side-b'); return !!body && body.scrollHeight > body.clientHeight; };
   const dropCitedJump = (e: Event) => {
-    citedJump = null;
-    const scrolls = e.type === 'wheel' || e.type === 'touchstart'
+    if (e.type !== 'touchmove') citedJump = null;
+    const scrolls = e.type === 'wheel'
+      // A finger on the word panel scrolls the panel (b.css keeps that from the page), or the page if it moves on a
+      // panel with nothing to scroll.
+      || (e.type === 'touchstart' && !onPanel(e)) || (e.type === 'touchmove' && onPanel(e) && !panelScrolls())
       // A key the page handled itself (Space opening the word panel), or one typed or pressed on a control, is no scroll.
       || (e instanceof KeyboardEvent && SCROLL_KEYS.has(e.key) && !e.defaultPrevented
         && !(e.target instanceof Element && e.target.closest('input, textarea, select, button, a, [contenteditable], [role="button"], .tok')));
+    if (scrolls) stopGlide();
     if (scrolls && reflowPoint) {
       // The page has not reported this scroll yet: stamp it, so the rebuild waits for the gesture to end.
       lastScrollAt = performance.now();
@@ -486,7 +497,7 @@
       scheduleEven();
     }
   };
-  const takeoverEvents = ['wheel', 'touchstart', 'keydown', 'pointerdown'] as const;
+  const takeoverEvents = ['wheel', 'touchstart', 'touchmove', 'keydown', 'pointerdown'] as const;
 
   // Content that changes height after setup (a figure or sidenote rendered late, a web font arriving) leaves the
   // slide's ends wrong: watch each levelled column's content and rebuild when its height changes.
@@ -532,6 +543,8 @@
   function setupColumns(scriptDrive = reflowPoint !== null) {
     if (citedJump && !citedJump.isConnected) citedJump = null;
     const mark = scriptDrive || citedJump ? null : leadMark();
+    // A pair of linked words slid level (bringLevel) is no part of the layout.
+    const putBack = slide.active ? slide.lift() : null;
     // Before clearing: an unlevelled .lc-content has no box, and its size change must not read as new content.
     contentObserver?.disconnect();
     // This setup measures afresh: a rebuild queued for an earlier content change is not needed.
@@ -564,6 +577,11 @@
       playLevelAnimation();
     } else {
       updateLevel(leveledRows);
+    }
+    if (putBack) {
+      putBack();
+      // While the word panel's reflow is still under way, pinAcrossReflow does this at its end.
+      if (!scriptDrive && held) bringLevel(true);
     }
   }
 
@@ -791,8 +809,10 @@
   function chitLabel(column: string, line: RLine): string {
     return nonBekker ? lineRef(line.n, line.sub) : `${column.slice(-1)}${lineRef(line.n, line.sub)}`;
   }
-  function lineLabel(column: string, line: RLine, first: boolean): string {
-    if (line.cont) return '';
+  // An empty line that ends its column (Prior Analytics 30b40) prints no number:
+  // it is a sliver of a line, and its number would lie on the next column's label.
+  function lineLabel(column: string, line: RLine, first: boolean, last?: RLine): string {
+    if (line.cont || (b && last && !line.text.trim() && line.n === last.n && line.sub === last.sub)) return '';
     if (!b || nonBekker) return showLineNum(line.n, line.sub);
     if (first || (line.n === 1 && !line.sub)) return `${column}${line.n === 1 && !line.sub ? '' : lineRef(line.n, line.sub)}`;
     return showLineNum(line.n, line.sub);
@@ -832,7 +852,7 @@
     if (!next) return;
     next.click();
     rove(next);
-    next.scrollIntoView({ block: 'nearest' });
+    if (!sheetScreen()) next.scrollIntoView({ block: 'nearest' });     // over the sheet, handleTokenClick has seen to it
   }
   // Where the open word stands: "Book I, chapter 1 · 1094a1".
   function wordPlace(el: HTMLElement): string {
@@ -887,7 +907,8 @@
   let headAway = false;
   let headMenuOpen = false;
   let noticeAt = { top: 68, right: 12, arrow: 14 };
-  $: showLevelNotice = b && !levelNoticeSeen && !settingsOpen && !headAway && !headMenuOpen && view === 'both' && !!levelAnchors?.length;
+  $: showLevelNotice = (linksNoticeDue || levelNoticeDue) && !settingsOpen && !headAway && !headMenuOpen;
+  $: noticeText = `New in Aa: ${[linksNoticeDue && LINKS_SHORT, levelNoticeDue && 'Level columns'].filter(Boolean).join(', ')}`;
   $: if (showLevelNotice) placeNotice();
   function placeNotice() {
     const btn = document.querySelector('[data-aa]')?.getBoundingClientRect();
@@ -901,8 +922,305 @@
     try { localStorage.setItem(LEVEL_NOTICE_KEY, '1'); } catch {}
   }
   function closeLevelNotice() {
-    dismissLevelNotice();
+    dismissNotice();
     document.querySelector<HTMLElement>('[data-aa]')?.focus();
+  }
+
+  // ── Greek–English word links ─────────────────────────────────────────────
+  // Off until the reader turns them on (Aa). With them off, or in a translation without them, nothing here runs
+  // and the text is drawn exactly as before. Pointing at a word lights its partners; the first tap or click on a
+  // Greek word holds the light and the second opens the dictionary (John, 5 Dec 2026).
+  const LINKS_KEY = 'reader-word-links';
+  const LINKS_SHORT = 'Word links';
+  const LINKS_LONG = 'Greek–English word links';
+  let linksEnabled = false;
+  function saveLinks() {
+    try { if (linksEnabled) localStorage.setItem(LINKS_KEY, '1'); else localStorage.removeItem(LINKS_KEY); } catch {}
+  }
+  const linksAbout = `${(import.meta.env?.BASE_URL ?? '/').replace(/\/$/, '')}/word-links/`;
+  let linkData: WordLinkData | null = null;
+  let linksFailed = false;
+  let links: WordLinks | null = null;
+  // The translation on screen that has links for this book: in Compare, whichever column shows it.
+  $: linkTrans = b ? (trans === 'compare' ? [compareLeft, compareRight] : [trans]).find((id) => transById(id)?.wordLinks?.includes(bookNum)) ?? '' : '';
+  $: linksOffered = !!linkTrans && view === 'both';
+  $: linksWanted = mounted && linksOffered && linksEnabled;
+  $: if (linksWanted) loadLinks(work, linkTrans, bookNum);
+  $: linksOn = linksWanted && linkData?.translation === linkTrans && linkData.book === bookNum;
+  let linksAsked = '';
+  async function loadLinks(w: string, id: string, n: number) {
+    const key = `${w}:${id}:${n}`;
+    if (linksAsked === key && !linksFailed) return;
+    linksAsked = key;
+    linksFailed = false;
+    const data = await fetchWordLinks(w, id, n);
+    if (linksAsked !== key) return;
+    linkData = data;
+    linksFailed = !data;
+  }
+  const linkHtml = (html: string, id: string, on: boolean) => on && id === linkTrans ? wrapWords(html) : html;
+  // Redrawn text is new elements: read them again.
+  $: if (mounted) indexLinks(linksOn, linkData, linkTrans, displaySegments, engMarks);
+  let linksIndex = 0;
+  async function indexLinks(on: boolean, data: WordLinkData | null, ..._deps: unknown[]) {
+    const mine = ++linksIndex;
+    releaseLight(true);
+    links = null;
+    if (!on || !data) return;
+    await tick();
+    if (mine !== linksIndex || !readerBody) return;
+    links = new WordLinks(readerBody, data);
+  }
+
+  let held = false;                  // by a tap or click; pointing alone holds nothing
+  let spoken = '';
+  let edge: { up: boolean; text: string; left: number; at: number } | null = null;
+  let edgeEl: HTMLElement | null = null;
+  // A Greek word with no English of its own (τε, 1094a1) would light alone and say nothing: the note stands where
+  // the arrow would, at the foot of the English, away from the word.
+  let alone: { text: string; left: number; at: number } | null = null;
+  let edgeFrame = 0;
+  let hoverTimer: ReturnType<typeof setTimeout> | undefined;
+  let still: { x: number; y: number } | null = null;   // after the arrow's jump: the light stays until the pointer moves
+  function light(el: HTMLElement, hold: boolean) {
+    clearTimeout(hoverTimer);
+    links?.show(el);
+    held = hold;
+    if (hold) { spoken = links?.spoken() ?? ''; bringLevel(); }
+    placeEdge();
+  }
+  // A tap or click whose partner is far away (out of sight, behind the phone's word panel, or more than FAR lines from
+  // level) slides the partner's column until the two are level; the tapped word does not move (John, 25 Dec 2026).
+  // Pointing alone never does. Where the column cannot slide that far nothing moves, and the arrow is there.
+  const FAR = 3.5;     // half a line, because the columns mostly stand whole lines apart
+  const slide = new WordSlide(() => scrollTimelineSupported, () => { if (links?.lit) placeEdge(); },
+    (on) => readerBody?.toggleAttribute('data-wl-slid', on));
+  // The word panel is a sheet over the foot of the page on a phone (b.css), and beside the text on anything wider.
+  const sheetScreen = () => b && window.innerWidth <= 700;
+  function linksBottom() {
+    const sheet = popup && sheetScreen() ? document.querySelector('.b-side')?.getBoundingClientRect().top : undefined;
+    return Math.min(window.innerHeight, sheet ?? Infinity);
+  }
+  // What the way out depends on: where the column's chapter begins and ends, and when the tapped word leaves.
+  function slidePlan(boxes: HTMLElement[], offset: number, source: DOMRect) {
+    const scroll = window.scrollY;
+    const last = boxes[boxes.length - 1];
+    const lastCol = last.closest<HTMLElement>('.greek-col, .english-col, .overlay-col')!;
+    // A phone's bars slide away as it scrolls: plan for the tallest window, and a little over.
+    const full = Math.max(window.innerHeight, window.outerHeight && vw <= 700 ? Math.min(window.outerHeight, window.innerHeight + 120) : 0);
+    const spare = vw <= 700 ? 24 : 0;
+    // The chapter's top shows once it is below the bar, which is there whenever the page is scrolled up.
+    const top = boxes[0].closest('.seg-row')!.getBoundingClientRect().top + scroll + spare - (headAway ? 0 : readingTop());
+    const follower = leveledRows.find(({ follower }) => follower === lastCol);
+    const end = (follower ? lastCol : lastCol.parentElement!).getBoundingClientRect().bottom + scroll;
+    const bottom = end - full - spare;
+    let slack: number;
+    if (follower) {
+      // Level columns may take the Greek further down yet before the end: count the blank at its least.
+      const { curve } = follower;
+      const lowest = Math.max(curveAt(curve, bottom), ...curve.s.filter((s) => s > bottom).map((s) => curveAt(curve, s)));
+      slack = levelBoxHeight(follower) - follower.followerHeight - lowest;
+    }
+    else {
+      const text = document.createRange();
+      text.selectNodeContents(last);
+      slack = end - scroll - (text.getBoundingClientRect().bottom - slide.now(last));
+    }
+    // Level columns moves the Greek as the page scrolls. The Greek slid makes up for it; the English slid goes along.
+    const greek = follower ?? leveledRows.find(({ row }) => row === lastCol.parentElement);
+    const sign = follower ? -1 : 1;
+    const sway = greek && { at: (s: number) => sign * curveAt(greek.curve, s), knots: greek.curve.s };
+    return planSlide({ offset, scroll, top, bottom, slack: slack - 8, sway,
+      leaveUp: window.innerHeight - source.top, leaveDown: source.bottom - readingTop() });
+  }
+  /** `again`: the text was laid out afresh under a pair already level. */
+  function bringLevel(again = false) {
+    const partner = links?.nearest();
+    if (!links?.lit || !partner || !readerBody) return;
+    const COLUMN = '.greek-col, .english-col, .overlay-col';
+    const own = links.lit.source.closest<HTMLElement>(COLUMN), other = partner.closest<HTMLElement>(COLUMN);
+    if (!own || !other || own === other) return;
+    const source = firstLine(links.lit.source);
+    // The word itself may be behind the word panel it has opened: the pair stays level there.
+    if (again && (source.bottom <= readingTop() || source.top >= window.innerHeight)) { slide.release(); return; }
+    // The tapped word's own column may be slid already, or on its way home: it stops where it is.
+    const near = slide.active ? slidingBoxes(readerBody, own) ?? [] : [];
+    const ownNow = near.length ? slide.now(near[0]) : 0;
+    if (Math.abs(ownNow) >= 0.5) slide.move(near, slidePlan(near, ownNow, source) ?? [[window.scrollY, ownNow]], { still: true });
+    const boxes = slidingBoxes(readerBody, other);
+    if (!boxes?.length) return;
+    const target = firstLine(partner);
+    const now = slide.now(boxes[0]), rest = slide.rest(boxes[0]);
+    const gap = source.top + source.height / 2 - (target.top + target.height / 2);
+    const at = target.top - now + rest;
+    const seen = at + target.height > readingTop() && at < linksBottom();
+    // The English's own lines: a Greek line's height is part padding.
+    const english = links.lit.source.classList.contains('tok') ? partner : links.lit.source;
+    const line = parseFloat(getComputedStyle(english).lineHeight) || source.height * 1.3;
+    if (!again && seen && Math.abs(gap + now - rest) <= FAR * line) return;
+    const knots = slidePlan(boxes, now + gap, source);
+    if (knots) slide.move(boxes, knots);
+    else if (!seen || again) slide.move(boxes, []);
+  }
+  // ── Where the page goes after a tap (John, 26 Dec 2026) ── The word panel must not cover the word that opened it,
+  // and a match its column could not slide to is scrolled to instead. One movement, and none when all is in sight.
+  /** A word's first line, wherever the page is scrolled to. */
+  function placed(el: HTMLElement): Placed {
+    const scroll = window.scrollY;
+    const { top, height } = firstLine(el);
+    const column = el.closest<HTMLElement>('.greek-col, .english-col, .overlay-col');
+    const box = column && slidingBox(column);
+    const curve = leveledRows.find(({ follower }) => follower === column)?.curve;
+    const own = (s: number) => (curve ? curveAt(curve, s) : 0);
+    const still = top + scroll - own(scroll) - (box ? slide.now(box) : 0);
+    return { height, at: (s) => still - s + own(s) + (box ? slide.restAt(box, s) : 0) };
+  }
+  const maxScroll = () => document.documentElement.scrollHeight - levelViewportHeight();
+  /** The scroll position that shows a tapped word, and its match where both fit, and where on the screen the word is then; null to stay. */
+  function tapTarget(word: HTMLElement): { to: number; y: number } | null {
+    const scroll = window.scrollY;
+    const top = readingTop(), bottom = linksBottom();
+    const match = links?.lit?.source === word && (slide.moving || links.away(top, bottom)) ? links.nearest() : null;
+    const max = maxScroll();
+    const line = placed(word);
+    const to = tapScroll(line, match && placed(match), { scroll, max, top, bottom, spare: parseFloat(getComputedStyle(word).lineHeight) || 28 });
+    return to === null ? null : { to, y: line.at(to) };
+  }
+  const GLIDE = 320;     // as long as a column's slide
+  const eased = (t: number) => (t >= 1 ? 1 : t * t * (3 - 2 * t));
+  const lessMotion = () => !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  let glideFrame = 0;
+  function stopGlide() { if (glideFrame) cancelAnimationFrame(glideFrame); glideFrame = 0; }
+  function showTapped(word: HTMLElement) {
+    if (!word.isConnected) return;        // the reader closed before this was reached
+    // The panel's own movement is still under way, for another word: it turns to this one.
+    if (reflowPoint) { pinAcrossReflow(word, true); return; }
+    stopGlide();
+    const to = tapTarget(word)?.to;
+    if (to === undefined) return;
+    suppressArmUntil = Date.now() + 800;
+    const from = window.scrollY, begun = performance.now();
+    if (lessMotion()) { window.scrollTo({ top: to, behavior: 'instant' }); placeEdge(); return; }
+    const step = () => {
+      const t = eased((performance.now() - begun) / GLIDE);
+      window.scrollTo({ top: from + (to - from) * t, behavior: 'instant' });
+      glideFrame = t < 1 ? requestAnimationFrame(step) : 0;
+      if (!glideFrame) placeEdge();
+    };
+    glideFrame = requestAnimationFrame(step);
+    placeEdge();
+  }
+  function releaseLight(atOnce = false) {
+    clearTimeout(hoverTimer);
+    slide.release(atOnce);
+    links?.clear();
+    held = false; still = null; spoken = ''; edge = null; edgeEl = null; alone = null;
+  }
+  // The arrow, when every lit partner is out of sight: past the head, or below the window or the phone's word panel.
+  function placeEdge() {
+    const top = readingTop();
+    const bottom = linksBottom();
+    alone = null;
+    if (links?.lit && !links.partners().length) {
+      const col = links.lit.source.closest('.seg-row')?.querySelector(`:is(.english-col, .overlay-col)[data-trans="${linkTrans}"]`)?.getBoundingClientRect();
+      if (col) alone = { text: links.spoken(), left: Math.max(12, Math.round(col.left)), at: window.innerHeight - bottom + 16 };
+    }
+    // Not while a column or the page is on its way: placed again when it stops.
+    const away = slide.moving || glideFrame || reflowPoint?.goal ? null : links?.away(top, bottom);
+    if (!away) { edge = null; edgeEl = null; return; }
+    const col = away.el.closest('.english-col, .overlay-col, .greek-col')!.getBoundingClientRect();
+    edgeEl = away.el;
+    edge = { up: away.up, text: away.text, left: Math.max(12, Math.round(col.left)), at: away.up ? top + 12 : window.innerHeight - bottom + 16 };
+  }
+  function onLinksScroll() {
+    if (!links?.lit || edgeFrame) return;
+    edgeFrame = requestAnimationFrame(() => { edgeFrame = 0; if (links?.lit) placeEdge(); });
+  }
+  function followEdge(e: MouseEvent) {
+    if (!edgeEl) return;
+    clearTimeout(hoverTimer);
+    still = { x: e.clientX, y: e.clientY };
+    suppressArmUntil = Date.now() + 800;
+    stopGlide();
+    slide.release(true);
+    centreOn(edgeEl);
+    placeEdge();
+  }
+  // Pointing (a mouse or pen, never a finger). While the arrow shows, the light waits before it moves, so that
+  // the way to the arrow across other words does not change it.
+  const EDGE_WAIT = 450;
+  function onLinksOver(e: PointerEvent) {
+    if (!links || held || still || e.pointerType === 'touch' || e.buttons) return;
+    clearTimeout(hoverTimer);
+    const el = links.wordAt(e.target);
+    if (el && links.lit?.source === el) return;
+    // Between two words the light stays, and goes when the pointer rests off the text.
+    const act = () => { if (held) return; if (el) light(el, false); else releaseLight(); };
+    if (edge) hoverTimer = setTimeout(act, EDGE_WAIT); else if (el) act(); else hoverTimer = setTimeout(act, 120);
+  }
+  function onLinksLeave(e: PointerEvent) {
+    if (!links || held || still || e.pointerType === 'touch') return;
+    clearTimeout(hoverTimer);
+    if ((e.relatedTarget as HTMLElement | null)?.closest?.('.wl-edge')) return;
+    hoverTimer = setTimeout(() => { if (!held) releaseLight(); }, edge ? EDGE_WAIT : 0);
+  }
+  // Off the arrow and not back onto the text (out of the window, over the controls): the light goes as it would there.
+  function onEdgeLeave(e: PointerEvent) {
+    if (held || still || e.pointerType === 'touch' || readerBody?.contains(e.relatedTarget as Node | null)) return;
+    clearTimeout(hoverTimer);
+    hoverTimer = setTimeout(() => { if (!held) releaseLight(); }, EDGE_WAIT);
+  }
+  function onLinksMove(e: PointerEvent) {
+    if (still && Math.hypot(e.clientX - still.x, e.clientY - still.y) > 6) still = null;
+  }
+  // A click on the text that no Greek word took (those stop it): an English word, or nothing.
+  function onLinksClick(e: MouseEvent) {
+    if (!links) return;
+    if (window.getSelection()?.toString()) return;
+    const el = links.wordAt(e.target);
+    if (el && !(held && links.lit?.source === el)) { light(el, true); showTapped(el); } else releaseLight();
+  }
+  // The first tap or click on a Greek word: light it and stop there. False lets the dictionary open.
+  function takesFirstTap(el: HTMLElement): boolean {
+    if (!links?.wordAt(el)) { releaseLight(); return false; }
+    const again = held && links.lit?.source === el;
+    light(el, true);
+    return !again && !popup;
+  }
+  // On the text only while links are on: a listener for clicks can make a screen reader call the whole text clickable.
+  function linkPointer(node: HTMLElement, on: boolean) {
+    const add = () => { node.addEventListener('pointerover', onLinksOver); node.addEventListener('pointerleave', onLinksLeave); node.addEventListener('click', onLinksClick); };
+    const drop = () => { node.removeEventListener('pointerover', onLinksOver); node.removeEventListener('pointerleave', onLinksLeave); node.removeEventListener('click', onLinksClick); };
+    if (on) add();
+    return { update(next: boolean) { drop(); if (next) add(); }, destroy: drop };
+  }
+  // Outside the text a tap on nothing (the bar, the margins) puts a held light out too. Not `click`: a phone sends
+  // none for a place that has nothing to press. A drag, a scroll and a press on a control are not taps on nothing.
+  let pressed: { x: number; y: number } | null = null;
+  function onLinksUp(e: PointerEvent) {
+    const from = pressed;
+    pressed = null;
+    const at = e.target as Element | null;
+    if (!held || !from || Math.hypot(e.clientX - from.x, e.clientY - from.y) > 10 || readerBody?.contains(at)) return;
+    if (at?.closest?.('a, button, input, select, textarea, label, summary, details, aside, nav, [role], [tabindex], .b-menu, .b-new, .b-side')) return;
+    releaseLight();
+  }
+  function onLinksKey(e: KeyboardEvent) {
+    if (e.key === 'Escape' && links?.lit && !popup && !footnote && !e.defaultPrevented) releaseLight();
+  }
+
+  // ── The note at Aa about word links ── once a device, in a translation that has them. It names Level columns too
+  // while that notice is due, and ending the note ends both.
+  const LINKS_NOTICE_KEY = 'reader-word-links-notice';
+  let linksNoticeSeen = true;  // until onMount has read the storage
+  $: linksNoticeDue = b && !linksNoticeSeen && linksOffered;
+  $: levelNoticeDue = b && !levelNoticeSeen && view === 'both' && !!levelAnchors?.length;
+  function dismissNotice() {
+    if (linksNoticeDue) {
+      linksNoticeSeen = true;
+      try { localStorage.setItem(LINKS_NOTICE_KEY, '1'); } catch {}
+    }
+    if (levelNoticeDue) dismissLevelNotice();
   }
 
   function closeSettings() {
@@ -910,7 +1228,7 @@
     window.dispatchEvent(new CustomEvent('settings-state', { detail: { open: false } }));
   }
   function openSettings() {
-    if (showLevelNotice) dismissLevelNotice();
+    if (showLevelNotice) dismissNotice();
     if (b) { vw = window.innerWidth; placeMenu('[data-aa]'); pickerOpen = false; }
     settingsOpen = true;
     window.dispatchEvent(new CustomEvent('settings-state', { detail: { open: true } }));
@@ -919,10 +1237,10 @@
   function saveLh() { try { localStorage.setItem(LH_KEY, String(lhScale)); } catch {} }
   function saveColw() { try { localStorage.setItem(COLW_KEY, String(colScale)); } catch {} }
   function resetSettings() {
-    fsScale = 1.0; lhScale = 1.0; colScale = 1.0; citeCopy = true; levelEnabled = levelDefault();
+    fsScale = 1.0; lhScale = 1.0; colScale = 1.0; citeCopy = true; levelEnabled = levelDefault(); linksEnabled = false;
     try {
       localStorage.removeItem(FS_KEY); localStorage.removeItem(LH_KEY);
-      localStorage.removeItem(COLW_KEY); localStorage.removeItem(CITE_KEY); localStorage.removeItem(LEVEL_KEY);
+      localStorage.removeItem(COLW_KEY); localStorage.removeItem(CITE_KEY); localStorage.removeItem(LEVEL_KEY); localStorage.removeItem(LINKS_KEY);
     } catch {}
     if (b) { setGFont('gentium'); setEFont('gentium'); setWp(false); fullGreek = false; saveFullGreek(); runningGreek = false; saveRunningGreek(); }
   }
@@ -1058,10 +1376,19 @@
             // flow, numbered 1 or not: some columns' English starts at a later
             // line. A column with no tick here gets a bare anchor (anchorless).
             const opens = source.bi === 0 && source.seg.column !== first.seg.column;
-            const firstTick = opens ? flow.findIndex(p => p.text === null && p.n !== null && !p.para) : -1;
-            const marked = flow.map((p, j) => ({ ...p, sourceColumn: source.seg.column,
-              ...(p.n === 1 && !p.para ? { column: source.seg.column } : {}),
+            const isTick = (p: FlowPart) => p.text === null && p.n !== null && !p.para;
+            const firstTick = opens ? flow.findIndex(p => isTick(p) && !p.home) : -1;
+            // A number that is not its neighbour's column's names its own (a10),
+            // and so does the next one after it (b40).
+            const strayed = (j: number) => isTick(flow[j]) && flow[j].n !== 1
+              && (!!flow[j].home || !!flow.slice(0, j).filter(isTick).at(-1)?.home);
+            const marked = flow.map((p, j) => ({ ...p, sourceColumn: p.home ?? source.seg.column,
+              ...(p.n === 1 && !p.para ? { column: p.home ?? source.seg.column } : {}),
               ...(j === firstTick ? { anchor: source.seg.column } : {}),
+              // A column that opens on a moved line names itself there (b3), as
+              // no line 1 stands at its head to do it.
+              ...((j === firstTick && source.seg.english?.moved && p.n !== 1) || strayed(j)
+                ? { open: `${(p.home ?? source.seg.column).slice(-1)}${p.n}`, openRef: String(p.n) } : {}),
             }));
             // A paragraph start inside a joined row keeps its break in the English.
             const join: FlowPart = source.paragraph ? { text: null, n: null, real: false, para: true } : { text: ' ', n: null, real: false };
@@ -1276,7 +1603,10 @@
       return;
     }
     // English view, rows joined: the English tick for that line, if it has one.
-    const tickEl = sub ? null : document.querySelector<HTMLElement>(`.bk-num[data-cite="${column}${line}"]`);
+    const tickAt = (n: number) => document.querySelector<HTMLElement>(`.bk-num[data-cite="${column}${n}"]`);
+    // A line the primary prints elsewhere is not down its column: go to its run's own number (1456a7 to 1456a10).
+    const run = sub || (trans === 'compare' ? compareLeft : trans) !== engSlot?.id ? null : runTick(segments, column, line);
+    const tickEl = sub ? null : tickAt(line) ?? (run === null ? null : tickAt(run));
     if (lineEl && (lineEl as HTMLElement).offsetParent !== null) {
       centreOn(lineEl as HTMLElement);
     } else if (tickEl && tickEl.offsetParent !== null) {
@@ -1291,6 +1621,11 @@
 
   onDestroy(() => {
     unHead?.();
+    clearTimeout(hoverTimer);
+    if (edgeFrame) cancelAnimationFrame(edgeFrame);
+    stopGlide();
+    clearTimeout(resizeTimer);
+    slide.release(true);
     spyObserver?.disconnect();
     levelRequest++;
     clearTimeout(levelResizeTimer);
@@ -1310,6 +1645,7 @@
       readerBody?.removeEventListener('focusin', revealFocus);
       if (levelFrame) cancelAnimationFrame(levelFrame);
       if (pinFrame) cancelAnimationFrame(pinFrame);
+      reflowPoint = null;
       if (_onToggleSettings) window.removeEventListener('toggle-settings', _onToggleSettings);
       if (_onCloseSettings)  window.removeEventListener('close-settings',  _onCloseSettings);
       document.removeEventListener('mouseup', checkCopyBtn);
@@ -1413,7 +1749,7 @@
   interface EnrichedBlock extends Block { currentChapter: string; }
   // A flowing-prose part: either a text run (n null) or a Bekker margin marker
   // (text null) placed at an exact mid-sentence offset — no row break.
-  interface FlowPart { text: string | null; n: number | null; real: boolean; para?: boolean; column?: string; sourceColumn?: string; anchor?: string; open?: string; openRef?: string; }
+  interface FlowPart { text: string | null; n: number | null; real: boolean; para?: boolean; column?: string; sourceColumn?: string; anchor?: string; open?: string; openRef?: string; home?: string; }
 
   // The char position where token `w` begins in a line's text (0 at the start,
   // text.length at/after the end), so a cut preserves the verbatim
@@ -1466,10 +1802,10 @@
   // Flowing prose with Bekker numbers floated into the margin at their EXACT
   // offsets (no row break, no in-text number, no sentence-boundary snapping).
   // Used for precisely-placed translations like the gloss-aligned Ross.
-  function flowParts(text: string, ticks: { n: number; real: boolean; off: number }[], paraOffsets: number[] = []): FlowPart[] {
+  function flowParts(text: string, ticks: { n: number; real: boolean; off: number; home?: string }[], paraOffsets: number[] = []): FlowPart[] {
     const ts = [
       ...ticks.map(t => ({ ...t, para: false })),
-      ...paraOffsets.map(off => ({ n: 0, real: false, off, para: true })),
+      ...paraOffsets.map(off => ({ n: 0, real: false, off, para: true, home: undefined })),
     ].sort((a, b) => a.off - b.off || Number(a.para) - Number(b.para));
     const parts: FlowPart[] = [];
     let cur = 0;
@@ -1486,7 +1822,7 @@
       if (t.para) {
         parts.push({ text: null, n: null, real: false, para: true });
       } else {
-        parts.push({ text: null, n: t.n, real: t.real });
+        parts.push({ text: null, n: t.n, real: t.real, ...(t.home ? { home: t.home } : {}) });
       }
     }
     if (cur < text.length) addText(text.slice(cur));
@@ -1572,7 +1908,7 @@
     const flowFor = (a: number, b: number): FlowPart[] => {
       const slice = text.slice(a, b);
       const ticks = allTicks
-        .map(t => ({ n: t.n, real: t.real, off: snapPastMarker(text, t.offset) }))
+        .map(t => ({ n: t.n, real: t.real, off: snapPastMarker(text, t.offset), home: t.column }))
         .filter(t => t.off >= a && (t.off < b || (b === text.length && a < b)))
         .map(t => ({ ...t, off: t.off - a }))
         .sort((x, y) => x.off - y.off);
@@ -1598,7 +1934,10 @@
     const secPieces = secondaries.map((t) => ({ t, pieces: piecesFor(seg, t) }));
     const flowOf = (p: OverlayPiece | undefined): FlowPart[] =>
       (!p || !p.text) ? [] : flowParts(p.text, (p.bekker ?? []).map(t => ({ n: t.n, real: t.real, off: t.offset })));
-    const pieceCont = (pieces: OverlayPiece[]) => pieces.find(p => p.cont) ?? pieces[0];
+    // Without a continuation, a column whose first piece opens a chapter has none of the chapter before:
+    // the translator broke at the column where the Greek runs a few words over (EN 1144b, 1158a).
+    const pieceCont = (pieces: OverlayPiece[]) => pieces.find(p => p.cont)
+      ?? pieces.find(p => !seg.chapterStarts?.some(c => c.chapter === p.chapter));
     const pieceFor = (pieces: OverlayPiece[], chapter: string | null) =>
       pieces.find(p => !p.cont && p.chapter === chapter);
     // {transId: flow} + {transId: tables} for a block, picking each overlay's
@@ -1618,15 +1957,11 @@
       .sort((a, b) => a.beforeLine - b.beforeLine || (a.wordIndex || 0) - (b.wordIndex || 0));
     if (!starts.length) return [{ chapter: null, bekker: '', lines: greek, flow: flowFor(0, text.length), sidenotes: sidesIn(0, text.length), figs: figsIn(0, text.length), ...overlaysFor(null) }];
 
-    const lineIdx = (beforeLine: number) => {
-      const i = greek.findIndex(l => l.n >= beforeLine);
-      return i === -1 ? greek.length : i;
-    };
     // Each chapter boundary is a cut at (line index, word index within the line),
     // and in the English at an offset kept clear of any marker.
     const bounds = starts.map(s => ({
       chapter: s.chapter, bekker: s.bekker, engOffset: snapPastMarker(text, s.engOffset),
-      idx: lineIdx(s.beforeLine), word: s.wordIndex || 0,
+      idx: lineIndex(greek, s.beforeLine), word: s.wordIndex || 0,
     }));
 
     // The Greek lines spanning a block from cut (idxA,wA) to cut (idxB,wB),
@@ -1751,6 +2086,7 @@
   // for the Bekker-numbers info popover.
   function onDocPointerDown(e: MouseEvent) {
     const t = e.target as HTMLElement | null;
+    pressed = held ? { x: e.clientX, y: e.clientY } : null;
     if (bekkerInfoOpen && !t?.closest?.('.bekker-info')) bekkerInfoOpen = false;
     if (endnote && !t?.closest?.('.fn-marker') && !t?.closest?.('.endnote-sidebar')) closeEndnote();
     if (!fnPinned) return;
@@ -1776,6 +2112,8 @@
     // Storage that cannot be read would show the notice on every visit: then it stays hidden.
     levelNoticeSeen = Date.now() >= LEVEL_NOTICE_END
       || (() => { try { return localStorage.getItem(LEVEL_NOTICE_KEY) === '1'; } catch { return true; } })();
+    try { linksEnabled = localStorage.getItem(LINKS_KEY) === '1'; } catch {}
+    linksNoticeSeen = linksEnabled || (() => { try { return localStorage.getItem(LINKS_NOTICE_KEY) === '1'; } catch { return true; } })();
     if (savedCite !== null) citeCopy = savedCite === 'true';
     try { const saved = localStorage.getItem(LEVEL_KEY); levelEnabled = saved === null ? levelDefault() : saved !== '0'; } catch { levelEnabled = levelDefault(); }
     try { motionQuery = matchMedia('(prefers-reduced-motion: reduce)'); motionQuery.addEventListener?.('change', onMotionChange); } catch {}
@@ -1845,6 +2183,8 @@
     const savedR = (() => { try { return localStorage.getItem(CMPR_KEY); } catch { return null; } })();
     if (savedL && transIds.has(savedL)) compareLeft = savedL;
     if (savedR && transIds.has(savedR)) compareRight = savedR;
+    // The old settings could save one translation on both sides, and a saved one can be gone: never the same twice.
+    if (compareRight === compareLeft) compareRight = translations.find(t => t.id !== compareLeft)?.id ?? compareRight;
     // The home index links can preselect a view/translation via query params.
     const qView = params.get('view');
     if (qView === 'greek' || qView === 'both' || qView === 'english') view = qView;
@@ -1967,10 +2307,13 @@
 
   // Capture before changing popup, then compensate as its width change
   // reflows the text. Refresh anchors again at the end of the transition.
-  function pinAcrossReflow(el: HTMLElement | null) {
+  // `reveal`: the word panel may be about to cover the point. It is brought clear in the same movement.
+  function pinAcrossReflow(el: HTMLElement | null, reveal = false) {
     if (!el || typeof window === 'undefined') return;
+    stopGlide();
     if (pinFrame) cancelAnimationFrame(pinFrame);
     const pointY = () => el.getBoundingClientRect().top;
+    const scrolled = window.scrollY;
     reflowPoint = { pointY, startY: pointY() };
     if (scrollTimelineSupported) {
       stopLevelAnimation(leveledRows);
@@ -1978,21 +2321,38 @@
     }
     suppressArmUntil = Date.now() + 500;
     const until = Date.now() + 360;
+    let asked = !reveal;
     const step = () => {
       if (!reflowPoint) return;
-      const { pointY, startY } = reflowPoint;
+      const { pointY } = reflowPoint;
       const reflowing = Date.now() < until;
+      if (!asked) {                         // the panel is drawn by now, and has its height
+        asked = true;
+        const target = tapTarget(el);
+        // From where the word is, if the page was still scrolling under the tap: that scroll is the reader's.
+        reflowPoint.startY -= window.scrollY - scrolled;
+        if (target) reflowPoint.goal = { from: reflowPoint.startY, to: target.y + pointY() - firstLine(el).top, begun: performance.now() };
+      }
+      const { goal } = reflowPoint;
+      if (goal) reflowPoint.startY = goal.from + (goal.to - goal.from) * (!reflowing || lessMotion() ? 1 : eased((performance.now() - goal.begun) / (GLIDE - 20)));
+      const { startY } = reflowPoint;
       if (!reflowing && levelData) setupColumns(true);
       else if (leveledRows.length) updateLevel(leveledRows);
       const delta = pointY() - startY;
       if (Math.abs(delta) >= 0.5) {
-        if (leveledRows.length) restorePlace(pointY, startY);
+        if (goal && leveledRows.length) {
+          window.scrollTo({ top: scrollPlacing(placed(el), startY + firstLine(el).top - pointY(), window.scrollY, maxScroll()), behavior: 'instant' });
+          updateLevel(leveledRows);
+        } else if (leveledRows.length) restorePlace(pointY, startY);
         else window.scrollBy(0, delta);
       }
       pinFrame = reflowing ? requestAnimationFrame(step) : 0;
       if (!reflowing) {
         reflowPoint = null;
         playLevelAnimation();
+        if (slide.active && held) bringLevel(true);
+        if (reveal && links?.lit) placeEdge();
+        if (reveal && popup) showTapped(el);        // nothing, unless the window changed under it (Safari's bar)
       }
     };
     pinFrame = requestAnimationFrame(step);
@@ -2031,14 +2391,18 @@
     if (!token) return;
     e.stopPropagation();
     const el = e.currentTarget as HTMLElement;
+    if (links && takesFirstTap(el)) { if (b) rove(el); showTapped(el); return; }
     const rect = el.getBoundingClientRect();
     // Only the first open reflows the body (adds .word-open); switching words
     // while the sidebar is already open changes nothing about the layout.
     // B at the top of the page keeps the page top still, as the kit does: the
     // book head stays where it was and the word moves with the reflow.
-    if (!popup) { pinnedTok = el; if (leveledRows.length || !b || window.scrollY > 0) pinAcrossReflow(el); }
+    const opening = !popup;
+    if (opening) { pinnedTok = el; if (leveledRows.length || !b || window.scrollY > 0 || sheetScreen()) pinAcrossReflow(el, sheetScreen()); }
     if (b) { popupPlace = wordPlace(el); rove(el); }
     popup = { token, anchor: { x: rect.left, y: rect.bottom } };
+    if (links?.lit) tick().then(placeEdge);
+    if (!opening && (sheetScreen() || links?.lit)) tick().then(() => { if (popup) showTapped(el); });
   }
 
   function closePopup() {
@@ -2046,6 +2410,7 @@
     const word = b ? document.querySelector<HTMLElement>('.reader-body .tok.active') : null;
     popup = null;
     pinnedTok = null;
+    if (links) releaseLight();
     // Escape returns focus to the word the panel was showing (R-A4), after
     // the panel has handed focus back to where it opened.
     if (word) tick().then(() => word.focus({ preventScroll: true }));
@@ -2066,14 +2431,22 @@
   // English has none at the chapter's first word. A later tick for the same
   // line of the same column is dropped: the column has one line of that
   // number. A joined chapter's next column keeps its own.
-  function openFlow(flow: FlowPart[], column: string, block: Block): FlowPart[] {
+  function openFlow(flow: FlowPart[], column: string, block: Block, primary: boolean): FlowPart[] {
     const o = chapterOpen(column, block);
     if (!o) return flow;
+    // A translator who opens the chapter a column later (an anchors file's
+    // `cut: true` on his first word) has this line's English before the heading.
+    if (primary && block.sources?.[0].seg.chapterStarts?.some(c => c.chapter === block.chapter && c.later)) return flow;
     const isTick = (p: FlowPart) => p.text === null && p.n !== null && !p.para;
     const firstText = flow.findIndex(p => p.text !== null && p.text !== '\n');
     const lead = firstText === -1 ? flow.length : firstText;
     const at = flow.findIndex((p, i) => i < lead && isTick(p) && p.n === o.n);
     const mark = { open: o.label, openRef: o.ref, real: true };
+    // Moved lines can open the chapter before its first line (Poetics 1452b30
+    // before 28): the reference stays with that line's own words.
+    if (primary && block.sources?.[0].seg.english?.moved?.some(r => r.before === o.n)) {
+      return flow.map(p => isTick(p) && p.n === o.n && (!p.sourceColumn || p.sourceColumn === column) ? { ...p, ...mark } : p);
+    }
     if (at !== -1) return flow.map((p, i) => i === at ? { ...p, ...mark } : p);
     const dup = flow.findIndex((p, i) => i >= lead && isTick(p) && p.n === o.n && (!p.sourceColumn || p.sourceColumn === column));
     const rest = flow.filter((_, i) => i !== dup);
@@ -2239,7 +2612,7 @@
                   </tbody></table>
                 {:else}
                   {@const opening = li === 0 ? chapterOpen(seg.column, block) : null}
-                  {@const num = opening?.label ?? lineLabel(seg.column, item.line, bi === 0 && li === 0)}
+                  {@const num = opening?.label ?? lineLabel(seg.column, item.line, bi === 0 && li === 0, seg.greek[seg.greek.length - 1])}
                   <!-- No whitespace between the parts below: with Running Greek the
                        lines are inline, and a space between the margin number, the
                        chit and the text would let a line break land between them,
@@ -2304,7 +2677,7 @@
   {/snippet}
 
   {#snippet transFlow(block: Block, transId: string, column: string)}
-    {@const flow = openFlow(transId === engSlot?.id ? block.flow : (block.oflows[transId] ?? []), column, block)}
+    {@const flow = openFlow(transId === engSlot?.id ? block.flow : (block.oflows[transId] ?? []), column, block, transId === engSlot?.id)}
     {#if flow.length}
       <!-- B heads the chapter with the title instead (chapterTitleB). -->
       {@const chTitle = b ? '' : importChapterTitle(transId, block.chapter)}
@@ -2339,7 +2712,7 @@
               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
             {:else if part.text !== null}
               <span class="bk-seg"
-                >{#if part.tick}{@render bekkerNum(part.tick, transId, column)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html renderThird(part.text, transId, engMarks)}</span>
+                >{#if part.tick}{@render bekkerNum(part.tick, transId, column)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html linkHtml(renderThird(part.text, transId, engMarks), transId, linksOn)}</span>
             {:else if part.para}
               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
             {:else}
@@ -2361,7 +2734,7 @@
               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
             {:else if part.text !== null}
               <span class="bk-seg"
-                >{#if part.tick}{@render bekkerNum(part.tick, transId, column)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html highlightEng(part.text, engMarks)}</span>
+                >{#if part.tick}{@render bekkerNum(part.tick, transId, column)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html linkHtml(highlightEng(part.text, engMarks), transId, linksOn)}</span>
             {:else if part.para}
               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
             {:else}
@@ -2389,6 +2762,7 @@
     data-gfont={b ? gfont : undefined}
     data-efont={b ? efont : undefined}
     on:keydown={onTextKey}
+    use:linkPointer={linksOn}
     class:busse={busse}
     class:chapter-section={chapterSection}
     class:word-open={!!popup}
@@ -2472,11 +2846,15 @@
         >ℹ︎ Bekker numbers</button>
         {#if bekkerInfoOpen}
           <div class="bekker-info-pop" role="note" transition:fade={{ duration: 120 }}>
-            Greek line numbers are exact. The translations carry no Bekker
-            numbers of their own, so those beside the English are aligned to
-            the Greek: <span class="bk-fixed">upright</span> = fixed (anchored
-            to this point in the text), <span class="bk-approx">italic grey</span>
-            = approximate (interpolated estimate).
+            Greek line numbers are exact. The numbers beside the English were
+            placed by AI models, according to scholarly rules developed from
+            human review of multiple translations against the Greek.
+            <span class="bk-fixed">Upright</span> numbers stand next to the
+            words that translate the start of the Greek line; if a translation
+            has a different word order, they may be off by a few words. A
+            <span class="bk-approx">grey italic</span> number is an estimate.
+            When citing a line of English, we still recommend checking it
+            against the Greek.
           </div>
         {/if}
       </div>
@@ -2592,7 +2970,7 @@
 {#snippet transList()}
   <ul class="b-pick">
     {#each translations as t (t.id)}
-      <li><button type="button" aria-pressed={primaryId === t.id} on:click={() => pickPrimary(t.id)}><span>{whoOf(t.name)}</span>{#if pubOf(t.name)}<small>{pubOf(t.name)}</small>{/if}</button></li>
+      <li><button type="button" aria-pressed={primaryId === t.id} on:click={() => pickPrimary(t.id)}><span>{whoOf(t.name)}</span>{#if pubOf(t.name)}<small>{pubOf(t.name)}</small>{/if}{#if b && t.wordLinks?.includes(bookNum)}<small class="wl-n">{LINKS_LONG} (experimental)</small>{/if}</button></li>
     {/each}
   </ul>
   {#if canCompare}
@@ -2610,7 +2988,7 @@
   {/if}
   {#if showLevelNotice}
     <div class="b-new" style="top:{noticeAt.top}px;right:{noticeAt.right}px;--b-new-arrow:{noticeAt.arrow}px">
-      <button type="button" class="b-new-go" on:click={openSettings}>New in Aa: Level columns</button>
+      <button type="button" class="b-new-go" on:click={openSettings}>{noticeText}</button>
       <button type="button" class="b-new-x" aria-label="Dismiss" on:click={closeLevelNotice}>✕</button>
     </div>
   {/if}
@@ -2621,6 +2999,20 @@
           <button type="button" aria-pressed={view === v} on:click={() => setView(v as View)}>{v[0].toUpperCase() + v.slice(1)}</button>
         {/each}
       </div>
+      {#if linksOffered}
+        <div class="wl-set">
+          <label class="b-chk"><input type="checkbox" bind:checked={linksEnabled} on:change={saveLinks} /><span>{LINKS_SHORT}</span></label>
+          {#if linksEnabled}
+            <dl class="wl-key">
+              <div><dt data-wl="lit">art</dt><dd>Literal: the Greek word’s own meaning</dd></div>
+              <div><dt data-wl="loose">or applied science</dt><dd>Loose: the translator’s phrasing</dd></div>
+              <div><dt data-wl="sup">the activity</dt><dd>Supplied: added in English</dd></div>
+            </dl>
+            {#if linksFailed}<p class="wl-fail" role="status">The links could not be loaded. Turn this off and on to try again.</p>{/if}
+            <a class="wl-more" href={linksAbout}>About {LINKS_LONG}</a>
+          {/if}
+        </div>
+      {/if}
       <p class="b-mk">Greek font</p>
       <div class="b-seg wide b-gf" role="group" aria-label="Greek font">
         {#each GFONTS as [id, label, fam] (id)}
@@ -2844,7 +3236,17 @@
   />
 {/if}
 
-<svelte:window on:pointerdown={onDocPointerDown} />
+<svelte:window on:pointerdown={onDocPointerDown} on:pointermove={onLinksMove} on:pointerup={onLinksUp} on:pointercancel={() => { pressed = null; }} on:keydown={onLinksKey} on:scroll|passive={onLinksScroll} on:resize={onLinksScroll} on:beforeprint={() => releaseLight(true)} />
+
+{#if linksOn}
+  <p class="sr-only" aria-live="polite">{spoken}</p>
+  {#if edge}
+    <button type="button" class="wl-edge" style="left:{edge.left}px;{edge.up ? 'top' : 'bottom'}:{edge.at}px"
+      aria-label="{edge.up ? 'Up' : 'Down'} to {edge.text}" on:click={followEdge}
+      on:pointerenter={() => clearTimeout(hoverTimer)} on:pointerleave={onEdgeLeave}>{edge.up ? '↑' : '↓'} {edge.text}</button>
+  {/if}
+  {#if alone}<p class="wl-alone" aria-hidden="true" style="left:{alone.left}px;bottom:{alone.at}px">{alone.text}</p>{/if}
+{/if}
 
 {#if footnote}
   <FootnotePopup

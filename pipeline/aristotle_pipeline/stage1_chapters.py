@@ -135,6 +135,13 @@ def _step_back_match(joined: str, spine_words: list[str], ow: list[str],
                     # there. Keep the historical position either way, but
                     # never label an inference as word-exact.
                     anchor = w >= start and spine_words[w - start:w] == ow[:start]
+                    if not anchor and start:
+                        # A word more or less in the TEI ("Διὰ τί δέ, ἐὰν", Prob
+                        # I.11, for our "Διὰ τί, ἐὰν") puts that place a word out:
+                        # the chapter opens where its first word stands.
+                        near = [j for j in range(max(first, widx - 2), w)
+                                if spine_words[j] == ow[0]]
+                        widx = min(near, key=lambda j: abs(j - widx), default=widx)
                     return widx, p, anchor
                 # Stepping back from this occurrence lands above the previous
                 # chapter; the window's next occurrence may be this chapter's.
@@ -325,13 +332,35 @@ def extract_chapters_explicit(spine: dict, chapter_list: list[dict]) -> list[dic
     return chapters
 
 
+def _set_starts(chapters: list[dict], owner: list[tuple], starts: list[dict]) -> None:
+    """Move each named chapter to the first word of its line. A chapter or line
+    that is not there, a start that changes nothing, or one that leaves the
+    chapters out of order, raises."""
+    place = {}
+    for i, (col, line, word) in enumerate(owner):
+        place.setdefault((col, str(line), word), i)
+    by = {(c["book"], str(c["chapter"])): c for c in chapters}
+    for s in starts:
+        c = by.get((int(s.get("book", 1)), str(s["n"])))
+        m = re.fullmatch(r"(\d{1,4}[ab])(\d{1,3})", str(s["bekker"]))
+        if c is None or not m or (*m.groups(), 0) not in place:
+            raise ValueError(f"chapters: starts: no such chapter or line: {s}")
+        if (c["column"], c["line"], c["wordIndex"]) == (*m.groups(), 0):
+            raise ValueError(f"chapters: starts: the chapter opens there already: {s}")
+        c.update(column=m[1], line=m[2], wordIndex=0, wordAnchor=True)
+    at = [place[c["column"], c["line"], c["wordIndex"]] for c in chapters]
+    if at != sorted(set(at)):
+        raise ValueError(f"chapters: starts: out of order: {starts}")
+
+
 def extract_chapters_grc(spine: dict, grc_rel: str,
                          chapter_subtype: str = "chapter",
                          book_subtype: str = "book",
                          chapter_marker: str = "div",
                          top_book: str | None = None,
                          extra: list[dict] | None = None,
-                         skip: list | None = None) -> list[dict]:
+                         skip: list | None = None,
+                         starts: list[dict] | None = None) -> list[dict]:
     """List of {book, chapter, column, line, bookstart} aligned onto the spine.
     `chapter_marker` selects how chapters are read from the grc TEI: "div"
     (<div subtype=chapter_subtype>, default) or "milestone"
@@ -344,7 +373,12 @@ def extract_chapters_grc(spine: dict, grc_rel: str,
     the translation doesn't treat as its own chapter — e.g. Mechanica, where
     First1KGreek splits problem 8's answer into a spurious second div (n=8) and
     numbers problem 27's div (n=27) with an opening that won't text-align, so it
-    is skipped and re-pinned via `extra` at its authoritative Bekker start."""
+    is skipped and re-pinned via `extra` at its authoritative Bekker start.
+    `starts` ([{book, n, bekker}]) names the line a chapter opens, from its first
+    word, where the TEI's opening is misprinted or lacks its first words.
+    An `extra` entry for a chapter the TEI has takes the place of the TEI's, and
+    may name the `word` of the line it opens on, as an explicit chapter may
+    (Ethics VI.2 opens at the seventh word of 1139a17)."""
     grc_path = SOURCES_DIR / grc_rel
     joined, owner, wstart, book_start = _spine_words(spine)
     spine_words = joined.split()
@@ -452,6 +486,9 @@ def extract_chapters_grc(spine: dict, grc_rel: str,
         chapters.append(chapter)
         prev_widx = widx
 
+    if starts:
+        _set_starts(chapters, owner, starts)
+
     if extra:
         from .refs import line_key
         cols = {s["column"] for s in spine["segments"]}
@@ -464,10 +501,18 @@ def extract_chapters_grc(spine: dict, grc_rel: str,
             column, line = m.group(1), m.group(2)
             if column not in cols:
                 print(f"  chapters: extra column {column} absent from spine")
-            chapters.append({
-                "book": int(e.get("book", 1)), "chapter": str(e["n"]),
-                "column": column, "line": line, "wordIndex": 0, "bookstart": False,
-            })
+            book, chap = int(e.get("book", 1)), str(e["n"])
+            entry = {"book": book, "chapter": chap,
+                     "column": column, "line": line, "wordIndex": 0, "bookstart": False}
+            if "word" in e:
+                word = e["word"]
+                if type(word) is not int or not any(
+                        o[0] == column and str(o[1]) == line and o[2] == word for o in owner):
+                    raise ValueError(f"chapters: extra {ref}: no word {word!r} in that line")
+                entry.update(wordIndex=word, wordAnchor=True)
+            chapters = [c for c in chapters
+                        if (c["book"], c["chapter"]) != (book, chap)]
+            chapters.append(entry)
         chapters.sort(key=lambda c: (c["book"], line_key(c["column"], int(c["line"])),
                                      c["wordIndex"]))
         for c in chapters:

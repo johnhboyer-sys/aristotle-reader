@@ -14,18 +14,6 @@
  {
   "work": "EN",
   "book": 7,
-  "column": "1148a",
-  "find": "\"in regard to suchand 10-such,\" e.g.,",
-  "replace": "\"in regard to such-and-such,\" 10 e.g.,",
-  "source": "no free scan (archive.org nicomacheanethic00aris is a lending copy; OCR text not downloadable): judged by sense against Martin Ostwald, Nicomachean Ethics (Bobbs-Merrill, 1962), EN 1148a5",
-  "dir": "ostwald",
-  "kind": "hyphen or spacing",
-  "confidence": "sense-only",
-  "note": "the hyphen after 'such' was lost and the margin line number 10 landed inside the word, so the site shows 'suchand 10-such' (the parser only drops a line number that stands alone); the replace keeps the 10 as its own token so the gutter tick survives (detector candidate 'suchand')"
- },
- {
-  "work": "EN",
-  "book": 7,
   "column": "1147b",
   "find": "*νικῶν* on the authority of K^b.",
   "replace": "*νικῶν* on the authority of Kb.",

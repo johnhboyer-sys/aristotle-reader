@@ -34,6 +34,15 @@ chapters:
   grc_tei: "tlg0086.tlg035.perseus-grc2.xml"
   chapter_marker: milestone
   chapter_subtype: section
+  # Openings the division file misprints, or prints without their first words;
+  # each checked on the page scans of Bekker's Berlin edition (1831).
+  starts:
+    - { book: 5, n: 11, bekker: "1313a18" }
+    - { book: 6, n: 5, bekker: "1319b33" }
+    - { book: 8, n: 7, bekker: "1341b19" }
+  extra:
+    # Openings moved on 2026-12-24 to where the translators and the Berlin edition have them: docs/english-sweep/chapter-breaks/.
+    - { book: 8, n: 3, bekker: "1337b23", word: 2 }   # ἔστι δὲ τέτταρα σχεδὸν ἃ; was 1337b24
 
 # Second (unmarked) translation: Benjamin Jowett from the MIT Internet Classics
 # Archive ("Part <Roman>" chapter markers), aligned via the Rackham primary as

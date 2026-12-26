@@ -1,0 +1,144 @@
+# The audits' files, where each goes, and what its manifest needs. Read by apply.py.
+# `commits` pins each branch; set them to the heads John approves. `wait: true` leaves a file out.
+# `perseus`: the text comes from the Perseus file by its page marks, and `english.primary` is added to the manifest.
+# `leave_out`: also the opening lines of chapters that open elsewhere since 2026-12-24 (docs/english-sweep/chapter-breaks/).
+# `set`: a number placed here instead of in the audit, on these words.
+# `needs_moved_lines`: what the build can place only with claude/ross-moved-lines: true for the whole translation, or the numbers.
+moved_lines_in: true           # true once claude/ross-moved-lines is on main; then run apply.py again
+main: f2b5ca73                 # until then a number left out keeps the entry it has there, if it has one
+text_before: d0f86473          # main before the repairs: the text the phrases were cut from
+
+commits:
+  metaphysics: 1af4efcf
+  physics-caelo: 42093b0b
+  politics: 6040c170
+  wallace-gc-mete: acfcc660
+  ethics: 8ed0a66c
+  rhetoric: 5da3b13f
+  pa-parva: 0bc07855
+  ga-ha: b87a11f7
+  second-translations: 2a18a629
+
+files:
+  - { work: Meta, dir: meta-ross, needs_moved_lines: ['1029b1', '1029b3', '1029b5', '1029b10', '1070a20'], branch: metaphysics, manifest: Meta-public.yaml, slot: primary, path: docs/english-sweep/meta-ross/bekker-audit/anchors-proposed.yaml, by_hand: { 1069b7: "for the contraries do not change." } }
+  - work: Phys
+    dir: phys-hardie
+    needs_moved_lines: ['205a30', '205a35', '227a1', '227a5', '227a7', '243a30', '243a35', '243a40', '243a15', '243a20', '244b1', '242a35', '242b35', '226b35', '244b5']
+    branch: physics-caelo
+    manifest: Phys.yaml
+    slot: primary
+    path: docs/english-sweep/bekker-audit-phys-cael/Phys/anchors-proposed.yaml
+    # Phys/moves.json of the audit
+    moved_lines:
+      - { column: "205a", by_number: true }
+      - { column: "227a", from: 7, to: 9, into: "226b", before: 32 }
+      - { column: "243a", from: 30, to: 40, before: 11 }
+    replace: { 242a35: cut, 242b35: cut }     # these columns open on line 35
+    extra:
+      - { bekker: "205a30", at: "and simple, their proper places too" }
+      - { bekker: "205a35", at: "nor is the body larger than" }
+      - { bekker: "227a1", at: "there is nothing of the same" }
+      - { bekker: "227a5", at: "for one is not 'in succession'" }
+      - { bekker: "243a30", at: "since the case assumed is theoretically" }
+      - { bekker: "243a35", at: "wherever one thing is moved by" }
+      - { bekker: "243a40", at: "for this is the primary motion." }
+      - { bekker: "243a15", at: "there is nothing in between. The" }
+      - { bekker: "243a20", at: "when the movent does not follow" }
+      - { bekker: "244b1", at: "being in contact with it: it" }
+  - { work: Cael, dir: cael-stocks, set: { 310a15: "the terms in which they state them." }, branch: physics-caelo, manifest: Cael.yaml, slot: primary, path: docs/english-sweep/bekker-audit-phys-cael/Cael/anchors-proposed.yaml }
+  - { work: Top, dir: top-pickard, branch: physics-caelo, manifest: Top.yaml, slot: primary, path: docs/english-sweep/bekker-audit-top-se-poet/Top/anchors-proposed.yaml }
+  - work: SE
+    dir: sr-pickard
+    branch: physics-caelo
+    manifest: SE.yaml
+    slot: primary
+    path: docs/english-sweep/bekker-audit-top-se-poet/SE/anchors-proposed.yaml
+    replace: { 164b20: cut, 175a1: inside }     # the column opens below line 1; `inside`: the chapter opens the column with a later line's words
+  - { work: Poet, dir: poet-fyfe, needs_moved_lines: ['1452b30', '1456a10'], branch: physics-caelo, manifest: Poet.yaml, slot: primary, path: docs/english-sweep/bekker-audit-top-se-poet/Poet/anchors-proposed.yaml }
+  - work: Pol
+    dir: pol-jowett
+    needs_moved_lines: ['1300b25', '1314b40', '1315a1', '1315a2']
+    branch: politics
+    manifest: Pol-public.yaml
+    slot: primary
+    path: docs/english-sweep/pol-bekker-audit/jowett/anchors-proposed.yaml
+    replace: { 1287a1: inside }
+    extra:                       # 1315a1 is printed in 1314b, so its column opens here (ross-moved-lines)
+      - { bekker: "1315a2", at: "and they are less disposed to conspire against him", cut: true, number: false }
+  - { work: Pol, dir: pol-ellis, needs_moved_lines: true, branch: politics, manifest: Pol-public.yaml, slot: secondary, path: docs/english-sweep/pol-bekker-audit/ellis/anchors-proposed.yaml }
+  - { work: DA, dir: da-wallace, needs_moved_lines: true, branch: wallace-gc-mete, manifest: DA.yaml, slot: secondary, path: docs/english-sweep/bekker-audit-wallace-gc-mete/DA/anchors-proposed.yaml }
+  - { work: GC, dir: gc-joachim, set: { 324b25: "We must go on to discuss how it", 332a3: "Let us nevertheless supplement our theory by" }, branch: wallace-gc-mete, manifest: GC.yaml, slot: primary, path: docs/english-sweep/bekker-audit-wallace-gc-mete/GC/anchors-proposed.yaml }
+  - { work: Mete, dir: mete-webster, branch: wallace-gc-mete, manifest: Mete.yaml, slot: primary, path: docs/english-sweep/bekker-audit-wallace-gc-mete/Mete/anchors-proposed.yaml }
+  - { work: EN, dir: ross, needs_moved_lines: true, branch: ethics, manifest: EN.yaml, slot: secondary, path: docs/english-sweep/en-bekker-audit/anchors-ross-proposed.yaml }
+  - { work: EN, dir: ostwald, needs_moved_lines: true, branch: ethics, manifest: EN.yaml, slot: third, path: docs/english-sweep/en-bekker-audit/anchors-ostwald-proposed.yaml }
+  - { work: EN, dir: en-peters, needs_moved_lines: true, branch: ethics, manifest: EN.yaml, slot: overlays.0, path: docs/english-sweep/en-bekker-audit/anchors-peters-proposed.yaml, set: { 1156b35: "as should be the case with friends." } }     # its English was across the old chapter break (en-chapter-breaks)
+  - { work: Rhet, dir: rhet-roberts, needs_moved_lines: true, branch: rhetoric, manifest: Rhet.yaml, slot: secondary, path: docs/english-sweep/rhet/bekker-audit/ross/anchors-proposed.yaml }
+  - { work: Rhet, dir: rhet-freese, needs_moved_lines: true, id: freese, perseus: true, branch: rhetoric, manifest: Rhet.yaml, slot: primary, path: docs/english-sweep/rhet/bekker-audit/english/anchors-proposed.yaml }
+  - { work: EN, dir: en-rackham, needs_moved_lines: true, id: rackham, perseus: true, branch: ethics, manifest: EN.yaml, slot: primary, path: docs/english-sweep/en-bekker-audit/anchors-rackham-proposed.yaml }
+  - { work: EE, dir: ee-solomon, needs_moved_lines: ['1241a1'], branch: pa-parva, manifest: EE-public.yaml, also_manifests: [EE.yaml], slot: primary, path: docs/english-sweep/bekker-audit-ee-mm/proposed/ee-solomon.yaml, leave_out: ['1223b37', '1225a34', '1225b17', '1230a34', '1239b3', '1240b38', '1241a34'] }
+  - { work: MM, dir: mm-stock, branch: pa-parva, manifest: MM.yaml, slot: primary, path: docs/english-sweep/bekker-audit-ee-mm/proposed/mm-stock.yaml }
+  - { work: Sens, dir: sens-beare, branch: pa-parva, manifest: Sens.yaml, slot: primary, path: docs/english-sweep/bekker-audit-pn-ma-ia-pa/proposed/sens-beare.yaml, by_hand: { 437a19: "enough has been said already." } }
+  - { work: Mem, dir: mem-beare, branch: pa-parva, manifest: Mem.yaml, slot: primary, path: docs/english-sweep/bekker-audit-pn-ma-ia-pa/proposed/mem-beare.yaml }
+  - { work: Somn, dir: somn-beare, branch: pa-parva, manifest: Somn.yaml, slot: primary, path: docs/english-sweep/bekker-audit-pn-ma-ia-pa/proposed/somn-beare.yaml }
+  - { work: Insomn, dir: insomn-beare, branch: pa-parva, manifest: Insomn.yaml, slot: primary, path: docs/english-sweep/bekker-audit-pn-ma-ia-pa/proposed/insomn-beare.yaml }
+  - { work: DivSomn, dir: divsomn-beare, branch: pa-parva, manifest: DivSomn.yaml, slot: primary, path: docs/english-sweep/bekker-audit-pn-ma-ia-pa/proposed/divsomn-beare.yaml }
+  - { work: Long, dir: long-ross, branch: pa-parva, manifest: Long.yaml, slot: primary, path: docs/english-sweep/bekker-audit-pn-ma-ia-pa/proposed/long-ross.yaml }
+  - { work: Juv, dir: juv-ross, branch: pa-parva, manifest: Juv.yaml, slot: primary, path: docs/english-sweep/bekker-audit-pn-ma-ia-pa/proposed/juv-ross.yaml }
+  - { work: MA, dir: ma-farquharson, branch: pa-parva, manifest: MA.yaml, slot: primary, path: docs/english-sweep/bekker-audit-pn-ma-ia-pa/proposed/ma-farquharson.yaml, replace: { 698a1: inside } }
+  - { work: IA, dir: ia-farquharson, branch: pa-parva, manifest: IA.yaml, slot: primary, path: docs/english-sweep/bekker-audit-pn-ma-ia-pa/proposed/ia-farquharson.yaml }
+  - work: PA
+    dir: pa-ogle
+    needs_moved_lines: ['673b1', '673b4', '673b5']
+    branch: pa-parva
+    manifest: PA.yaml
+    slot: primary
+    path: docs/english-sweep/bekker-audit-pn-ma-ia-pa/proposed/pa-ogle.yaml
+    leave_out: ['673b4', '664a12', '673a32']
+  - work: GA
+    dir: ga-platt
+    needs_moved_lines: ['716a1', '755b1', '755b2']
+    branch: ga-ha
+    manifest: GA.yaml
+    slot: primary
+    path: docs/english-sweep/bekker-audit-ga-ha/GA/anchors-proposed.yaml
+    leave_out: ['755b2', '717a11', '745b21', '755a6', '755a36']
+  - work: HA
+    dir: ha-thompson
+    set: { 564b14: "It has been previously stated that fishes are not all" }     # its English was across the old chapter break (chapter-breaks)
+    needs_moved_lines: ['511b1']
+    branch: ga-ha
+    manifest: HA.yaml
+    slot: primary
+    path: docs/english-sweep/bekker-audit-ga-ha/HA/anchors-proposed.yaml
+    by_hand: { 546b15: "as copulate.", 620b10: "In marine creatures, also, one" }     # the first of the two copies was cut; the sentence starts the same
+    leave_out: ['511b2', '592a28', '605b6']     # with this pipeline the 511b1 entry breaks the column by itself
+  - { work: Prob, dir: prob-forster, needs_moved_lines: ['861a1', '880b15', '887b30', '889b10', '889b20', '906a30', '907b35', '931a35', '947b25', '953a10'], branch: ga-ha, manifest: Prob.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Prob/anchors-proposed.yaml }
+  - { work: APr, dir: apr-jenkinson, branch: wallace-gc-mete, manifest: APr.yaml, slot: primary, path: docs/english-sweep/bekker-audit-organon/APr/anchors-proposed.yaml }
+  - { work: APo, dir: apo-mure, branch: wallace-gc-mete, manifest: APo.yaml, slot: primary, path: docs/english-sweep/bekker-audit-organon/APo/anchors-proposed.yaml }
+  - { work: Int, dir: int-edghill, branch: wallace-gc-mete, manifest: Int-public.yaml, also_manifests: [Int.yaml], slot: primary, path: docs/english-sweep/bekker-audit-organon/Int/anchors-proposed.yaml }
+  - { work: Cat, dir: cat-edghill, branch: wallace-gc-mete, manifest: Cat-public.yaml, also_manifests: [Cat.yaml], slot: primary, path: docs/english-sweep/bekker-audit-organon/Cat/anchors-proposed.yaml }
+  - { work: RhetAl, dir: rhetal-forster, branch: ga-ha, manifest: RhetAl.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/RhetAl/anchors-proposed.yaml }
+  - { work: Oec, dir: oec-forster, branch: ga-ha, manifest: Oec.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Oec/anchors-proposed.yaml }
+  - { work: Mech, dir: mech-forster, branch: ga-ha, manifest: Mech.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Mech/anchors-proposed.yaml }
+  - { work: Phgn, dir: phgn-loveday-forster, branch: ga-ha, manifest: Phgn.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Phgn/anchors-proposed.yaml }
+  - { work: Mirab, dir: mirab-dowdall, needs_moved_lines: ['833a1'], branch: ga-ha, manifest: Mirab.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Mirab/anchors-proposed.yaml }
+  - { work: Plant, dir: plant-forster, needs_moved_lines: ['827a10'], branch: ga-ha, manifest: Plant.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Plant/anchors-proposed.yaml, moved_lines: [ { column: "827a", from: 10, to: 11, before: 3 } ] }
+  - { work: VV, dir: dvv-solomon, branch: ga-ha, manifest: VV.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/VV/anchors-proposed.yaml }
+  - { work: MXG, dir: mxg-loveday-forster, branch: ga-ha, manifest: MXG.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/MXG/anchors-proposed.yaml }
+  - { work: Col, dir: col-loveday-forster, branch: ga-ha, manifest: Col.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Col/anchors-proposed.yaml }
+  - { work: Aud, dir: aud-loveday-forster, branch: ga-ha, manifest: Aud.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Aud/anchors-proposed.yaml }
+  - { work: Lin, dir: lin-joachim, branch: ga-ha, manifest: Lin.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Lin/anchors-proposed.yaml }
+  - { work: Spir, dir: spir-dobson, branch: ga-ha, manifest: Spir.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Spir/anchors-proposed.yaml }
+  - { work: Vent, dir: vent-forster, branch: ga-ha, manifest: Vent.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Vent/anchors-proposed.yaml }
+  # the second translations
+  - { work: Cat, dir: cat-owen, needs_moved_lines: true, branch: second-translations, manifest: Cat-public.yaml, also_manifests: [Cat.yaml], slot: overlays.0, path: docs/english-sweep/bekker-audit-second/Cat-owen/anchors-proposed.yaml }
+  - { work: Cat, dir: cat-taylor, branch: second-translations, manifest: Cat-public.yaml, also_manifests: [Cat.yaml], slot: secondary, path: docs/english-sweep/bekker-audit-second/Cat-taylor/anchors-proposed.yaml, wait: true }     # John placed these by hand: left as they are
+  - { work: Int, dir: int-owen, needs_moved_lines: true, branch: second-translations, manifest: Int-public.yaml, also_manifests: [Int.yaml], slot: overlays.0, path: docs/english-sweep/bekker-audit-second/Int-owen/anchors-proposed.yaml }
+  - { work: Int, dir: int-taylor, needs_moved_lines: true, branch: second-translations, manifest: Int-public.yaml, also_manifests: [Int.yaml], slot: secondary, path: docs/english-sweep/bekker-audit-second/Int-taylor/anchors-proposed.yaml }
+  - { work: APr, dir: apr-owen, runs_back: ['68a10'], needs_moved_lines: true, branch: second-translations, manifest: APr.yaml, slot: secondary, path: docs/english-sweep/bekker-audit-second/APr-owen/anchors-proposed.yaml }
+  - { work: APo, dir: apo-owen, needs_moved_lines: true, branch: second-translations, manifest: APo.yaml, slot: third, path: docs/english-sweep/bekker-audit-second/APo-owen/anchors-proposed.yaml }
+  - { work: APo, dir: apo-bouchier, needs_moved_lines: true, branch: second-translations, manifest: APo.yaml, slot: secondary, path: docs/english-sweep/bekker-audit-second/APo-bouchier/anchors-proposed.yaml }
+  - { work: Top, dir: top-owen, needs_moved_lines: true, branch: second-translations, manifest: Top.yaml, slot: secondary, path: docs/english-sweep/bekker-audit-second/Top-owen/anchors-proposed.yaml }
+  - { work: SE, dir: se-owen, needs_moved_lines: true, branch: second-translations, manifest: SE.yaml, slot: secondary, path: docs/english-sweep/bekker-audit-second/SE-owen/anchors-proposed.yaml }
+  - { work: Poet, dir: poet-butcher, needs_moved_lines: true, branch: second-translations, manifest: Poet.yaml, slot: secondary, path: docs/english-sweep/bekker-audit-second/Poet-butcher/anchors-proposed.yaml }
+  - { work: DM, dir: dm-forster, branch: second-translations, manifest: DM.yaml, slot: primary, path: docs/english-sweep/bekker-audit-second/DM-forster/anchors-proposed.yaml }
