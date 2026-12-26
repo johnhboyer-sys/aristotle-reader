@@ -1,7 +1,8 @@
 // The posts on /updates/ (../data/updates.json, newest first). A body is plain
-// text: a line starting with "- " is a bullet, *stars* are italics,
-// [words](/path) is a link, and a line ![caption](/updates/name.png) is a
-// picture in public/updates. Everything else is printed as typed.
+// text: a line starting with "- " is a bullet, *stars* are italics, **two** are
+// bold, and a line that is all bold is a small heading. [words](/path) is a
+// link, and a line ![caption](/updates/name.png) is a picture in
+// public/updates. Everything else is printed as typed.
 import posts from '../data/updates.json';
 
 export interface Update { date: string; title: string; body: string }
@@ -14,11 +15,13 @@ export function inlineHtml(text: string, base = ''): string {
   return esc(text)
     .replace(/\[([^\]]+)\]\((\/[^)\s]*|https:\/\/[^)\s]+)\)/g, (_m, words, url) =>
       `<a href="${url.startsWith('/') ? base + url : url}">${words}</a>`)
+    .replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>')
     .replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
 }
 
 export const plainTitle = (title: string) => title.replace(/\*/g, '');
 
+const HEADING = /^\*\*([^*]+)\*\*$/;
 const PICTURE = /^!\[(.*)\]\((\/updates\/[\w-]+\.png)\)$/;
 export const pictures = (body: string) => body.split('\n').flatMap(l => l.trim().match(PICTURE)?.[2] ?? []);
 
@@ -32,9 +35,11 @@ export function bodyHtml(body: string, base = '', size?: (path: string) => [numb
     const picture = line.match(PICTURE);
     if (picture) {
       const src = base + picture[2], wh = size?.(picture[2]);
-      html += `<figure><a href="${src}" aria-label="Open the picture full size"><img src="${src}" alt="Screenshot of a review card"${wh ? ` width="${wh[0]}" height="${wh[1]}"` : ''} /></a><figcaption>${inlineHtml(picture[1], base)}</figcaption></figure>`;
+      html += `<figure><a href="${src}" aria-label="Open the picture full size"><img src="${src}" alt="Screenshot; the caption below describes it"${wh ? ` width="${wh[0]}" height="${wh[1]}"` : ''} /></a><figcaption>${inlineHtml(picture[1], base)}</figcaption></figure>`;
       continue;
     }
+    const heading = line.match(HEADING);
+    if (heading) { html += `<h3>${inlineHtml(heading[1], base)}</h3>`; continue; }
     if (bullet) {
       if (!list) { html += '<ul>'; list = true; }
       html += `<li>${inlineHtml(line.slice(2), base)}</li>`;
