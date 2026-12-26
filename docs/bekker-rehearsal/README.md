@@ -4,12 +4,12 @@
 
 **This is the full version:** all 59 translations, with `claude/ross-moved-lines` (e4124e05) in, and with 76 chapter breaks put right first, as John asked on 24 December: `docs/english-sweep/chapter-breaks/APPLIED.md`.
 
-**What the branch puts on the site:** 34,028 numbers in 59 translations. 22,379 move, 17,286 of them by more than two words; 159 are new. 156 of them wait for John and stay at today's place, but for six.
+**What the branch puts on the site:** 34,028 numbers in 59 translations. 22,378 move, 17,285 of them by more than two words; 159 are new. 156 of them wait for John and stay at today's place, but for six.
 
 | | |
 |---|---|
 | Placed by John's ruling on R4, provisional | 244 |
-| Placed by John himself, line by line, on 24 December | 48 |
+| Placed by John himself, line by line, on 24 December (48) and 26 December (1) | 49 |
 | Settled by the first steps on R5, provisional | 54 |
 | Still waiting on R4; on R5 | 12; 113 |
 
@@ -26,7 +26,8 @@
 | R5 | 113 | at today's place; 3 can't |
 | Open, from the audit's `LIST.md` (34, with 3 in Taylor's Categories) | 31 | at today's place; 3 can't |
 
-- **John's own places** are in `johns-places.yaml`, and outrank every rule: 46 lines he tapped, and two chapter openings. 22 stood there already; 26 moved. Of them 32 were on this list and are off it.
+- **John's own places** are in `johns-places.yaml`, and outrank every rule: 46 lines he tapped, two chapter openings, and one from his page of twenty places (below). Of the first 48, 22 stood there already and 26 moved. Of them 32 were on this list and are off it.
+- **Twenty new places outside the Ethics,** one from each of twenty works, on a page he answered on 25-26 December: nineteen "New is right", one "Now was better". That one is De caelo 295b15 in Stocks: it stays at "to move in contrary directions" (εἰς τὸ ἐναντίον ποιεῖσθαι τὴν κίνησιν), where the site has it. R7 had moved it eleven words on, to "so it must needs remain still".
 - **Where a Meteorology chapter opens with words that aren't in its first Greek line,** the number goes on the chapter's first word (John). That moved 354b1 and 388a10. Every other chapter of the work had its number there already.
 - **R4 is settled for now.** John ruled on it on 2026-12-24, with the words "Basically yes" and "Best we have so far that is". 254 numbers went in by it, marked "R4, provisional"; the wording, the measure and the close calls are in `r4/README.md`. Ten of them are among his own places now. The 12 couldn't be settled.
 - **R5 is partly settled, provisionally.** John, the same day: "I don't know on this. It depends doesn't it"; that evening he let the managing session go ahead from his taps. Where the English divides cleanly the number is at the break, and where it is wholly reordered at the percentage: 25 moved, 29 stood there already. The step for the rest failed its test and isn't applied, so 113 wait: `r5/README.md`.
