@@ -200,7 +200,7 @@
   const TRANS_KEY = `reader-trans-${work}`;
   const CITE_KEY  = 'reader-cite-copy';
   const LEVEL_KEY = 'reader-level';
-  // The "ℹ︎ Bekker numbers" popover (upright = fixed, italic = estimate).
+  // The "ℹ︎ Bekker numbers" popover (upright = placed, italic = estimate).
   let bekkerInfoOpen = false;
   let citeCopy = true;
   function saveCiteCopy() { try { localStorage.setItem(CITE_KEY, String(citeCopy)); } catch {} }
@@ -2832,11 +2832,15 @@
         >ℹ︎ Bekker numbers</button>
         {#if bekkerInfoOpen}
           <div class="bekker-info-pop" role="note" transition:fade={{ duration: 120 }}>
-            Greek line numbers are exact. The translations carry no Bekker
-            numbers of their own, so those beside the English are aligned to
-            the Greek: <span class="bk-fixed">upright</span> = fixed (anchored
-            to this point in the text), <span class="bk-approx">italic grey</span>
-            = approximate (interpolated estimate).
+            Greek line numbers are exact. The numbers beside the English were
+            placed by AI models, according to scholarly rules developed from
+            human review of multiple translations against the Greek.
+            <span class="bk-fixed">Upright</span> numbers stand next to the
+            words that translate the start of the Greek line; if a translation
+            has a different word order, they may be off by a few words. A
+            <span class="bk-approx">grey italic</span> number is an estimate.
+            When citing a line of English, we still recommend checking it
+            against the Greek.
           </div>
         {/if}
       </div>
