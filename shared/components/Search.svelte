@@ -49,6 +49,7 @@
     pairGreekWindow, pairEnglishWindow, PAIR_GREEK_LINES, bekkerEnglish, pairContext, pairUnits, sectionEnglish, unitAtEnglish, unitAtGreek, unitEnglish, unitPieces,
     type PairIndex, type PairUnit,
   } from '../lib/paired-hit';
+  import { levelEnglish, levelPairs, levelPlaces, type LevelPlaces } from '../lib/level-window';
   import { AUTHENTIC_IDS, HAS_SPEAKERS } from '../lib/works';
   import { isChapterSection } from '../lib/data';
   import { loadEngChapters, loadOffsets, offsetRef, type EngChapters, type Offsets } from '../lib/search';
@@ -58,6 +59,8 @@
   import { countRows as tableRows, type RowBook as TableBook, type RowTable } from '../lib/row-table';
   import {
     fetchBook,
+    fetchLevel,
+    type LevelData,
     fetchChapters,
     loadRowTable,
     fetchSections,
@@ -2866,6 +2869,9 @@
     const segMap = new Map<string, Segment>();             // key: work:segId
     const books = new Map<string, BookData>();             // key: work:book
     const lookups = new Map<string, ReturnType<typeof chapterLookup>>(); // key: work:book
+    const levels = new Map<string, LevelData | null>();    // key: work:book
+    // Only where a passage of English is cut to stand beside Greek: not for whole sections, nor the CSV.
+    const levelled = new Set(context === 's' || perHit ? [] : results.filter(r => r.grkMatch).map(r => `${r.work}:${r.meta.book}`));
     await pool(wbPairs, 8, async pair => {
       const [w, bStr] = pair.split(':');
       const b = Number(bStr);
@@ -2874,8 +2880,12 @@
       // so the page shows the partial-results notice instead of crashing.
       const chapters = chaptersByWork.get(w)?.[String(b)];
       if (!chapters) { failed.push(pair); return; }
+      // The level-column pairs place the English beside a Greek hit. They come with the book, and a book
+      // without them (null) goes by its Bekker numbers.
+      const level = levelled.has(pair) ? fetchLevel(w, b).catch(() => null) : null;
       try {
         const data = await fetchBook(w, b);
+        levels.set(pair, await level);
         for (const s of data.segments) segMap.set(`${w}:${s.id}`, s);
         books.set(pair, data);
         lookups.set(pair, chapterLookup(data, chapters));
@@ -2897,6 +2907,15 @@
       let ix = pairIx.get(pair);
       if (!ix) { ix = pairUnits(books.get(pair)!, translationsOf(work)); pairIx.set(pair, ix); }
       return ix;
+    };
+
+    // Each translation's level pairs, tied to the book's text once (lib/level-window).
+    const placesIx = new Map<string, LevelPlaces | null>();       // work:book:id
+    const placesOf = (pair: string, t: Pick<TranslationRef, 'id' | 'slot'>) => {
+      const key = `${pair}:${t.id}`;
+      let places = placesIx.get(key);
+      if (places === undefined) { places = levelPlaces(books.get(pair)!, t, levelPairs(levels.get(pair), t)); placesIx.set(key, places); }
+      return places;
     };
 
     // A translation's texts for a segment, each with the section its words
@@ -3242,14 +3261,18 @@
         const display = pairContext(ix, seg, inst.unit!, textContext);
         const greekWindow = pairGreekWindow(seg, display, inst.line ?? firstLine(inst.unit!), textContext, undefined, inst.sub);
         const words = greekWindow.greek.reduce((n, l) => n + l.text.split(/\s+/).length, 0);
+        // The hit's own words, first to last: several where hits share the passage.
+        const own = inst.toks?.length ? inst.toks : [inst.at!];
         const pairEnglish: PairEnglish[] = [];
         for (const t of ts) {
+          const places = context === 's' ? null : placesOf(`${work}:${book}`, t);
           const textFor = (near: boolean) => {
             const paired = unitEnglish(ix, display, t.id, near);
             return context === 's' ? plainEnglish(paired) : pairEnglishWindow(seg, t,
               { ...display, english: { ...display.english, [t.id]: paired } }, inst.line ?? firstLine(inst.unit!), words);
           };
-          const text = textFor(false) || (t === ref ? textFor(true) : '');
+          const text = (places && levelEnglish(places, seg, own[0], own.at(-1)!, words))
+            || textFor(false) || (t === ref ? textFor(true) : '');
           if (!text) continue;
           pairEnglish.push({
             translation: t.id, text, label: t.short, title: t.name,

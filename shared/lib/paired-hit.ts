@@ -506,10 +506,16 @@ export function pairEnglishWindow(seg: Segment, t: Ref, unit: PairUnit, line: nu
       if (anchor && inSpan >= 0) { center = inSpan + plainEnglish(piece.text.slice(before.offset, Math.round(offset))).length; break; }
     }
   }
+  return cutEnglish(text, center ?? 0, greekWords);
+}
+
+/** A passage of `text` around the character `centre`, sized to the Greek beside it: 30 to 80 words, and `least`
+ * where the hits it stands beside need more. */
+export function cutEnglish(text: string, centre: number, greekWords: number, least = 0): string {
   const words = [...text.matchAll(/\S+/g)];
   if (!words.length) return '';
-  const count = Math.min(80, Math.max(30, Math.round(greekWords * 1.4)));
-  const found = words.findIndex(w => w.index! + w[0].length > (center ?? 0));
+  const count = Math.min(80, Math.max(30, least, Math.round(greekWords * 1.4)));
+  const found = words.findIndex(w => w.index! + w[0].length > centre);
   const at = found < 0 ? words.length - 1 : found;
   const from = Math.max(0, Math.min(at - Math.floor(count / 2), words.length - count));
   const to = Math.min(words.length, from + count);
