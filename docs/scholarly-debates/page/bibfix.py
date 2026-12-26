@@ -6,6 +6,7 @@ BIBTITLE = {
  'mansion1980': 'Review of Joseph Owens, The Doctrine of Being in the Aristotelian “Metaphysics”, 3rd ed.',
 }
 BIBWHERE = {
+ 'suarez1597': 'Salamanca; read in the Latin text prepared by Michael Renemann, Ruhr-Universität Bochum',
  'scotus1308': 'Quoted in Latin in C. Maurelli, “Giovanni Duns Scoto”, in L’analogia dell’essere (Padova University Press, 2020)', 'averroes1194': 'Read in S. Abram’s Italian translation, in L’analogia dell’essere (Padova University Press, 2020)', 'avicenna1037': 'Read in G. Mandolino’s Italian translation, in L’analogia dell’essere (Padova University Press, 2020)',
  'phelan2010': 'Milwaukee: Marquette University Press', 'donato2018': 'Proceedings of the American Catholic Philosophical Association 77, 289–301', 'hochschild2004': 'Proceedings of the American Catholic Philosophical Association 77, 273–288', 'beere2009': 'Oxford University Press', 'wilson2000': 'University of Toronto Press', 'muskens1943': 'Groningen: Wolters', 'mcinerny1968': 'The Hague: Martinus Nijhoff', 'anderson1967': 'The Hague: Martinus Nijhoff',
  'hochschild2010': 'University of Notre Dame Press', 'lewis2004': 'Philosophy and Phenomenological Research 68, 1–36', 'philippe1969': 'The Thomist 33, 1–74', 'long2011': 'University of Notre Dame Press', 'ward2008': 'Cambridge University Press',

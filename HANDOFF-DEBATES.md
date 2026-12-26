@@ -11,9 +11,9 @@ private artifact: https://claude.ai/artifact/5ErqgSDqujse17y7eePRug. It asks one
 John answered on 26 December 2026: yes, but better, with more sources: "Basically an introductory lit review that catches new readers up to
 speed and scholars unfamiliar with the lit can use as a guide for jumping off." The page was rebuilt that way the same day: the debate in brief, points of
 near agreement, terms, a reading order, seven questions (new: names or being; Scotus's challenge) each opening with "Start with", where the work stands,
-openings for research, and a bibliography of 143 works tagged by question and by whether they are free online.
+openings for research, and a bibliography of 146 works tagged by question and by whether they are free online.
 
-**Next:** wait for John's comments on that version. Known gaps: Suárez, Henry of Ghent, Barth and Przywara; Zingano 2025; Aubenque 1962. Works to
+**Next:** wait for John's comments on that version. Suárez was added the same day (his Latin, disp. 28.3, and two open articles; no second reader). Known gaps: Henry of Ghent, Barth and Przywara; Zingano 2025; Aubenque 1962. Works to
 look for are in `MISSING` in `page/content.py`, `MISSING.md`, and `notes/further-works.md`.
 
 ## The standard for quoting scholarship on the site
@@ -59,7 +59,7 @@ reading stay out of this public repository.
 | `docs/scholarly-debates/READER-BRIEF.md` | The method as given to each reader, with the record format |
 | `.../SECOND-READER-BRIEF.md` | The blind second reading |
 | `.../MISSING.md` | Works not opened, in order of need, with pages |
-| `.../data/works.json` | 196 records (a work read by two readers has two readings; the Stanford entry on analogy is there twice, as `ashworth1999` and `ashworthdettore2025`): catalogue details, what was read, theses and positions in our words, no quotations |
+| `.../data/works.json` | 199 records (a work read by two readers has two readings; the Stanford entry on analogy is there twice, as `ashworth1999` and `ashworthdettore2025`): catalogue details, what was read, theses and positions in our words, no quotations |
 | `.../data/links.csv` | 588 links: who cites whom, for what, and agrees, disagrees, corrects, extends, reports, or mentions |
 | `.../notes/part-a.md` to `part-d.md` | Each reader's notes: disputes, who answers whom, whose sorting, open points, wanted |
 | `.../page/content.py`, `template.html`, `figures.py`, `bibfix.py` | The page's words, look, the two pictures, and bibliography fixes |
