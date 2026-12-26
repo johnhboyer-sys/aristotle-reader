@@ -49,7 +49,7 @@ def quote(q):
     done['quotes'] += 1; USED.append(dict(work=q['w'], excerpt=text, file_page=x['fp'], page=x['page'], text_file=t.name, opened_url=w.get('opened_url'), through=w.get('reported_by')))
     lang = x.get('lang') or 'en'
     if (lang != 'en') != bool(q['tr']): die('translation missing or not needed', q['w'], lang)
-    page = str(x['page']); to = {'grenet1970': 'salis2019', 'hochschild2013': 'ashworth1999', 'owen1960': 'tolkiehn2019'}.get(q['w'], q['w']); used.add(to)   # the text that was read
+    page = str(x['page']); to = {'grenet1970': 'salis2019'}.get(q['w'], q['w']); used.add(to)   # the text that was read
     cite = q['cite'] or f"{label(q['w'])}{', trans. 1953' if q['w'] == 'cajetan1498' else ''}, {'p. ' if page[0].isdigit() else ''}{page}"
     if '(page not shown)' in cite: cite = f"{label(q['w'])} (page not shown in the copy read)"
     if w['access'] == 'reported' and not q['cite']: die('secondhand quotation needs its own citation', q['w'])

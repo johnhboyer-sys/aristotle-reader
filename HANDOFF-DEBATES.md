@@ -1,6 +1,6 @@
 # HANDOFF: scholarly debates (pilot on analogy)
 
-State on 25 December 2026. Branch `claude/scholarly-debates-analogy`. No merge, no deploy, no change to the site's data.
+State on 26 December 2026. Branch `claude/scholarly-debates-analogy`. No merge, no deploy, no change to the site's data.
 
 ## What this is
 
@@ -8,8 +8,9 @@ A trial of a guidebook to scholarly disagreements. One debate: being and other t
 reference to one (pros hen), and analogy, in Aristotle, Aquinas, Cajetan, and modern scholars. The page is a
 private artifact: https://claude.ai/artifact/5ErqgSDqujse17y7eePRug. It asks one question: is this worth developing, yes, yes with changes, or no?
 
-**Next:** wait for that answer. If yes, fill the gaps in `docs/scholarly-debates/MISSING.md` from the PDFs on
-John's computer (see "Picking it up there").
+**Next:** wait for that answer. The main books and articles that were missing have now been read from
+the ReadCube library and are on the page. What is still missing is in `docs/scholarly-debates/MISSING.md`. Also open: whether to widen the
+author lists of questions 2 to 5 as was done for question 1.
 
 ## The standard for quoting scholarship on the site
 
@@ -37,8 +38,7 @@ reading stay out of this public repository.
 - Italicize every transliteration (the builder does it: `italics()` in `tools/build_page.py`).
 - Make the key phrase stand out in each passage, Greek or Latin and English (`MARK` in `page/content.py`).
 - Approaches come in two groups: to pros hen, and to analogy in general (proportion, attribution, metaphor).
-  Yves Simon, "On Order in Analogical Sets", stands for one Thomist approach. It is not opened yet, so the page
-  does not say what it argues.
+  Yves Simon, "On Order in Analogical Sets", stands for one Thomist approach.
 - Open each question with the basic frame. For question 1: is pros hen equivocal but not by chance, between
   equivocal and univocal, or only said in many ways? (`FRAME` in `page/content.py`.)
 - Each position needs a representative list of authors across the whole history, not only recent ones. Question 1
@@ -46,7 +46,7 @@ reading stay out of this public repository.
 - Cite the Metaphysics by Greek book letters (Γ.2, Ν.6). A quotation keeps its own numbering.
 - Describe readings. Don't label a living scholar unless they do so in print or a cited source does.
 - Guides: Shields, *Order in Multiplicity*; Zingano's 2025 book; Joseph Owens's footnotes; Rocca's 2004 book.
-  None of the four could be opened from the cloud.
+  All but Zingano's have been read, in part.
 
 ## What is here
 
@@ -55,8 +55,8 @@ reading stay out of this public repository.
 | `docs/scholarly-debates/READER-BRIEF.md` | The method as given to each reader, with the record format |
 | `.../SECOND-READER-BRIEF.md` | The blind second reading |
 | `.../MISSING.md` | Works not opened, in order of need, with pages |
-| `.../data/works.json` | 125 records (a work read by two readers has two readings; the Stanford entry on analogy is there twice, as `ashworth1999` and `ashworthdettore2025`): catalogue details, what was read, theses and positions in our words, no quotations |
-| `.../data/links.csv` | 248 links: who cites whom, for what, and agrees, disagrees, corrects, extends, reports, or mentions |
+| `.../data/works.json` | 139 records (a work read by two readers has two readings; the Stanford entry on analogy is there twice, as `ashworth1999` and `ashworthdettore2025`): catalogue details, what was read, theses and positions in our words, no quotations |
+| `.../data/links.csv` | 378 links: who cites whom, for what, and agrees, disagrees, corrects, extends, reports, or mentions |
 | `.../notes/part-a.md` to `part-d.md` | Each reader's notes: disputes, who answers whom, whose sorting, open points, wanted |
 | `.../page/content.py`, `template.html`, `figures.py`, `bibfix.py` | The page's words, look, the two pictures, and bibliography fixes |
 | `.../page/page.html`, `excerpts.json` | The built page, and the excerpts on it with their sources |
@@ -89,22 +89,26 @@ Only Claude checked any of this.
 
 ## What we learned
 
-- The two literatures hardly read each other. In the works opened on homonymy, no one names Montagnes, Klubertanz,
-  or Hochschild. In 13 works after 1960 opened on analogy in Aquinas and Cajetan, no one names Owen, Irwin, Shields, or Aubenque.
+- The two literatures hardly read each other. The counts are in `READS` in `page/content.py`; McInerny 1996 is the exception (discusses Owen, cites Aubenque).
 - The hinge of question 4 is God, not the name: does Aristotle ever order substances to God by reference to one?
-- Weakest parts: question 4 without Rocca's and McInerny's chapters on Aristotle; Owen, Irwin, and Shields mostly
-  through critics; Hochschild 2013 through one encyclopedia entry.
+- Weakest parts: Zingano 2025 and Aubenque 1962, not opened; several books read in incomplete copies (`MISSING.md`).
+- Secondhand accounts mislead. Reading the originals changed what the page said of Hamlyn (a critic of focal meaning, not a
+  defender of dependence in being), Dewan (not a defence of Cajetan), Hochschild (does not put proportion before order), Owen (pros hen was not
+  new in Metaphysics Γ, only its use for being), and Shields (keeps only Cajetan's root idea). Treat other secondhand entries with that in mind.
 - Part d (Scotus, Henry of Ghent, the Arabic tradition) was read and recorded but is not on the page.
 - Many open-access sites refuse a cloud client (PhilPapers, Project MUSE, Brill, Wiley, Érudit, Cornell). A person's
   browser opens them. We stopped at each refusal.
 - archive.org has private uploads of Owens's book; they were not used. Vanderbilt's own scan (30081001321615) states no
   rights, so it was left alone too.
 
-## Picking it up there
+## Reading from the ReadCube library
 
-1. Search the drive for the titles in `MISSING.md`, in order.
-2. Give each PDF to a reader with `READER-BRIEF.md`. Keep PDFs and their text outside the repository.
-3. Start with Owens 54–60 and its notes, Rocca 77–92, McInerny 30–48, Irwin 531–532, and Shields 217–270. For each, check what
-   the page now says secondhand, and correct it.
-4. Have a second reader reread what changes the page. Grok or Codex can do this from the laptop, and would be the first
-   check that isn't Claude's.
+The library is on John's Mac, through the connector in the readcube-mcp repo (`src/stdio.mjs`, JSON-RPC on standard input: `search_library`,
+`get_items`, `read_pdf`). A cloud session reaches it with the Mac attached. Every command there asks John for approval, so put
+all the work into one or two commands (search, extract, compress, print). One call for each file meant 28 approvals, which was too many.
+Scans and PDFs with bad fonts were read with macOS text recognition. Keep PDFs and their text outside this repository.
+
+1. Search for the titles in `MISSING.md`, in order.
+2. Give each text to a reader with `READER-BRIEF.md`, then correct what the page says.
+3. The 18 works read on 25 and 26 December had one reader each and no blind second reading, and the page's new sentences have had
+   no fresh checker. Grok or Codex could do this, and would be the first check that isn't Claude's.
