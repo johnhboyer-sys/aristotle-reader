@@ -41,6 +41,8 @@ app/src/data/*
 !app/src/data/translation-bib.json
 # ...and the share cards' record (scripts/make-og-cards.mjs), committed with the cards in public/og.
 !app/src/data/og-cards.json
+# ...and the posts on /updates/ (hand-written).
+!app/src/data/updates.json
 
 # ...but `*.TXT` above matches lowercase `.txt` too, because git on macOS is
 # case-insensitive. Model transcriptions live under sources/*/work/ and must not

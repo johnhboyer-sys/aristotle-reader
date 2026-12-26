@@ -1468,3 +1468,19 @@ body.home { margin: 0; padding: 0; max-width: none; }
   .dir-b.pg-404 .nf-h, .dir-b.pg-404 .nf-p { font-size: 18px; }
   .dir-b.pg-404 .nf-fig figcaption { font-size: 16px; }
 }
+
+/* The home page's line for the newest post, and the posts on /updates/. */
+.dir-b .b-news { margin: 0; padding: 0 72px 10px; font: 500 16px/1.3 var(--sans); }
+.dir-b .b-news a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: underline 2px var(--red-ink); text-underline-offset: 4px; }
+.dir-b .b-news a:hover { color: var(--red-ink); }
+.dir-b.pg-updates .up-post { border-top: 1px solid var(--ink); padding: 16px 0 28px; scroll-margin-top: 16px; }
+.dir-b.pg-updates .b-info .up-date { margin: 0; font: 500 16px/1.3 var(--sans); }
+.dir-b.pg-updates .b-info .up-date a { display: inline-flex; align-items: center; min-height: 44px; color: var(--mid); text-decoration: none; }
+.dir-b.pg-updates .b-info .up-date a:hover { color: var(--red-ink); }
+.dir-b.pg-updates .b-info .b-h2 { border: 0; padding: 0; margin: 2px 0 16px; line-height: 1.08; text-wrap: balance; }
+.dir-b.pg-updates figure { margin: 6px 0 26px; }
+.dir-b.pg-updates .b-info figure a { text-decoration: none; }
+.dir-b.pg-updates figure img { display: block; width: auto; height: auto; max-width: 100%; max-height: 640px; border: 1px solid var(--line); }
+.dir-b.pg-updates .b-info figcaption { margin-top: 8px; font: 400 16px/1.45 var(--sans); color: var(--mid); }
+@media (max-width: 960px) { .dir-b .b-news { padding: 0 18px 4px; } }
+@media (max-width: 700px) { .dir-b.pg-updates .b-info .b-h2 { font-size: 25px; } }

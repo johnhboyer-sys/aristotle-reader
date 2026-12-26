@@ -530,7 +530,7 @@ const gates = {
         }
         // The page about word links is built only while works.ts offers them.
         const offersLinks = /^(?!\s*\/\/).*\bwordLinks: \[\d/m.test(readFileSync(fileURLToPath(new URL('../../shared/lib/works.ts', import.meta.url)), 'utf8'));
-        const remaining = ['/404.html','/about/',...(offersLinks ? ['/word-links/'] : []),'/attribution/','/phrases/','/support/','/desktop/','/advanced/','/EN/glossary/', ...(stage >= 5 ? ['/lemma/'] : [])];
+        const remaining = ['/404.html','/about/','/updates/',...(offersLinks ? ['/word-links/'] : []),'/attribution/','/phrases/','/support/','/desktop/','/advanced/','/EN/glossary/', ...(stage >= 5 ? ['/lemma/'] : [])];
         for (const path of remaining) {
             const p = await open('D1440', 'light', path);
             try {
@@ -1003,7 +1003,7 @@ const gates = {
         for(const path of publicPages){
         const p = await open('D1440','light',path);
         const links = await p.locator('.b-foot a').evaluateAll(els => els.map(a => [a.textContent, new URL(a.href).href]));
-        const expected = [['The Plato Reader', 'https://plato.johnhboyer.com/'], ['The Homer Reader', 'https://homer.johnhboyer.com/'], ['The Greek Drama Reader', 'https://greekdrama.johnhboyer.com/'], ['Grammata', 'https://grammata.pages.dev/'], ['About', BASE + '/about/'], ['Texts & licences', BASE + '/attribution'], ['Picture credits', BASE + '/picture-credits/'], ['Support', BASE + '/support'], ['Desktop app', BASE + '/desktop'], ['Report an error', 'mailto:jhboyer@loyno.edu?subject=Aristotle%20Reader%3A%20Bug%20Report'], ['Play a game', BASE + '/game/']];
+        const expected = [['The Plato Reader', 'https://plato.johnhboyer.com/'], ['The Homer Reader', 'https://homer.johnhboyer.com/'], ['The Greek Drama Reader', 'https://greekdrama.johnhboyer.com/'], ['Grammata', 'https://grammata.pages.dev/'], ['About', BASE + '/about/'], ['Updates', BASE + '/updates/'], ['Texts & licences', BASE + '/attribution'], ['Picture credits', BASE + '/picture-credits/'], ['Support', BASE + '/support'], ['Desktop app', BASE + '/desktop'], ['Report an error', 'mailto:jhboyer@loyno.edu?subject=Aristotle%20Reader%3A%20Bug%20Report'], ['Play a game', BASE + '/game/']];
         assert(JSON.stringify(links) === JSON.stringify(expected), `footer destinations ${JSON.stringify(links)}`);
         assert(await p.locator('[data-feedback-open]').count() === 1, 'feedback footer link missing');
         await p.locator('[data-feedback-open]').click();
@@ -2880,7 +2880,9 @@ if (stage >= 2) Object.assign(gates, {
   const logic = registry.CATEGORIES[0];
   assert(registry.DIVISION_NAMES[logic.title] === 'Logic' && logic.works.length === 6, `works.ts: first division is ${registry.DIVISION_NAMES[logic.title]} with ${logic.works?.length} works, expected Logic with 6`);
   let n = 0;
-  for (const [label, seed, want] of [['new', false, 453], ['returning', r9Seed(), 361], ['two saved', r9SeedTwo(), 361]]) {
+  // The line for the newest post (.b-news, 26 December) stands above the strip: 44 px and 10 under it.
+  const NEWS = 54;
+  for (const [label, seed, want] of [['new', false, 453 + NEWS], ['returning', r9Seed(), 361 + NEWS], ['two saved', r9SeedTwo(), 361 + NEWS]]) {
    const p = await open('D1152', 'light', '/', seed);
    try {
     if (seed) await resumeReady(p);
@@ -2895,8 +2897,8 @@ if (stage >= 2) Object.assign(gates, {
     assert(r.head === 'Logic' && r.rows === logic.works.length, `D1152 ${label} reader first division ${r.head} lists ${r.rows} works, works.ts has Logic with ${logic.works.length}`);
     assert(r.returning === Boolean(seed), `D1152 ${label} reader returning masthead=${r.returning}`);
     assert(r.scrollY === 0, `D1152 ${label} reader scrollY=${r.scrollY}, must be 0`);
-    assert(near(r.top, want, 6), `D1152 ${label} reader works list top=${f1(r.top)}, round 9 draws ${want}±6`);
-    console.log(`R-H4 D1152 ${label} reader list top=${f1(r.top)} (round 9: ${want})`);
+    assert(near(r.top, want, 6), `D1152 ${label} reader works list top=${f1(r.top)}, round 9 and the news line make ${want}±6`);
+    console.log(`R-H4 D1152 ${label} reader list top=${f1(r.top)} (round 9 and the news line: ${want})`);
     n++;
    } finally { await close(p); }
   }
