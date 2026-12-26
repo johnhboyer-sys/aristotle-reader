@@ -477,7 +477,9 @@
   const SCROLL_KEYS = new Set([' ', 'PageUp', 'PageDown', 'Home', 'End', 'ArrowUp', 'ArrowDown']);
   const dropCitedJump = (e: Event) => {
     citedJump = null;
-    const scrolls = e.type === 'wheel' || e.type === 'touchstart'
+    const scrolls = e.type === 'wheel'
+      // A finger on the word panel scrolls the panel.
+      || (e.type === 'touchstart' && !(e.target instanceof Element && e.target.closest('.b-side')))
       // A key the page handled itself (Space opening the word panel), or one typed or pressed on a control, is no scroll.
       || (e instanceof KeyboardEvent && SCROLL_KEYS.has(e.key) && !e.defaultPrevented
         && !(e.target instanceof Element && e.target.closest('input, textarea, select, button, a, [contenteditable], [role="button"], .tok')));
@@ -1071,15 +1073,15 @@
     return { height, at: (s) => still - s + own(s) + (box ? slide.restAt(box, s) : 0) };
   }
   const maxScroll = () => document.documentElement.scrollHeight - levelViewportHeight();
-  /** The scroll position that shows a tapped word, and its match where both fit, and how far up the word goes; null to stay. */
-  function tapTarget(word: HTMLElement): { to: number; rise: number } | null {
+  /** The scroll position that shows a tapped word, and its match where both fit, and where on the screen the word is then; null to stay. */
+  function tapTarget(word: HTMLElement): { to: number; y: number } | null {
     const scroll = window.scrollY;
     const top = readingTop(), bottom = linksBottom();
     const match = links?.lit?.source === word && (slide.moving || links.away(top, bottom)) ? links.nearest() : null;
     const max = maxScroll();
     const line = placed(word);
     const to = tapScroll(line, match && placed(match), { scroll, max, top, bottom, spare: parseFloat(getComputedStyle(word).lineHeight) || 28 });
-    return to === null ? null : { to, rise: line.at(scroll) - line.at(to) };
+    return to === null ? null : { to, y: line.at(to) };
   }
   const GLIDE = 320;     // as long as a column's slide
   const eased = (t: number) => (t >= 1 ? 1 : t * t * (3 - 2 * t));
@@ -1087,6 +1089,8 @@
   let glideFrame = 0;
   function stopGlide() { if (glideFrame) cancelAnimationFrame(glideFrame); glideFrame = 0; }
   function showTapped(word: HTMLElement) {
+    // The panel's own movement is still under way, for another word: it turns to this one.
+    if (reflowPoint) { pinAcrossReflow(word, true); return; }
     stopGlide();
     const to = tapTarget(word)?.to;
     if (to === undefined) return;
@@ -1616,6 +1620,7 @@
     clearTimeout(hoverTimer);
     if (edgeFrame) cancelAnimationFrame(edgeFrame);
     stopGlide();
+    clearTimeout(resizeTimer);
     slide.release(true);
     spyObserver?.disconnect();
     levelRequest++;
@@ -2303,6 +2308,7 @@
     stopGlide();
     if (pinFrame) cancelAnimationFrame(pinFrame);
     const pointY = () => el.getBoundingClientRect().top;
+    const scrolled = window.scrollY;
     reflowPoint = { pointY, startY: pointY() };
     if (scrollTimelineSupported) {
       stopLevelAnimation(leveledRows);
@@ -2318,7 +2324,8 @@
       if (!asked) {                         // the panel is drawn by now, and has its height
         asked = true;
         const target = tapTarget(el);
-        if (target) reflowPoint.goal = { from: reflowPoint.startY, to: reflowPoint.startY - target.rise, begun: performance.now() };
+        // From where the word is, if the page was still scrolling under the tap, to its place on the screen.
+        if (target) reflowPoint.goal = { from: reflowPoint.startY - (window.scrollY - scrolled), to: target.y + pointY() - firstLine(el).top, begun: performance.now() };
       }
       const { goal } = reflowPoint;
       if (goal) reflowPoint.startY = goal.from + (goal.to - goal.from) * (!reflowing || lessMotion() ? 1 : eased((performance.now() - goal.begun) / (GLIDE - 20)));
@@ -2339,6 +2346,7 @@
         playLevelAnimation();
         if (slide.active && held) bringLevel(true);
         if (reveal && links?.lit) placeEdge();
+        if (reveal && popup) showTapped(el);        // nothing, unless the window changed under it (Safari's bar)
       }
     };
     pinFrame = requestAnimationFrame(step);

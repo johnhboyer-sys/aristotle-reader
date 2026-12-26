@@ -78,7 +78,7 @@ function printedWidth(el: HTMLElement) {
 // else to the window's edge.
 function marginRoom(prose: HTMLElement, slot: DOMRect, left: boolean) {
   const text = prose.getBoundingClientRect();
-  const own = prose.closest('.english-col');
+  const own = prose.closest('.english-col, .overlay-col');
   let edge = left ? 0 : document.documentElement.clientWidth;
   for (const column of own?.parentElement?.children ?? []) {
     if (column === own) continue;

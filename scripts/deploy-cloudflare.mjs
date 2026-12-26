@@ -28,6 +28,7 @@ import {
   auditDistScale, readAll, scanForLeaks, scanGatedSlots, scanHeldWorks,
   scanSearchShards, scanTranslationIndexes, walk,
 } from './deploy-gh-pages.mjs';
+import { scanPublicTranslations } from './public-translations.mjs';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 export const ACCOUNT_ID = '6ff75c6d6c06d1092df2c7efd42077ba';
@@ -80,10 +81,11 @@ export function dataGates(served) {
   return [
     ['leak check', scanForLeaks(json())],
     ['gated translation slots', scanGatedSlots(json(), { gated })],
+    ['public translations', scanPublicTranslations(json(), { gated, root: ROOT })],
     ['held works', scanHeldWorks(served(() => true))],
     ['search indexes', scanTranslationIndexes(json())],
     ['search shards', scanSearchShards(json())],
-    ['word links', scanWordLinks(json(), promisedWordLinks(readFileSync(path.join(ROOT, 'shared/lib/works.ts'), 'utf8')))],
+    ['word links', scanWordLinks(served(() => true), promisedWordLinks(readFileSync(path.join(ROOT, 'shared/lib/works.ts'), 'utf8')))],
   ];
 }
 
@@ -94,7 +96,7 @@ export function promisedWordLinks(source) {
   const code = source.replace(/^\s*\/\/.*$/gm, '');
   const out = [];
   let work = null, id = null;
-  for (const m of code.matchAll(/^\s*id: '([^']+)'|\{ id: '([^']+)'|\bwordLinks: *(\[[^\]]*\])?/gm)) {
+  for (const m of code.matchAll(/^\s*id: '([^']+)'|\{ id: '([^']+)'|\bwordLinks\s*:\s*(\[[^\]]*\])?/gm)) {
     if (m[1]) { work = m[1]; id = null; } else if (m[2]) id = m[2];
     else {
       const books = m[3]?.slice(1, -1).split(',').map((n) => n.trim()).filter(Boolean).map(Number);
@@ -110,20 +112,21 @@ export function promisedWordLinks(source) {
 // that is not offered must not be: the data is public.
 export function scanWordLinks(files, promised) {
   const have = new Map();
-  const offered = new Set(promised.flatMap(({ work, translation, books }) => books.map((n) => `${work} ${translation} ${n}`)));
+  const name = (work, translation, n) => `${work}/word-links/${translation}-${String(n).padStart(2, '0')}.json`;
+  const offered = new Map(promised.flatMap(({ work, translation, books }) => books.map((n) => [`data/${name(work, translation, n)}`, [work, translation, n]])));
   const unoffered = [];
   for (const { path: filePath, text } of files) {
-    const m = /^data\/([^/]+)\/word-links\/(.+)-(\d+)\.json$/.exec(filePath);
-    if (!m) continue;
-    const key = `${m[1]} ${m[2]} ${Number(m[3])}`;
-    if (!offered.has(key)) { unoffered.push(`${filePath} is in the data, and works.ts does not offer word links there — build ${m[1]} again.`); continue; }
+    // Whatever it is called: only the very files the reader asks for may be there.
+    if (!/word-?links/i.test(filePath)) continue;
+    const of = offered.get(filePath);
+    if (!of) { unoffered.push(`${filePath} is in the data, and works.ts does not offer word links there — build ${filePath.split('/')[1]} again.`); continue; }
     let d;
     try { d = JSON.parse(text); } catch { /* reported below as unreadable */ }
-    have.set(key, d?.work === m[1] && d.translation === m[2] && d.book === Number(m[3])
+    have.set(of.join(' '), d?.v === 1 && d.work === of[0] && d.translation === of[1] && d.book === of[2]
       && d.groups?.length > 0 && d.groups.every((g) => g.units?.length));
   }
   const problems = unoffered.concat(promised.flatMap(({ work, translation, books }) => books.flatMap((n) => {
-    const file = `${work}/word-links/${translation}-${String(n).padStart(2, '0')}.json`;
+    const file = name(work, translation, n);
     const fits = have.get(`${work} ${translation} ${n}`);
     if (fits) return [];
     return [fits === false ? `data/${file} does not hold the links of that book`

@@ -46,7 +46,7 @@
   import { joinEnglish, searchRunningText } from '../lib/running-text';
   import { englishPlace, englishMarked, markEnglishHtml, markWordsHtml, plainEnglish, translationTexts, turnTranslationTexts } from '../lib/english-hit';
   import {
-    pairGreekWindow, pairEnglishWindow, PAIR_GREEK_LINES, bekkerEnglish, pairContext, pairUnits, sectionEnglish, unitAtEnglish, unitAtGreek, unitEnglish, unitPieces,
+    pairGreekWindow, pairEnglishWindow, PAIR_GREEK_LINES, bekkerEnglish, pairContext, pairUnits, printedAt, sectionEnglish, sectionSpans, SPAN_GAP, unitAtEnglish, unitAtGreek, unitEnglish, unitPieces,
     type PairIndex, type PairUnit,
   } from '../lib/paired-hit';
   import { AUTHENTIC_IDS, HAS_SPEAKERS } from '../lib/works';
@@ -79,7 +79,7 @@
   import { betaQueryToGreek, betaToGreek, liveGreek } from '../lib/betacode';
   import { addMark, deleteBack, GREEK_MARKS, insertText, KEY_ROWS, type KeyEdit } from '../lib/greek-keys';
   import { lineOfPosition, lineTokens, sectionsAfter, segTokens, subOfPosition } from '../lib/greek-lines';
-  import { tailChapter } from '../lib/moved-lines';
+  import { tailChapter, tickLine } from '../lib/moved-lines';
   import { formGroups } from '../lib/form-panel';
   import { lineRenderParts } from '../lib/speakers';
   import WordPopup from './WordPopup.svelte';
@@ -3091,7 +3091,8 @@
             // column (lib/moved-lines) shows the Greek of the column it is cited by.
             const home = books.get(pair)!.turnFlow ? seg : books.get(pair)!.segments.find(s => s.column === unit.section) ?? seg;
             const display = { ...pairContext(ix, home, unit, textContext) };
-            const hitLine = englishPlace(seg, t, words, ctx.engUnits.flat(), ctx.engPhrase, ctx.engForms)?.line ?? line;
+            const place = englishPlace(seg, t, words, ctx.engUnits.flat(), ctx.engPhrase, ctx.engForms);
+            const hitLine = place?.line ?? line;
             const greekWindow = books.get(pair)!.turnFlow ? display : pairGreekWindow(home, display, hitLine, textContext);
             const spanText = plainEnglish(display.english[t.id] ?? bekkerEnglish(seg, t, display.greek[0]?.n ?? line, (display.greek.at(-1)?.n ?? line)+1));
             display.english = { ...display.english, [t.id]: spanText };
@@ -3102,7 +3103,7 @@
             const hitOffset = spanStart >= 0 && indexedOffset !== undefined
               && indexedOffset >= spanStart && indexedOffset < spanStart + spanText.length
               ? indexedOffset - spanStart : englishWords(spanText)[firstMark]?.start;
-            const clipped = context === 's' ? spanText : pairEnglishWindow(seg, t, display, hitLine,
+            const clipped = context === 's' ? spanText : pairEnglishWindow(seg, t, display, home === seg ? hitLine : tickLine({ n: hitLine, column: home.column }),
               greekWindow.greek.reduce((n, l) => n + l.text.split(/\s+/).length, 0), hitOffset);
             // A unit a chapter starts in is a row in each chapter, and each
             // row marks only its own words, as it counts only them.
@@ -3246,8 +3247,9 @@
         for (const t of ts) {
           const textFor = (near: boolean) => {
             const paired = unitEnglish(ix, display, t.id, near);
-            return context === 's' ? plainEnglish(paired) : pairEnglishWindow(seg, t,
-              { ...display, english: { ...display.english, [t.id]: paired } }, inst.line ?? firstLine(inst.unit!), words);
+            const at = printedAt(books.get(`${work}:${book}`)!.segments, seg, t, inst.line ?? firstLine(inst.unit!));
+            return context === 's' ? plainEnglish(paired) : pairEnglishWindow(at.seg, t,
+              { ...display, english: { ...display.english, [t.id]: paired } }, at.line, words);
           };
           const text = textFor(false) || (t === ref ? textFor(true) : '');
           if (!text) continue;
@@ -3291,7 +3293,15 @@
       for (const row of insts.flatMap(inst => inst.rows ?? [])) matched.set(row.translation, (matched.get(row.translation) ?? 0) + row.hits);
       // A translation's text here is its pieces that lie in this section,
       // wherever the index filed them, in order.
-      const sectionHtml = (t: TranslationRef) => books.get(pair)!.segments
+      // Lines its translator prints in another column are read there, with the hits they hold.
+      const sectionHtml = (t: TranslationRef) => t.slot === 'english' && seg.english?.away
+        ? sectionSpans(books.get(pair)!.segments, seg).map(({ seg: s, from, to }) => {
+          const text = s.english!.text;
+          const before = englishWords(text.slice(0, from)).length;
+          const marks = [...held.get(`${pair}:${t.id}:${s.id}:0:${ch}`) ?? []].map(w => w - before);
+          return markWordsHtml(text.slice(from, to), new Set(marks)).trim();
+        }).filter(Boolean).join(SPAN_GAP)
+        : books.get(pair)!.segments
         .flatMap(s => piecesOf(pair, ix, s, t).map((piece, k) => ({ ...piece, key: `${pair}:${t.id}:${s.id}:${k}` })))
         .filter(piece => piece.section === column)
         .map(piece => markWordsHtml(piece.text, held.get(`${piece.key}:${ch}`) ?? new Set()).trim())

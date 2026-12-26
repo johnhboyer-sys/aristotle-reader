@@ -306,7 +306,7 @@ def promised_books(works_ts: str) -> dict[tuple[str, str], list[int]]:
     """{(work, translation): books} in which the reader offers the links: `wordLinks` in shared/lib/works.ts."""
     out, work, translation = {}, None, None
     code = re.sub(r"(?m)^\s*//.*$", "", works_ts)
-    for m in re.finditer(r"(?m)^\s*id: '([^']+)'|\{ id: '([^']+)'|\bwordLinks: *(\[[\d, ]*\])?", code):
+    for m in re.finditer(r"(?m)^\s*id: '([^']+)'|\{ id: '([^']+)'|\bwordLinks\s*:\s*(\[[\d, ]*\])?", code):
         if m[1]:
             work, translation = m[1], None
         elif m[2]:

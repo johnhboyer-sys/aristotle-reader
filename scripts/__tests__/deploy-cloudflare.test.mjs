@@ -241,7 +241,7 @@ test('word links: a book the reader offers them in must have its file in the dat
   assert.equal(none.problems.length, 2);
   assert.match(none.problems[0], /EN book 1 \(ostwald\).*ostwald-01\.json is not there/);
   assert.match(scanWordLinks([file(1)], promised).problems.join(), /ostwald-02\.json is not there/);
-  for (const bad of [{ groups: [] }, { book: 3 }, { translation: 'ross' }, { groups: [{ chapters: ['1'], units: [] }] }]) {
+  for (const bad of [{ groups: [] }, { book: 3 }, { translation: 'ross' }, { groups: [{ chapters: ['1'], units: [] }] }, { v: 9 }]) {
     assert.deepEqual(scanWordLinks([file(1), file(2, bad)], promised).problems, ['data/EN/word-links/ostwald-02.json does not hold the links of that book']);
   }
   assert.equal(scanWordLinks([file(1), { ...file(2), text: '{' }], promised).ok, false);
@@ -250,6 +250,11 @@ test('word links: a book the reader offers them in must have its file in the dat
   assert.equal(scanWordLinks([], []).ok, true);
   assert.match(scanWordLinks([file(1)], []).problems.join(), /ostwald-01\.json is in the data, and works\.ts does not offer/);
   assert.equal(scanWordLinks([file(1), file(2), file(3)], promised).problems.length, 1);
+  // Under any other name too, offered or not: the reader asks for ostwald-01.json and no other.
+  for (const odd of ['data/EN/word-links/ostwald.json', 'data/EN/word-links/ostwald-1.json', 'data/EN/word-links/old/ostwald-01.json', 'data/word-links.json', 'data/EN/word-links/notes.md']) {
+    assert.match(scanWordLinks([{ ...file(1), path: odd }], []).problems.join(), /is in the data/, odd);
+    assert.equal(scanWordLinks([file(1), file(2), { ...file(1), path: odd }], promised).problems.length, 1, odd);
+  }
   assert.equal(scanWordLinks([], [{ work: 'EN', translation: 'ostwald', books: [] }]).ok, true);
 });
 
@@ -262,4 +267,5 @@ test('word links: the list is read from works.ts, and one that cannot be read is
   assert.deepEqual(promisedWordLinks("    id: 'EN',\n      { id: 'a', wordLinks: [1] },\n    id: 'Pol',\n      { id: 'b', wordLinks: [2, 3] },\n"),
     [{ work: 'EN', translation: 'a', books: [1] }, { work: 'Pol', translation: 'b', books: [2, 3] }]);
   assert.throws(() => promisedWordLinks("    id: 'EN',\n      { id: 'ross', wordLinks: ALL },\n"), /cannot read/);
+  assert.deepEqual(promisedWordLinks("    id: 'EN',\n      { id: 'ross', wordLinks : [1] },\n"), [{ work: 'EN', translation: 'ross', books: [1] }]);
 });

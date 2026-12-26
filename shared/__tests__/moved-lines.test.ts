@@ -4,7 +4,7 @@ import { englishPlace } from '../lib/english-hit';
 import { englishWordLines } from '../lib/english-place';
 import { buildAnchors } from '../lib/level-columns';
 import { FOREIGN, lineIndex, printedOrder, runTick, tailChapter } from '../lib/moved-lines';
-import { bekkerEnglish, pairContext, pairEnglishWindow, pairGreekWindow, pairUnits, unitAtEnglish, unitAtGreek } from '../lib/paired-hit';
+import { bekkerEnglish, pairContext, pairEnglishWindow, pairGreekWindow, pairUnits, printedAt, sectionEnglish, sectionSpans, unitAtEnglish, unitAtGreek } from '../lib/paired-hit';
 import { resumePassage } from '../lib/resume-passage';
 import { rowGroups } from '../lib/row-groups';
 import { encodeRowBook } from '../lib/row-table';
@@ -163,6 +163,29 @@ describe.each([
       for (const u of [unit, pairContext(ix, s, unit, '3'), pairContext(ix, s, unit, 's')]) expect(u.english.ross).toContain(word(s.column, l.n));
       expect(pairEnglishWindow(s, ross, unit, l.n, 1)).toContain(word(s.column, l.n));
     });
+  });
+
+  it('gives a whole section all its English, a line printed elsewhere after its own text', () => {
+    const text = sectionEnglish(ix, home, ross);
+    for (const l of home.greek) expect(text.split(word(homeCol, l.n))).toHaveLength(2);
+    expect(text.startsWith(`${home.english!.text} … `)).toBe(true);
+    expect(sectionEnglish(ix, host, ross)).toBe(host.english!.text);
+    for (const s of sectionSpans(both.segments, home)) expect(s.to).toBeGreaterThan(s.from);
+  });
+
+  it('opens the English at the line hit, where its words are many', () => {
+    // Every word drawn out to twelve, so that a window cannot hold the unit.
+    const long = (s: Segment): Segment => {
+      const grow = (t: string) => t.replace(/([ab]\d\d)\./g, '$1 x x x x x x x x x x x.');
+      return { ...s, english: { ...s.english!, text: grow(s.english!.text), bekker: s.english!.bekker!.map(t => ({ ...t, offset: grow(s.english!.text.slice(0, t.offset)).length })) } };
+    };
+    const segs = [long(host), long(home)], lx = pairUnits(book(...segs), [ross]);
+    for (const n of [moved, moved + 1]) {
+      const pos = home.greek.findIndex(l => l.n === n);
+      const at = printedAt(segs, segs[1], ross, n);
+      expect(at).toEqual(n === moved ? { seg: segs[0], line: FOREIGN + n } : { seg: segs[1], line: n });
+      expect(pairEnglishWindow(at.seg, ross, unitAtGreek(lx, segs[1], pos), at.line, 1)).toContain(word(homeCol, n));
+    }
   });
 
   it('cites a moved English word by the line it translates', () => {

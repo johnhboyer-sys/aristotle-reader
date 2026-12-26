@@ -230,11 +230,37 @@ export function pairUnits(book: Book, translations: Ref[]): PairIndex {
 // The primary's text for the places [from, to) of its printed order: the old
 // B-view rule (bekkerEnglish), counted in places.
 function printedEnglish(seg: Segment, order: number[], from: number, to: number): string {
+  return seg.english!.text.slice(...printedSpan(seg, order, from, to)).trim();
+}
+function printedSpan(seg: Segment, order: number[], from: number, to: number): [number, number] {
   const place = placeIn(order);
   const { text, bekker: ticks = [] } = seg.english!;
   const start = [...ticks].reverse().find(t => place(tickLine(t)) <= from)?.offset ?? 0;
-  return text.slice(start, ticks.find(t => place(tickLine(t)) >= to)?.offset ?? text.length).trim();
+  return [start, ticks.find(t => place(tickLine(t)) >= to)?.offset ?? text.length];
 }
+
+/** The column whose English prints a line of `seg` in the reference translation, and the line's number there. */
+export function printedAt(segs: Segment[], seg: Segment, t: Pick<Ref, 'slot'>, line: number): { seg: Segment; line: number } {
+  const column = t.slot === 'english' ? awayColumn(seg, line) : undefined;
+  const host = column ? segs.find(s => s.column === column) : undefined;
+  return host ? { seg: host, line: FOREIGN + line } : { seg, line };
+}
+
+/** The stretches of the reference translation that are a whole section's English: its own text, then the lines its
+ * translator prints in another column. Those come last and apart (SPAN_GAP): the numbers beside the English do not
+ * say to the word where they begin, or where in this text they would go. */
+export function sectionSpans(segs: Segment[], seg: Segment): { seg: Segment; from: number; to: number }[] {
+  const runs = (seg.english?.away ?? []).flatMap(({ from, to }) => {
+    const at = printedAt(segs, seg, { slot: 'english' }, from);
+    const order = at.seg === seg ? null : printedOrder(at.seg);
+    if (!order) return [];
+    const place = placeIn(order);
+    const [start, stop] = printedSpan(at.seg, order, place(at.line), place(FOREIGN + to) + 1);
+    return [{ seg: at.seg, from: start, to: stop }];
+  });
+  return [{ seg, from: 0, to: seg.english?.text.length ?? 0 }, ...runs].filter(s => s.to > s.from);
+}
+export const SPAN_GAP = ' … ';
 
 // The tick units of a column whose primary prints lines out of order. A unit
 // is a run of lines that stand together in the Greek and in the English both,
@@ -438,7 +464,10 @@ export function unitEnglish(index: PairIndex, unit: PairUnit, id: string, near =
  * unit by unit in order. Not the texts the index filed under the segment: it
  * files a turn where its Greek starts, wherever its words fall. */
 export function sectionEnglish(index: PairIndex, seg: Segment, t: Ref): string {
-  if (t.slot === 'english') return seg.english?.text ?? '';
+  if (t.slot === 'english') {
+    if (!seg.english?.away) return seg.english?.text ?? '';
+    return sectionSpans(index.book.segments, seg).map(s => s.seg.english!.text.slice(s.from, s.to).trim()).filter(Boolean).join(SPAN_GAP);
+  }
   const own = translationTexts(seg, t);
   if (own.length) return own.map(s => s.trim()).filter(Boolean).join(' ');
   return (index.bySection.get(seg.column) ?? []).map(u => u.english[t.id]).filter(Boolean).join(' ');
@@ -480,7 +509,8 @@ export function pairGreekWindow(seg: Segment, unit: PairUnit, line: number, cont
 }
 
 /** English window within the aligned span. A hit supplies its character
- * offset; otherwise ticks place the Greek line in this translator's text. */
+ * offset; otherwise ticks place the Greek line in this translator's text
+ * (`seg` and `line` as printedAt gives them). */
 export function pairEnglishWindow(seg: Segment, t: Ref, unit: PairUnit, line: number, greekWords: number, hitOffset?: number): string {
   const text = plainEnglish(unit.english[t.id] ?? '');
   let center = hitOffset;
