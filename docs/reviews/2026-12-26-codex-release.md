@@ -50,3 +50,11 @@ Codex found the reported cases closed, and these left over. All were fixed.
 | S1 | A borrowed line's hit was marked in both columns | marked only in the column it is counted in | "denouement" in the Poetics: each mark once |
 | S2 | A number inside a word would shift the marks | the borrowed lines are cut at whole words; no real number stands so | `moved-lines.test.ts` |
 | U1 | Italics inside bold in a post | read, in headings too | `updates.test.ts` |
+
+# Grok, on the same fixes
+
+It read the version before Codex's second look was answered, and ran the unit tests. The reported cases closed there too.
+
+- **Already answered above, now with its own inputs as tests:** files under other names and folders, `word_links`, `links` and `word-link`, a shard outside the listing, an empty index, four words alone, italics inside bold.
+- **Fixed:** a tap still waiting when the reader closes does nothing; stars in a post's link address stay in the address.
+- **Left as it is:** a whole section shows a borrowed line with the few lines around it. The numbers beside the English come every five lines, so the edges cannot be cut closer; it stands apart after an ellipsis, and is marked and counted once.

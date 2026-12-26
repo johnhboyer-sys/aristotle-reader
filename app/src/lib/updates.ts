@@ -14,7 +14,7 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 export function inlineHtml(text: string, base = ''): string {
   return esc(text)
     .replace(/\[([^\]]+)\]\((\/[^)\s]*|https:\/\/[^)\s]+)\)/g, (_m, words, url) =>
-      `<a href="${url.startsWith('/') ? base + url : url}">${words}</a>`)
+      `<a href="${(url.startsWith('/') ? base + url : url).replaceAll('*', '%2A')}">${words}</a>`)
     .replace(/\*\*(.+?)\*\*(?!\*)/g, '<strong>$1</strong>')
     .replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
 }

@@ -72,6 +72,13 @@ test('another hand is found in any file of the work and in any field of a book',
   refused([book('Pol', { english: { text: some('pol-jowett'), draft: foreign } })], /field english\.draft/);
 });
 
+test('the third reviewer\'s cases: another folder, places written as text, four words alone', () => {
+  const other = some('ee-solomon');
+  refused([good(), { ...book('Pol', { english: { text: other } }), path: 'data/Pol/held/book-01.json' }], /held\/book-01\.json: holds English/);
+  refused([good(), { path: 'data/Pol/search/english.json', text: JSON.stringify(Object.fromEntries(other.split(' ').map((w, i) => [w, [['0', `${i}`]]]))) }], /search\/english\.json/);
+  refused([{ path: 'data/Pol/book-01.json', text: JSON.stringify({ segments: [{ id: 'a', english: { text: some('pol-jowett') } }, { id: 'b', english: { text: 'four wholly different words' } }] }) }], /at b/);
+});
+
 test('what stands in brackets is read, but for the marks the reader takes out', () => {
   refused([book('Pol', { english: { text: `${some('pol-jowett')} [[${foreign}]]` } })], /“.*wholly different words/);
   const words = some('pol-jowett').split(' ');
@@ -115,7 +122,7 @@ test('a file under a name nobody knows is refused, whatever it holds', () => {
   const names = (...keys) => scanDataFiles(keys.map((k) => ({ path: `data/${k}`, text: '{}' })), { works: new Set(['EN', 'EE']) });
   assert.deepEqual(names('EN/book-01.json', 'EN/search/english-overlay-peters.json', 'EN/level/book-10.json', 'EN/word-links/ostwald-01.json', 'EN/search/grammar-col.bin',
     'bekker.json', 'lsj/a.json', 'lemmata/_index.json', 'lemmata/abate-2.json', 'reports/quality_EN.md', 'search-shards/english/g_.json', 'ngrams/english/occ/d-3.json').problems, []);
-  for (const odd of ['EE/book-01-private.json', 'EE/Rackham.json', 'EE/book-1.json', 'EE-private/book-01.json', 'EN/word_links/ostwald-01.json', 'EN/alignments/ostwald-01.json',
+  for (const odd of ['EE/book-01-private.json', 'EE/Rackham.json', 'EE/book-1.json', 'EE-private/book-01.json', 'EN/word_links/ostwald-01.json', 'EN/alignments/ostwald-01.json', 'EN/links/ostwald-01.json', 'EN/word-link/ostwald-01.json', 'EE/held/book-01.json', 'EE/search/secondary.json',
     'EN/word-links/old/ostwald-01.json', 'search-shards/english/old.json', 'old/EN/book-01.json', 'notes.json', 'reports/quality_XX.json', 'EN/search/english.json.bak']) {
     assert.equal(names('EN/book-01.json', odd).problems.length, 1, odd);
   }

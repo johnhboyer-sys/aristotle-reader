@@ -20,6 +20,8 @@ describe('updates', () => {
   it('print bullets, italics, and links, and escape the rest', () => {
     expect(bodyHtml('One <b>\n\n- *Ethics*\n- two', '')).toBe('<p>One &lt;b&gt;</p><ul><li><em>Ethics</em></li><li>two</li></ul>');
     expect(inlineHtml('[*Politics*](/Pol/book/1/)', '/x')).toBe('<a href="/x/Pol/book/1/"><em>Politics</em></a>');
+    expect(inlineHtml('[note](/EN/**a**) and *b*')).toBe('<a href="/EN/%2A%2Aa%2A%2A">note</a> and <em>b</em>');
+    expect(inlineHtml('**see *this* now**')).toBe('<strong>see <em>this</em> now</strong>');
     expect(inlineHtml('[a](javascript:b)')).toBe('[a](javascript:b)');
   });
   it('print two stars as bold, and a line that is all bold as a heading', () => {

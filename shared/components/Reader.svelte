@@ -1092,6 +1092,7 @@
   let glideFrame = 0;
   function stopGlide() { if (glideFrame) cancelAnimationFrame(glideFrame); glideFrame = 0; }
   function showTapped(word: HTMLElement) {
+    if (!word.isConnected) return;        // the reader closed before this was reached
     // The panel's own movement is still under way, for another word: it turns to this one.
     if (reflowPoint) { pinAcrossReflow(word, true); return; }
     stopGlide();
@@ -1644,6 +1645,7 @@
       readerBody?.removeEventListener('focusin', revealFocus);
       if (levelFrame) cancelAnimationFrame(levelFrame);
       if (pinFrame) cancelAnimationFrame(pinFrame);
+      reflowPoint = null;
       if (_onToggleSettings) window.removeEventListener('toggle-settings', _onToggleSettings);
       if (_onCloseSettings)  window.removeEventListener('close-settings',  _onCloseSettings);
       document.removeEventListener('mouseup', checkCopyBtn);
