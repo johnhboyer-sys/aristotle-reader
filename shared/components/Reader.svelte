@@ -5,7 +5,8 @@
   import { lineIndex, runTick } from '../lib/moved-lines';
   import { hitTokens, fetchBook, parseBekker, lineAnchor, lineRef, nearestLineAnchor, fetchSidenotes, fetchFigures, fetchQuotations, fetchLevel, fetchWordLinks, type LevelData, type Segment, type GreekLine, type Token, type BookData, type OverlayPiece, type Quotation, anchorCite, citeOfId, citeLabelOf, isChapterSection, isNonBekker, tickCite } from '../lib/data';
   import { curveAt, levelBoxHeight, READ } from '../lib/level-columns';
-  import { planSlide, slidingBoxes, WordSlide } from '../lib/word-slide';
+  import { planSlide, slidingBox, slidingBoxes, WordSlide } from '../lib/word-slide';
+  import { scrollPlacing, tapScroll, type Placed } from '../lib/tap-scroll';
   import { animateLevel, centreTarget, clearLevel, focusIsVisible, levelViewportHeight, scrollToPlace, setupLevel, stopLevelAnimation, updateLevel, watchBekkerTick, type LeveledRow } from '../lib/level-layout';
   import { englishQueryUnits, greekFold } from '../lib/search';
   import { markEnglishHtml, overlayPieces } from '../lib/english-hit';
@@ -421,7 +422,8 @@
   let levelFrame = 0;
   let levelResizeTimer: ReturnType<typeof setTimeout>;
   let pinFrame = 0;
-  let reflowPoint: { pointY: () => number; startY: number } | null = null;
+  // `goal`: a place the point is brought to meanwhile, instead of being held where it is.
+  let reflowPoint: { pointY: () => number; startY: number; goal?: { from: number; to: number; begun: number } } | null = null;
 
   let levelBook = '';
   async function loadLevel(workId: string, book: number) {
@@ -479,6 +481,7 @@
       // A key the page handled itself (Space opening the word panel), or one typed or pressed on a control, is no scroll.
       || (e instanceof KeyboardEvent && SCROLL_KEYS.has(e.key) && !e.defaultPrevented
         && !(e.target instanceof Element && e.target.closest('input, textarea, select, button, a, [contenteditable], [role="button"], .tok')));
+    if (scrolls) stopGlide();
     if (scrolls && reflowPoint) {
       // The page has not reported this scroll yet: stamp it, so the rebuild waits for the gesture to end.
       lastScrollAt = performance.now();
@@ -844,7 +847,7 @@
     if (!next) return;
     next.click();
     rove(next);
-    next.scrollIntoView({ block: 'nearest' });
+    if (!sheetScreen()) next.scrollIntoView({ block: 'nearest' });     // over the sheet, handleTokenClick has seen to it
   }
   // Where the open word stands: "Book I, chapter 1 · 1094a1".
   function wordPlace(el: HTMLElement): string {
@@ -987,8 +990,10 @@
   const FAR = 3.5;     // half a line, because the columns mostly stand whole lines apart
   const slide = new WordSlide(() => scrollTimelineSupported, () => { if (links?.lit) placeEdge(); },
     (on) => readerBody?.toggleAttribute('data-wl-slid', on));
+  // The word panel is a sheet over the foot of the page on a phone (b.css), and beside the text on anything wider.
+  const sheetScreen = () => b && window.innerWidth <= 700;
   function linksBottom() {
-    const sheet = popup && vw <= 700 ? document.querySelector('.b-side')?.getBoundingClientRect().top : undefined;
+    const sheet = popup && sheetScreen() ? document.querySelector('.b-side')?.getBoundingClientRect().top : undefined;
     return Math.min(window.innerHeight, sheet ?? Infinity);
   }
   // What the way out depends on: where the column's chapter begins and ends, and when the tapped word leaves.
@@ -1052,6 +1057,51 @@
     if (knots) slide.move(boxes, knots);
     else if (!seen || again) slide.move(boxes, []);
   }
+  // ── Where the page goes after a tap (John, 26 Dec 2026) ── The word panel must not cover the word that opened it,
+  // and a match its column could not slide to is scrolled to instead. One movement, and none when all is in sight.
+  /** A word's first line, wherever the page is scrolled to. */
+  function placed(el: HTMLElement): Placed {
+    const scroll = window.scrollY;
+    const { top, height } = firstLine(el);
+    const column = el.closest<HTMLElement>('.greek-col, .english-col, .overlay-col');
+    const box = column && slidingBox(column);
+    const curve = leveledRows.find(({ follower }) => follower === column)?.curve;
+    const own = (s: number) => (curve ? curveAt(curve, s) : 0);
+    const still = top + scroll - own(scroll) - (box ? slide.now(box) : 0);
+    return { height, at: (s) => still - s + own(s) + (box ? slide.restAt(box, s) : 0) };
+  }
+  const maxScroll = () => document.documentElement.scrollHeight - levelViewportHeight();
+  /** The scroll position that shows a tapped word, and its match where both fit, and how far up the word goes; null to stay. */
+  function tapTarget(word: HTMLElement): { to: number; rise: number } | null {
+    const scroll = window.scrollY;
+    const top = readingTop(), bottom = linksBottom();
+    const match = links?.lit?.source === word && (slide.moving || links.away(top, bottom)) ? links.nearest() : null;
+    const max = maxScroll();
+    const line = placed(word);
+    const to = tapScroll(line, match && placed(match), { scroll, max, top, bottom, spare: parseFloat(getComputedStyle(word).lineHeight) || 28 });
+    return to === null ? null : { to, rise: line.at(scroll) - line.at(to) };
+  }
+  const GLIDE = 320;     // as long as a column's slide
+  const eased = (t: number) => (t >= 1 ? 1 : t * t * (3 - 2 * t));
+  const lessMotion = () => !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  let glideFrame = 0;
+  function stopGlide() { if (glideFrame) cancelAnimationFrame(glideFrame); glideFrame = 0; }
+  function showTapped(word: HTMLElement) {
+    stopGlide();
+    const to = tapTarget(word)?.to;
+    if (to === undefined) return;
+    suppressArmUntil = Date.now() + 800;
+    const from = window.scrollY, begun = performance.now();
+    if (lessMotion()) { window.scrollTo({ top: to, behavior: 'instant' }); placeEdge(); return; }
+    const step = () => {
+      const t = eased((performance.now() - begun) / GLIDE);
+      window.scrollTo({ top: from + (to - from) * t, behavior: 'instant' });
+      glideFrame = t < 1 ? requestAnimationFrame(step) : 0;
+      if (!glideFrame) placeEdge();
+    };
+    glideFrame = requestAnimationFrame(step);
+    placeEdge();
+  }
   function releaseLight(atOnce = false) {
     clearTimeout(hoverTimer);
     slide.release(atOnce);
@@ -1067,8 +1117,8 @@
       const col = links.lit.source.closest('.seg-row')?.querySelector(`:is(.english-col, .overlay-col)[data-trans="${linkTrans}"]`)?.getBoundingClientRect();
       if (col) alone = { text: links.spoken(), left: Math.max(12, Math.round(col.left)), at: window.innerHeight - bottom + 16 };
     }
-    // Not while a column is on its way: placed again when it stops.
-    const away = slide.moving ? null : links?.away(top, bottom);
+    // Not while a column or the page is on its way: placed again when it stops.
+    const away = slide.moving || glideFrame || reflowPoint?.goal ? null : links?.away(top, bottom);
     if (!away) { edge = null; edgeEl = null; return; }
     const col = away.el.closest('.english-col, .overlay-col, .greek-col')!.getBoundingClientRect();
     edgeEl = away.el;
@@ -1083,6 +1133,7 @@
     clearTimeout(hoverTimer);
     still = { x: e.clientX, y: e.clientY };
     suppressArmUntil = Date.now() + 800;
+    stopGlide();
     slide.release(true);
     centreOn(edgeEl);
     placeEdge();
@@ -1119,7 +1170,7 @@
     if (!links) return;
     if (window.getSelection()?.toString()) return;
     const el = links.wordAt(e.target);
-    if (el && !(held && links.lit?.source === el)) light(el, true); else releaseLight();
+    if (el && !(held && links.lit?.source === el)) { light(el, true); showTapped(el); } else releaseLight();
   }
   // The first tap or click on a Greek word: light it and stop there. False lets the dictionary open.
   function takesFirstTap(el: HTMLElement): boolean {
@@ -1564,6 +1615,7 @@
     unHead?.();
     clearTimeout(hoverTimer);
     if (edgeFrame) cancelAnimationFrame(edgeFrame);
+    stopGlide();
     slide.release(true);
     spyObserver?.disconnect();
     levelRequest++;
@@ -2245,8 +2297,10 @@
 
   // Capture before changing popup, then compensate as its width change
   // reflows the text. Refresh anchors again at the end of the transition.
-  function pinAcrossReflow(el: HTMLElement | null) {
+  // `reveal`: the word panel may be about to cover the point. It is brought clear in the same movement.
+  function pinAcrossReflow(el: HTMLElement | null, reveal = false) {
     if (!el || typeof window === 'undefined') return;
+    stopGlide();
     if (pinFrame) cancelAnimationFrame(pinFrame);
     const pointY = () => el.getBoundingClientRect().top;
     reflowPoint = { pointY, startY: pointY() };
@@ -2256,15 +2310,27 @@
     }
     suppressArmUntil = Date.now() + 500;
     const until = Date.now() + 360;
+    let asked = !reveal;
     const step = () => {
       if (!reflowPoint) return;
-      const { pointY, startY } = reflowPoint;
+      const { pointY } = reflowPoint;
       const reflowing = Date.now() < until;
+      if (!asked) {                         // the panel is drawn by now, and has its height
+        asked = true;
+        const target = tapTarget(el);
+        if (target) reflowPoint.goal = { from: reflowPoint.startY, to: reflowPoint.startY - target.rise, begun: performance.now() };
+      }
+      const { goal } = reflowPoint;
+      if (goal) reflowPoint.startY = goal.from + (goal.to - goal.from) * (!reflowing || lessMotion() ? 1 : eased((performance.now() - goal.begun) / (GLIDE - 20)));
+      const { startY } = reflowPoint;
       if (!reflowing && levelData) setupColumns(true);
       else if (leveledRows.length) updateLevel(leveledRows);
       const delta = pointY() - startY;
       if (Math.abs(delta) >= 0.5) {
-        if (leveledRows.length) restorePlace(pointY, startY);
+        if (goal && leveledRows.length) {
+          window.scrollTo({ top: scrollPlacing(placed(el), startY + firstLine(el).top - pointY(), window.scrollY, maxScroll()), behavior: 'instant' });
+          updateLevel(leveledRows);
+        } else if (leveledRows.length) restorePlace(pointY, startY);
         else window.scrollBy(0, delta);
       }
       pinFrame = reflowing ? requestAnimationFrame(step) : 0;
@@ -2272,6 +2338,7 @@
         reflowPoint = null;
         playLevelAnimation();
         if (slide.active && held) bringLevel(true);
+        if (reveal && links?.lit) placeEdge();
       }
     };
     pinFrame = requestAnimationFrame(step);
@@ -2310,16 +2377,18 @@
     if (!token) return;
     e.stopPropagation();
     const el = e.currentTarget as HTMLElement;
-    if (links && takesFirstTap(el)) { if (b) rove(el); return; }
+    if (links && takesFirstTap(el)) { if (b) rove(el); showTapped(el); return; }
     const rect = el.getBoundingClientRect();
     // Only the first open reflows the body (adds .word-open); switching words
     // while the sidebar is already open changes nothing about the layout.
     // B at the top of the page keeps the page top still, as the kit does: the
     // book head stays where it was and the word moves with the reflow.
-    if (!popup) { pinnedTok = el; if (leveledRows.length || !b || window.scrollY > 0) pinAcrossReflow(el); }
+    const opening = !popup;
+    if (opening) { pinnedTok = el; if (leveledRows.length || !b || window.scrollY > 0 || sheetScreen()) pinAcrossReflow(el, sheetScreen()); }
     if (b) { popupPlace = wordPlace(el); rove(el); }
     popup = { token, anchor: { x: rect.left, y: rect.bottom } };
     if (links?.lit) tick().then(placeEdge);
+    if (!opening && (sheetScreen() || links?.lit)) tick().then(() => { if (popup) showTapped(el); });
   }
 
   function closePopup() {
