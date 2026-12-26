@@ -163,6 +163,61 @@
   ]
  },
  {
+  "id": "anderson1967",
+  "author": "James F. Anderson",
+  "title": "Reflections on the Analogy of Being",
+  "year": 1967,
+  "container": "Martinus Nijhoff, The Hague",
+  "volume": "",
+  "pages": "",
+  "doi": "10.1007/978-94-017-6025-6",
+  "catalogue": "https://api.crossref.org/works/10.1007/978-94-017-6025-6",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "title page, pp. 14, 21-22, 45, 52-55, 71",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Strictly there is one analogy of being, proper proportionality, in which every thing shares being in its own way. Attribution is a work of our logic using a concept that is univocal in itself. God is the first instance in the order of being, but what we say of God rests on proportionality.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Cajetan’s three kinds of analogy"
+    ],
+    "changed_position": "",
+    "remarks": "Close to Phelan. Names no opponent on the pages read, and the notes are not there. Contrast McInerny 1968, for whom “being is analogous” and “healthy is analogous” say the same thing. The pages allow only that comparison, not a claim that either answers the other.",
+    "positions": [
+     {
+      "question": "Does a metaphysician use attribution?",
+      "claim": "Not in the strict sense of the word.",
+      "page": "53"
+     },
+     {
+      "question": "Is attribution a real analogy?",
+      "claim": "Not in its own right. It is a concept univocal in itself that we carry over to other things.",
+      "page": "22"
+     },
+     {
+      "question": "Is there also an order to a first instance?",
+      "claim": "Yes, to God, but it holds only through proportionality.",
+      "page": "54"
+     },
+     {
+      "question": "What is lost if being is said by attribution alone?",
+      "claim": "Finite things lose their own reality.",
+      "page": "22"
+     },
+     {
+      "question": "Is analogy itself analogical?",
+      "claim": "Yes, in things as well as in our concepts.",
+      "page": "71"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "ansari2020",
   "author": "Rosabel P. Ansari",
   "title": "The Ambiguity of ‘Being’ in Arabic and Islamic Philosophy",
@@ -282,6 +337,64 @@
   ]
  },
  {
+  "id": "ashworth1991",
+  "author": "E. J. Ashworth",
+  "title": "Signification and Modes of Signifying in Thirteenth-Century Logic: A Preface to Aquinas on Analogy",
+  "year": 1991,
+  "container": "Medieval Philosophy and Theology",
+  "volume": "1",
+  "pages": "39-67",
+  "doi": "10.5840/medievalpt199116",
+  "catalogue": "https://api.crossref.org/works/10.5840/medievalpt199116",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 39-41, 45-46, 50, 53, 55-57, 60-67",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "To read Aquinas on analogy one must know what his contemporaries meant by signifying, imposition and mode of signifying. Thirteenth-century logicians treated words as units that have their meanings before they enter a sentence, and put analogy under equivocation. The pair 'thing signified / mode of signifying' matters for Aquinas's account of religious language, but it is not his account of analogy.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "ST I q.13",
+     "I Sent. d.22 q.1 a.3 ad 2",
+     "Sophistical Refutations 4",
+     "Peter of Spain, Tractatus VII"
+    ],
+    "changed_position": "",
+    "remarks": "Pages 42-44, 47-49, 51-52, 54, 58-59 are missing. She grants (p. 61) that McInerny's account fits Peter of Spain, so it is not foreign to the century. The Simplicius note (pp. 65-66 n. 117) bears on hochschild2007, who knows no philosopher before Scotus who DEFINED univocity by contradiction: the two are compatible. The companion paper is Ashworth 1992, Mediaeval Studies 54. The scan prints 'concemed' for 'concerned' in one link quotation; the checker compares with the scan.",
+    "positions": [
+     {
+      "question": "What did Latin analogia mean in the thirteenth century?",
+      "claim": "Not Aristotle's own sense. In Greek it was a likeness of two proportions; the Latin word came to cover pros hen equivocation, apparently first in translations of Averroes.",
+      "page": "41"
+     },
+     {
+      "question": "Is analogy one thing signified in several modes of signifying?",
+      "claim": "Not for Aquinas. The distinction is central to his theory of religious language, not to his theory of analogy, and plays no role in his account of 'healthy' or 'being'.",
+      "page": "60"
+     },
+     {
+      "question": "Did thirteenth-century logicians think context fixes what an equivocal or analogical word means?",
+      "claim": "Mostly not: such words were treated as special classes, known before any use.",
+      "page": "67"
+     },
+     {
+      "question": "How did Scotus treat analogous terms in his early logic?",
+      "claim": "As either purely equivocal or univocal, with no third kind.",
+      "page": "64"
+     },
+     {
+      "question": "Is Aquinas's own theory touched by the limits of this theory of language?",
+      "claim": "She fears so, to the extent that it is embedded in it.",
+      "page": "67"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "ashworth1999",
   "author": "E. Jennifer Ashworth; Domenic D’Ettore (2025 revision)",
   "title": "Medieval Theories of Analogy",
@@ -345,6 +458,69 @@
       "question": "Is medieval analogy about words or about things?",
       "claim": "The entry deliberately uses 'theories of analogy' for semantic analogy, a set of linguistic and logical theories, while noting it rests on metaphysical analogy.",
       "page": "introduction"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ashworth2007",
+  "author": "E. Jennifer Ashworth",
+  "title": "Metaphor and the Logicians from Aristotle to Cajetan",
+  "year": 2007,
+  "container": "Vivarium",
+  "volume": "45",
+  "pages": "311-327",
+  "doi": "10.1163/156853407X217795",
+  "catalogue": "https://api.crossref.org/works/10.1163/156853407X217795",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Medieval logicians usually put metaphor under equivocation, and so close to analogy in the new Latin sense of a word said in a prior and a posterior way. Whether one could be reduced to the other turned on how many acts of naming (imposition) each needs. Three things mark metaphor off from true analogy: no causal relation between the things, no act of imposition for the second sense, and a sense other than the proper one.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Poetics 21, 1457b7-18",
+     "Sophistical Refutations 4, 166a15-20",
+     "Categories 1",
+     "Cajetan, De nominum analogia §25"
+    ],
+    "changed_position": "",
+    "remarks": "Thomas Claxton, an English Dominican of the early fifteenth century, separated attribution from proportionality before Cajetan (p. 326). James of Viterbo (d. 1308) already distinguished analogy from metaphor by causal relation (pp. 324-325).",
+    "positions": [
+     {
+      "question": "Where did medieval logicians put metaphor?",
+      "claim": "Generally under deliberate equivocation, and so often together with analogy in the new, non-Greek sense.",
+      "page": "327"
+     },
+     {
+      "question": "How does metaphor differ from analogy?",
+      "claim": "In three ways: no causal relation among the things, no imposition of the metaphorical sense, and something other than the proper meaning is signified.",
+      "page": "327"
+     },
+     {
+      "question": "What did Scotus say of analogical terms in his questions on the Sophistical Refutations?",
+      "claim": "No single imposition can make a word signify one thing first and another second; so 'healthy' reduces to univocation and 'being' to chance equivocation.",
+      "page": "326"
+     },
+     {
+      "question": "What did Scotus's English contemporaries say of 'being'?",
+      "claim": "Burley, Thomas de Wyk, Peter Bradlay and an anonymous author kept analogy among beings and denied it of the term.",
+      "page": "326"
+     },
+     {
+      "question": "What is new in Cajetan on metaphor?",
+      "claim": "He counts it as one mode of proportionality, beside the proper mode, and so ties it again to analogy in the Greek sense.",
+      "page": "326"
+     },
+     {
+      "question": "What did the theory of analogy grow out of?",
+      "claim": "Problems in Christian theology and in Aristotle's metaphysics and logic, with Greek and Arabic work on ambiguous terms.",
+      "page": "312"
      }
     ]
    }
@@ -491,6 +667,52 @@
       "question": "When did “analogy” come to mean order of prior and posterior?",
       "claim": "In Latin, by the 1220s.",
       "page": "sect. 3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "astudillo2019",
+  "author": "Jacob Astudillo",
+  "title": "Review of Domenic D'Ettore, Analogy After Aquinas: Logical Problems, Thomistic Answers",
+  "year": 2019,
+  "container": "Svensk Teologisk Kvartalskrift",
+  "volume": "95 (4)",
+  "pages": "289-291",
+  "doi": "",
+  "catalogue": "https://openalex.org/W3139415728",
+  "readings": [
+   {
+    "reader": "h",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "https://journals.lub.lu.se/STK/article/download/20454/19746",
+    "why_open": "open access journal",
+    "thesis": "Describes D'Ettore's book: three logical problems left by Aquinas (one concept or many? order to one, or proportion? can an analogous term carry a proof?) and how Thomists from Hervaeus Natalis to Sylvester of Ferrara answered them after Scotus.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "D'Ettore 2019",
+     "Cajetan, De nominum analogia"
+    ],
+    "changed_position": "",
+    "remarks": "Three-page review by a master's student, in Swedish. It is the only review of D'Ettore that could be opened. The reviewer says that the book is not for beginners.",
+    "positions": [
+     {
+      "question": "What do later Thomists prefer, order to one or proportion?",
+      "claim": "Most in the book choose proportion, though Aquinas in later works preferred order to one.",
+      "page": "290"
+     },
+     {
+      "question": "Why did they?",
+      "claim": "Because Scotus had made them ask whether an analogous word can stand in a proof.",
+      "page": "290"
+     },
+     {
+      "question": "Is the matter settled by Aquinas's texts?",
+      "claim": "No (D'Ettore's view as the reviewer reports it).",
+      "page": "291"
      }
     ]
    }
@@ -861,6 +1083,177 @@
   ]
  },
  {
+  "id": "beach1965",
+  "author": "John D. Beach",
+  "title": "Analogous Naming, Extrinsic Denomination, and the Real Order",
+  "year": 1965,
+  "container": "The Modern Schoolman",
+  "volume": "42 (2)",
+  "pages": "198-213",
+  "doi": "10.5840/schoolman196542225",
+  "catalogue": "https://api.crossref.org/works/10.5840/schoolman196542225",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 198-212 (the last page, 213, was not copied)",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "McInerny is right that analogy is a logical relation and that Cajetan slid from the way a thing is named to the way it is. But McInerny makes the same slip, by taking “named from outside” to mean “lacks the perfection”, and so never shows that attribution and proportionality are one kind.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "I Sent. d.19 q.5 a.2 ad 1",
+     "In I Ethic. l.7 n.96",
+     "De veritate q.21 a.4 ad 2",
+     "ST I q.16 a.6"
+    ],
+    "changed_position": "",
+    "remarks": "An early reply to McInerny, on the point where Dewan 2007 later attacks. Not a defence of Cajetan’s definitions, but of the division. The scan sets letters apart; words were read across the gaps.",
+    "positions": [
+     {
+      "question": "Has McInerny disproved the division into attribution and proportionality?",
+      "claim": "No; the question has been passed over.",
+      "page": "207"
+     },
+     {
+      "question": "Can how a thing is named tell us how it is?",
+      "claim": "The two must be kept apart, but one can sometimes pass from one to the other.",
+      "page": "206"
+     },
+     {
+      "question": "Does the Sentences text divide analogy?",
+      "claim": "Yes, and the division is a logical one.",
+      "page": "209"
+     },
+     {
+      "question": "Where did Cajetan go wrong?",
+      "claim": "In making it a condition of attribution that only the first instance really has the perfection.",
+      "page": "204"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "beere2009",
+  "author": "Jonathan Beere",
+  "title": "Doing and Being: An Interpretation of Aristotle's Metaphysics Theta",
+  "year": 2009,
+  "container": "Oxford: Oxford University Press (Oxford Aristotle Studies)",
+  "volume": "",
+  "pages": "xiii + 367 pp.",
+  "doi": "10.1093/acprof:oso/9780199206704.001.0001",
+  "catalogue": "https://api.crossref.org/works/10.1093/acprof:oso/9780199206704.001.0001",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "contents, pp. 179, 182, 186-188",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "In Metaphysics Theta.6 analogy is itself a way for a word to hold many things together, not a means of explaining a hard word. The cases of energeia have nothing in common and no primary case that the rest refer to; they are one because pairs of them are analogous. Analogy and pros hen exclude one another, so no primary energeia can be used to prove a primary kind of being.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. Theta.6 1048a35-b9",
+     "Metaph. Theta.1",
+     "NE I.6 1096b25-29",
+     "PA I.4-5 644a, 645b28",
+     "Metaph. Lambda.4-5"
+    ],
+    "changed_position": "",
+    "remarks": "Only pp. 179, 182 and 186-188 of the discussion were in the copy, with the contents list. Beere admits (p. 188) that Aristotle gives no general account of analogy; the distinctions between tight and loose, direct and indirect analogy are Beere's own. A 'privileged case' may still help us grasp a loose analogical kind without the others depending on it (pp. 187-188). Beere's reading of 1049b12-17 is given only against Wilson.",
+    "positions": [
+     {
+      "question": "Is analogy in Theta.6 only a teaching device?",
+      "claim": "No. It is what unites the cases under one word.",
+      "page": "179"
+     },
+     {
+      "question": "What kind of unity does analogy give?",
+      "claim": "A strong one, with no common feature and no primary case.",
+      "page": "186"
+     },
+     {
+      "question": "Can analogy and pros hen both be at work in Theta?",
+      "claim": "Each has its place. Pros hen orders the powers of Theta.1; from Theta.6 only analogy does the work.",
+      "page": "182 n. 32"
+     },
+     {
+      "question": "Does Theta.6 make substance, or the unmoved movers, the primary case of being?",
+      "claim": "Not by its analogy: an analogical kind has no case on which the others depend.",
+      "page": "187"
+     },
+     {
+      "question": "Is the good one by analogy?",
+      "claim": "Aristotle does not commit himself in so many words, but Beere thinks he holds it.",
+      "page": "179 n. 24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "berti1971",
+  "author": "Enrico Berti",
+  "title": "Multiplicité et unité du bien selon EE I 8",
+  "year": 1971,
+  "container": "Untersuchungen zur Eudemischen Ethik (Peripatoi 1), Berlin: De Gruyter",
+  "volume": "",
+  "pages": "157-184",
+  "doi": "10.1515/9783110853872.157",
+  "catalogue": "https://openalex.org/W2491294202",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 157-159, 162, 165-166, 168, 170-176, 179-181, 184",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "EE I.8 denies one science of being or of the good only in the sense the Academy gave to science, where the subject must have one meaning. Aristotle is turning their own argument against them and has no reason to mention pros hen. The same chapter in fact orders all goods to one end, so there is no contradiction with Metaphysics IV.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "EE I.8 1217b25-35, 1218b9-27",
+     "EE VII.2 1236a7-30",
+     "EN I.6 1096b26-29",
+     "EN I.7 1097a15-b6",
+     "Metaph. IV.2"
+    ],
+    "changed_position": "",
+    "remarks": "The machine text garbles many accents; quotations were chosen where every letter could be matched, with French accents restored. An argument from the purpose of the text, and Berti says so: silence is not exclusion (p. 165). Missing: pp. 160-161, 163-164, 167, 169, 177-178, 182-183.",
+    "positions": [
+     {
+      "question": "Do the Eudemian Ethics and Metaphysics IV contradict each other?",
+      "claim": "No.",
+      "page": "166"
+     },
+     {
+      "question": "What does EE I.8 deny?",
+      "claim": "A science as the Academy conceived it, whose subject has one meaning throughout.",
+      "page": "165"
+     },
+     {
+      "question": "Does the Eudemian Ethics apply pros hen to the good?",
+      "claim": "Yes, by way of friendship, whose kinds follow the kinds of good.",
+      "page": "176"
+     },
+     {
+      "question": "Does Ethics I.6 choose analogy against pros hen?",
+      "claim": "No. The two are compatible, and the next chapter keeps both.",
+      "page": "180"
+     },
+     {
+      "question": "What is the primary good?",
+      "claim": "The final end, happiness, to which even the other ends stand as means.",
+      "page": "181"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "berti2001",
   "author": "Enrico Berti",
   "title": "Multiplicity and Unity of Being in Aristotle",
@@ -897,6 +1290,54 @@
       "question": "Is God the focus?",
       "claim": "No.",
       "page": "abstract"
+     }
+    ]
+   },
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 185-198, 200, 202-203, 207",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Being has many senses because it cannot be a genus, and one unity, order to substance. That order must not be read as a common part in every definition, or substance turns into a genus. Nor is God the primary sense of being: other substances depend on God as a cause, not in their definitions.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. III.3 998b22-27",
+     "Metaph. III.4",
+     "Metaph. IV.2",
+     "Metaph. VII.1",
+     "Metaph. VII.4",
+     "EE VII.2 1236a22-25",
+     "Metaph. XII.7 1072a27-32"
+    ],
+    "changed_position": "On one detail. In 1971 (p. 174 n. 55) Berti found Bonitz’s “in all” clearer though not needed at EE 1236a20; here (p. 196) Berti keeps the manuscripts’ “in us”.",
+    "remarks": "Replaces the record made from the abstract, which made Berti look closer to Owen than the article is. Also an entry point from modern philosophy: opens with Russell, Ryle, Austin, Quine, and van Inwagen on whether “exists” has one sense. Missing: pp. 199, 201, 204-206, part of the case against Patzig and Frede and most of the last section.",
+    "positions": [
+     {
+      "question": "Is God the primary sense of being?",
+      "claim": "No. God’s priority is causal only; the definition of a changing substance does not mention an unmoved one.",
+      "page": "203"
+     },
+     {
+      "question": "How do other substances depend on God?",
+      "claim": "By causal dependence, with no dependence in definition.",
+      "page": "203"
+     },
+     {
+      "question": "Is the primary sense a part of the secondary ones?",
+      "claim": "No. If it were the same part in each, substance would be the genus of being, which Aristotle rules out.",
+      "page": "195"
+     },
+     {
+      "question": "What does EE VII.2 say the primary is?",
+      "claim": "A term that the others stand in relation to, not a universal they fall under. Berti keeps the manuscripts’ “present in us” against Bonitz’s “present in all”.",
+      "page": "196"
+     },
+     {
+      "question": "Is making God the primary sense Aristotelian?",
+      "claim": "It is a Platonizing reading, in Owens as in Frede.",
+      "page": "202"
      }
     ]
    }
@@ -963,6 +1404,68 @@
       "question": "Are substances and God joined by pros hen?",
       "claim": "No. That would put the first mover in the definition of every substance. He held it once and gives it up.",
       "page": "24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bochenski1948",
+  "author": "I. M. Bocheński",
+  "title": "On Analogy",
+  "year": 1948,
+  "container": "The Thomist",
+  "volume": "11",
+  "pages": "424-447",
+  "doi": "10.1353/tho.1948.0035",
+  "catalogue": "https://api.crossref.org/works/10.1353/tho.1948.0035",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "The first attempt, as far as its author knows, to state the Thomist theory of analogy in modern symbolic logic. Univocal and equivocal exhaust the cases, so analogy is a kind of equivocation. In proportionality what is common is not any content but the shared formal structure of two relations (isomorphy), and that is enough to make a syllogism valid.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Cajetan, De nominum analogia",
+     "Aquinas, ST I q.13",
+     "Whitehead and Russell, Principia Mathematica"
+    ],
+    "changed_position": "",
+    "remarks": "He admits the solution to one step is 'highly un-orthodox' and calls the paper proposals for discussion (pp. 424, 444-445 n. 6). In the proof the shared formal properties are named as a common relation R in which both relations are contained (pp. 444-445): whether that is a univocal core of a formal kind is a fair question to put to him; this remark is the reader's, not his. Name spelled Bochenski on the title page.",
+    "positions": [
+     {
+      "question": "Is analogy a third class beside univocal and equivocal?",
+      "claim": "No, it is a kind of equivocation, as the older Thomists said.",
+      "page": "432"
+     },
+     {
+      "question": "What is common to things analogous by proportionality?",
+      "claim": "Not a content, and not a material relation, but the same structure of two relations.",
+      "page": "442"
+     },
+     {
+      "question": "Can a proof run through a word so understood?",
+      "claim": "Yes; he offers a formal proof for one form of syllogism (Barbara).",
+      "page": "444"
+     },
+     {
+      "question": "What does such a proof tell us of God?",
+      "claim": "Only that something, whose content is left open, stands to God in the same formal relations.",
+      "page": "444"
+     },
+     {
+      "question": "Would it do to give analogous words a disjunctive meaning, 'this or that'?",
+      "claim": "No: any two words would then be analogous, and nothing would link the meanings.",
+      "page": "441"
+     },
+     {
+      "question": "Is a word analogous by itself?",
+      "claim": "No: analogy, like univocity, is a relation between at least two uses.",
+      "page": "427"
      }
     ]
    }
@@ -1201,6 +1704,53 @@
   ]
  },
  {
+  "id": "brochier2021",
+  "author": "Emmanuel Brochier",
+  "title": "Présentation d'Analogia n°1, L'Analogie chez Aristote",
+  "year": 2021,
+  "container": "Analogia (revue de philosophie de l’IPC)",
+  "volume": "1",
+  "pages": "5-8",
+  "doi": "",
+  "catalogue": "https://hal.science/hal-04032826",
+  "readings": [
+   {
+    "reader": "h",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "https://hal.science/hal-04032826v1/file/Presentation-Analogia.pdf",
+    "why_open": "deposited in the HAL open archive by the author",
+    "thesis": "Introduces a journal number given wholly to analogy in Aristotle, with summaries of its seven articles. Its general conclusion: analogy as sameness of relations has real scientific weight and is what makes the unity of disciplines possible.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. XII.4-5",
+     "Phys. VII.4",
+     "Poetics 21"
+    ],
+    "changed_position": "",
+    "remarks": "Scanned pages read as images; the text file was typed by the reader from the images and holds only the passages quoted and their surroundings. The presentation calls Christof Rapp's article (pp. 9-37 of the number) a magnificent introduction to analogy in Aristotle. OpenAlex and HAL date this number 2021, while the record brochier2022 dates its article 2022.",
+    "positions": [
+     {
+      "question": "What does Aristotle's own \"analogy\" do, and does it reach being?",
+      "claim": "(Michel Bastit, as the presentation reports it) Against Courtine: whatever is, is analogous, with a unity weaker than that of number, species, or genus.",
+      "page": "6"
+     },
+     {
+      "question": "What does Aristotle's own \"analogy\" do, and does it reach being?",
+      "claim": "(Silvia Fazzo, as reported) The open question about XII.4-5: are the principles the same because they are so by analogy, or not the same because only by analogy?",
+      "page": "7"
+     },
+     {
+      "question": "What does Aristotle's own \"analogy\" do, and does it reach being?",
+      "claim": "(The editor) Analogy is what makes the unity of metaphysics, natural science, and ethics possible.",
+      "page": "8"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "brochier2022",
   "author": "Emmanuel Brochier",
   "title": "Commensurabilité, communicabilité et comparabilité chez les commentateurs médiévaux de Physique VII",
@@ -1244,6 +1794,117 @@
   ]
  },
  {
+  "id": "buongiorno2023",
+  "author": "Andrea Buongiorno",
+  "title": "Ontological Multivocity in Aristotle's Metaphysics",
+  "year": 2023,
+  "container": "DPhil thesis, University of Oxford",
+  "volume": "",
+  "pages": "208 file pages",
+  "doi": "10.5287/ora-rjjkkdvxn",
+  "catalogue": "https://ora.ox.ac.uk/objects/uuid:7c7bbd09-56a8-4d2a-a3e4-1ce52a737b2c",
+  "readings": [
+   {
+    "reader": "h",
+    "access": "part",
+    "read_extent": "abstract, pp. 8-22, 24-55, and 190-199 (introduction, chapter I, conclusion; two of these pages not to the end); not chapters II-IV",
+    "reported_by": "",
+    "opened_url": "https://ora.ox.ac.uk/objects/uuid:7c7bbd09-56a8-4d2a-a3e4-1ce52a737b2c/files/dz603qz054",
+    "why_open": "university repository's free copy",
+    "thesis": "That substances are called beings primarily is not a claim about existence but about predication and, in the end, definition: defining a non-substance involves its underlying substance, and not the reverse. Metaphysics IV.2 only sketches this; V.7, VII.1 and VII.4-5 make it exact.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.2 1003a33-b10",
+     "Metaph. V.7",
+     "Metaph. VII.1",
+     "Metaph. VII.4-5",
+     "Phys. II.3"
+    ],
+    "changed_position": "",
+    "remarks": "\"OM\" is the author's short form for \"ontological multivocity\". Pages 9-13 are a clear statement of the three questions any reading must answer. Chapters II-IV not read.",
+    "positions": [
+     {
+      "question": "What is said to be \"said in many ways\" when being is: existence, or being something?",
+      "claim": "Definition and essence, not existence.",
+      "page": "191"
+     },
+     {
+      "question": "Do the secondary instances depend on the primary one by a causal relation, or in definition?",
+      "claim": "In definition; if a cause is wanted, the formal cause alone will do for IV.2, and the four causes of the Physics should not be brought in.",
+      "page": "43"
+     },
+     {
+      "question": "What does pros hen amount to?",
+      "claim": "It is a kind of homonymy, not the unconnected kind.",
+      "page": "34"
+     },
+     {
+      "question": "Does Metaphysics IV.2 give Aristotle's full theory?",
+      "claim": "No, it is introductory and leaves open what makes the primary instance prior.",
+      "page": "50"
+     },
+     {
+      "question": "What is the primary healthy thing?",
+      "claim": "On reflection it is the healthy organism, not health, since health is itself an attribute.",
+      "page": "53"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "burrell1962",
+  "author": "David Burrell",
+  "title": "A Note on Analogy",
+  "year": 1962,
+  "container": "The New Scholasticism",
+  "volume": "36 (2)",
+  "pages": "225-232",
+  "doi": "10.5840/newscholas196236238",
+  "catalogue": "https://api.crossref.org/works/10.5840/newscholas196236238",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "A friendly supplement to Yves Simon. If a concept, so far as it is one, is univocal, then analogy lives in judgements that affirm and deny. What gives such judgements a meaning, when said of God, is the mind’s conscious drive to go on asking.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "ST I q.13 a.5",
+     "SCG I.30, I.32",
+     "De potentia q.7 a.5 ad 2"
+    ],
+    "changed_position": "",
+    "remarks": "Not an attack on Simon: Burrell says that one may accept Simon and reject the note (p. 225). It does press Simon’s view towards judgement and away from concepts. Any later criticism by Burrell is not in this text.",
+    "positions": [
+     {
+      "question": "Is analogy in names, concepts, or judgements?",
+      "claim": "In affirmations. Talk of an “analogical concept” is only a manner of speaking.",
+      "page": "226"
+     },
+     {
+      "question": "What is the “analogous concept” for, then?",
+      "claim": "It leads on to a series of affirmations and denials that show the order among the uses.",
+      "page": "231"
+     },
+     {
+      "question": "What does saying that God is good mean?",
+      "claim": "It is said without limit, but it means something only because it comes out of an unlimited desire to know.",
+      "page": "230"
+     },
+     {
+      "question": "Can analogy settle into a finished answer?",
+      "claim": "No. When the strain between where our concepts come from and what we aim them at is lost, we are back in univocity.",
+      "page": "231"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "burrell1965",
   "author": "David B. Burrell",
   "title": "John Duns Scotus: The Univocity of Analogous Terms",
@@ -1271,6 +1932,57 @@
       "question": "What is wrong with Scotus's view?",
       "claim": "It takes our conceptual grasp of God too easily.",
       "page": "19 (Hall, quoting Burrell p. 658)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "butler1997",
+  "author": "Travis Butler",
+  "title": "The Homonymy of Signification in Aristotle",
+  "year": 1997,
+  "container": "Bulletin of the Institute of Classical Studies, Supplement 68 (Aristotle and After)",
+  "volume": "41, Suppl. 68",
+  "pages": "117-126",
+  "doi": "10.1111/j.2041-5370.1997.tb02266.x",
+  "catalogue": "https://api.crossref.org/works/10.1111/j.2041-5370.1997.tb02266.x",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 117-118, 121, 123",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Aristotle says that words signify and that things signify, and these are two notions with one name, like Grice's two kinds of meaning. So 'to signify' is homonymous, though not by chance. That things signify is then no proof that Aristotle lacks a notion of word meaning. On the way Butler argues, against Irwin, that not everything said in many ways is homonymous.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Cat. 1 1a1-6",
+     "Cat. 5 3b10-23",
+     "De int. 1-4",
+     "APo II.10",
+     "Metaph. Kappa.3 1060b33",
+     "Phys. IV 213b30",
+     "APr II.27 70a7-9"
+    ],
+    "changed_position": "",
+    "remarks": "Pages 119-120, 122 and 124-126 are missing. Butler credits Irwin's paper for much of the account of homonymy, and does not offer to prove that signification is meaning (p. 117).",
+    "positions": [
+     {
+      "question": "Is \"said in many ways\" the same as \"homonymous\"?",
+      "claim": "No. Every homonym is said in many ways, but a word for what does not exist, such as \"void\", can be said in many ways and be no homonym.",
+      "page": "121 n. 14"
+     },
+     {
+      "question": "Do homonyms always have nothing in common?",
+      "claim": "No. Homonymy runs from chance cases to closely linked ones, with \"medical\" and \"healthy\" among the linked.",
+      "page": "123"
+     },
+     {
+      "question": "Is signifying one thing for words and for things?",
+      "claim": "No, but the two notions are not wholly unconnected.",
+      "page": "123"
      }
     ]
    }
@@ -1386,6 +2098,54 @@
       "question": "What has scholarship got wrong?",
       "claim": "It took Avicenna to have adopted the focal theory nearly whole from late antiquity, and dwelt on theology.",
       "page": "abstract"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cataldo1984",
+  "author": "Peter J. Cataldo",
+  "title": "Plato, Aristotle, and pros hen Equivocity",
+  "year": 1984,
+  "container": "The Modern Schoolman",
+  "volume": "61 (no. 4)",
+  "pages": "237-247",
+  "doi": "10.5840/schoolman198461454",
+  "catalogue": "https://doi.org/10.5840/schoolman198461454",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 237-240, 243, 247",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Pros hen is not Aristotle's invention. Plato's Sophist already has things that share a name, differ in account, and are held together by one point of reference. What divides the two is which things being covers, not the pattern itself.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Plato, Sophist 218b-c, 253d, 257c-258e",
+     "Cat. 1 1a1-5",
+     "EN I.6 1096b26-29",
+     "Metaph. IV.2"
+    ],
+    "changed_position": "",
+    "remarks": "By a doctoral candidate at the time. The detailed readings of the Sophist (pp. 241-242, 244-246) are missing, so the case itself could not be judged; Reads “from one” and “to one” in Ethics I.6 as one type, with Owens (p. 240). The scan writes the Greek for pros hen many ways, so quotations avoid it.",
+    "positions": [
+     {
+      "question": "Did Aristotle invent pros hen?",
+      "claim": "No; its elements are all in Plato’s Sophist.",
+      "page": "238"
+     },
+     {
+      "question": "Then how do Plato and Aristotle differ on being?",
+      "claim": "In what being is said of: only the Forms, for Plato.",
+      "page": "247"
+     },
+     {
+      "question": "How far does the claim go?",
+      "claim": "Plato has no worked-out theory; he shows the pattern in use.",
+      "page": "247"
      }
     ]
    }
@@ -1574,6 +2334,106 @@
       "question": "Which kind is basic?",
       "claim": "Reverse the school formula: reference formally, proportionality virtually.",
       "page": "689"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "corbini2023",
+  "author": "Amos Corbini",
+  "title": "Analogia e dimostrazione. Sviluppi nella tradizione medievale degli Analitici secondi",
+  "year": 2023,
+  "container": "Doctor Virtualis",
+  "volume": "18",
+  "pages": "235-256",
+  "doi": "10.54103/2035-7362/19491",
+  "catalogue": "https://openalex.org/W4379056640",
+  "readings": [
+   {
+    "reader": "h",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "https://riviste.unimi.it/index.php/DoctorVirtualis/article/download/19491/17961",
+    "why_open": "open access, CC BY 4.0",
+    "thesis": "Can a proof run through a middle term that is one only by analogy? Aristotle barely touches it (Posterior Analytics II.14 and II.17). Grosseteste, Kilwardby, and Giles of Rome made it a real part of the theory of science, before Scotus and Cajetan fought over it.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "An. Post. II.14 98a20-23",
+     "An. Post. II.17 99a15-16"
+    ],
+    "changed_position": "",
+    "remarks": "The problem behind the last answer to question 5 of the page (Hochschild's Cajetan: a name partly one can still carry a proof), two centuries and more before Cajetan. It cites none of the works on the page.",
+    "positions": [
+     {
+      "question": "Can an analogous term carry a proof?",
+      "claim": "In Aristotle the matter is marginal: two short passages.",
+      "page": "237"
+     },
+     {
+      "question": "Can an analogous term carry a proof?",
+      "claim": "Kilwardby says yes, the middle term itself may be analogous.",
+      "page": "245"
+     },
+     {
+      "question": "Has modern scholarship studied it?",
+      "claim": "Hardly at all.",
+      "page": "239"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cosi2004",
+  "author": "Emanuela Cosi",
+  "title": "Analogia ed omonimia relativa: Aristotele e San Tommaso",
+  "year": 2004,
+  "container": "Acta Philosophica",
+  "volume": "13 (2)",
+  "pages": "229-247",
+  "doi": "10.17421/1121_2179_2004_13_02_Cosi",
+  "catalogue": "https://www.actaphilosophica.it/article/view/4068",
+  "readings": [
+   {
+    "reader": "h",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "https://actaphilosophica.it/article/download/4068/2175/2267",
+    "why_open": "journal's free copy",
+    "thesis": "A comparison of Aquinas's commentaries with Aristotle's text. Where Aristotle keeps analogy and pros hen homonymy apart, Aquinas puts both under one name and gives even proportionality a first member, so the difference from Aristotle is not only one of words.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "EN I.6 1096b26-29",
+     "In I Ethic. l.7",
+     "Metaph. V.6 1016b31-35",
+     "In V Metaph. l.8 n.14",
+     "De veritate q.2 a.11"
+    ],
+    "changed_position": "",
+    "remarks": "Rare among Thomist studies in citing Owen. The page now says that in 19 of 20 works on analogy in Aquinas after 1960 none names Owen; this one does (n. 50). The Greek in the file is garbled by its fonts; quotations with Greek are given as the file has them. Leaves open whether the change came through Arabic and Neoplatonic commentators.",
+    "positions": [
+     {
+      "question": "Is the Thomist account of analogy found in Aristotle, a fair development, or a later invention?",
+      "claim": "Not just a new name: Aquinas joins pros hen to analogy in an original way.",
+      "page": "230"
+     },
+     {
+      "question": "What does Aristotle's own \"analogy\" do, and does it reach being?",
+      "claim": "In Aristotle the two stay independent and are sometimes offered as alternatives.",
+      "page": "231"
+     },
+     {
+      "question": "Is there a first instance in proportionality?",
+      "claim": "For Aristotle no; for Aquinas yes.",
+      "page": "245"
+     },
+     {
+      "question": "Where do order and priority belong?",
+      "claim": "In Aristotle only to pros hen; in Aquinas to analogy as such.",
+      "page": "247"
      }
     ]
    }
@@ -1849,6 +2709,60 @@
   ]
  },
  {
+  "id": "decaen2015",
+  "author": "Christopher A. Decaen",
+  "title": "An Inductive Study of the Notion of Equivocal Causality in St. Thomas",
+  "year": 2015,
+  "container": "The Thomist",
+  "volume": "79 (2)",
+  "pages": "213-263",
+  "doi": "10.1353/tho.2015.0011",
+  "catalogue": "https://api.crossref.org/works/10.1353/tho.2015.0011",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 213, 215-216, 219-220, 240, 244",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Explains what Aquinas means by an “equivocal cause”: one that has what it gives, but not in the same form, as the sun was thought to have heat. The word equivocal here means equivocal by design, that is, analogical. God is such a cause.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "ST I q.13 a.5 ad 1",
+     "ST I q.13 a.10 ad 4",
+     "I Sent. d.2 q.1 a.2",
+     "IV Sent. d.1 q.1 a.4",
+     "Categories 1"
+    ],
+    "changed_position": "",
+    "remarks": "About causes and not about the quarrel over kinds of analogy; useful for the step from “agents make things like themselves” to analogical names. No engagement with Cajetan, McInerny, or Montagnes on the pages read.",
+    "positions": [
+     {
+      "question": "What does equivocal mean in “equivocal cause”?",
+      "claim": "Not wholly unlike: the cause bears the name of its effect by analogy.",
+      "page": "219"
+     },
+     {
+      "question": "Is every analogous name based on such a cause?",
+      "claim": "No.",
+      "page": "219 n. 12"
+     },
+     {
+      "question": "How is God called wise?",
+      "claim": "By an analogy that is far from sheer equivocation.",
+      "page": "220"
+     },
+     {
+      "question": "Is pros hen a kind of equivocation?",
+      "claim": "Yes; “healthy” is equivocal by design, and “equivocal” itself has a wide and a narrow sense.",
+      "page": "216 n. 6"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "decorte1996",
   "author": "Jos Decorte",
   "title": "Henry of Ghent on analogy: critical reflections on Jean Paulus’ interpretation",
@@ -1963,6 +2877,133 @@
       "question": "How did the doctrine come to be ascribed to Aristotle?",
       "claim": "From the meeting of three texts of Aristotle.",
       "page": "3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dettore2013",
+  "author": "Domenic D'Ettore",
+  "title": "John Capreolus on Names Said Analogously of God and Creatures",
+  "year": 2013,
+  "container": "The Thomist",
+  "volume": "77",
+  "pages": "395-418",
+  "doi": "10.1353/tho.2013.0015",
+  "catalogue": "https://api.crossref.org/works/10.1353/tho.2013.0015",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 395-400, 405-413, 415-418",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Capreolus (c. 1380-1444) granted Scotus that a proof about God needs one concept in the mind, and denied that this makes the word univocal. The concept is one as an act of thinking; what it represents is one only by imitation or attribution, and it represents God less perfectly than creatures. He took De veritate q.2 a.11, on proportionality, as Aquinas's principal text, and denied that 'healthy' is a good model.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "De veritate q.2 a.11",
+     "ST I q.13 a.5",
+     "I Sent. d.19 q.5 a.2 ad 1",
+     "Capreolus, Defensiones I d.2 q.1; d.22 q.1; d.35 q.2; d.45 q.1",
+     "Scotus, Ordinatio I d.3 p.1 q.1-2 n.26"
+    ],
+    "changed_position": "",
+    "remarks": "Pages 401-404 and 414 are missing; the core of the formal/objective concept distinction is on 401-404. He grants (p. 418) that Aquinas nowhere says God and creature are thought through one formal concept. Capreolus's own Latin is in the notes, e.g. p. 397 n. 10 ('eodem conceptu quo viator concipit creaturam potest concipere Deum').",
+    "positions": [
+     {
+      "question": "Must a proof about God use a word with one concept?",
+      "claim": "Yes on the side of the mind; what the concept represents may be one only by attribution.",
+      "page": "405"
+     },
+     {
+      "question": "Does one concept make a word univocal?",
+      "claim": "Not for Capreolus: only if the concept represents each thing equally and distinctly.",
+      "page": "407"
+     },
+     {
+      "question": "Is this a concession to Scotus?",
+      "claim": "In part, and a reasonable one.",
+      "page": "405"
+     },
+     {
+      "question": "Can a word said like 'healthy' carry a proof?",
+      "claim": "No. Its several meanings are expressed outright and no one concept covers them.",
+      "page": "410"
+     },
+     {
+      "question": "How had earlier Thomists answered Scotus?",
+      "claim": "They refused the demand for one concept. Hervaeus Natalis: related meanings, known to be related, are enough. Sutton: only proportionality is close enough to univocity.",
+      "page": "399"
+     },
+     {
+      "question": "Who first allowed one concept of being without univocity?",
+      "claim": "The Franciscan Peter Auriol, whom Capreolus follows here: the concept is one but indistinct.",
+      "page": "407"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dettore2016",
+  "author": "Domenic D'Ettore",
+  "title": "“Not a Little Confusing”: Francis Silvestri of Ferrara’s Hybrid Thomist Doctrine of Analogy",
+  "year": 2016,
+  "container": "American Catholic Philosophical Quarterly",
+  "volume": "90",
+  "pages": "101-123",
+  "doi": "10.5840/acpq201612175",
+  "catalogue": "https://api.crossref.org/works/10.5840/acpq201612175",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 101-102, 117-118, 121",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "McInerny called Silvestri's doctrine (completed 1517) a confusing hybrid of Aquinas and Cajetan. D'Ettore replies that the hybrid has a point: it keeps order to a first instance in names of God, as Aquinas's later texts require, and still meets Cajetan's standard for answering the Scotists on proof.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Summa contra Gentiles I.34",
+     "De veritate q.2 a.11",
+     "ST I q.13 a.5-6",
+     "Cajetan, De nominum analogia chs. 6, 7, 10"
+    ],
+    "changed_position": "",
+    "remarks": "Only pp. 101-102, 117-118 and 121 were there. The main exposition, the 'three impositions', is on missing pages: do not summarise it beyond the sentences here. Silvestri was known earlier as Sylvester of Ferrara or Ferrariensis (1474-1528). Cajetan answered his questions in a letter, De conceptu entis (1509). The bracketed '[the analogue]' in the last quotation is D'Ettore's.",
+    "positions": [
+     {
+      "question": "Is Silvestri's doctrine merely confused?",
+      "claim": "No: it finds a place for attribution in names of God while answering the Scotists as Cajetan required.",
+      "page": "101"
+     },
+     {
+      "question": "Does an analogous word have one concept, for Silvestri?",
+      "claim": "In a way. It is not a third concept beside the two, but one of them taken as proportionally like the other.",
+      "page": "117"
+     },
+     {
+      "question": "How does Silvestri fit De veritate with the Summas?",
+      "claim": "Proportionality is the 'indeterminate' kind of the relation of one to another, so the texts do not clash.",
+      "page": "117"
+     },
+     {
+      "question": "Does the first instance enter the definition of the others in proportionality?",
+      "claim": "Silvestri says yes, against Cajetan, but gives no explanation or example.",
+      "page": "118"
+     },
+     {
+      "question": "How does Cajetan answer Scotus on proof?",
+      "claim": "Proportional unity already meets Scotus's own conditions.",
+      "page": "121"
+     },
+     {
+      "question": "What are Cajetan's own words? (De nominum analogia ch. 10, §112)",
+      "claim": "Wisdom in the premise stands for one wisdom proportionally, which is enough for contradiction and so for proof.",
+      "page": "121 n. 53"
      }
     ]
    }
@@ -2109,6 +3150,104 @@
   ]
  },
  {
+  "id": "domaradzki2016b",
+  "author": "Mikołaj Domaradzki",
+  "title": "Wieloznaczność orzekania w Topikach 1.15 (Multivocity in Topics 1.15)",
+  "year": 2016,
+  "container": "Peitho. Examina Antiqua",
+  "volume": "7 (1)",
+  "pages": "69-85",
+  "doi": "10.14746/pea.2016.1.4",
+  "catalogue": "https://openalex.org/W2810352831",
+  "readings": [
+   {
+    "reader": "h",
+    "access": "read",
+    "read_extent": "all of the study (pp. 69-77) and the abstract; the Polish translation of Topics I.15 (pp. 78-83) in part",
+    "reported_by": "",
+    "opened_url": "https://pressto.amu.edu.pl/index.php/peitho/article/download/8411/8284",
+    "why_open": "open access journal",
+    "thesis": "Topics I.15 gives a set of tests for finding out in how many ways something is said, and Aristotle stayed loyal to that programme. In the Topics 'in many ways' and 'homonymously' are used for the same thing, though later texts set them apart.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Topics I.15",
+     "Metaph. IV.2 1003a33-b1",
+     "EN I.6"
+    ],
+    "changed_position": "",
+    "remarks": "In Polish with an English abstract. The abstract is enough for most newcomers; its list of tests is the most teachable part.",
+    "positions": [
+     {
+      "question": "Did Aristotle change his mind about homonymy?",
+      "claim": "The words shift, but the programme is continuous from early to late.",
+      "page": "71"
+     },
+     {
+      "question": "Are \"said in many ways\" and \"homonymously\" the same?",
+      "claim": "In the Topics yes.",
+      "page": "71"
+     },
+     {
+      "question": "Does the Topics know pros hen?",
+      "claim": "Not yet.",
+      "page": "76"
+     },
+     {
+      "question": "Words or things?",
+      "claim": "Both: Aristotle moves easily from words to the things they name.",
+      "page": "73"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "donato2018",
+  "author": "Antonio Donato",
+  "title": "The Role of Focus in Aquinas’s Doctrine of Analogy",
+  "year": 2003,
+  "container": "Proceedings of the American Catholic Philosophical Association",
+  "volume": "77",
+  "pages": "289-301",
+  "doi": "10.5840/acpaproc2003776",
+  "catalogue": "https://api.crossref.org/works/10.5840/acpaproc2003776",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 289-292, 299",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Instead of asking whether Aquinas favours proportionality or attribution, ask what he means by the one thing to which the rest are related: a concept or an individual, a cause or not, inside each thing or outside. The answers differ for “healthy” and “being”, so the doctrine may not be one tidy system.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "In IV Metaph. l.1",
+     "I Sent. d.19 q.5 a.2 ad 1"
+    ],
+    "changed_position": "",
+    "remarks": "The id says 2018, but this is volume 77, for 2003 (copyright 2004). Donato’s own analysis of the focus (pp. 293-298) was not copied. Pp. 290-292 are a clear short survey of schools: Cajetan, Sylvester of Ferrara, Suárez. The survey’s claim that Fabro, Montagnes, and McInerny follow Suárez is contestable. Uses “focal meaning” for Aristotle without naming Owen on the pages read.",
+    "positions": [
+     {
+      "question": "Which kind of analogy is Aquinas’s?",
+      "claim": "That is not the first question to ask.",
+      "page": "289"
+     },
+     {
+      "question": "Is it one systematic theory?",
+      "claim": "Perhaps less so than scholars have supposed.",
+      "page": "290"
+     },
+     {
+      "question": "Do “healthy” and “being” work alike?",
+      "claim": "Not altogether, and Aquinas shows it.",
+      "page": "299"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "druart1994",
   "author": "Thérèse-Anne Druart",
   "title": "Averroes on God’s Knowledge of Being Qua Being",
@@ -2146,6 +3285,59 @@
       "question": "Why not?",
       "claim": "The source of the equivocity is that the two knowledges are different kinds, not cause and effect or higher and lower degree.",
       "page": "43"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "duarte2007",
+  "author": "Shane Duarte",
+  "title": "Aristotle's Theology and its Relation to the Science of Being qua Being",
+  "year": 2007,
+  "container": "Apeiron",
+  "volume": "40 (no. 3)",
+  "pages": "267-318",
+  "doi": "10.1515/apeiron.2007.40.3.267",
+  "catalogue": "https://openalex.org/W1998599982",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 267, 269, 272-273, 279, 315",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Theology belongs to the science of being because full knowledge of a thing needs all its causes, near and remote, and the unmoved movers are the most remote causes of every other substance. No pros hen relation between God and other substances is required.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.1-2",
+     "Metaph. VI.1",
+     "APo I.5 74a17-25",
+     "APo II.8"
+    ],
+    "changed_position": "",
+    "remarks": "Only 6 of 49 text pages were copied, chiefly the opening, the survey of views, and the last page; the argument itself was not read. Best use: notes 18-20 (pp. 272-273) are a compact map of answers to the question how theology and the science of being go together, from Natorp and Jaeger on.",
+    "positions": [
+     {
+      "question": "Why does the study of God belong to the science of being?",
+      "claim": "Because the unmoved movers are causes of every other substance, and to know a thing is to know its causes.",
+      "page": "315"
+     },
+     {
+      "question": "Must God be the primary sense of substance for that?",
+      "claim": "No. That demand rests on a mistaken assumption.",
+      "page": "273 n. 20"
+     },
+     {
+      "question": "How is theology placed within the science?",
+      "claim": "As one part of the part that looks for causes.",
+      "page": "279 n. 32"
+     },
+     {
+      "question": "Is the work a science in Aristotle’s sense?",
+      "claim": "Yes, against those who call its method dialectical.",
+      "page": "269 n. 9"
      }
     ]
    }
@@ -2480,6 +3672,113 @@
   ]
  },
  {
+  "id": "fortenbaugh1966",
+  "author": "W. W. Fortenbaugh",
+  "title": "\"Nicomachean Ethics\", I, 1096 b 26-29",
+  "year": 1966,
+  "container": "Phronesis",
+  "volume": "11 (no. 2)",
+  "pages": "185-194",
+  "doi": "10.1163/156852866x00076",
+  "catalogue": "https://openalex.org/W1998789813",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "In Ethics I.6 “from one or all belonging to one” does not name pros hen. It names membership of one genus. The Ethics thus offers two old ways of avoiding chance equivocation, by genus and by analogy, both from the Posterior Analytics, and shows no new step in Aristotle's thought.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "EN I.6 1096b26-29",
+     "APo II.14, II.17 99a6-16",
+     "Phys. VII.4 249a23-25",
+     "EE I.8 1218b9-27",
+     "PA 667b22"
+    ],
+    "changed_position": "",
+    "remarks": "The key point is the verb suntelein, read as “belong to” and not “contribute to” (p. 188). Berti 1971 (p. 180 n. 70) calls Fortenbaugh the only interpreter to deny pros hen here, and answers that Aristotle sets pros hen against species of one genus at EE 1236a16-18. Fortenbaugh 1975 (p. 61 n. 10) keeps the view but says the outcome is the same either way: Aristotle seems to prefer analogy. The Greek in the machine text is unreadable.",
+    "positions": [
+     {
+      "question": "What does “from one or toward one” mean in Ethics I.6?",
+      "claim": "Membership of one genus, not relation to a primary instance.",
+      "page": "189"
+     },
+     {
+      "question": "Is Ethics I.6 evidence that Aristotle developed?",
+      "claim": "No.",
+      "page": "187"
+     },
+     {
+      "question": "What are the two ways out of chance equivocation?",
+      "claim": "One genus, or one by proportion; both familiar from the Posterior Analytics.",
+      "page": "191"
+     },
+     {
+      "question": "What is Aristotle’s real problem with “good”?",
+      "claim": "Means are easily related to their end; the ends themselves are what lack a common reference.",
+      "page": "193"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fortenbaugh1975",
+  "author": "W. W. Fortenbaugh",
+  "title": "Aristotle's Analysis of Friendship: Function and Analogy, Resemblance, and Focal Meaning",
+  "year": 1975,
+  "container": "Phronesis",
+  "volume": "20 (no. 1)",
+  "pages": "51-62",
+  "doi": "10.1163/156852875x00157",
+  "catalogue": "https://openalex.org/W1993178763",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 51, 57, 59-62",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "The Eudemian Ethics announces a pros hen analysis of friendship but never carries it out, because it does not fit: pleasure is a goal in its own right and is not defined by moral goodness. The Nicomachean Ethics is right to drop it and use likeness and analogy.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "EE VII.2 1236a15-30",
+     "EN VIII.2-4",
+     "EE I.8 1218a30-33, 1218b10-26",
+     "EN I.6 1096b23-29"
+    ],
+    "changed_position": "Softens 1966 slightly: “Whatever the correct interpretation, Aristotle seems to prefer analogy” (p. 61 n. 10).",
+    "remarks": "Answered by Owens 1989 (p. 133 n.) and Ward 1995. Fortenbaugh leaves open whether the Eudemian Ethics is by the young Aristotle or a later imitator (p. 57). Only 6 of 12 pages were copied; the positive account of likeness and function (pp. 52-56) was not read.",
+    "positions": [
+     {
+      "question": "Does pros hen fit friendship?",
+      "claim": "No.",
+      "page": "62"
+     },
+     {
+      "question": "Is the analysis carried out in the Eudemian Ethics?",
+      "claim": "It is announced with a stock example and left there.",
+      "page": "57"
+     },
+     {
+      "question": "How are the goods in themselves related?",
+      "claim": "By analogy, hinted at in the Eudemian Ethics and stated more clearly in the Nicomachean.",
+      "page": "61"
+     },
+     {
+      "question": "Is likeness enough for pros hen?",
+      "claim": "No. A best case that others resemble is not a term in their definitions.",
+      "page": "57"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "frede1987",
   "author": "Michael Frede",
   "title": "The Unity of General and Special Metaphysics: Aristotle's Conception of Metaphysics",
@@ -2510,6 +3809,40 @@
       "question": "Does pros hen join theology to ontology?",
       "claim": "Yes, in steps from being to substance to pure form.",
       "page": "Robert 2021, 19"
+     }
+    ]
+   },
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "p. 87 of this essay only (also p. 34, from another essay)",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "On the one page read: showing that everything else depends on substance is only the first of three steps. Substance too is said in several ways, first of form; and forms that exist apart, the divine substances, are the primary way of being by which all the others are explained.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. VI.1",
+     "Metaph. VII.3",
+     "Metaph. XII.6 1071b2"
+    ],
+    "changed_position": "",
+    "remarks": "One page of fifteen: enough to quote the thesis first hand, not enough to say how the third step (from forms in matter to separate forms) is argued, which is the step Berti, Robert, and Duarte attack. That passage begins at the foot of p. 87 and breaks off. Do not say what Frede omits. Position 0 may be compared with Robert’s report (Robert 2021, 19): Frede writes “other ways of being”.",
+    "positions": [
+     {
+      "question": "Is God the primary instance of being?",
+      "claim": "Yes: the way of being of divine substances is the one all other ways are explained by.",
+      "page": "87"
+     },
+     {
+      "question": "Is order to substance the end of the matter?",
+      "claim": "No. “What is it to be a substance?” has no single answer either.",
+      "page": "87"
+     },
+     {
+      "question": "What is primary among substances we can see?",
+      "claim": "Their form; the composite and the matter come after.",
+      "page": "87"
      }
     ]
    }
@@ -2583,6 +3916,171 @@
       "question": "Must the link be causal?",
       "claim": "Not evident.",
       "page": "penultimate section, para. on causal connection"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gambi2023",
+  "author": "Giovanni Gambi",
+  "title": "L'analogia nel De veritate di Tommaso d'Aquino: tra capacità euristica e trascendenza divina",
+  "year": 2023,
+  "container": "Doctor Virtualis",
+  "volume": "18",
+  "pages": "211-233",
+  "doi": "10.54103/2035-7362/19483",
+  "catalogue": "https://openalex.org/W4379057350",
+  "readings": [
+   {
+    "reader": "h",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "https://riviste.unimi.it/index.php/DoctorVirtualis/article/download/19483/17960",
+    "why_open": "open access, CC BY 4.0",
+    "thesis": "Aquinas did change his position between the Sentences commentary, De veritate, and the later works, but the break has been overstated by Montagnes. The earlier model (a creature imitates God as effect to cause) is still present inside De veritate, beside proportionality, and the later works recover it knowingly.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "De veritate q.2 a.11",
+     "De veritate q.23 a.7 ad 9",
+     "In I Sent. d.35 q.1 a.4",
+     "ST I q.13 a.5"
+    ],
+    "changed_position": "",
+    "remarks": "Pages 219-224 are a compact, open survey of the whole quarrel (Cajetan, Suárez, Montagnes, Long, Hochschild). Cites late uses of proportionality at ST I q.14 a.3 ad 2 and I-II q.3 a.5 ad 1 (n. 55).",
+    "positions": [
+     {
+      "question": "Did Aquinas change his mind about analogy?",
+      "claim": "There is a real change of position; it cannot be explained away.",
+      "page": "224"
+     },
+     {
+      "question": "Did Aquinas change his mind about analogy?",
+      "claim": "The break between De veritate and the rest is real but smaller than Montagnes says.",
+      "page": "213"
+     },
+     {
+      "question": "Did Aquinas change his mind about analogy?",
+      "claim": "Aquinas's silence proves nothing for either side.",
+      "page": "224"
+     },
+     {
+      "question": "Did Aquinas give up proportionality?",
+      "claim": "He did not simply abandon it: it is still applied to God later, but as part of a more deliberate return to the Sentences.",
+      "page": "233"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gambi2023thesis",
+  "author": "Giovanni Gambi",
+  "title": "Aristotele, Alessandro di Afrodisia e le origini della dottrina tommasiana dell'analogia dell'essere",
+  "year": 2023,
+  "container": "Doctoral thesis, Università degli Studi di Padova",
+  "volume": "",
+  "pages": "408 file pages (text to p. 378)",
+  "doi": "",
+  "catalogue": "https://www.research.unipd.it/handle/11577/3508409",
+  "readings": [
+   {
+    "reader": "h",
+    "access": "part",
+    "read_extent": "abstract, contents, and pp. 9-16, 164-167, 199-208, 236-238, 243-255, 373-378 (some of these pages only in their main text, without all notes)",
+    "reported_by": "",
+    "opened_url": "https://www.research.unipd.it/retrieve/fe04d35e-2e8a-4cf7-aa5f-baac22b49c3b/tesi_definitiva_Giovanni_Gambi.pdf",
+    "why_open": "university repository's free copy",
+    "thesis": "The doctrine of the analogy of being is not Aristotle's, but neither is it a plain misreading. Aristotle leaves two neighbouring but distinct notions, analogia and pros hen, and Alexander's systematic exegesis (not a Platonizing one) prepared their later fusion.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.2",
+     "EN I.6 1096b26-29",
+     "Categories 1",
+     "Alexander In Metaph. IV.2",
+     "Metaph. XII.10"
+    ],
+    "changed_position": "",
+    "remarks": "The review of literature at pp. 199-205 sorts seventy years of work into three camps (none of it in Aristotle; pros hen is analogy; intermediate) and is the best open map found of question 4. It also reports that Berti (2016) partly corrected an earlier position (p. 11). The page numbers printed equal the file pages.",
+    "positions": [
+     {
+      "question": "Is the Thomist account of analogy found in Aristotle, a fair development, or a later invention?",
+      "claim": "A middle way: neither Aristotle's own doctrine nor a sheer misreading.",
+      "page": "15"
+     },
+     {
+      "question": "What does Aristotle's own \"analogy\" do, and does it reach being?",
+      "claim": "For Aristotle analogia and pros hen are neither identical nor reducible to one another.",
+      "page": "374"
+     },
+     {
+      "question": "What does pros hen amount to?",
+      "claim": "The division into homonyms and synonyms is exhaustive, so pros hen and analogy are both kinds of homonymy.",
+      "page": "374"
+     },
+     {
+      "question": "What did Alexander contribute?",
+      "claim": "He helped the later doctrine along by reading Aristotle systematically, not by reading him as a Platonist or by widening the word analogia.",
+      "page": "375"
+     },
+     {
+      "question": "Why were the two notions run together?",
+      "claim": "They are neighbours: each rests on a relation, unites across genera, and seems to lie between synonymy and chance homonymy.",
+      "page": "374"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gerbasi2013",
+  "author": "Joseph Gerbasi",
+  "title": "Aristotle at the End of Metaphysics: A Review of Pierre Aubenque's Le problème de l'être chez Aristote",
+  "year": 2013,
+  "container": "Dionysius",
+  "volume": "31",
+  "pages": "7-24",
+  "doi": "",
+  "catalogue": "https://openalex.org/W2561966041",
+  "readings": [
+   {
+    "reader": "h",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "https://ojs.library.dal.ca/dionysius/article/download/4784/4316",
+    "why_open": "open access journal",
+    "thesis": "A long English summary and critique of Aubenque's book of 1962. On Aubenque's view the science of being and theology cannot be joined, and Aristotle's failure to join them is what metaphysics is. The author objects that Aubenque leaves out final causality.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.2",
+     "Metaph. V.11",
+     "Metaph. XII.7-10",
+     "Metaph. VII.17"
+    ],
+    "changed_position": "",
+    "remarks": "The review says that Aubenque's book has had only slight attention in English (p. 8), so this is the easiest way in for a reader without French. It gives page references to the fifth edition.",
+    "positions": [
+     {
+      "question": "What does Aubenque think of pros hen?",
+      "claim": "The attempt to overcome homonymy comes to its sharpest point there, and the analogy of being is a later Neoplatonic doctrine read into it (report of Aubenque pp. 190-206).",
+      "page": "12"
+     },
+     {
+      "question": "Is the Thomist account of analogy found in Aristotle, a fair development, or a later invention?",
+      "claim": "Later Neoplatonic readings are developments of Aristotle, not misunderstandings.",
+      "page": "21"
+     },
+     {
+      "question": "What does Aristotle's silence show?",
+      "claim": "Not that he had no answer.",
+      "page": "21"
+     },
+     {
+      "question": "What does Aubenque miss?",
+      "claim": "The good as final cause in Aristotle's theology and ontology.",
+      "page": "8"
      }
     ]
    }
@@ -2931,6 +4429,120 @@
   ]
  },
  {
+  "id": "heaney1971",
+  "author": "James J. Heaney",
+  "title": "Analogy and “Kinds” of Things",
+  "year": 1971,
+  "container": "The Thomist",
+  "volume": "35 (2)",
+  "pages": "293-304",
+  "doi": "10.1353/tho.1971.0053",
+  "catalogue": "https://api.crossref.org/works/10.1353/tho.1971.0053",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 293-297, 302-304",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Against Bochenski’s formal account of analogy. A word does not become analogical just because it is applied to a different kind of thing. Its range of use is continuous and set by convention, so “God is wise” may need a general theory of meaning rather than a doctrine of analogy.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Bochenski, On Analogy (1948)"
+    ],
+    "changed_position": "",
+    "remarks": "Calls its remarks a stimulus for discussion and largely negative (pp. 303-304). Does not discuss Aquinas’s texts on the pages read.",
+    "positions": [
+     {
+      "question": "Does a new kind of object make a new meaning?",
+      "claim": "Not by itself.",
+      "page": "296"
+     },
+     {
+      "question": "Is there one proper use and other derived ones?",
+      "claim": "No; use runs on from case to case.",
+      "page": "303"
+     },
+     {
+      "question": "Is “God is wise” like a metaphor or riddle?",
+      "claim": "No; those are literally false, and it is not false in that way.",
+      "page": "302"
+     },
+     {
+      "question": "Does the doctrine of analogy help theology?",
+      "claim": "In some forms it makes religious speech look stranger than it is.",
+      "page": "304"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "henninger2006",
+  "author": "Mark G. Henninger",
+  "title": "Thomas Sutton on Univocation, Equivocation, and Analogy",
+  "year": 2006,
+  "container": "The Thomist",
+  "volume": "70",
+  "pages": "537-575",
+  "doi": "10.1353/tho.2006.0001",
+  "catalogue": "https://muse.jhu.edu/article/636395/summary",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 537, 539, 541, 543, 547-550, 563, 565, 567-573, 575",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Sutton, an Oxford Dominican (c. 1250-c. 1315), defended analogy against the Scotists but did not simply repeat Aquinas. Between substance and accident being is said by order to one. Between God and creatures names are said by likeness of proportions, because analogy depends on the order in which a word was given its meanings, and our words were given first to creatures.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Sutton, Quaestiones ordinariae 32-34",
+     "De veritate q.2 a.11",
+     "ST I q.13 a.5-6",
+     "Categories 1",
+     "Physics VII.4 249a21-25"
+    ],
+    "changed_position": "",
+    "remarks": "Pages 538, 540, 542, 544-546, 551-562, 564, 566, 574 are missing, among them Sutton's argument against univocity (pp. 544-546, 551 ff.) and the end of the comparison with Scotus (p. 574). Do not say what he omits on Scotus: p. 573 breaks off as Henninger concedes something about that defence. DOI from the article's own title page. Quotations of Sutton himself are in Latin in the notes and in Henninger's English.",
+    "positions": [
+     {
+      "question": "Is 'being' said of God and creatures by one common concept?",
+      "claim": "No. Many are misled by how common the word is: whatever we understand, we understand as a being, so it looks like a genus with one concept.",
+      "page": "543"
+     },
+     {
+      "question": "What makes a name analogous?",
+      "claim": "The order in which the word was given its meanings, not a real order between the things.",
+      "page": "565"
+     },
+     {
+      "question": "Which analogy fits the names of God?",
+      "claim": "Likeness of proportions, which Sutton calls 'proportion' and Aquinas in De veritate 'proportionality'; but not for Aquinas's reason.",
+      "page": "568"
+     },
+     {
+      "question": "Why do some think these names univocal?",
+      "claim": "Because names said by proportion are, of all deliberate equivocals, the nearest to univocals.",
+      "page": "572"
+     },
+     {
+      "question": "Is Sutton's account free of trouble?",
+      "claim": "No: names by proportion are nearest to univocals, yet 'being' of God and creatures is said to be further from univocity than 'being' of substance and accident.",
+      "page": "573"
+     },
+     {
+      "question": "Does Sutton merely repeat Aquinas?",
+      "claim": "No. A question about language, not metaphysics, led him to modify the common opinion.",
+      "page": "575"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "hesse1965",
   "author": "Hesse, Mary",
   "title": "Aristotle's Logic of Analogy",
@@ -2961,6 +4573,46 @@
       "question": "Is the Thomist account in Aristotle, a fair development, or a later invention?",
       "claim": "Aristotle has nothing more to give the neo-scholastics on analogy.",
       "page": "Dionysius 34 p. 63 (Edwards)"
+     }
+    ]
+   },
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 328, 331, 333, 336-337 (right margin cut on several)",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Analogy in Aristotle's science can be explained by shared properties or shared relations. In metaphysics it cannot: actuality in Theta.6 is grasped by a kind of induction over examples and yet is not said of them in one sense. So Aristotle leaves analogy as an unexplained third way between univocal and equivocal. Hesse proposes to question the notion of univocity instead, and holds that science and ordinary language both work by analogy.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. Theta.6",
+     "Top. I.17",
+     "APo 76a, 81b, 99a",
+     "Cat. 5 3a-b"
+    ],
+    "changed_position": "",
+    "remarks": "Eight of thirteen pages are missing, among them the setting out of the metaphysical examples (334-335) and most of the proposal on univocity (338-340). Where the page image is cut at the right margin a word may be lost; the fourth quotation lacks 'of' for that reason. Hesse calls Aristotle's metaphysical proportion a 'third way' between univocal and equivocal, the place others give to pros hen. The existing record, resting on Edwards, reports only that Aristotle gives the neo-scholastics no more help.",
+    "positions": [
+     {
+      "question": "What does Metaphysics Theta.6 show about analogy?",
+      "claim": "That it cannot be reduced to samenesses and differences. Aristotle leaves it as a basic third way.",
+      "page": "337"
+     },
+     {
+      "question": "What kind of thing is actuality?",
+      "claim": "Something more than a relation and yet not a universal: it is said of its cases only analogically.",
+      "page": "337"
+     },
+     {
+      "question": "Why define by analogy at all?",
+      "claim": "Because genus and difference are not available for such notions.",
+      "page": "336"
+     },
+     {
+      "question": "Where does the trouble really lie?",
+      "claim": "Perhaps in the notion of univocity, which is taken for granted, and not in analogy.",
+      "page": "337"
      }
     ]
    }
@@ -3084,6 +4736,126 @@
       "question": "How do the modes relate to Aristotle?",
       "claim": "Each definition is built on the model of Categories 1.",
       "page": "60"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hochschild2003",
+  "author": "Joshua P. Hochschild",
+  "title": "Analogy, Semantics, and Hermeneutics: The “Concept versus Judgment” Critique of Cajetan’s De Nominum Analogia",
+  "year": 2003,
+  "container": "Medieval Philosophy and Theology",
+  "volume": "11",
+  "pages": "241-260",
+  "doi": "10.1017/S1057060804000118",
+  "catalogue": "https://api.crossref.org/works/10.1017/S1057060804000118",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 241-242, 249, 254-255, 260",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Critics who follow Gilson, Ross and Burrell say Cajetan wrongly explains analogy by concepts, when it lies in judgment and use. Hochschild answers that Cajetan does not reduce analogy to one common concept: he says its unity cannot be broken down, that there is no abstraction in the strict sense, and that context decides how a word is taken.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Cajetan, De nominum analogia §§33-58",
+     "Categories 1"
+    ],
+    "changed_position": "",
+    "remarks": "Pages 243-248, 250-253 and 256-259 are missing. P. 249 n. 27 and p. 255 n. 51 quote two modern authors, Hayner and Burrell, who say that analogy or likeness needs one shared feature: useful for the modern side of the 'common core' question. Issue dated 2003, copyright 2005.",
+    "positions": [
+     {
+      "question": "Does Cajetan look for one common concept behind an analogous word?",
+      "claim": "No. He says how such words mean without reducing analogy to something else.",
+      "page": "255"
+     },
+     {
+      "question": "What question must any theory in this tradition answer?",
+      "claim": "How there can be a mean between one nature and many, and one act of conception and many.",
+      "page": "242"
+     },
+     {
+      "question": "Did Gilson's contrast of judgment and concept tell against a theory of analogous concepts?",
+      "claim": "No. Gilson was explaining how Aquinas and Scotus differ over being.",
+      "page": "254"
+     },
+     {
+      "question": "Do Aquinas and Scotus refute each other here?",
+      "claim": "On Gilson's view, as he reports it, they mostly talk past each other.",
+      "page": "254"
+     },
+     {
+      "question": "Does Cajetan ignore context?",
+      "claim": "No. The meaning of the parts must be found by interpreting the whole.",
+      "page": "260"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hochschild2004",
+  "author": "Joshua P. Hochschild",
+  "title": "Did Aquinas Answer Cajetan's Question? Aquinas's Semantic Rules for Analogy and the Interpretation of De Nominum Analogia",
+  "year": 2004,
+  "container": "Proceedings of the American Catholic Philosophical Association",
+  "volume": "77",
+  "pages": "273-288",
+  "doi": "10.5840/acpaproc2003775",
+  "catalogue": "https://api.crossref.org/works/10.5840/acpaproc2003775",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 273-278, 281-283, 285-288",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Scotus asked how a word that is not univocal can serve in a proof. Aquinas says that analogous words can, but none of his general rules for analogy explains how. So Cajetan's treatise, if it was written to answer Scotus, should be judged by whether it answers him and not by whether it repeats Aquinas.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "ST I q.13 a.5-6",
+     "De potentia q.7 a.7",
+     "De veritate q.2 a.11",
+     "Scotus, Ordinatio I d.3 (Op. Ox. I d.3 qq.1-2 a.4)",
+     "Cajetan, De nominum analogia §105"
+    ],
+    "changed_position": "",
+    "remarks": "Pages 279-280 (rule 2 continued, rule 3) and 284 are missing. He says (p. 275) that he does not here defend his reading of Cajetan, only assumes it; the defence is elsewhere (cf. hochschild2001, hochschild2010). Volume 77 is for 2003, copyright 2004. One of the few works here that joins Owen's focal meaning to the Scotist problem.",
+    "positions": [
+     {
+      "question": "Does Aquinas explain how an analogous word can serve in a proof?",
+      "claim": "No. He asserts it and does not explain it.",
+      "page": "276"
+     },
+     {
+      "question": "Does 'said in a prior and a posterior way' answer Scotus?",
+      "claim": "No. That still leaves several meanings, though ordered ones, and so the fallacy of equivocation.",
+      "page": "277"
+     },
+     {
+      "question": "What is Scotus's challenge?",
+      "claim": "Science needs univocal words; one concept, not two, must carry an inference.",
+      "page": "274"
+     },
+     {
+      "question": "Does calling analogy deliberate equivocation solve the problem?",
+      "claim": "No: it is then no true mean, and it is unclear how a proof escapes the fallacy.",
+      "page": "274"
+     },
+     {
+      "question": "How should Cajetan's theory be judged?",
+      "claim": "By whether it answers questions Aquinas never took up.",
+      "page": "282"
+     },
+     {
+      "question": "How does Scotus define a univocal concept? (Scotus's Latin, quoted by Hochschild)",
+      "claim": "By its work: it is one enough that to affirm and deny it of the same thing is a contradiction, and enough to be the middle term of a syllogism.",
+      "page": "283 n. 6"
      }
     ]
    }
@@ -3431,6 +5203,114 @@
   ]
  },
  {
+  "id": "husain1981",
+  "author": "Martha Husain",
+  "title": "The Multiplicity in Unity of Being qua Being in Aristotle’s pros hen Equivocity",
+  "year": 1981,
+  "container": "The New Scholasticism",
+  "volume": "55 (no. 2)",
+  "pages": "208-218",
+  "doi": "10.5840/newscholas198155212",
+  "catalogue": "https://openalex.org/W2418966131",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Owen dissolves the other categories into substance; Hamlyn finds their dependence on it unintelligible. Both can be answered if dependence is taken as a real relation between things. A substance fixes the range within which its quantities and qualities can vary, so they truly are, and truly depend on it.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. VII.1",
+     "Metaph. IV.2",
+     "Metaph. VIII.4 1044b8-11",
+     "Metaph. XII.4-5",
+     "Phys. I, V-VIII"
+    ],
+    "changed_position": "",
+    "remarks": "Short and complete. Uses proportion as well: form and matter in the other categories must be understood by analogy to form and matter in substance (p. 210), so pros hen and Λ.4-5 are made to work together. The author admits Aristotle never states one step (that potentiality comes apart from matter outside substance), p. 212 n. 13. Cited by Ward 1995 (p. 191 n. 25).",
+    "positions": [
+     {
+      "question": "How do the secondary beings depend on substance?",
+      "claim": "By a real relation, which needs two real things: difference and unity come together.",
+      "page": "209"
+     },
+     {
+      "question": "Do non-substances have being of their own?",
+      "claim": "Yes. What is nothing in itself cannot depend on anything.",
+      "page": "210"
+     },
+     {
+      "question": "Can the dependence be understood in a concrete case?",
+      "claim": "Yes. Each kind of thing allows its qualities and sizes only a certain range; those ranges link the accident to the substance.",
+      "page": "216"
+     },
+     {
+      "question": "Does being second mean being less?",
+      "claim": "No, in contrast with Plato.",
+      "page": "218"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "irwin1977",
+  "author": "T. H. Irwin",
+  "title": "Aristotle's Discovery of Metaphysics",
+  "year": 1977,
+  "container": "The Review of Metaphysics",
+  "volume": "31 (no. 2)",
+  "pages": "210-229",
+  "doi": "",
+  "catalogue": "https://openalex.org/W3188968355",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 210-223, 225, 229",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "The Organon rejects a universal science because science must demonstrate and stay within one field. Those rules leave the first principles of the sciences without support. In Metaphysics IV Aristotle gives the rules up and allows a science that argues from premises nobody can reject. That is the real advance; that being has a primary sense is not enough to explain it.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.1-4",
+     "Metaph. III.1-2",
+     "APo I.1-3, I.10-11",
+     "SE 11 172a11-15",
+     "Top. I.2"
+    ],
+    "changed_position": "",
+    "remarks": "Earlier than Yu 2001 by twenty-four years on the point the page credits to Yu. The two differ: for Irwin the key is a new kind of argument, for Yu a new kind of unity in the subject. Common ground: the order of composition (Organon first) is assumed, though Irwin says the argument does not need it (p. 210 n. 1). Analogy appears once: axioms are “common by analogy” to the sciences (p. 215). Missing: pp. 224, 226-228. Pages from the copy’s own title page. No DOI found.",
+    "positions": [
+     {
+      "question": "Did Aristotle change his mind about a science of being?",
+      "claim": "Yes, and the change was in his idea of science and of dialectic.",
+      "page": "217"
+     },
+     {
+      "question": "Does pros hen explain the new science?",
+      "claim": "No. It shows why there can be one study of beings, not why the study is a science.",
+      "page": "221 n. 14"
+     },
+     {
+      "question": "Is the conflict between the works real?",
+      "claim": "Yes; the difference is not only one of words or topics.",
+      "page": "210"
+     },
+     {
+      "question": "What kind of knowledge is the science of being?",
+      "claim": "Knowledge without demonstration, from premises one cannot refuse and still speak.",
+      "page": "222"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "irwin1981",
   "author": "T. H. Irwin",
   "title": "Homonymy in Aristotle",
@@ -3610,6 +5490,53 @@
   ]
  },
  {
+  "id": "jinek2026",
+  "author": "Jakub Jinek",
+  "title": "The Role of Synonymy in Aristotle’s Doctrine of Meaning",
+  "year": 2026,
+  "container": "Philosophies",
+  "volume": "11 (6)",
+  "pages": "234 (17 pp.)",
+  "doi": "10.3390/philosophies11060234",
+  "catalogue": "https://openalex.org/W7242625422",
+  "readings": [
+   {
+    "reader": "h",
+    "access": "read",
+    "read_extent": "all but the end of the notes",
+    "reported_by": "",
+    "opened_url": "https://www.mdpi.com/2409-9287/11/6/234/pdf",
+    "why_open": "open access, CC BY",
+    "thesis": "Turns the usual question round: in the Categories synonymy is the norm, and homonymy the less determinate case, typical of predicating across categories. Homonymy can still carry meaning, and Aristotle may allow linked homonymy even in the Categories.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Categories 1-5",
+     "De int. 1",
+     "An. Post. II.7-10"
+    ],
+    "changed_position": "",
+    "remarks": "Published 4 December 2026, the newest work found. Cites Aubenque, Ward 2008, and Zingano 2025, though it gives the homonymy debate little room. Page numbers are those of the article itself.",
+    "positions": [
+     {
+      "question": "Which comes first, synonymy or homonymy?",
+      "claim": "Synonymy sets the standard.",
+      "page": "12"
+     },
+     {
+      "question": "Where does homonymy arise?",
+      "claim": "In predicating across categories, as when a man is called white.",
+      "page": "8"
+     },
+     {
+      "question": "Do the Categories allow linked homonymy?",
+      "claim": "Probably.",
+      "page": "16 n. 29"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "klein2023",
   "author": "Martin Klein",
   "title": "Metaphors, Dead and Alive",
@@ -3639,6 +5566,64 @@
       "question": "Is metaphor a kind of ambiguity?",
       "claim": "Aquinas distinguishes them; Ockham and Burley leave no room for it.",
       "page": "abstract"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "klima1996",
+  "author": "Gyula Klima",
+  "title": "The Semantic Principles Underlying Saint Thomas Aquinas's Metaphysics of Being",
+  "year": 1996,
+  "container": "Medieval Philosophy and Theology",
+  "volume": "5",
+  "pages": "87-141",
+  "doi": "",
+  "catalogue": "",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 87-89, 92-94, 97-98, 116, 118, 127-128, 131, 135-136",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Aquinas's claims about being rest on a theory of how words mean and how sentences are true. Klima sets it out with modern tools. The secondary senses of 'being' come from the primary sense, said of substances, by adding a qualification that weakens it, much as 'forged money' weakens 'money'. So analogy is a matter of unqualified and qualified use of one primary sense.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Aquinas, In IV Metaph. l.1 n.15",
+     "In V Metaph. l.9",
+     "II Sent. d.34 q.1 a.1",
+     "In Peri herm. II l.2 n.3"
+    ],
+    "changed_position": "",
+    "remarks": "Only 15 of the 55 pages were there, so nothing can be said of what he omits, and his treatment of God (the end of the article) was not seen. Catalogue: no Crossref or OpenAlex record was found; details are from the article's own first page. He says expressly (p. 93 n. 12) that he does not enter the debate over kinds of analogy. klima2002 uses the same idea to separate Sutton from Henry of Ghent. The scan's title line is garbled; the title is normalised from the running head and first page.",
+    "positions": [
+     {
+      "question": "How are the secondary senses of 'being' related to the first?",
+      "claim": "Each is the first with a qualification that lessens it.",
+      "page": "93 n. 12"
+     },
+     {
+      "question": "Are real beings and beings of reason two kinds of being?",
+      "claim": "No more than real and forged money are two kinds of money.",
+      "page": "94"
+     },
+     {
+      "question": "How does ordinary speech come to use words analogically?",
+      "claim": "We leave out a qualification that the context supplies.",
+      "page": "131"
+     },
+     {
+      "question": "In what sense do accidents exist?",
+      "claim": "Only in a qualified sense: for them to be is for a substance to be in some respect.",
+      "page": "135"
+     },
+     {
+      "question": "Does this theory of meaning prove Aquinas's metaphysics true?",
+      "claim": "No. It says what the claims mean, and so what would count for or against them.",
+      "page": "136"
      }
     ]
    }
@@ -3897,6 +5882,59 @@
   ]
  },
  {
+  "id": "landry1922a",
+  "author": "Bernard Landry",
+  "title": "La notion d’analogie chez saint Bonaventure et saint Thomas d’Aquin",
+  "year": 1922,
+  "container": "Institut supérieur de philosophie, Louvain",
+  "volume": "",
+  "pages": "",
+  "doi": "",
+  "catalogue": "https://archive.org/metadata/lanotiondanalogi00land",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 1-2, 56-61, 64",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "The book from Landry’s articles of the same year. The basic analogy, in Bonaventure and Aquinas, is the creature’s relation to God as image to model, which Landry calls analogy of proportion or attribution. Proportionality puts this into clear concepts and cannot stand alone.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "De veritate q.2 a.11",
+     "ST I q.13 aa.2, 5-6",
+     "SCG I.34",
+     "De potentia q.7 a.7"
+    ],
+    "changed_position": "",
+    "remarks": "A Paris thesis. The page’s landry1922b (Revue néo-scolastique) is an article version of the chapter on proportionality; the argument of the two unknowns stands on p. 61 here. Titles used as the scan prints them; printed page = file page less 14.",
+    "positions": [
+     {
+      "question": "How are proportion and proportionality related?",
+      "claim": "Proportionality only stands in for the other.",
+      "page": "60"
+     },
+     {
+      "question": "Is attribution only naming from outside?",
+      "claim": "No, not for the scholastics (said in the chapter on Bonaventure): it rests on what is innermost in creatures.",
+      "page": "2"
+     },
+     {
+      "question": "Can proportionality alone give knowledge of God?",
+      "claim": "No.",
+      "page": "61"
+     },
+     {
+      "question": "Is Aquinas’s analogy Aristotle’s or Augustine’s?",
+      "claim": "At the root it is Augustine’s teaching that creatures are images of God.",
+      "page": "57"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "landry1922b",
   "author": "Bernard Landry",
   "title": "L'analogie de proportionnalité chez saint Thomas d'Aquin",
@@ -3939,6 +5977,102 @@
       "question": "How are the two kinds related?",
       "claim": "Proportionality only puts the other analogy into concepts fit for our weakness.",
       "page": "456"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lang2000",
+  "author": "Helen S. Lang",
+  "title": "Homonymy [review of C. Shields, Order in Multiplicity: Homonymy in the Philosophy of Aristotle]",
+  "year": 2000,
+  "container": "The Classical Review",
+  "volume": "50.1",
+  "pages": "147-148",
+  "doi": "10.1093/cr/50.1.147",
+  "catalogue": "https://api.crossref.org/works/10.1093/cr/50.1.147",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "read",
+    "read_extent": "all, pp. 147-148",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "A review of Shields 1999. Lang summarises the book and praises its account of homonymy as a tool, but objects that Aristotle says outright in Metaphysics Gamma.2 that being is not homonymous. Homonymy finds differences behind one word; Gamma.2 looks for enough unity to make one science. Reading the denial as 'not a chance homonym' makes it trivial.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. Gamma.2 1003a34",
+     "NE I.6 1096a30-b1",
+     "Categories",
+     "Topics"
+    ],
+    "changed_position": "",
+    "remarks": "Lang contrasts being, which has one science, with the good, which does not because it is found in every category (p. 148). In the text 'S.' is Shields. Lang also reviewed Wilson 2000 in Isis 93 (2002) 104 (OpenAlex; not opened).",
+    "positions": [
+     {
+      "question": "Does \"not homonymously\" in Gamma.2 mean only \"not by chance\"?",
+      "claim": "No. That would make the denial trivial and miss its point, which is that being has enough unity for a science.",
+      "page": "148"
+     },
+     {
+      "question": "Are homonymy and pros hen the same kind of tool?",
+      "claim": "No, they work in opposite directions: one finds difference under a shared name, the other finds unity under differences.",
+      "page": "148"
+     },
+     {
+      "question": "Can a theory drawn from the Organon explain the science of being?",
+      "claim": "No. That is logic, and this is ontology.",
+      "page": "148"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lennox2001",
+  "author": "James G. Lennox",
+  "title": "Aristotle on the unity and disunity of science",
+  "year": 2001,
+  "container": "International Studies in the Philosophy of Science",
+  "volume": "15.2",
+  "pages": "133-144",
+  "doi": "10.1080/02698590120059004",
+  "catalogue": "https://api.crossref.org/works/10.1080/02698590120059004",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 133-135, 139, 144",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Aristotle holds that there are many irreducible kinds of being and explanation, and still that science has one method. Lennox argues, against Geoffrey Lloyd, that Parts of Animals I adapts the Posterior Analytics' account of demonstration to living things. General theory is reached there without passing over the differences among the sciences.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "APo I.5 74a18-25",
+     "APo II.11",
+     "PA I.1 639a13-15, 639b21-30, 642a3-8",
+     "Phys. II.3 194b17-21"
+    ],
+    "changed_position": "",
+    "remarks": "Background only. The pages read do not discuss analogy, pros hen, or being said in many ways; seven of twelve pages are missing, so nothing follows about the rest. The alternation theorem on p. 133 is the case Hesse and Olshewsky use for analogy, but Lennox presents it as a universal proof replacing four.",
+    "positions": [
+     {
+      "question": "Can there be one account of science if there are many kinds of being?",
+      "claim": "Yes. This is the question Aristotle poses, and unity of method does not need one kind of object.",
+      "page": "134"
+     },
+     {
+      "question": "How does a general theory stay true to different sciences?",
+      "claim": "By keeping the differences in view and not abstracting from them.",
+      "page": "135"
+     },
+     {
+      "question": "Why was one proof about proportions once given as four?",
+      "claim": "Because the four kinds of object differ in form and in name, which hid the property they share.",
+      "page": "133"
      }
     ]
    }
@@ -4275,6 +6409,65 @@
   ]
  },
  {
+  "id": "loux1973",
+  "author": "Michael J. Loux",
+  "title": "Aristotle on the Transcendentals",
+  "year": 1973,
+  "container": "Phronesis",
+  "volume": "18.3",
+  "pages": "225-239",
+  "doi": "10.1163/156852873x00168",
+  "catalogue": "https://api.crossref.org/works/10.1163/156852873x00168",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 225, 231, 233-234, 238-239",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Aristotle is right that being and unity are not genera, and wrong that they are not said in one sense of everything. To say that the categories take in everything there is, one must use 'being' or an equivalent in a sense that is neutral among the categories. Focal meaning explains how one science can treat all beings, but it leaves several senses, so it does not meet this objection.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. Beta.3 998b22-27",
+     "Metaph. Gamma.2",
+     "Metaph. Delta.7 1017a7-34",
+     "Metaph. Zeta.1",
+     "Metaph. Iota.2"
+    ],
+    "changed_position": "",
+    "remarks": "In the text (A) is 'being and unity are not genera' and (B) 'they are not predicated univocally of all things'; 'T-Words' are words true of everything. Loux uses 'ambiguous' as neutral between chance homonymy and focal meaning (p. 233 n. 7). Pages 226-230, 232, 235-237 are missing, so the main argument was read only in its conclusion.",
+    "positions": [
+     {
+      "question": "Does \"being is not a genus\" prove that \"being\" has many senses?",
+      "claim": "No. The first is true and the second is false.",
+      "page": "225"
+     },
+     {
+      "question": "Is there a single sense of \"being\"?",
+      "claim": "At least one word that applies to everything must have a single sense, or the theory of categories cannot be stated.",
+      "page": "239"
+     },
+     {
+      "question": "Does focal meaning rescue Aristotle?",
+      "claim": "No. Related senses are still different senses.",
+      "page": "238"
+     },
+     {
+      "question": "What is focal meaning for in Gamma.2?",
+      "claim": "To show that there can be one science of all things.",
+      "page": "238"
+     },
+     {
+      "question": "Why does Aristotle think \"being\" is like \"healthy\"?",
+      "claim": "Because in both the grounds for using the word are several.",
+      "page": "233"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "lyttkens1952",
   "author": "Hampus Lyttkens",
   "title": "The Analogy between God and the World: An Investigation of Its Background and Interpretation of Its Use by Thomas of Aquino",
@@ -4575,6 +6768,121 @@
   ]
  },
  {
+  "id": "mcdaniel2010",
+  "author": "Kris McDaniel",
+  "title": "A Return to the Analogy of Being",
+  "year": 2010,
+  "container": "Philosophy and Phenomenological Research",
+  "volume": "81.3",
+  "pages": "688-717",
+  "doi": "10.1111/j.1933-1592.2010.00378.x",
+  "catalogue": "https://api.crossref.org/works/10.1111/j.1933-1592.2010.00378.x",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 688-689, 691, 693, 695-701, 703, 705-706, 711, 713",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Defends, in the terms of present-day metaphysics, the view that things of different kinds exist in different ways. 'Being' is analogous as 'healthy' is: there is one general feature, but the particular ways of being are more basic than it. A feature that covers many kinds and behaves by different rules in each is probably analogous, and on several reasonable pictures of the world existence is such a feature. The conclusion is that belief in ways of being is reasonable, not that it is required.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. Gamma.2",
+     "ST I q.13",
+     "De ente et essentia"
+    ],
+    "changed_position": "",
+    "remarks": "'Analogous' here follows the medieval use, with 'healthy' as the model; it is not Aristotle's proportion, and McDaniel does not draw the distinction in the pages read. Those pages name neither Owen, Shields, Cajetan nor any reader of Aquinas on analogy except McCabe and Cross; the bibliography (pp. 714-717) is missing. A chapter with the same title is in a 2017 Oxford book (Crossref 10.1093/oso/9780198719656.003.0003). The pages with the arguments on impossible objects and on Platonic subsistence are partly missing.",
+    "positions": [
+     {
+      "question": "Is being analogous?",
+      "claim": "On most views that allow several ways of being, yes: there is a general feature, less basic than the ways of being.",
+      "page": "698"
+     },
+     {
+      "question": "What makes something analogous and not just a list?",
+      "claim": "A unity among its cases, looser than one nature. McDaniel says that no exact criterion can be given.",
+      "page": "696"
+     },
+     {
+      "question": "Did Aristotle hold that being is analogous?",
+      "claim": "McDaniel reads him so: the ways of being come before being in general, and that is why being is not a genus.",
+      "page": "697 n. 29"
+     },
+     {
+      "question": "When should we say that a notion is analogous?",
+      "claim": "When it follows different rules, or takes a different number of terms, in different categories.",
+      "page": "701"
+     },
+     {
+      "question": "How strong is the case?",
+      "claim": "It shows that ways of being are a reasonable belief, not a necessary one.",
+      "page": "689"
+     },
+     {
+      "question": "What about God and creatures?",
+      "claim": "If there are necessary beings, a view much like that of Aquinas follows from some of these pictures.",
+      "page": "713"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mcinerny1957",
+  "author": "Ralph McInerny",
+  "title": "The Logic of Analogy",
+  "year": 1957,
+  "container": "The New Scholasticism",
+  "volume": "31 (2)",
+  "pages": "149-171",
+  "doi": "10.5840/newscholas195731222",
+  "catalogue": "https://api.crossref.org/works/10.5840/newscholas195731222",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 149-151, 153, 164, 167-168",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Analogy, like univocity and equivocity, is a relation among names as the mind uses them. It is equivocation by design. The three members of the Sentences text do not divide it: whether the perfection really exists in one thing or in many is accidental to the analogy.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "I Sent. d.19 q.5 a.2 ad 1",
+     "In V Metaph. l.8 n.876",
+     "ST I q.13 a.10 ad 4",
+     "Categories 1"
+    ],
+    "changed_position": "",
+    "remarks": "The article that opens McInerny’s case, four years before the book of the same name. Calls its criticism of Cajetan indirect and marginal (p. 149). Schwartz’s first name is not given on the pages read.",
+    "positions": [
+     {
+      "question": "Is analogy about names or being?",
+      "claim": "Names: it is a second intention, a matter of logic, as genus and species are.",
+      "page": "150"
+     },
+     {
+      "question": "Is analogy a kind of equivocation?",
+      "claim": "Yes, equivocation by design and not by chance.",
+      "page": "151"
+     },
+     {
+      "question": "Does an unequal share in being make a name analogous?",
+      "claim": "No. How a perfection exists and how a name signifies are two separate matters.",
+      "page": "167"
+     },
+     {
+      "question": "Is analogy a doctrine of judgement?",
+      "claim": "No. The meaning of names belongs to the first act of the mind, before judgement.",
+      "page": "168"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "mcinerny1961",
   "author": "Ralph M. McInerny",
   "title": "The Logic of Analogy: An Interpretation of St. Thomas",
@@ -4610,6 +6918,112 @@
       "question": "Should attribution and proportionality be kept apart?",
       "claim": "No.",
       "page": "Hochschild 2001, 46"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mcinerny1962",
+  "author": "Ralph McInerny",
+  "title": "The Ratio Communis of the Analogous Name",
+  "year": 1962,
+  "container": "Laval théologique et philosophique",
+  "volume": "18 (1)",
+  "pages": "9-34",
+  "doi": "10.7202/1020017ar",
+  "catalogue": "https://api.crossref.org/works/10.7202/1020017ar",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 9-14, 17-18, 22-24, 28-29, 31-34",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Some texts of Aquinas deny that an analogous name has one common meaning, others grant it. They agree once “common meaning” is taken rightly: it is shared unequally, in full by one thing and by the others through relation to it. So Scotus’s step from one common notion to univocity fails.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "ST I q.13 aa.5-6",
+     "ST I q.16 a.6",
+     "In IV Metaph. l.1 nn.534-536",
+     "In I Periherm. l.8 n.6",
+     "De veritate q.4 a.1"
+    ],
+    "changed_position": "",
+    "remarks": "The change of mind denied here is about one common notion, not about the proportionality of De veritate. Reprinted, revised, in Studies in Analogy (1968).",
+    "positions": [
+     {
+      "question": "Does an analogous name have one common meaning?",
+      "claim": "In a sense, but it is shared unequally, and so it does not bring the name any nearer to univocity.",
+      "page": "34"
+     },
+     {
+      "question": "Did Aquinas change his mind (on whether there is one common notion)?",
+      "claim": "No. The view that he did rests on a faulty idea of what “one notion” means.",
+      "page": "10 n. 2"
+     },
+     {
+      "question": "What decides whether a name is analogous?",
+      "claim": "Not whether the perfection is really in more than one thing, but how it is signified of each.",
+      "page": "32"
+     },
+     {
+      "question": "Does the rule that the full meaning is found in one alone fit proportionality?",
+      "claim": "No, and this is why Cajetan had to set aside much of what Aquinas says.",
+      "page": "31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mcinerny1968",
+  "author": "Ralph McInerny",
+  "title": "Studies in Analogy",
+  "year": 1968,
+  "container": "Martinus Nijhoff, The Hague",
+  "volume": "",
+  "pages": "",
+  "doi": "10.1007/978-94-015-0880-3",
+  "catalogue": "https://api.crossref.org/works/10.1007/978-94-015-0880-3",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "title page, pp. 19, 95, 97, 99, 103-104, 133 (133 is from an appended paper by another author)",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Collected essays. The pages read ask what it means to say that “analogy” is itself analogous. The word first meant a fixed relation between quantities, then any relation between things, then the relation between the several meanings of one word. The last sense explains how the three hang together.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "ST I q.12 a.1 ad 4",
+     "ST I q.13 a.5",
+     "ST I q.16 a.6"
+    ],
+    "changed_position": "",
+    "remarks": "A chapter headed “Reply to a Critic” (pp. 105-111 in Crossref) was not in the copy; it may be the answer to Beach 1965, but that was not seen.",
+    "positions": [
+     {
+      "question": "What does “analogy is analogous” mean?",
+      "claim": "The word has several meanings, one privileged, and that is all. It is not a way to dodge explaining it.",
+      "page": "95"
+     },
+     {
+      "question": "Is analogy always about names?",
+      "claim": "No. The word is also used of relations between things, though analogous naming is about names.",
+      "page": "95"
+     },
+     {
+      "question": "Is being analogous in another way than “healthy” is?",
+      "claim": "No. To say that each of the two words is analogous is to say the same thing.",
+      "page": "103"
+     },
+     {
+      "question": "Are attribution and proportionality two kinds of analogous name?",
+      "claim": "McInerny speaks of them as only supposed kinds.",
+      "page": "95"
      }
     ]
    }
@@ -4787,6 +7201,58 @@
       "question": "Does the cup as shield of Dionysus show metaphor to be analogous naming?",
       "claim": "No: \"analogy\" there is the proportion the metaphor rests on.",
       "page": "136"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "meagher1970",
+  "author": "Robert E. Meagher",
+  "title": "Thomas Aquinas and Analogy: A Textual Analysis",
+  "year": 1970,
+  "container": "The Thomist",
+  "volume": "34 (2)",
+  "pages": "230-253",
+  "doi": "10.1353/tho.1970.0054",
+  "catalogue": "https://api.crossref.org/works/10.1353/tho.1970.0054",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 230, 233-235, 238, 243, 247",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Sets Cajetan’s three kinds beside the texts of Aquinas and sides with McInerny: analogy is a logical relation between word, concept, and thing, and Aquinas’s own full division is many to one, and one to another.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "I Sent. d.19 q.5 a.2 ad 1",
+     "De veritate q.2 a.11",
+     "ST I q.13 a.5"
+    ],
+    "changed_position": "",
+    "remarks": "A useful short guide to the dispute of the 1960s. Sets Klubertanz and Montagnes (change of mind) against McInerny (no conflict); the page where the comparison ends was not copied.",
+    "positions": [
+     {
+      "question": "Is analogy about names or being?",
+      "claim": "Names, or rather how word, concept, and thing are related.",
+      "page": "243"
+     },
+     {
+      "question": "How can one see that it is logical?",
+      "claim": "The same things can be analogous, univocal, or equivocal, depending on the name.",
+      "page": "243"
+     },
+     {
+      "question": "What is Aquinas’s own division?",
+      "claim": "Many to one, and one to another; not Cajetan’s three.",
+      "page": "247"
+     },
+     {
+      "question": "Where did Cajetan go wrong?",
+      "claim": "In taking Aquinas’s Latin word in its Greek sense.",
+      "page": "238"
      }
     ]
    }
@@ -5177,6 +7643,183 @@
   ]
  },
  {
+  "id": "muskens1943",
+  "author": "G. L. Muskens",
+  "title": "De vocis analogias significatione ac usu apud Aristotelem",
+  "year": 1943,
+  "container": "Groningen: Wolters (dissertation, Nijmegen; promotor F. Sassen)",
+  "volume": "",
+  "pages": "99 pp.",
+  "doi": "",
+  "catalogue": "https://repository.ubn.ru.nl/handle/2066/107093",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 4, 6-12, 14, 17-18, 33-34, 62, 90-92",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "A survey, work by work, of the words analogia and analogon in Aristotle. They nearly always mean geometrical proportion, and are most used in the biology. Aristotle uses analogical identity for principles such as act and matter, but never joins it to being; what later writers call analogy of attribution he expresses by 'pros hen' and like phrases, never by analogia. Muskens tests Trendelenburg, Ravaisson, Brentano, Zeller, Hamelin, Manser and others against this.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. Delta.6 1016b31-35",
+     "Metaph. Gamma.2",
+     "Metaph. Kappa.3",
+     "NE I.4 (I.6) 1096b25-28",
+     "Metaph. Theta.6",
+     "Metaph. Lambda.4-5",
+     "PA I.5 645b22",
+     "Top. V.8 138b24",
+     "Phys. VII.4 249a21-25"
+    ],
+    "changed_position": "",
+    "remarks": "The dissertation's detailed pages on Ethics I.6 (p. 68), Metaph. Nu.6 (pp. 84-85), Theta.6 and Lambda (pp. 86-88) are not in the copy; only the conclusions about them were read. Muskens uses 'analogia' in the text for proportionality only (p. 4). P. 91: the use of analogy in Lambda.4-5 is close to the physics and does not conflict with Zeta-Eta. P. 92 asks for a study of how analogy later grew into the analogia entis. Closing remark: Aristotle never worked out the theory of analogy. The repository offers the full dissertation free. A few letters in the scan are misread; the quotation from p. 90 leaves out one word ('saltem', scanned 'saltern'). Cited by Olshewsky 1968 n. 10; Philippe 1969 n. 1 cites the same thesis under a garbled name.",
+    "positions": [
+     {
+      "question": "Does Aristotle say that being is one by analogy?",
+      "claim": "No. He never gave being the identity of analogy, that is, of proportion.",
+      "page": "91"
+     },
+     {
+      "question": "Is the wider sense of \"analogy\" Aristotle's?",
+      "claim": "No. The wider medieval and modern sense must not be charged to him; what we call analogy of attribution he expresses by other phrases.",
+      "page": "91"
+     },
+     {
+      "question": "What does he explain by analogy?",
+      "claim": "The great principles of physics, some of which he uses in the same way in the metaphysics. The notions proper to metaphysics, being and essence, never.",
+      "page": "92"
+     },
+     {
+      "question": "Where does analogy stand beside univocal and equivocal?",
+      "claim": "Aristotle seems to set it beside them only once, in Ethics I.6, and even there it is unclear whether it is a third thing or a kind of homonymy.",
+      "page": "92"
+     },
+     {
+      "question": "Does Aquinas follow Aristotle on Metaphysics Delta.6?",
+      "claim": "Not here: Aquinas brings pros hen under a text that speaks of proportion only.",
+      "page": "90"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "olshewsky1968",
+  "author": "Thomas M. Olshewsky",
+  "title": "Aristotle's Use of Analogia",
+  "year": 1968,
+  "container": "Apeiron",
+  "volume": "2.2",
+  "pages": "1-10",
+  "doi": "10.1515/apeiron.1968.2.2.1",
+  "catalogue": "https://api.crossref.org/works/10.1515/apeiron.1968.2.2.1",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "read",
+    "read_extent": "all, pp. 1-10",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Aristotle's analogia is a tool for making likenesses plain by proportion, above all where things share no genus. It concerns likenesses among things, not terms, so the later questions whether analogous terms are univocal or equivocal, and whether being is analogous, are beside the point for him. Beyond the genus the tool has no clear ground in his ontology, and Olshewsky thinks his practice sits uneasily with the limits he sets in the Posterior Analytics and Physics.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Top. I.17 108a6",
+     "Top. I.13 105a32",
+     "APo I.5 74a4-25",
+     "APo I.10 76a35",
+     "Phys. I.7 191a7",
+     "Metaph. Lambda.4-5 1070a31-1071a36",
+     "Metaph. Nu.6 1093b17",
+     "NE I.6"
+    ],
+    "changed_position": "",
+    "remarks": "Uses 'analogous' for proportion only; pros hen is not discussed as such, so the paper does not say how being is one for Aristotle beyond a common principle and cause that is an individual (p. 6). Admits (pp. 2, 8-9) a tension between the limits set in the Analytics and Aristotle's practice. The text reports on p. 7 that Owens 'shows' being is not analogous, with a note to Owens p. 380. The copy's first page prints the title with an OCR slip ('Analogie').",
+    "positions": [
+     {
+      "question": "What is Aristotle's analogia about, words or things?",
+      "claim": "Likeness among things. The question whether analogous terms are univocal or equivocal does not arise for it.",
+      "page": "8"
+     },
+     {
+      "question": "Does analogia show how things are, or only how we find it out?",
+      "claim": "It is a method for making relations known, not a theory of how things are related. Beyond the genus its ground in things is at best doubtful.",
+      "page": "9"
+     },
+     {
+      "question": "Is being analogous for Aristotle?",
+      "claim": "No. Olshewsky accepts Owens's finding, and says that a metaphysics that needs analogy belongs to Aquinas, with his distinction of essence and existence.",
+      "page": "7"
+     },
+     {
+      "question": "What does the analogy in Metaphysics Theta.6 do?",
+      "claim": "It defines by example, as analogy does elsewhere; nothing special to being is involved.",
+      "page": "6"
+     },
+     {
+      "question": "What part has analogy in first philosophy?",
+      "claim": "It leads to the principles common to all the sciences, and even first philosophy can speak of them only analogically; but it is not itself what is studied.",
+      "page": "5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "osborne2012",
+  "author": "Thomas M. Osborne Jr.",
+  "title": "Review of Steven A. Long, Analogia Entis: On the Analogy of Being, Metaphysics, and the Act of Faith",
+  "year": 2012,
+  "container": "Notre Dame Philosophical Reviews",
+  "volume": "2012.05.15",
+  "pages": "web page, no page numbers",
+  "doi": "",
+  "catalogue": "https://ndpr.nd.edu/reviews/analogia-entis-on-the-analogy-of-being-metaphysics-and-the-act-of-faith/",
+  "readings": [
+   {
+    "reader": "h",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "https://ndpr.nd.edu/reviews/analogia-entis-on-the-analogy-of-being-metaphysics-and-the-act-of-faith/",
+    "why_open": "publisher's free review",
+    "thesis": "Long's book is a welcome defence of a view that nearly all scholars now reject, but its argument works better against Klubertanz than for its own thesis. Santiago Ramírez had already shown a third option: an analogy of attribution in which the perfection is really in both.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "De veritate q.2 a.11",
+     "In I Sent. d.19 q.5 a.2 ad 1",
+     "ST I-II q.3 a.5 ad 1"
+    ],
+    "changed_position": "",
+    "remarks": "Also names two later texts of Aquinas that the page does not weigh: Summa contra gentiles IV.12 and ST I-II q.3 a.5 ad 1.",
+    "positions": [
+     {
+      "question": "How is proper proportionality regarded now?",
+      "claim": "Almost everyone rejects it as Aquinas's mature view.",
+      "page": "para. 1"
+     },
+     {
+      "question": "Is there a third option between attribution and proportionality?",
+      "claim": "Yes: Ramírez argues for attribution with the perfection in both members, beside the extrinsic kind.",
+      "page": "para. on Chapter Three"
+     },
+     {
+      "question": "Does Long prove his case?",
+      "claim": "Only in part.",
+      "page": "para. on Chapter Three"
+     },
+     {
+      "question": "Did Aquinas change his mind about analogy?",
+      "claim": "The case for a change of mind rests on silence.",
+      "page": "para. on Chapter Three"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "owen1960",
   "author": "G. E. L. Owen",
   "title": "Logic and Metaphysics in Some Earlier Works of Aristotle",
@@ -5405,6 +8048,60 @@
   ]
  },
  {
+  "id": "owens1989",
+  "author": "Joseph Owens",
+  "title": "An Ambiguity in Aristotle, EE VII 2 1236a23-4",
+  "year": 1989,
+  "container": "Apeiron",
+  "volume": "22 (no. 2)",
+  "pages": "127-137",
+  "doi": "10.1515/apeiron.1989.22.2.127",
+  "catalogue": "https://openalex.org/W2326866761",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 127, 129, 133-135, 137",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "EE VII.2 says it is wrong to take the primary for a universal. Owens answers that “universal” has two senses there. The primary instance is not a common nature found in each case, but it is said of the whole group by reference. So the divine being, a particular nature, can be the object of a universal science of being.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "EE VII.2 1236a15-30",
+     "Metaph. V.26 1023b30-32",
+     "Metaph. VI.1 1026a10-32",
+     "Metaph. VII.13, VII.16",
+     "Metaph. IX.8 1050b28"
+    ],
+    "changed_position": "No. Keeps the thesis of 1951.",
+    "remarks": "First-hand evidence for what the page so far gives only through Verbeke and Mansion. The word “analogy” is not used for the relation on the pages read. Owens admits that the shift of sense within one sentence “seems intolerable for us today” (p. 134). Missing: pp. 128, 130-132, 136.",
+    "positions": [
+     {
+      "question": "Is God the primary instance of being?",
+      "claim": "Yes: everything else strives to imitate it, and is called being by reference to it.",
+      "page": "134"
+     },
+     {
+      "question": "How can a science of the divine be a science of all beings?",
+      "claim": "All things fall under the notion of being through their reference to the divine.",
+      "page": "135"
+     },
+     {
+      "question": "Is the primary instance universal?",
+      "claim": "In one sense yes, in the ordinary logical sense no; Aristotle uses both in one sentence of EE VII.2.",
+      "page": "137"
+     },
+     {
+      "question": "Do secondary instances have the thing in themselves?",
+      "claim": "They really are friendships, or beings, though they differ in nature from the first.",
+      "page": "133 n."
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "patzig1960",
   "author": "Günther Patzig",
   "title": "Theologie und Ontologie in der „Metaphysik“ des Aristoteles",
@@ -5476,6 +8173,105 @@
   ]
  },
  {
+  "id": "pavan1996",
+  "author": "Carlos Paván",
+  "title": "Reflexiones en torno a la homonimia del ser en la Metafísica de Aristóteles",
+  "year": 1996,
+  "container": "Apuntes Filosóficos",
+  "volume": "9-10",
+  "pages": "119-137",
+  "doi": "",
+  "catalogue": "https://openalex.org/W3193500996",
+  "readings": [
+   {
+    "reader": "h",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "https://saber.ucv.ve/ojs/index.php/rev_af/article/download/13535/13227",
+    "why_open": "open access journal",
+    "thesis": "Aubenque is right that Aristotle's own word analogia, proportion, does not fit being. But what Aristotle describes in Metaphysics IV.2 is the very concept later called analogy of attribution, so being is analogous in Aristotle in that sense.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.2 1003a33-b10",
+     "Metaph. IV.4",
+     "Metaph. VII.4 1030a29-b3",
+     "EN I.6"
+    ],
+    "changed_position": "",
+    "remarks": "States in Spanish, against Aubenque, nearly McInerny's position, without citing McInerny in the text read. The scan has broken word spacing.",
+    "positions": [
+     {
+      "question": "Is the Thomist account of analogy found in Aristotle, a fair development, or a later invention?",
+      "claim": "The concept is Aristotle's, only the name is not.",
+      "page": "137"
+     },
+     {
+      "question": "What does Aristotle's own \"analogy\" do, and does it reach being?",
+      "claim": "Proportion cannot apply to being, because there is no earlier series to compare it with.",
+      "page": "135"
+     },
+     {
+      "question": "What does pros hen amount to?",
+      "claim": "Being is neither synonymous nor a chance homonym: it is a homonym by reference to one.",
+      "page": "125"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pelczar2004",
+  "author": "Michael W. Pelczar",
+  "title": "Focal Complexity in Aristotle and Wittgenstein",
+  "year": 2004,
+  "container": "History of Philosophy Quarterly",
+  "volume": "21.2",
+  "pages": "131-150",
+  "doi": "",
+  "catalogue": "http://www.jstor.org/stable/27744982",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 131, 133-134, 136-137, 149",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Compares Aristotle's 'said in many ways, but toward one' with Wittgenstein's family resemblance. Aristotle wants a word like 'good' to pick out different things in different contexts, and also to have its uses held together by a primary one. Pelczar argues that the two demands conflict: if every use is tied to the primary one, the word has one range after all. The paper then asks whether Wittgenstein resolves this.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. Gamma.2 1003a32-b4",
+     "Top. I.15 107b6-12"
+    ],
+    "changed_position": "",
+    "remarks": "Fourteen of twenty-one file pages are missing, among them the whole comparison with Wittgenstein after p. 137 and the conclusion. The catalogue entry is the JSTOR sheet bound with the copy; Crossref and OpenAlex returned no record. Objection from the health example (p. 136) resembles Hamlyn's point that dependence in meaning is not priority in being, but no reference to Hamlyn was seen in the pages read.",
+    "positions": [
+     {
+      "question": "Is the pros hen account consistent?",
+      "claim": "No. Many extensions and a focus cannot be had together, because the focal tie itself defines one extension.",
+      "page": "137"
+     },
+     {
+      "question": "What makes one sense primary?",
+      "claim": "Not meaning or logic. One could define healthy people from healthy complexions; what decides is the order of explanation.",
+      "page": "136"
+     },
+     {
+      "question": "What is the pattern for?",
+      "claim": "Chiefly to warn: philosophers equivocate without noticing when a word shifts with its context.",
+      "page": "133"
+     },
+     {
+      "question": "Could a disjunctive definition cover the cases?",
+      "claim": "No, Aristotle cannot allow it, since it would give the word one extension.",
+      "page": "134"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "penido1931",
   "author": "Maurílio Teixeira-Leite Penido",
   "title": "Le rôle de l'analogie en théologie dogmatique",
@@ -5512,6 +8308,58 @@
       "question": "What proves continuity from Aquinas to Cajetan?",
       "claim": "Aquinas's late commentary on EN I.6 (Contat's report).",
       "page": "Contat 648"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "phelan2010",
+  "author": "Gerald B. Phelan",
+  "title": "Saint Thomas and Analogy",
+  "year": 1941,
+  "container": "Marquette University Press (The Aquinas Lecture, 1941)",
+  "volume": "",
+  "pages": "",
+  "doi": "",
+  "catalogue": "title page and copyright page of the copy read (fourth printing, 1973); no Crossref or OpenAlex record of the book found, only reviews of it",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 1-5, 8-19, 22-41, 48-49, 54-55",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Analogy belongs to being before it belongs to words. Each thing has existence in proportion to its essence, so being is one and diverse at once, and only proper proportionality says this. Attribution and inequality rest on a perfection that is itself univocal.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "I Sent. d.19 q.5 a.2 ad 1",
+     "In IV Metaph. l.1 n.535",
+     "De veritate q.2 a.11"
+    ],
+    "changed_position": "",
+    "remarks": "First published 1941; the id carries a catalogue year. Says of Aquinas’s own wording that it is more revealing than Cajetan’s terms (p. 26), but takes the doctrine to be the same. In the pages read, nothing is said of any change of mind in Aquinas; pp. 6-7, 20-21, and most notes are missing.",
+    "positions": [
+     {
+      "question": "Which kind of analogy reaches being?",
+      "claim": "Only proper proportionality; the others fail because the perfection is in one thing only, or is in all in the same manner.",
+      "page": "24-25"
+     },
+     {
+      "question": "Is attribution ever intrinsic?",
+      "claim": "No. The attempt to separate intrinsic from extrinsic attribution misses the point: what is intrinsic to both things is being, and that is a different relation.",
+      "page": "35"
+     },
+     {
+      "question": "What would follow if being were said by attribution?",
+      "claim": "Being would belong to one thing alone and be merely lent by the mind to the rest, so all would be one.",
+      "page": "36"
+     },
+     {
+      "question": "Can attribution prove anything in metaphysics?",
+      "claim": "Only where proportionality is mixed in with it, and then the proof rests on the proportionality.",
+      "page": "36"
      }
     ]
    }
@@ -5800,6 +8648,53 @@
   ]
  },
  {
+  "id": "rego2024",
+  "author": "Thomas Rego",
+  "title": "Identidad y unidad: la analogía del ente en De principiis naturae 6 y sus fuentes",
+  "year": 2024,
+  "container": "Revista Chilena de Estudios Medievales",
+  "volume": "25",
+  "pages": "95-122",
+  "doi": "10.4067/s0719-689x2024000100095",
+  "catalogue": "https://openalex.org/W4402228074",
+  "readings": [
+   {
+    "reader": "h",
+    "access": "read",
+    "read_extent": "pp. 95-119 (all but the bibliography)",
+    "reported_by": "",
+    "opened_url": "https://www.scielo.cl/pdf/rcem/n25/0719-689X-rcem-25-95.pdf",
+    "why_open": "open access journal",
+    "thesis": "Aquinas's earliest account of analogy, in De principiis naturae 6, takes its fourfold list of sameness from Metaphysics V.6 but its account of analogy from the Arabic commentators, above all Averroes.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "De principiis naturae 6",
+     "Metaph. V.6 1016b31-35",
+     "Averroes, In IV Metaph. c.2"
+    ],
+    "changed_position": "",
+    "remarks": "Useful for the \"later invention\" question: the link Averroes to Aquinas can be seen in borrowed examples (potion, old woman, instrument).",
+    "positions": [
+     {
+      "question": "Where did Aquinas get his first account of analogy?",
+      "claim": "From Aristotle's chapter on \"one\", with help from Averroes and Avicenna.",
+      "page": "98"
+     },
+     {
+      "question": "What is analogy for the young Aquinas?",
+      "claim": "The weakest degree of sameness, below number, species, and genus.",
+      "page": "110"
+     },
+     {
+      "question": "Is analogy in words or in things?",
+      "claim": "Real likeness grounds it.",
+      "page": "112"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "ricoeur1975",
   "author": "Ricœur, Paul",
   "title": "La métaphore vive",
@@ -5947,6 +8842,61 @@
       "question": "Did Aquinas change his mind?",
       "claim": "Yes, following Klubertanz and Montagnes: he left proportionality as the only possible analogy once he saw that direct two-term judgement did not harm transcendence.",
       "page": "651 n. 41"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rocca1998",
+  "author": "Gregory P. Rocca",
+  "title": "Review of Ralph McInerny, Aquinas and Analogy",
+  "year": 1998,
+  "container": "The Thomist",
+  "volume": "62 (2)",
+  "pages": "303-307",
+  "doi": "10.1353/tho.1998.0033",
+  "catalogue": "https://api.crossref.org/works/10.1353/tho.1998.0033",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Accepts McInerny’s main case: Aquinas’s theory of analogous names is logical, and Cajetan spoiled it with metaphysics. But McInerny goes too far in suggesting that Aquinas never gives analogia a sense that reaches being.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "I Sent. d.19 q.5 a.2 ad 1",
+     "In Boethii De Trinitate q.5 a.4",
+     "I Sent. prol. q.1 a.2 ad 2",
+     "I Sent. d.24 q.1 a.1 ad 4",
+     "ST I q.13 a.5 ad 1",
+     "Metaph. XII.4-5"
+    ],
+    "changed_position": "",
+    "remarks": "Calls the second dispute with McInerny little more than one of terminology, since McInerny grants the doctrine and denies the name (pp. 305-306). Says that Aquinas has no “analogy of being” in Przywara’s sense.",
+    "positions": [
+     {
+      "question": "Is analogy about names or being?",
+      "claim": "The theory of analogous names is logical, but the word is also used of real relations.",
+      "page": "307"
+     },
+     {
+      "question": "What lies under the names?",
+      "claim": "The creature’s real likeness to God.",
+      "page": "307"
+     },
+     {
+      "question": "Was Cajetan wrong about Aquinas?",
+      "claim": "Yes.",
+      "page": "305"
+     },
+     {
+      "question": "Can one find a real sense of analogy in Aquinas without following Cajetan?",
+      "claim": "Yes.",
+      "page": "307"
      }
     ]
    }
@@ -6201,6 +9151,112 @@
       "question": "Is pros hen equivocal?",
       "claim": "Intermediate.",
       "page": "I, 256"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "salas2009a",
+  "author": "Victor Salas",
+  "title": "The Ontology of Analogy in Aquinas: A Response to Laurence Hemming",
+  "year": 2009,
+  "container": "The Heythrop Journal",
+  "volume": "50 (4)",
+  "pages": "635-647",
+  "doi": "10.1111/j.1468-2265.2008.00458.x",
+  "catalogue": "https://api.crossref.org/works/10.1111/j.1468-2265.2008.00458.x",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 635-643, 645-646",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Hemming says that analogy bears no weight in Aquinas’s account of being. That is true of proportionality alone, says Salas, but Aquinas’s analogy is mainly order of one to another, and it expresses the creature’s dependence on God as cause.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "ST I q.13 a.5",
+     "De veritate q.2 a.11",
+     "I Sent. prol. q.1 a.2 ad 2",
+     "I Sent. d.8 q.1 a.2",
+     "De potentia q.7 a.7"
+    ],
+    "changed_position": "",
+    "remarks": "A Thomist article that cites Aubenque, Wolfson, and Owens on Aristotle. The full title of Hemming’s article is on a page not copied (644).",
+    "positions": [
+     {
+      "question": "Is analogy about names or being?",
+      "claim": "It expresses his philosophy of being.",
+      "page": "643"
+     },
+     {
+      "question": "Can proportionality serve for God’s being?",
+      "claim": "No. In God essence and being are one, so there are three terms and not four.",
+      "page": "640"
+     },
+     {
+      "question": "What does Aquinas’s word analogia cover?",
+      "claim": "The Greek proportion and Aristotle’s pros hen as well.",
+      "page": "637"
+     },
+     {
+      "question": "Did Aquinas change his mind?",
+      "claim": "On analogy he moved to proportionality and back; on being he did not change.",
+      "page": "645 n. 21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "salas2009b",
+  "author": "Victor Salas",
+  "title": "The Twofold Character of Thomas Aquinas’s Analogy of Being",
+  "year": 2009,
+  "container": "International Philosophical Quarterly",
+  "volume": "49 (3)",
+  "pages": "295-315",
+  "doi": "10.5840/ipq200949344",
+  "catalogue": "https://api.crossref.org/works/10.5840/ipq200949344",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 295-296, 305, 310, 315",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Aquinas moves between attribution and proportionality because created being has two sides: existence, received from God as cause, and essence, which limits it. Each analogy follows one side. So the shifts show no change in the doctrine of being.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "De veritate q.2 a.11",
+     "ST I q.13 a.5",
+     "De potentia q.7 aa.2, 7"
+    ],
+    "changed_position": "",
+    "remarks": "Gives proportionality a lasting place, where Salas’s Heythrop article of the same year calls the De veritate passage anomalous and proportionality unable to stand alone. The central pages (297-304, 306-309, 311-314) were not in the copy, so how the two fit was not seen.",
+    "positions": [
+     {
+      "question": "Did Aquinas change his mind?",
+      "claim": "His account of analogy shifts, but not because his idea of being changed.",
+      "page": "296"
+     },
+     {
+      "question": "Attribution or proportionality?",
+      "claim": "Both; to pick one hides his real teaching.",
+      "page": "315"
+     },
+     {
+      "question": "Why are there two?",
+      "claim": "Created being is put together from essence and existence.",
+      "page": "295"
+     },
+     {
+      "question": "Is analogy mainly a matter of logic?",
+      "claim": "No; McInerny cuts the logic off from the theory of being.",
+      "page": "295 n. 2"
      }
     ]
    }
@@ -6496,6 +9552,61 @@
       "question": "What does the pattern do for a science of being?",
       "claim": "Any account of a being must refer to substance.",
       "page": "sect. 3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "shields1993",
+  "author": "Christopher Shields",
+  "title": "The Homonymy of the Body in Aristotle",
+  "year": 1993,
+  "container": "Archiv für Geschichte der Philosophie",
+  "volume": "75.1",
+  "pages": "1-30",
+  "doi": "10.1515/agph.1993.75.1.1",
+  "catalogue": "https://api.crossref.org/works/10.1515/agph.1993.75.1.1",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 1-2, 5, 7, 9",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Aristotle says that a dead body is a body only homonymously. Shields shows that homonymy in general allows shared parts of a definition, but that a corpse and a living body share none, because what a thing is depends on what it can do. This leaves a problem for the account of soul and body, which the opening pages set out.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "De an. II.1 412b20-413a2",
+     "Cat. 1 1a1-7",
+     "NE I.6 1096b26-31",
+     "NE V.1 1129a29-30",
+     "Meteor. IV.12 389b20-390a16",
+     "Phys. VII.4 246a23"
+    ],
+    "changed_position": "",
+    "remarks": "Pages 10-30 are missing, so the answer to the problem was not read. 'EH' and 'MH' are extreme and moderate homonymy, the pair that Shields's book of 1999 calls discrete and comprehensive (so Lang 2000 reports the book). NE V.1's 'key' is counted a spurious homonym here (p. 9 n. 19), where Owens finds proportion.",
+    "positions": [
+     {
+      "question": "Must homonyms have nothing in common but a name?",
+      "claim": "No. Aristotle holds the wider notion, on which definitions may overlap in part.",
+      "page": "7"
+     },
+     {
+      "question": "Are a living body and a corpse linked homonyms?",
+      "claim": "No. As bodies their definitions share nothing.",
+      "page": "7"
+     },
+     {
+      "question": "Why not?",
+      "claim": "Because belonging to a kind is a matter of being able to do its work, and a corpse cannot.",
+      "page": "9"
+     },
+     {
+      "question": "Are \"homonymous\" and \"synonymous\" the only two classes?",
+      "claim": "On the wider notion of homonymy, yes.",
+      "page": "5"
      }
     ]
    }
@@ -7346,6 +10457,65 @@
   ]
  },
  {
+  "id": "ward1995",
+  "author": "Julie K. Ward",
+  "title": "Focal Reference in Aristotle's Account of Φιλία: Eudemian Ethics VII 2",
+  "year": 1995,
+  "container": "Apeiron",
+  "volume": "28 (no. 3)",
+  "pages": "183-205",
+  "doi": "10.1515/apeiron.1995.28.3.183",
+  "catalogue": "https://openalex.org/W2329805359",
+  "readings": [
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 183-186, 189-191, 193, 195-196, 198, 200-201, 203-205",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Owen's test for focal meaning, one definition inside another, is too narrow, and it has made readers say that the Eudemian account of friendship fails. Pros hen covers several kinds of priority, among them being the most complete case. Friendship for virtue is primary in that way too, as substance is.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "EE VII.2 1236a7-30, 1236b23-26",
+     "EE I.8 1218b10-11",
+     "Metaph. IV.2",
+     "Metaph. VII.1",
+     "EN VIII.3-4"
+    ],
+    "changed_position": "",
+    "remarks": "An early form of the view Ward develops in the 2008 book; whether the later causal account replaces the “completeness” sense of priority was not checked here. In position 2 the cut stands for the one Greek word philia, which the scan garbles. Missing: pp. 187-188, 192, 194, 197, 199, 202.",
+    "positions": [
+     {
+      "question": "What makes one instance primary?",
+      "claim": "Two things at least: priority in definition, and being the thing without qualification, or completely.",
+      "page": "191"
+     },
+     {
+      "question": "Is there one test for pros hen?",
+      "claim": "No. The cases share a set of related features, and no single case shows them all.",
+      "page": "204"
+     },
+     {
+      "question": "Do the kinds of friendship form a true pros hen case in EE VII.2?",
+      "claim": "Yes, contrary to most readers since Owen.",
+      "page": "204"
+     },
+     {
+      "question": "How do the two Ethics unify friendship?",
+      "claim": "Differently: by relation to one in the Eudemian, by likeness in the Nicomachean.",
+      "page": "184"
+     },
+     {
+      "question": "Is the definition of the primary really inside the others?",
+      "claim": "Even for being it is hard to say how, so it cannot be the only mark.",
+      "page": "204"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "ward2008",
   "author": "Julie K. Ward",
   "title": "Aristotle on Homonymy: Dialectic and Science",
@@ -7641,6 +10811,48 @@
       "page": "201"
      }
     ]
+   },
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "contents (p. vi), pp. 12, 92, 99, 176-177",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Analogy, pros hen ('focality') and cumulation are three ways in which Aristotle's sciences join different kinds. Pros hen is not a special device for being: it is the ordinary tie by which one term enters another's definition. For that reason it comes first, and analogy between kinds presupposes it.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. Gamma.2",
+     "Metaph. Theta.6",
+     "Metaph. Lambda.4-5",
+     "Phys. I.7",
+     "APo I.10, II.14, II.17",
+     "NE I.6"
+    ],
+    "changed_position": "",
+    "remarks": "Only six pages of the book were in the copy. Zingano (2008, reported in the existing record) objects that this takes away what is special about being. Beere 2009 (p. 182 n. 32) rejects the claim about Theta. Wilson says that among metaphysical analogues there is nothing common to abstract, so the tie must come from pros hen or natural priority (p. 177).",
+    "positions": [
+     {
+      "question": "Which comes first, analogy or pros hen?",
+      "claim": "Pros hen. Far from competing with analogy, it is a condition of it.",
+      "page": "12"
+     },
+     {
+      "question": "Why must it come first?",
+      "claim": "Analogy compares different genera, and each genus is already held together by pros hen ties to its own subject.",
+      "page": "176"
+     },
+     {
+      "question": "Is the science of being an exception?",
+      "claim": "No. Pros hen is a simple use of the relations found in any demonstrative science.",
+      "page": "12"
+     },
+     {
+      "question": "Do both apply to potentiality and to the good?",
+      "claim": "Yes, in different proportions: analogy dominates for potentiality, pros hen for the good.",
+      "page": "177"
+     }
+    ]
    }
   ]
  },
@@ -7804,6 +11016,106 @@
       "question": "Was pros hen already there in the Categories?",
       "claim": "Yes.",
       "page": "Tolkiehn 2019, 192 n. 428 (quoting Yu 216)"
+     }
+    ]
+   },
+   {
+    "reader": "g",
+    "access": "part",
+    "read_extent": "pp. 205-211, 213, 215-217, 219, 221, 223-227, 229",
+    "reported_by": "",
+    "opened_url": "",
+    "why_open": "the owner's own copy",
+    "thesis": "Aristotle's two accounts of being (as many senses as categories; all related to substance) were never rivals: each answers a different question, and both are already in the early works. What he revised was his idea of a science, widened in Metaphysics IV to take in subjects unified only by relation to one thing.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Top. I.9",
+     "Cat. 4-5",
+     "Metaph. IV.1-2",
+     "Metaph. VII.1",
+     "EE I.8 1217b25-36",
+     "APo I.28 87a38"
+    ],
+    "changed_position": "",
+    "remarks": "Replaces the record made at second hand from Tolkiehn. The machine text of this scan runs words together and shifts pieces of lines, so few sentences stand whole in it. In positions 0 and 1 the cut (...) stands only for the small words 'the' and 'of': the full sentences are 'I would like to suggest that Aristotle's different attitudes towards the science of being result from the change of his view of what counts as a 'science' (episteme)' (p. 225) and 'He is reminding his audience that the condition of a single genus is no longer necessary' (p. 226); restored by this reader from the shifted lines, to be checked against the page image before printing in full. Yu does not cite Irwin 1977, which had already put the change in the idea of science, on any page that could be read (pp. 212, 214, 218, 220, 222, 228, 230, 231 missing).",
+    "positions": [
+     {
+      "question": "Did Aristotle change his mind about a science of being?",
+      "claim": "He changed his mind about what a science is, not about what being is; and the new idea enlarges the old one without replacing it.",
+      "page": "225"
+     },
+     {
+      "question": "What is new in Metaphysics IV.2?",
+      "claim": "The condition of a single genus is dropped: a science may also be held together by relation to one thing. (Yu: Aristotle is reminding ...)",
+      "page": "226"
+     },
+     {
+      "question": "Is pros hen of being already in the early works?",
+      "claim": "Yes. The Categories relates every other thing to substance as its subject, which already is the relation Metaphysics IV.2 names.",
+      "page": "216"
+     },
+     {
+      "question": "Is being like the stock examples, healthy and medical?",
+      "claim": "Not quite. In the stock cases the dependence is only in definition; for being the main point is that nothing else exists without substance.",
+      "page": "219"
+     },
+     {
+      "question": "Must the science of being demonstrate?",
+      "claim": "No. That requirement of the Posterior Analytics goes too, since demonstration stays inside one genus.",
+      "page": "226"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zingano2010",
+  "author": "Marco Zingano",
+  "title": "Aristóteles y la prueba de que el ser no es un género (Metafísica III 3)",
+  "year": 2010,
+  "container": "Diánoia",
+  "volume": "55 (65)",
+  "pages": "41-65",
+  "doi": "10.21898/dia.v55i65.204",
+  "catalogue": "https://openalex.org/W1512939626",
+  "readings": [
+   {
+    "reader": "h",
+    "access": "read",
+    "read_extent": "all (translated from the Portuguese by José Alberto Barrañón Cedillo)",
+    "reported_by": "",
+    "opened_url": "https://dianoia.filosoficas.unam.mx/index.php/dianoia/article/download/204/204",
+    "why_open": "open access journal",
+    "thesis": "Aristotle's proof that being is not a genus is a refutation aimed at Platonists, and does not by itself prove that being is spread over the categories. The last part answers Shields: the passage that ranks relatives as least real, on which Shields relies, states a Platonist view.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. III.3 998b22-28",
+     "Metaph. XIV.1 1088a21-35",
+     "Phys. VII.4",
+     "Topics VI.6"
+    ],
+    "changed_position": "",
+    "remarks": "A direct reply to Shields on Metaph. XIV.1 1088a22-25 that the page lacks. OpenAlex dates the record 2016; the journal issue is November 2010.",
+    "positions": [
+     {
+      "question": "Does being itself fit pros hen homonymy?",
+      "claim": "Yes: beings are not all comparable on one scale for Aristotle; the text that says so argues from the Platonists' premises.",
+      "page": "60"
+     },
+     {
+      "question": "Does being itself fit pros hen homonymy?",
+      "claim": "Speaking for himself, Aristotle puts substance first without ranking the rest on one scale of being.",
+      "page": "62"
+     },
+     {
+      "question": "What does the proof that being is not a genus establish?",
+      "claim": "Only that the Platonist position fails.",
+      "page": "55"
+     },
+     {
+      "question": "Why does pros hen matter?",
+      "claim": "It lets Aristotle have a general science of being and keep being spread over the categories.",
+      "page": "44"
      }
     ]
    }

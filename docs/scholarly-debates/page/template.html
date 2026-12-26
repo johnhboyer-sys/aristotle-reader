@@ -64,16 +64,24 @@ blockquote{margin:14px 0 0;padding-left:16px;border-left:3px solid var(--red)}bl
 @media(max-width:900px){.fig{grid-template-columns:1fr 1fr;gap:0 36px}.pat{display:contents}.pat>*{grid-column:1/-1}.pat .names{order:9;margin-top:22px}.fig figure{margin-top:22px}.ap{grid-template-columns:1fr 1fr}.pos,.two,.bib,.miss{display:block;columns:1}}
 @media(max-width:900px){.cuts{grid-template-columns:1fr;max-width:460px}.cuts h4{min-height:0;margin-top:18px}}
 @media(max-width:640px){.lead li{grid-template-columns:1fr}.fig,.ap{grid-template-columns:1fr}.fig figure{max-width:400px;margin-inline:auto;width:100%}.ap article{margin-top:0}section{margin-top:44px}summary{border-top:1px solid var(--line);margin-top:20px;display:flex;justify-content:space-between;align-items:center;min-height:52px}summary h3{margin:0}summary::after{flex:none;margin:0 6px 0 12px}.fold+h3{margin-top:26px}section>.fold>summary:has(h2){border:0;margin:0}.q header{gap:14px}.ex li{grid-template-columns:4.4em 1fr}}
+.story{columns:2;column-gap:48px;margin-top:10px}.story div{break-inside:avoid;padding:4px 0 14px}.story h3{margin:12px 0 4px;color:var(--red)}
+.agreed{margin-top:26px;padding-top:6px;border-top:1px solid var(--line)}
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin-top:14px}.terms div{padding:12px 0 14px;border-top:1px solid var(--line)}.terms dt{font:650 17px/1.35 var(--sans)}.terms dd{margin:4px 0 0;font-size:16.5px;line-height:1.5}
+.first{counter-reset:f;margin-top:14px;max-width:46em}.first li{counter-increment:f;display:grid;grid-template-columns:2em 1fr;padding:12px 0;border-top:1px solid var(--line)}.first li::before{content:counter(f);color:var(--red);font:700 20px/1.35 Oswald,var(--sans)}.first b{font:600 17px/1.4 var(--sans)}.first p{margin-top:3px;font-size:16.5px;line-height:1.5}
+.start{margin-top:20px;padding:12px 0 14px;border-block:1px solid var(--ink)}.start h3{margin:0 0 4px;color:var(--red)}.start ul{columns:2;column-gap:48px}.start li{break-inside:avoid;padding:5px 0;font-size:16px;line-height:1.45}.start b{font:600 15.5px/1.45 var(--sans);margin-right:6px}
+@media(max-width:900px){.story,.start ul{columns:1}.terms{grid-template-columns:1fr}}
 </style></head><body>
 <div class="wrap">
 <div class="top"><a href="https://aristotle.johnhboyer.com">Aristotle Reader</a><span>Scholarly debates · experiment</span></div>
 <h1>{{TITLE}}</h1>
 <p class="stand">{{STAND}}</p>
-<p class="warn">Experimental, and made by AI. Claude wrote it by following citations from work to work, and only Claude has checked it. Some works could not be opened, Zingano’s 2025 book and Aubenque’s of 1962 among them. What it says about those comes from other people’s accounts and is marked <b>secondhand</b>. Several of the main books were read in incomplete copies. <a href="#checked">How it was checked</a></p>
+<p class="warn">Experimental, and made by AI. Claude read the works, followed their citations, and wrote the page, and only Claude has checked it. Works known only through other people’s accounts are marked <b>secondhand</b>. Several books were read in incomplete copies. <a href="#checked">How it was checked</a></p>
+<p class="lede"><b>New to this?</b> Read <a href="#brief">the debate in brief</a> and <a href="#start">where to start</a>. <b>Know the field?</b> Go to a question, to <a href="#now">where the work stands</a>, or to the <a href="#bib">bibliography</a>.</p>
 </div>
-<nav aria-label="Sections"><div class="wrap">{{NAV}}<a href="#bib">Bibliography</a><a href="#missing">Not read</a></div></nav>
+<nav aria-label="Sections"><div class="wrap"><a href="#brief">In brief</a><a href="#start">Where to start</a>{{NAV}}<a href="#now">Where it stands</a><a href="#bib">Bibliography</a><a href="#missing">Read next</a></div></nav>
 <main class="wrap">
-<section style="border:0;margin-top:14px"><h2>Pros hen and proportion</h2>
+<section id="brief" style="border:0;margin-top:14px"><h2>The debate in brief</h2><div class="story">{{STORY}}</div><div class="agreed"><h3>Where most of them agree</h3><p class="note">Claude’s judgement, from the works read.</p><ul class="open">{{AGREED}}</ul></div></section>
+<section id="patterns"><h2>Pros hen and proportion</h2>
 <div class="fig">
 <div class="pat"><h3>Pros hen</h3><p class="gk" lang="grc">πρὸς ἕν</p><p>“Toward one”. Several things are related, each in a different way, to one primary instance.</p>
 <ul class="names"><li class="cap">What each calls it</li><li><b>Aristotle</b><span><i>pros hen</i>, never “analogy”</span></li><li><b>Aquinas</b><span>analogy, as order to one</span></li><li><b>Cajetan</b><span>analogy of attribution, so called by misuse</span></li><li><b>Owen</b><span>focal meaning</span></li><li><b>Irwin</b><span>focal connection</span></li><li><b>Shields</b><span>core-dependent homonymy</span></li></ul></div>
@@ -87,15 +95,18 @@ blockquote{margin:14px 0 0;padding-left:16px;border-left:3px solid var(--red)}bl
 <figure>{{FIG_STRAIGHT}}<figcaption><b>Being.</b> Each category has its matching term (<a href="https://aristotle.johnhboyer.com/Meta/book/14?loc=1093b:18">Metaphysics Ν.6</a>). Whether this makes being one by analogy is question 3.</figcaption></figure>
 </div>
 <p class="key">Much of the debate below comes from calling both of these “analogy”. The hard case is being: scholars disagree over whether it follows <i>pros hen</i>, proportion, or both.</p>
-<h3>The five questions</h3><ol class="qs">{{INDEX}}</ol></section>
-<section id="approaches"><h2>Approaches</h2>{{APPROACHES}}<p class="note">{{APPROACHNOTE}}</p></section>
+</section>
+<section id="terms"><h2>The terms</h2><p style="margin-top:12px">Authors give the same thing different names, and different things the same name.</p><dl class="terms">{{TERMS}}</dl></section>
+<section id="start"><h2>Where to start</h2><p style="margin-top:12px">For someone new to the subject, in this order. Each question below then names the works to read first on it.</p><ol class="first">{{FIRST}}</ol><h3>The seven questions</h3><ol class="qs">{{INDEX}}</ol></section>
+<section id="approaches"><h2>The approaches at a glance</h2>{{APPROACHES}}<p class="note">{{APPROACHNOTE}}</p></section>
 {{QUESTIONS}}
+<section id="now"><h2>Where the work stands</h2><div class="story">{{NOW}}</div><h3>Openings</h3><p class="note">Gaps that Claude noticed in the works read. Someone may have filled them in a work not read here.</p><ul class="open">{{GAPS}}</ul></section>
 <section id="reads"><h2>Who reads whom</h2><p style="margin-top:12px">{{READS}}</p></section>
 <section id="bib"><details class="fold" open><summary><h2>Bibliography</h2></summary><p class="note" style="margin-top:8px">{{COUNTS}}. The links lead to the copy read or to the publisher. “Second reader” means the work was read again by a reader who had not seen the first one’s notes.</p><ul class="bib">{{BIB}}</ul></details></section>
-<section id="missing"><details class="fold" open><summary><h2>Works not yet read, in order of need</h2></summary><ol class="miss">{{MISSING}}</ol></details></section>
+<section id="missing"><details class="fold" open><summary><h2>Worth reading next</h2></summary><p class="note" style="margin-top:8px">Works that were found but not opened. What is said of them comes from their titles, abstracts, or other authors.</p><ol class="miss">{{MISSING}}</ol></details></section>
 <section id="checked"><h2>How it was checked</h2><ul class="check">{{CHECK}}</ul></section>
 </main>
-<section class="ask"><div class="wrap"><h2>Is this worth developing?</h2><p>Yes, yes with changes, or no.</p></div></section>
+
 <script>{
 const small=matchMedia('(max-width:640px)').matches;
 const show=()=>{let e=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(!e)return;const d=e.querySelector(':scope>details')||e.closest('details');if(d&&!d.open){d.open=true;e.scrollIntoView()}};

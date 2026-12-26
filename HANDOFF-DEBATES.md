@@ -8,9 +8,13 @@ A trial of a guidebook to scholarly disagreements. One debate: being and other t
 reference to one (pros hen), and analogy, in Aristotle, Aquinas, Cajetan, and modern scholars. The page is a
 private artifact: https://claude.ai/artifact/5ErqgSDqujse17y7eePRug. It asks one question: is this worth developing, yes, yes with changes, or no?
 
-**Next:** wait for that answer. The main books and articles that were missing have now been read from
-the ReadCube library and are on the page. What is still missing is in `docs/scholarly-debates/MISSING.md`. Also open: whether to widen the
-author lists of questions 2 to 5 as was done for question 1.
+John answered on 26 December 2026: yes, but better, with more sources: "Basically an introductory lit review that catches new readers up to
+speed and scholars unfamiliar with the lit can use as a guide for jumping off." The page was rebuilt that way the same day: the debate in brief, points of
+near agreement, terms, a reading order, seven questions (new: names or being; Scotus's challenge) each opening with "Start with", where the work stands,
+openings for research, and a bibliography of 143 works tagged by question and by whether they are free online.
+
+**Next:** wait for John's comments on that version. Known gaps: Suárez, Henry of Ghent, Barth and Przywara; Zingano 2025; Aubenque 1962. Works to
+look for are in `MISSING` in `page/content.py`, `MISSING.md`, and `notes/further-works.md`.
 
 ## The standard for quoting scholarship on the site
 
@@ -55,8 +59,8 @@ reading stay out of this public repository.
 | `docs/scholarly-debates/READER-BRIEF.md` | The method as given to each reader, with the record format |
 | `.../SECOND-READER-BRIEF.md` | The blind second reading |
 | `.../MISSING.md` | Works not opened, in order of need, with pages |
-| `.../data/works.json` | 139 records (a work read by two readers has two readings; the Stanford entry on analogy is there twice, as `ashworth1999` and `ashworthdettore2025`): catalogue details, what was read, theses and positions in our words, no quotations |
-| `.../data/links.csv` | 378 links: who cites whom, for what, and agrees, disagrees, corrects, extends, reports, or mentions |
+| `.../data/works.json` | 196 records (a work read by two readers has two readings; the Stanford entry on analogy is there twice, as `ashworth1999` and `ashworthdettore2025`): catalogue details, what was read, theses and positions in our words, no quotations |
+| `.../data/links.csv` | 588 links: who cites whom, for what, and agrees, disagrees, corrects, extends, reports, or mentions |
 | `.../notes/part-a.md` to `part-d.md` | Each reader's notes: disputes, who answers whom, whose sorting, open points, wanted |
 | `.../page/content.py`, `template.html`, `figures.py`, `bibfix.py` | The page's words, look, the two pictures, and bibliography fixes |
 | `.../page/page.html`, `excerpts.json` | The built page, and the excerpts on it with their sources |
@@ -106,9 +110,11 @@ Only Claude checked any of this.
 The library is on John's Mac, through the connector in the readcube-mcp repo (`src/stdio.mjs`, JSON-RPC on standard input: `search_library`,
 `get_items`, `read_pdf`). A cloud session reaches it with the Mac attached. Every command there asks John for approval, so put
 all the work into one or two commands (search, extract, compress, print). One call for each file meant 28 approvals, which was too many.
+One call returns at most about 29 KB, bytes and not characters, so text must be compressed (xz, then base 85: about 23 KB of packed text a call). For the second
+batch John was asked, and chose, 18 approvals over a private repository or attaching a file. Ask before a transfer that needs more than a few.
 Scans and PDFs with bad fonts were read with macOS text recognition. Keep PDFs and their text outside this repository.
 
 1. Search for the titles in `MISSING.md`, in order.
 2. Give each text to a reader with `READER-BRIEF.md`, then correct what the page says.
-3. The 18 works read on 25 and 26 December had one reader each and no blind second reading, and the page's new sentences have had
-   no fresh checker. Grok or Codex could do this, and would be the first check that isn't Claude's.
+3. The 80 or so works read on 25 and 26 December had one reader each and no blind second reading. Two fresh checkers went through the
+   page's sentences and found 26 to correct; the corrections were not checked again. Grok or Codex could do this, and would be the first check that isn't Claude's.
