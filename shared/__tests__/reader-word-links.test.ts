@@ -46,7 +46,7 @@ const ON = { 'reader-word-links': '1', 'reader-trans-EN': 'ostwald' };
 describe('Reader word links', () => {
   // The page under test is Book 1, whichever books the site lists as ready.
   const ostwald = WORKS.find((w) => w.id === 'EN')!.translations.find((t) => t.id === 'ostwald')!;
-  const listed = ostwald.wordLinks!;
+  const listed = ostwald.wordLinks;      // as the site ships it: none, while word links are held back
   afterEach(() => { ostwald.wordLinks = listed; });
   beforeEach(() => {
     ostwald.wordLinks = [1];
@@ -196,8 +196,21 @@ describe('Reader word links', () => {
     expect(lit(c)).toEqual([]);
   });
 
+  it('is nowhere while no book is listed, even for a reader who once turned it on', async () => {
+    ostwald.wordLinks = undefined;
+    const c = await mount(ON);
+    await new Promise((r) => setTimeout(r, 40));
+    expect(data.fetchWordLinks).not.toHaveBeenCalled();
+    expect(body(c).innerHTML).not.toMatch(/wl-/);
+    expect(c.textContent).not.toMatch(/word links/i);
+    await settings();
+    expect(screen.queryByRole('checkbox', { name: 'Word links' })).toBeNull();
+    await fireEvent.click(greek(c, 1));                         // one tap, as in any translation
+    expect(await screen.findByRole('dialog')).toBeInTheDocument();
+    expect(lit(c)).toEqual([]);
+  });
+
   it('is offered only in the books listed as ready', async () => {
-    expect(listed.length).toBeGreaterThan(0);
     const c = await mount(ON, { bookNum: 2, bookData: { ...book, book: 2 } });
     await settings();
     expect(screen.queryByRole('checkbox', { name: 'Word links' })).toBeNull();

@@ -528,7 +528,9 @@ const gates = {
                 assert(/^['"]?Gentium Book Plus/.test(family),`lemma .b-wp font-family=${family}`);n++;
             } finally {await close(p);}
         }
-        const remaining = ['/404.html','/about/','/word-links/','/attribution/','/phrases/','/support/','/desktop/','/advanced/','/EN/glossary/', ...(stage >= 5 ? ['/lemma/'] : [])];
+        // The page about word links is built only while works.ts offers them.
+        const offersLinks = /^(?!\s*\/\/).*\bwordLinks: \[\d/m.test(readFileSync(fileURLToPath(new URL('../../shared/lib/works.ts', import.meta.url)), 'utf8'));
+        const remaining = ['/404.html','/about/',...(offersLinks ? ['/word-links/'] : []),'/attribution/','/phrases/','/support/','/desktop/','/advanced/','/EN/glossary/', ...(stage >= 5 ? ['/lemma/'] : [])];
         for (const path of remaining) {
             const p = await open('D1440', 'light', path);
             try {

@@ -248,12 +248,16 @@ test('word links: a book the reader offers them in must have its file in the dat
   assert.deepEqual(scanWordLinks([file(1), file(2)], promised), { ok: true, promised: 2, problems: [] });
   // Nothing offered, nothing asked for.
   assert.equal(scanWordLinks([], []).ok, true);
+  assert.match(scanWordLinks([file(1)], []).problems.join(), /ostwald-01\.json is in the data, and works\.ts does not offer/);
+  assert.equal(scanWordLinks([file(1), file(2), file(3)], promised).problems.length, 1);
   assert.equal(scanWordLinks([], [{ work: 'EN', translation: 'ostwald', books: [] }]).ok, true);
 });
 
 test('word links: the list is read from works.ts, and one that cannot be read is an error', () => {
   const works = readFileSync(new URL('../../shared/lib/works.ts', import.meta.url), 'utf8');
-  assert.deepEqual(promisedWordLinks(works), [{ work: 'EN', translation: 'ostwald', books: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] }]);
+  assert.deepEqual(promisedWordLinks(works), []);          // held back since 26 Dec 2026
+  const back = works.replace("short: 'Ostwald', slot: 'third' }", "short: 'Ostwald', slot: 'third', wordLinks: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] }");
+  assert.deepEqual(promisedWordLinks(back), [{ work: 'EN', translation: 'ostwald', books: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] }]);
   assert.deepEqual(promisedWordLinks("  wordLinks?: number[];\n    id: 'EN',\n      { id: 'ross', name: 'x' },\n      // { id: 'old', wordLinks: [1] },\n"), []);
   assert.deepEqual(promisedWordLinks("    id: 'EN',\n      { id: 'a', wordLinks: [1] },\n    id: 'Pol',\n      { id: 'b', wordLinks: [2, 3] },\n"),
     [{ work: 'EN', translation: 'a', books: [1] }, { work: 'Pol', translation: 'b', books: [2, 3] }]);

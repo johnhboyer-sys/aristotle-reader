@@ -106,26 +106,29 @@ export function promisedWordLinks(source) {
 }
 
 // The switch shows in every promised book, and without its file the reader is
-// told the links could not be loaded. So each must be in the data.
+// told the links could not be loaded. So each must be in the data. And one
+// that is not offered must not be: the data is public.
 export function scanWordLinks(files, promised) {
   const have = new Map();
-  if (promised.some((p) => p.books.length)) {
-    for (const { path: filePath, text } of files) {
-      const m = /^data\/([^/]+)\/word-links\/(.+)-(\d+)\.json$/.exec(filePath);
-      if (!m) continue;
-      let d;
-      try { d = JSON.parse(text); } catch { /* reported below as unreadable */ }
-      have.set(`${m[1]} ${m[2]} ${Number(m[3])}`, d?.work === m[1] && d.translation === m[2] && d.book === Number(m[3])
-        && d.groups?.length > 0 && d.groups.every((g) => g.units?.length));
-    }
+  const offered = new Set(promised.flatMap(({ work, translation, books }) => books.map((n) => `${work} ${translation} ${n}`)));
+  const unoffered = [];
+  for (const { path: filePath, text } of files) {
+    const m = /^data\/([^/]+)\/word-links\/(.+)-(\d+)\.json$/.exec(filePath);
+    if (!m) continue;
+    const key = `${m[1]} ${m[2]} ${Number(m[3])}`;
+    if (!offered.has(key)) { unoffered.push(`${filePath} is in the data, and works.ts does not offer word links there — build ${m[1]} again.`); continue; }
+    let d;
+    try { d = JSON.parse(text); } catch { /* reported below as unreadable */ }
+    have.set(key, d?.work === m[1] && d.translation === m[2] && d.book === Number(m[3])
+      && d.groups?.length > 0 && d.groups.every((g) => g.units?.length));
   }
-  const problems = promised.flatMap(({ work, translation, books }) => books.flatMap((n) => {
+  const problems = unoffered.concat(promised.flatMap(({ work, translation, books }) => books.flatMap((n) => {
     const file = `${work}/word-links/${translation}-${String(n).padStart(2, '0')}.json`;
     const fits = have.get(`${work} ${translation} ${n}`);
     if (fits) return [];
     return [fits === false ? `data/${file} does not hold the links of that book`
       : `works.ts offers word links in ${work} book ${n} (${translation}), and data/${file} is not there — run \`uv run python -m aristotle_pipeline.word_links\` in pipeline/, then build the app again.`];
-  }));
+  })));
   return { ok: problems.length === 0, promised: promised.reduce((n, p) => n + p.books.length, 0), problems };
 }
 

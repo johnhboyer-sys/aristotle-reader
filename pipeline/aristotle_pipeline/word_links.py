@@ -319,8 +319,9 @@ def promised_books(works_ts: str) -> dict[tuple[str, str], list[int]]:
 
 
 def emit_word_links(*, work_id: str, out_dir: Path, source_dir: Path | None = None, promised: dict | None = None) -> list[dict]:
-    """Write <out_dir>/word-links/ for every cleared translation of the work, then check what was written:
-    every chapter of the source, and every book in which the reader offers the links."""
+    """Write <out_dir>/word-links/ for each translation in which the reader offers the links, then check what was
+    written: every chapter of the source, and every book offered. A translation it offers them in no book of gets
+    no files, and any left from before are taken away: what is in the data goes to the public bucket."""
     if promised is None:
         promised = promised_books(WORKS_TS.read_text(encoding="utf-8"))
     reports, done = [], set()
@@ -332,6 +333,12 @@ def emit_word_links(*, work_id: str, out_dir: Path, source_dir: Path | None = No
         source = json.loads(path.read_text(encoding="utf-8"))
         if (source["work"], source["translation"]) != (work_id, path.stem) or (work_id, path.stem) not in CLEARED:
             raise WordLinkError(f"{path.name}: not cleared for word links")
+        if not promised.get((work_id, path.stem)):
+            for old in (out_dir / "word-links").glob(f"{path.stem}-[0-9][0-9].json"):
+                old.unlink()
+            if (out_dir / "word-links").is_dir() and not any((out_dir / "word-links").iterdir()):
+                (out_dir / "word-links").rmdir()
+            continue
         slot = CLEARED[(work_id, path.stem)]
         fixes = path.with_name(f"{path.stem}-corrections.json")
         rows = []
@@ -368,7 +375,7 @@ def main() -> None:
     ap.add_argument("--work", default="EN")
     a = ap.parse_args()
     if not emit_word_links(work_id=a.work, out_dir=a.dist / a.work):
-        raise SystemExit(f"{a.work}: no word-link source, nothing written")
+        raise SystemExit(f"{a.work}: no word-link source, or the reader offers none (`wordLinks` in works.ts); nothing written")
 
 
 if __name__ == "__main__":

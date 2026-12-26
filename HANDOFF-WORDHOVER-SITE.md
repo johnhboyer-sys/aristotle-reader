@@ -5,6 +5,17 @@ f2b5ca73 (which is also what `deploy/2026-12-24` put live). **Not merged, not de
 own yes. He would like it in an update he announces on Saturday 26 December 2026; the cutoff is Friday evening, Central.
 If it is not ready it goes out later.
 
+## HELD BACK (26 December 2026)
+
+**John took word links out of the release of 26 December.** He found a link that breaks the rule he expects: the links follow two rules for repeated
+words, and he has looked at only a few of the corrections. They wait; they are not dropped.
+
+- **One setting:** Ostwald's `wordLinks` list in `shared/lib/works.ts`. Without it there is no switch, no note at Aa, no line on the work page, no `/word-links/`
+  page, no data files, and the deploy refuses any that are left over. Its place and value are in a comment there.
+- **To bring them back:** put the list back, build the Ethics (or run `python -m aristotle_pipeline.word_links` in `pipeline/`), build the app, and turn round
+  the lines in three tests that say "held back since 26 Dec 2026". Below is how things stood when they were taken out.
+- **What stays in the reader for everyone:** on a phone the dictionary no longer covers the tapped word ("Where the page goes after a tap").
+
 ## Where it stands (2026-12-25)
 
 - **Data: done.** All ten books: 92,904 links with the corrections (1,977 rows), 91,103 before them; none dropped, 92,902 written, two pairs joined in one word each. Ostwald's words have not changed since the

@@ -1,16 +1,21 @@
 ---
 // What word links are, for the link beside a translation on its work page and the one in Aa.
 // A draft for John to reword (24 Dec 2026). Never let it suggest that every chapter was checked by hand.
-import ThemeInit from '../components/ThemeInit.astro';
-import Pwa from '../components/Pwa.astro';
-import BFonts from '../components/BFonts.astro';
-import BNav from '../components/BNav.astro';
-import BFoot from '../components/BFoot.astro';
+import ThemeInit from '../../components/ThemeInit.astro';
+import Pwa from '../../components/Pwa.astro';
+import BFonts from '../../components/BFonts.astro';
+import BNav from '../../components/BNav.astro';
+import BFoot from '../../components/BFoot.astro';
 import '@shared/styles/global.css';
 import '@shared/styles/b.css';
 import { WORKS } from '@shared/lib/works';
-import { jsonLdSafe } from '../lib/jsonld';
-import { shareCard } from '../lib/og';
+import { jsonLdSafe } from '../../lib/jsonld';
+import { shareCard } from '../../lib/og';
+
+// Built only while a translation offers word links (`wordLinks` in works.ts): otherwise there is no such page.
+export function getStaticPaths() {
+  return WORKS.some((w) => w.translations.some((t) => t.wordLinks?.length)) ? [{ params: { page: undefined } }] : [];
+}
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 // The books that have links, as the registry lists them: "all ten books", "Book I", "Books I–IV and VI".
