@@ -127,8 +127,7 @@ no translation is removed from the site; every error is fixed; Ostwald waits.
 ## 8. Smith's De anima, set as printed (2026-12-23)
 
 John answered 115 cards on a review page (each showed the scan beside the site's
-text) and all are applied. On branch `claude/blissful-curie-p286lm`; not merged,
-not deployed. Files: `docs/english-sweep/da-smith/`.
+text) and all are applied. Merged in #260 and live. Files: `docs/english-sweep/da-smith/`.
 
 **John's rulings**
 
@@ -175,7 +174,7 @@ rules' on two, his own on 408a20. `apply_audit.py`, from the repo root, writes
 superseded; do not run it again. Open with him: whether a raised dot and a question mark
 end a Greek sentence. It would move six more numbers here by over two words (REPORT.md).
 
-**Tested on a copy of main, not released (2026-12-23), with John's ten answers in.**
+**Released (#260) and live since 2026-12-24** (`DEPLOY-STATUS.md`). The test of 2026-12-23, with John's ten answers in:
 `build:public` passed (7,563 pages, 414,629 links, 0 broken). Only De anima's data and the
 search and phrase files made from it changed; its words did not. All 489 numbers stand on
 their words, and the five data gates pass. Pipeline 4,419, app 258, scripts 337 with the
@@ -183,7 +182,7 @@ browser proofs, shared 2,206. The 3 tests in `s1-round3-real` need `/private/tmp
 with that path changed. svelte-check: 0 errors. `level.py` changes nothing on a second run,
 and `english-corrections.json` has main's 3,160 entries. The three quoted phrases on
 `claude/nice-cerf-75dwsl` still need the new words: 49 of 56 lectures check as they are,
-56 of 56 with the phrases changed. The release needs John's word.
+56 of 56 with the phrases changed.
 
 **John, on the call, 2026-12-23: place the numbers ourselves, "for everything" (transcript).** An edition's
 numbers mark a printed line, and where that line begins is partly an accident of the
