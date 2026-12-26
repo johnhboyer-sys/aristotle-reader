@@ -3051,12 +3051,15 @@
             const at = (own.length ? own : [heads.filter(m => m <= w).at(-1) ?? w]).map(m => places.eng(r, t.id, m));
             return at.filter((a, i) => at.findIndex(b => b.key === a.key) === i);
           };
+          // A word its translator prints here for a line of another column is that column's hit, and marked there alone.
+          const lends = t.slot === 'english' && seg.english?.moved?.some(run => run.column);
           for (const w of marked) {
+            const lent = lends && unitAtEnglish(ix, seg, t, w).section !== seg.column ? ':lent' : '';
             let k = starts.length - 1;
             while (k > 0 && starts[k] > w) k--;
             for (const at of chaptersOf(w)) {
               // By chapter too: a section a chapter starts in is a row in each.
-              const key = `${pair}:${t.id}:${seg.id}:${k}:${at.key}`;
+              const key = `${pair}:${t.id}:${seg.id}:${k}:${at.key}${lent}`;
               (held.get(key) ?? held.set(key, new Set()).get(key)!).add(w - starts[k]);
             }
           }
@@ -3298,7 +3301,7 @@
         ? sectionSpans(books.get(pair)!.segments, seg).map(({ seg: s, from, to }) => {
           const text = s.english!.text;
           const before = englishWords(text.slice(0, from)).length;
-          const marks = [...held.get(`${pair}:${t.id}:${s.id}:0:${ch}`) ?? []].map(w => w - before);
+          const marks = [...held.get(`${pair}:${t.id}:${s.id}:0:${ch}${s === seg ? '' : ':lent'}`) ?? []].map(w => w - before);
           return markWordsHtml(text.slice(from, to), new Set(marks)).trim();
         }).filter(Boolean).join(SPAN_GAP)
         : books.get(pair)!.segments

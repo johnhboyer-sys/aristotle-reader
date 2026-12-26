@@ -255,7 +255,10 @@ export function sectionSpans(segs: Segment[], seg: Segment): { seg: Segment; fro
     const order = at.seg === seg ? null : printedOrder(at.seg);
     if (!order) return [];
     const place = placeIn(order);
-    const [start, stop] = printedSpan(at.seg, order, place(at.line), place(FOREIGN + to) + 1);
+    const { text } = at.seg.english!;
+    // By whole words, whatever a number stands in: the marks in it are counted by words.
+    const whole = (o: number) => { while (o > 0 && /[\p{L}\p{M}\p{N}'’-]/u.test(text[o - 1]) && /[\p{L}\p{M}\p{N}'’-]/u.test(text[o] ?? '')) o--; return o; };
+    const [start, stop] = printedSpan(at.seg, order, place(at.line), place(FOREIGN + to) + 1).map(whole);
     return [{ seg: at.seg, from: start, to: stop }];
   });
   return [{ seg, from: 0, to: seg.english?.text.length ?? 0 }, ...runs].filter(s => s.to > s.from);

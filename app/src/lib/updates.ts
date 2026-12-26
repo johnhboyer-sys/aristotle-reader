@@ -15,13 +15,13 @@ export function inlineHtml(text: string, base = ''): string {
   return esc(text)
     .replace(/\[([^\]]+)\]\((\/[^)\s]*|https:\/\/[^)\s]+)\)/g, (_m, words, url) =>
       `<a href="${url.startsWith('/') ? base + url : url}">${words}</a>`)
-    .replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*\*(.+?)\*\*(?!\*)/g, '<strong>$1</strong>')
     .replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
 }
 
 export const plainTitle = (title: string) => title.replace(/\*/g, '');
 
-const HEADING = /^\*\*([^*]+)\*\*$/;
+const HEADING = /^\*\*((?:(?!\*\*).)+)\*\*$/;
 const PICTURE = /^!\[(.*)\]\((\/updates\/[\w-]+\.png)\)$/;
 export const pictures = (body: string) => body.split('\n').flatMap(l => l.trim().match(PICTURE)?.[2] ?? []);
 

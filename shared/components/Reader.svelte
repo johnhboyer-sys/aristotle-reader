@@ -475,11 +475,14 @@
   // The reader taking over the scroll (wheel, touch, keys, or a press such as on the scrollbar) drops a cited jump
   // still in flight, and a scroll ends the word panel's pin, whose steps would otherwise scroll back against it.
   const SCROLL_KEYS = new Set([' ', 'PageUp', 'PageDown', 'Home', 'End', 'ArrowUp', 'ArrowDown']);
+  const onPanel = (e: Event) => e.target instanceof Element && !!e.target.closest('.b-side');
+  const panelScrolls = () => { const body = document.querySelector('.b-side-b'); return !!body && body.scrollHeight > body.clientHeight; };
   const dropCitedJump = (e: Event) => {
-    citedJump = null;
+    if (e.type !== 'touchmove') citedJump = null;
     const scrolls = e.type === 'wheel'
-      // A finger on the word panel scrolls the panel.
-      || (e.type === 'touchstart' && !(e.target instanceof Element && e.target.closest('.b-side')))
+      // A finger on the word panel scrolls the panel (b.css keeps that from the page), or the page if it moves on a
+      // panel with nothing to scroll.
+      || (e.type === 'touchstart' && !onPanel(e)) || (e.type === 'touchmove' && onPanel(e) && !panelScrolls())
       // A key the page handled itself (Space opening the word panel), or one typed or pressed on a control, is no scroll.
       || (e instanceof KeyboardEvent && SCROLL_KEYS.has(e.key) && !e.defaultPrevented
         && !(e.target instanceof Element && e.target.closest('input, textarea, select, button, a, [contenteditable], [role="button"], .tok')));
@@ -494,7 +497,7 @@
       scheduleEven();
     }
   };
-  const takeoverEvents = ['wheel', 'touchstart', 'keydown', 'pointerdown'] as const;
+  const takeoverEvents = ['wheel', 'touchstart', 'touchmove', 'keydown', 'pointerdown'] as const;
 
   // Content that changes height after setup (a figure or sidenote rendered late, a web font arriving) leaves the
   // slide's ends wrong: watch each levelled column's content and rebuild when its height changes.
@@ -2324,8 +2327,9 @@
       if (!asked) {                         // the panel is drawn by now, and has its height
         asked = true;
         const target = tapTarget(el);
-        // From where the word is, if the page was still scrolling under the tap, to its place on the screen.
-        if (target) reflowPoint.goal = { from: reflowPoint.startY - (window.scrollY - scrolled), to: target.y + pointY() - firstLine(el).top, begun: performance.now() };
+        // From where the word is, if the page was still scrolling under the tap: that scroll is the reader's.
+        reflowPoint.startY -= window.scrollY - scrolled;
+        if (target) reflowPoint.goal = { from: reflowPoint.startY, to: target.y + pointY() - firstLine(el).top, begun: performance.now() };
       }
       const { goal } = reflowPoint;
       if (goal) reflowPoint.startY = goal.from + (goal.to - goal.from) * (!reflowing || lessMotion() ? 1 : eased((performance.now() - goal.begun) / (GLIDE - 20)));

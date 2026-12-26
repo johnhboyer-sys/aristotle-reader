@@ -25,6 +25,8 @@ describe('updates', () => {
   it('print two stars as bold, and a line that is all bold as a heading', () => {
     expect(bodyHtml('**Why?**\nWords.\n\n**The swap.** A *line*\n- **b**'))
       .toBe('<h3>Why?</h3><p>Words.</p><p><strong>The swap.</strong> A <em>line</em></p><ul><li><strong>b</strong></li></ul>');
+    expect(bodyHtml('**Why *Politics* matters**\n**One** and **two**\nA **bold *title* here**'))
+      .toBe('<h3>Why <em>Politics</em> matters</h3><p><strong>One</strong> and <strong>two</strong></p><p>A <strong>bold <em>title</em> here</strong></p>');
     for (const u of updates) expect(bodyHtml(u.body)).not.toMatch(/\*|\]\(/);
   });
   it('show only pictures that are in public/updates', () => {

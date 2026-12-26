@@ -28,7 +28,7 @@ import {
   auditDistScale, readAll, scanForLeaks, scanGatedSlots, scanHeldWorks,
   scanSearchShards, scanTranslationIndexes, walk,
 } from './deploy-gh-pages.mjs';
-import { scanPublicTranslations } from './public-translations.mjs';
+import { scanDataFiles, scanPublicTranslations } from './public-translations.mjs';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 export const ACCOUNT_ID = '6ff75c6d6c06d1092df2c7efd42077ba';
@@ -76,9 +76,11 @@ export function builtDataRoot(swSource) {
 // scripts/make-bundle.mjs runs the same list on a mirror's bundle.
 export function dataGates(served) {
   const json = () => served((n) => n.toLowerCase().endsWith('.json'));
-  const gated = new Set(readdirSync(path.join(ROOT, 'manifests'))
-    .filter((n) => n.endsWith('-public.yaml')).map((n) => n.slice(0, -'-public.yaml'.length)));
+  const manifests = readdirSync(path.join(ROOT, 'manifests')).filter((n) => n.endsWith('.yaml'));
+  const gated = new Set(manifests.filter((n) => n.endsWith('-public.yaml')).map((n) => n.slice(0, -'-public.yaml'.length)));
+  const works = new Set(manifests.map((n) => n.replace(/(?:-public)?\.yaml$/, '')));
   return [
+    ['file names', scanDataFiles(served(() => true), { works })],
     ['leak check', scanForLeaks(json())],
     ['gated translation slots', scanGatedSlots(json(), { gated })],
     ['public translations', scanPublicTranslations(json(), { gated, root: ROOT })],

@@ -173,6 +173,12 @@ describe.each([
     for (const s of sectionSpans(both.segments, home)) expect(s.to).toBeGreaterThan(s.from);
   });
 
+  it('takes a borrowed line by whole words, wherever its number stands in one', () => {
+    const at = host.english!.bekker!.map(t => t.column || t.n === hostTicks.at(-1) ? { ...t, offset: t.offset + 1 } : t);
+    const [, run] = sectionSpans([{ ...host, english: { ...host.english!, bekker: at } }, home], home);
+    expect(run.seg.english!.text.slice(run.from, run.to)).toMatch(/^[ab]\d\d\./);
+  });
+
   it('opens the English at the line hit, where its words are many', () => {
     // Every word drawn out to twelve, so that a window cannot hold the unit.
     const long = (s: Segment): Segment => {

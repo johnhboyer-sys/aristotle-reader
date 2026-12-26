@@ -32,3 +32,21 @@ Not taken from 1: the link goes to the first line of the passage (1456a7), as ev
 - 6: a place saved at 243a11 (Physics VII) resumes as chapter 1; it is in chapter 2. On `main` too.
 - 11 to 15: the guards. 17: an empty list of posts stops the build. 18: italics and brackets in a post's link address.
 - Resetting the settings also turns word links off, and two identical Compare choices become two different ones: both meant.
+
+# The second look, at the fixes (`b2e29e9518`, `ebaa0e7563`)
+
+Codex found the reported cases closed, and these left over. All were fixed.
+
+| | Finding | What was done | Shown by |
+|---|---|---|---|
+| D1, D6 | A held-back translation, or word links, under a file name nobody checks | new gate: a file whose name is not on the list of what the data holds is refused | 12 odd names in `public-translations.test.mjs` |
+| D2 | A search shard the listing leaves out | refused when it holds more than a stray word of the five works (the old ones on the server hold 3) | the same |
+| D3, D7 | Slots of a few words, an empty index, or nothing read counted as a pass | every slot and index must be read; short texts are compared too | the same |
+| D4 | A passage in an unknown field, or in double brackets | the fields of a book are listed; every string in every file of the five works is read; only the reader's own marks are taken out | the same |
+| D5 | Ten strange words among a hundred passed at 90% | no share any more: more than six runs on end that the source lacks are refused. A word of ours breaks five at most, in 834,342 words read | the same |
+| | (ours) The phrase index | its phrases of the five works are held to the same texts | the same |
+| P1 | A word still in sight pulled the page back against the reader's scroll | that scroll is always the reader's | `tap-review.mjs`: 96 cases, none fail; 59 do on the build before the reviews |
+| P2 | A drag on the panel moved the page behind it | `overscroll-behavior`, `touch-action`, and a moving finger on a panel with nothing to scroll ends the movement | a real drag in Chromium: the page moved 105 px, now 0 |
+| S1 | A borrowed line's hit was marked in both columns | marked only in the column it is counted in | "denouement" in the Poetics: each mark once |
+| S2 | A number inside a word would shift the marks | the borrowed lines are cut at whole words; no real number stands so | `moved-lines.test.ts` |
+| U1 | Italics inside bold in a post | read, in headings too | `updates.test.ts` |
