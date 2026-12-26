@@ -11,6 +11,14 @@ State on 17 Nov, evening: **everything John ruled is built, merged, and live** (
 `a2c5545d6a`; DEPLOY-STATUS.md). Nothing is in flight on this track. The next track is the port,
 `HANDOFF-SEARCH-PORT.md`.
 
+**Built 26 Dec, not merged** (branch `claude/search-english-by-word-matches`, cut from the release branch at
+`ee27f274`): the English beside a Greek hit is placed by the level-column pairs, not the Bekker numbers alone
+(`shared/lib/level-window.ts`). Right English shown 94.0% → 98.5%; figures, method and tools in
+`docs/search-counting/english-beside/`. It falls back to the numbers for a missing file, a gap, a place the numbers rule
+out, or a column printed out of order. No English word is marked, by John's ruling on word hover. Page 1 of ἀρετή +
+virtue reads 1.02 MB more unzipped (0.26 MB gzip), which would pass R-S8's 10 MB, so the pairs have a bound of their own
+there (1.1 MB). Waiting on John: the same for the Greek beside an English hit.
+
 **What is live:**
 
 - **#197, counting.** Chapters, not columns. Both + "and" means both terms anywhere in one chapter
