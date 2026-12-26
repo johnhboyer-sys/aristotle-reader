@@ -39,7 +39,7 @@ books, outside the page):
 
 | Search | Result |
 |---|---|
-| ἀρετή + virtue ("and") | 229 chapters · 940 hits; 890 rows, 23 pages of 40; page 1 reads 7 books, 2.2 MB gzip (98 books, 14.1 MB before #208) |
+| ἀρετή + virtue ("and") | 230 chapters · 941 hits (229 and 940 before the chapter breaks of December); 890 rows, 23 pages of 40; page 1 reads 7 books, 2.2 MB gzip (98 books, 14.1 MB before #208) |
 | ἀρετή and/or virtue | 438 chapters, no hit figure |
 | ἀρετή or virtue | 209 chapters, no hit figure |
 | and/or over the Physics | 31 chapters · 67 hits (13 Greek, 54 Hardie) |

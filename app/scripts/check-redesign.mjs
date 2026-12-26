@@ -3982,11 +3982,11 @@ if(stage>=4) Object.assign(gates, {
         });
         // The rows under the count: chapters with both languages, Greek only, English only (John, 16 Nov),
         // lit where the and | and/or | or switch lists them. Counted from the books by
-        // docs/search-counting/brute.mjs: 229, 23, 186.
+        // docs/search-counting/brute.mjs: 230, 23, 185. Rhetoric II from 1377b16 (23 Dec) gave II.1 one ἀρετή; Ethics VI.2 from 1139a17 (26 Dec) gave VI.1 its three.
         const readSplit=p=>p.evaluate(()=>[...document.querySelectorAll('main.search-page .sx-split .i')].filter(el=>el.checkVisibility())
             .map(el=>`${el.querySelector('.i-t')?.textContent.trim()} ${el.querySelector('small')?.textContent.trim()}${el.classList.contains('off')?' off':''}`));
         const expectSplit=(size,label,rows,lit)=>{
-            const want=[['Greek and English',229],['Greek only',23],['English only',186]].map(([t,k],i)=>`${t} ${k}${lit[i]?'':' off'}`);
+            const want=[['Greek and English',230],['Greek only',23],['English only',185]].map(([t,k],i)=>`${t} ${k}${lit[i]?'':' off'}`);
             assert(rows.length,`${size} ${label} examined=0 split rows`);
             assert(JSON.stringify(rows)===JSON.stringify(want),`${size} ${label} split reads ${JSON.stringify(rows)}, expected ${JSON.stringify(want)}`);
         };
@@ -4008,7 +4008,7 @@ if(stage>=4) Object.assign(gates, {
                 if(prove&&proofCase==='passages'&&size==='D1440')await p.locator('main.search-page .rc-w').first().evaluate(el=>{el.textContent='passages';});
                 if(prove&&proofCase==='unlabelled'&&size==='D1440')await p.locator('main.search-page .rc-hits').first().evaluate(el=>el.remove());
                 const bar=await readBar(p);
-                expectBar(size,'Both',bar,229,940);
+                expectBar(size,'Both',bar,230,941);
                 n++;
                 if(prove&&proofCase==='split-number'&&size==='P390')await p.locator('main.search-page .sx-split .i small').nth(1).evaluate(el=>{el.textContent='22';});
                 if(prove&&proofCase==='split-lit'&&size==='D1440')await p.locator('main.search-page .sx-split .i').nth(2).evaluate(el=>el.classList.remove('off'));
@@ -4018,7 +4018,7 @@ if(stage>=4) Object.assign(gates, {
                     await p.locator('.sx-filter').click();
                     const show=p.locator('.sx-panel.open .sx-show');
                     await show.waitFor({timeout:5000});
-                    if(prove&&proofCase==='foot-passages'&&size==='P390')await show.evaluate(el=>{el.textContent='Show 229 passages';});
+                    if(prove&&proofCase==='foot-passages'&&size==='P390')await show.evaluate(el=>{el.textContent='Show 230 passages';});
                     const foot=(await show.textContent()).replace(/\s+/g,' ').trim();
                     assert(foot===`Show ${bar.n} ${bar.n===1?'chapter':'chapters'}`,`${size} Filter sheet foot reads "${foot}", expected "Show ${bar.n} chapters" as the results bar counts`);
                     await p.keyboard.press('Escape');
@@ -4081,7 +4081,7 @@ if(stage>=4) Object.assign(gates, {
                 if(prove&&proofCase==='xor-inclusive')await p.locator('main.search-page .rc-n').first().evaluate(el=>{el.textContent='438';});
                 if(prove&&proofCase==='xor-label')await p.locator('main.search-page details.opt.join summary b').first().evaluate(el=>{el.firstChild.textContent='and/or';});
                 const bar=await readBar(p);
-                expectBar('D1440','One language',bar,209,null);
+                expectBar('D1440','One language',bar,208,null);
                 n++;
                 expectSplit('D1440','One language',await readSplit(p),[false,true,true]);
                 n++;
@@ -4208,9 +4208,9 @@ if(stage>=4) Object.assign(gates, {
                 const split=[...where].filter(([,at])=>at.length>1);
                 const bad=split.filter(([,at])=>at.length>2||at[1].page!==at[0].page+1||!at[0].last||!at[1].first);
                 assert(!bad.length,`D1440 Both search draws ${bad.length} chapters on pages apart: ${bad.slice(0,3).map(([key,at])=>`${key} (pages ${at.map(a=>a.page+1).join(', ')})`).join('; ')}`);
-                assert(where.size===229,`D1440 Both search draws ${where.size} chapters over its ${total} pages, expected the 229 it counts`);
+                assert(where.size===230,`D1440 Both search draws ${where.size} chapters over its ${total} pages, expected the 230 it counts`);
                 const hits=pages.reduce((h,pg)=>h+pg.hits,0);
-                assert(hits===940,`D1440 Both search's work headings count ${hits} hits over its ${total} pages, expected the 940 it counts`);
+                assert(hits===941,`D1440 Both search's work headings count ${hits} hits over its ${total} pages, expected the 941 it counts`);
                 n+=total;
                 const rows=pages.reduce((r,pg)=>r+pg.rows,0);
                 console.log(`R-S7 D1440 pages=${total} rows=${rows} last page=${pages.at(-1).rows} chapters drawn=${where.size} split across pages=${split.length} hits drawn=${hits}`);
@@ -5499,7 +5499,7 @@ const stageFourProofs = {
     'R-S4': {'split':/D1152 Accents and Lemma are split/,'three-rows':/D961 Greek options take [3-9] rows, expected 2 at most/,'phone-wrap':/P390 Greek options take 2 rows, expected 1/,'no-phone-menus':/P390 phone Match and Form menus: found \[\]/,'clipped':/P360 Greek options clipped: /},
     'R-S5': {'english-low':/D1152 English options row top=[\d.]+ is not level with Greek options row 1/},
     'R-S6': {'fixed-field':/S844 Greek field row is position: fixed/,'over-header':/S844 Greek field [-\d.]+–[-\d.]+ lies over the site header/,'gap':/S844 Greek field sits 2[89](\.\d)?px above the key sheet, expected 8±2/,'live-under':/S844 \d+ of \d+ controls under the key sheet are not inert/,'inert-clear':/S844 Clear Greek shown=true inert=true/},
-    'R-S7': {'hits-as-count':/D1440 Both count reads 940 chapters and 940 hits, expected 229 and 940/,'off-by-one':/S844 Both count reads 228 chapters and 940 hits, expected 229 and 940/,'passages':/D1440 Both count reads ".*": the big number is not counted in chapters/,'unlabelled':/D1440 Both count shows no hit total labelled as hits/,'foot-passages':/P390 Filter sheet foot reads "Show 229 passages", expected "Show 229 chapters"/,'or-counts-english':/D1440 Either count shows a hit total, "967 hits", where translators would be counted/,'phys-greek-only':/D1440 Physics and\/or count reads 31 chapters and 13 hits, expected 31 and 67/,'english-hits':/D1440 English count shows a hit total, "2394 hits"/,'short-page':/D1440 Both search page 2 of \d+ draws 39 rows, expected 40/,'twice':/D1440 Both search draws .* twice on page 2/,'phrase-count':/D1440 phrase list reads \["in virtue of 335","virtue of the 107".*, expected/,'phrase-order':/P390 phrase list reads .*"the virtue of 97","virtue of a 68".*"virtue of the 108".*|P390 phrase list reads \["in virtue of 335","virtue of the 108","virtue of a 68","the virtue of 97".*, expected/,'phrase-after':/D1440 phrase list with "in virtue of" excluded reads \["in virtue of 335 x","virtue of the 108".*, expected/,'phrase-badge':/P390 Filter with a phrase excluded reads "Filter, 1 chosen" badge="", expected/,'cmp-unmarked':/D1440 the 100 page draws 100 rows with no hit marked in the summary/,'cmp-nolink':/D1440 the 100 page's first row opens with reader link href="" /,'split-number':/P390 Both split reads .*"Greek only 22 off".*, expected/,'split-lit':/D1440 Both split reads .*"English only 186"\].*, expected/,'xor-inclusive':/D1440 One language count reads 438 chapters and null hits, expected 209 and null/,'xor-label':/D1440 One language switch reads "and\/or", expected "or"/,'default-and':/D1440 New search count shows a hit total, "940 hits", where translators would be counted/,'nest-order':/D1440 English nested list opens .*"  Ostwald 298","  Rackham 315".*, expected/,'nest-hits':/P390 English nested list opens \["Nicomachean Ethics 1171",.*, expected/,'nest-click':/D1440 Ross in the Nicomachean Ethics count reads 81 chapters and 385 hits, expected 81 and 294/,'works-bounce':/P390 w=EN Works screen falls back to the menu/,'cross-on':/P390 w=EN&t=ostwald marks \[\] on, expected \["Ostwald"\]/},
+    'R-S7': {'hits-as-count':/D1440 Both count reads 941 chapters and 941 hits, expected 230 and 941/,'off-by-one':/S844 Both count reads 228 chapters and 941 hits, expected 230 and 941/,'passages':/D1440 Both count reads ".*": the big number is not counted in chapters/,'unlabelled':/D1440 Both count shows no hit total labelled as hits/,'foot-passages':/P390 Filter sheet foot reads "Show 230 passages", expected "Show 230 chapters"/,'or-counts-english':/D1440 Either count shows a hit total, "967 hits", where translators would be counted/,'phys-greek-only':/D1440 Physics and\/or count reads 31 chapters and 13 hits, expected 31 and 67/,'english-hits':/D1440 English count shows a hit total, "2394 hits"/,'short-page':/D1440 Both search page 2 of \d+ draws 39 rows, expected 40/,'twice':/D1440 Both search draws .* twice on page 2/,'phrase-count':/D1440 phrase list reads \["in virtue of 335","virtue of the 107".*, expected/,'phrase-order':/P390 phrase list reads .*"the virtue of 97","virtue of a 68".*"virtue of the 108".*|P390 phrase list reads \["in virtue of 335","virtue of the 108","virtue of a 68","the virtue of 97".*, expected/,'phrase-after':/D1440 phrase list with "in virtue of" excluded reads \["in virtue of 335 x","virtue of the 108".*, expected/,'phrase-badge':/P390 Filter with a phrase excluded reads "Filter, 1 chosen" badge="", expected/,'cmp-unmarked':/D1440 the 100 page draws 100 rows with no hit marked in the summary/,'cmp-nolink':/D1440 the 100 page's first row opens with reader link href="" /,'split-number':/P390 Both split reads .*"Greek only 22 off".*, expected/,'split-lit':/D1440 Both split reads .*"English only 185"\].*, expected/,'xor-inclusive':/D1440 One language count reads 438 chapters and null hits, expected 208 and null/,'xor-label':/D1440 One language switch reads "and\/or", expected "or"/,'default-and':/D1440 New search count shows a hit total, "941 hits", where translators would be counted/,'nest-order':/D1440 English nested list opens .*"  Ostwald 298","  Rackham 315".*, expected/,'nest-hits':/P390 English nested list opens \["Nicomachean Ethics 1171",.*, expected/,'nest-click':/D1440 Ross in the Nicomachean Ethics count reads 81 chapters and 385 hits, expected 81 and 294/,'works-bounce':/P390 w=EN Works screen falls back to the menu/,'cross-on':/P390 w=EN&t=ostwald marks \[\] on, expected \["Ostwald"\]/},
     'R-S8': {'stray-book':/D1440 page 1 of ἀρετή \+ virtue read 8 books, at most 7; 1 it does not draw: EN\/book-02\.json/,'heavy':/D1440 page 1 of ἀρετή \+ virtue read \d+\.\d+ MB of data, at most 10 MB/},
     'R-A2': {...stageThreeProofs['R-A2'],'search-query':/focus missing <textarea[^>]*id="grk-input"/},
     'R-A3': {...stageThreeProofs['R-A3'],'search-small-red':/light BUTTON\.advanced-trigger.*"Proximity" ratio=.*color=rgb\(226, 56, 46\)/,'separator-word':/SPAN\.tr-dot "Owen" ratio=/},
