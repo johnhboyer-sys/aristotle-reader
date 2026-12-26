@@ -1,4 +1,4 @@
-// What the results page draws beside a Greek hit from the level-column pairs, and what it draws without them.
+// What the results page draws beside a hit in either language from the level-column pairs, and without them.
 import { render, screen } from '@testing-library/svelte';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import Search from '../components/Search.svelte';
@@ -85,13 +85,30 @@ describe('Search.svelte: the English beside a Greek hit', () => {
     expect(new Set(texts).size).toBe(1);
   });
 
-  it('asks for no pairs where none are used: whole sections, and a search of the English', async () => {
-    const sections = await draw(`${G}&ctx=s`, level('english'));
-    expect(sections.fetchLevel).not.toHaveBeenCalled();
-    document.body.replaceChildren();
-    const words = await draw('/search?e=preamble&w=EN', level('english'),
-      { engMatch: true, engHits: [{ translation: 'rackham', positions: [3] }] });
-    expect(words.fetchLevel).not.toHaveBeenCalled();
+  it('asks for no pairs for whole sections', async () => {
+    const { fetchLevel } = await draw(`${G}&ctx=s`, level('english'));
+    expect(fetchLevel).not.toHaveBeenCalled();
     expect(screen.getByRole('status')).toBeTruthy();
+  });
+});
+
+describe('Search.svelte: the Greek beside an English hit', () => {
+  // The English of δ, on line 10; its first letters stand for its place.
+  const E = `/search?e=${own}&w=EN`;
+  const hit: Partial<SearchResult> = { engMatch: true, engHits: [{ translation: 'rackham', positions: [100 + HIT] }] };
+  const greek = (row: Element) => row.querySelector('.inst-pair[lang="grc"]');
+
+  it('stands about the line level with the word, and marks no Greek', async () => {
+    const { row, fetchLevel } = await draw(E, level('english'), hit);
+    expect(fetchLevel).toHaveBeenCalledExactlyOnceWith('EN', 1);
+    expect(greek(row)?.textContent).toContain('δ');
+    expect(greek(row)?.querySelector('mark')).toBeNull();
+    // Cited as before: the pairs move the passage, not the reference.
+    const ref = row.querySelector('.inst-ref')?.textContent;
+    document.body.replaceChildren();
+    const plain = await draw(E, null, hit);
+    expect(greek(plain.row)?.textContent).toContain('λ');
+    expect(greek(plain.row)?.textContent).not.toContain('δ');
+    expect(plain.row.querySelector('.inst-ref')?.textContent).toBe(ref);
   });
 });

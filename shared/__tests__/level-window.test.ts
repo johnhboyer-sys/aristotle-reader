@@ -1,7 +1,7 @@
 // The English beside a Greek hit, placed by the level-column pairs (lib/level-window).
 import { describe, expect, it } from 'vitest';
 import type { BookData, LevelAnchor, Segment } from '../lib/data';
-import { levelEnglish, levelPairs, levelPlaces } from '../lib/level-window';
+import { levelEnglish, levelLine, levelPairs, levelPlaces } from '../lib/level-window';
 
 const T = { id: 'ross', slot: 'secondary' as const };
 const PRIMARY = { id: 'main', slot: 'english' as const };
@@ -103,6 +103,49 @@ describe('levelEnglish', () => {
     expect(levelEnglish(levelPlaces(b, PRIMARY, pairs())!, b.segments[0], 20, 20, 24)).toBeNull();
     expect(levelEnglish(levelPlaces(b, PRIMARY, pairs())!, b.segments[1], 20, 20, 24)).not.toBeNull();
     expect(levelEnglish(levelPlaces(b, T, pairs())!, b.segments[0], 20, 20, 24)).not.toBeNull();
+  });
+});
+
+describe('levelLine', () => {
+  const lineOf = (i: number) => Math.floor((i % half) / PER_LINE) + 1;
+  it('finds the Greek line of an English word, in either slot and column', () => {
+    const b = book();
+    for (const t of [T, PRIMARY]) {
+      const places = levelPlaces(b, t, pairs())!;
+      for (const i of [0, 7, 8, 41, half - 1]) {
+        expect(levelLine(places, b.segments[0], i)?.n).toBe(lineOf(i));
+        expect(levelLine(places, b.segments[1], i)?.n).toBe(lineOf(i));
+      }
+    }
+  });
+
+  it('stays in the word’s own column where its Greek stands in the next', () => {
+    // The first column's last English words render the second column's first Greek.
+    const late = pairs(4, i => i - (i >= half ? 12 : 0)).filter((p, k, list) => !k || p[4] > list[k - 1][4]);
+    const b = book();
+    expect(levelLine(levelPlaces(b, T, late)!, b.segments[0], half - 2)?.n).toBe(LINES);
+  });
+
+  it('counts words past a footnote as the index does', () => {
+    const b = book();
+    const piece = b.segments[0].ross![0];
+    piece.text = piece.text.replace(' ', '[^1] ');
+    expect(levelLine(levelPlaces(b, T, pairs())!, b.segments[0], 41)?.n).toBe(lineOf(41));
+  });
+
+  it('gives no answer in a gap, past the text, in a column out of order, or where the numbers rule it out', () => {
+    const b = book();
+    const places = levelPlaces(b, T, pairs())!;
+    expect(levelLine(places, b.segments[0], 999)).toBeNull();
+    expect(levelLine(levelPlaces(b, T, pairs().filter(p => p[0] === '2a' || Number(p[1]) < 2))!, b.segments[0], 40)).toBeNull();
+    (b.segments[0].english as { moved?: unknown }).moved = [{ from: 3, to: 5, before: 1 }];
+    expect(levelLine(levelPlaces(b, PRIMARY, pairs())!, b.segments[0], 20)).toBeNull();
+    const lost = pairs(4, i => (i >= 16 && i < half ? Math.min(i + 40, half - 1) : i)).filter((p, k, list) => !k || p[4] > list[k - 1][4]);
+    const first = all.slice(0, half);
+    const marked = book([[tick(first, 1, 0), tick(first, 5, 32), tick(first, 10, 72)], []]);
+    expect(levelLine(levelPlaces(marked, T, lost)!, marked.segments[0], 60)).toBeNull();
+    const bare = book();
+    expect(levelLine(levelPlaces(bare, T, lost)!, bare.segments[0], 60)).not.toBeNull();
   });
 });
 

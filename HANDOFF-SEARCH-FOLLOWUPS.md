@@ -17,7 +17,8 @@ State on 17 Nov, evening: **everything John ruled is built, merged, and live** (
 `docs/search-counting/english-beside/`. It falls back to the numbers for a missing file, a gap, a place the numbers rule
 out, or a column printed out of order. No English word is marked, by John's ruling on word hover. Page 1 of ἀρετή +
 virtue reads 1.02 MB more unzipped (0.26 MB gzip), which would pass R-S8's 10 MB, so the pairs have a bound of their own
-there (1.1 MB). Waiting on John: the same for the Greek beside an English hit.
+there (1.1 MB). The Greek beside an English hit goes by the pairs too (`levelLine`; right Greek 94.9% → 98.5%), so an
+English search reads them as well: 1.16 MB more unzipped on page 1 of "virtue".
 
 **What is live:**
 

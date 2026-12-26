@@ -19,8 +19,20 @@ The results page cut the English beside a Greek hit by the Bekker numbers. It no
 - **C was not built.** Of B's 495 misses 247 are in the six works with no pairs (AthPol, MM, Plant, Prob, RhetAl,
   Spir); 158 of those are the Athenian Constitution, whose "lines" are whole sections, longer than the passage.
 - Left out: Rackham's Ethics, words with no English in the matches, and four chapters at the Rhetoric's moved book starts.
-- **The other direction** (`back.ts`, 17,088 English hits, not built): the Greek word is in the three lines shown
-  94.9% of the time, and would be 98.5% by the pairs.
+
+## The other direction: the Greek beside an English hit
+
+Built 26 Dec at John's word ("Build other direction"): `levelLine` in `level-window.ts` picks the line the Greek passage
+is cut about. 17,088 English hits (`back.ts`), three lines of Greek:
+
+| | Right Greek shown |
+|---|---|
+| Bekker numbers alone | 94.9% (16,216) |
+| Level pairs, checked by the numbers | 98.5% (16,838) |
+
+672 gained, 50 lost; the lines change for 4,119. 24 hits (48 passages) were read by hand with the matches out of sight, half of
+them where the two differ: no disagreement. The row, its citation and its link stay the unit's, so the row table's counts
+are untouched. Greek in the next column is not drawn: the passage stops at its own column's edge.
 
 To run: unpack `data/` of releases `deploy/2026-11-23`, `-12-04`, `-12-06` and `-12-11` into folders `11-23`, `12-04`,
 `12-06`, `12-11` (the texts the matches were made from), build the corpus, then `python3 -I yard.py <that folder>`

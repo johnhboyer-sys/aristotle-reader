@@ -1,14 +1,14 @@
 import fs from 'node:fs';
 import { pairUnits, pairContext, pairGreekWindow, unitAtEnglish } from '@s/paired-hit';
-import { levelPlaces } from '@s/level-window';
+import { levelPlaces, levelLine } from '@s/level-window';
 import { englishPlace, overlayPieces } from '@s/english-place';
 import { translationTexts, plainEnglish } from '@s/english-hit';
 import { englishWords } from '@s/search';
 import { WORKS } from '@s/works';
-const [,, D, YARD]=process.argv;
+const [,, D, YARD, ROWS]=process.argv; const rows:any[]=[];
 let seed=20261226; const rnd=()=>{ seed=(seed+0x6D2B79F5)|0; let t=Math.imul(seed^seed>>>15,1|seed); t=t+Math.imul(t^t>>>7,61|t)^t; return((t^t>>>14)>>>0)/4294967296; };
 const STOP=new Set('the a an of and or to in is are be it its that this these those which who whom whose what for as by with on at from not no but if then than so we they he she his her their our you i them him us was were been being has have had do does did will would can may might must should shall also there here when where while such any some all one other others same more most very both either neither each only into about out up upon again too nor because since through thus hence therefore'.split(' '));
-const W=/[A-Za-z’'-]+/g; const c:any={n:0,A:0,B:0,used:0}; const dA:number[]=[],dB:number[]=[];
+const W=/[A-Za-z’'-]+/g; const c:any={n:0,A:0,B:0,used:0,fixed:0,broke:0}; const dA:number[]=[],dB:number[]=[];
 for(const w of WORKS as any[]) for(const f of fs.existsSync(`${D}/${w.id}`)?fs.readdirSync(`${D}/${w.id}`).filter(f=>/^book-/.test(f)):[]){
  const n=+f.match(/\d+/)![0]; const yf=`${YARD}/${w.id}-${n}.json`; if(!fs.existsSync(yf)) continue; const yard=JSON.parse(fs.readFileSync(yf,'utf8')),book=JSON.parse(fs.readFileSync(`${D}/${w.id}/${f}`,'utf8')); const lf=`${D}/${w.id}/level/${f}`; const lv=fs.existsSync(lf)?JSON.parse(fs.readFileSync(lf,'utf8')):null;
  const ts=w.translations.filter((t:any)=>!t.private&&!(w.id==='EN'&&t.id==='rackham')); const ix=pairUnits(book,ts);
@@ -25,7 +25,9 @@ for(const w of WORKS as any[]) for(const f of fs.existsSync(`${D}/${w.id}`)?fs.r
      const want=jj-(segStart(s)); let pos=-1; for(let r=0;r<60;r++){ if(ew[want+r]?.word===word){pos=want+r;break;} if(ew[want-r]?.word===word){pos=want-r;break;} } if(pos<0) continue;
      const target=inv.get(jj)!; const unit=unitAtEnglish(ix,s,t,pos); const home=book.segments.find((q:any)=>q.column===unit.section)??s; const line=englishPlace(s,t,[pos],[word],false)?.line??unit.greek[0]?.n??1;
      const win=pairGreekWindow(home,pairContext(ix,home,unit,'3'),line,'3'); const A=win.greek.map((l:any)=>lineIdx.get(`${home.column}|${l.n}${l.sub??''}`)!);
-     let B=A; const chs=places?.chapters.filter((q:any)=>q.text.startsWith(txt,base)); if(chs?.length===1){ const q=chs[0]; const e=base+m.index!; const all=[[q.from-1,0],...q.pairs,[q.to,q.text.length]]; const i=all.findIndex((z:any)=>z[1]>e); if(i>0&&all[i][0]-all[i-1][0]<=60){ const g=all[i-1][0]+(all[i][0]-all[i-1][0])*(e-all[i-1][1])/Math.max(1,all[i][1]-all[i-1][1]); const li=tokLine[Math.max(q.from,Math.min(q.to-1,Math.floor(g)))]; const [hs,l]=lineAt[li]; B=pairGreekWindow(hs,pairContext(ix,hs,unit,'3'),l.n,'3',undefined,l.sub).greek.map((x:any)=>lineIdx.get(`${hs.column}|${x.n}${x.sub??''}`)!); c.used++; } }
+     let B=A, Bg=win; const at=places&&home===s?levelLine(places,s,pos):null; if(at){ Bg=pairGreekWindow(home,pairContext(ix,home,unit,'3'),at.n,'3',undefined,at.sub); B=Bg.greek.map((l:any)=>lineIdx.get(`${home.column}|${l.n}${l.sub??''}`)!); c.used++; }
+     const has=(Z:number[])=>target.some(x=>Z.includes(x)); if(has(B)&&!has(A)) c.fixed++; if(has(A)&&!has(B)) c.broke++;
+     if(ROWS) rows.push({w:w.id,b:n,t:t.id,src:lv?.t[key]?.src??'none',word:m[0],pre:txt.slice(Math.max(0,m.index!-110),m.index!),post:txt.slice(m.index!+m[0].length,m.index!+m[0].length+110),col:home.column,line:unit.greek[0]?.n,A:win.greek.map((l:any)=>l.text),B:Bg.greek.map((l:any)=>l.text),a:has(A),z:has(B),lines:target.map(x=>`${lineAt[x][0].column}${lineAt[x][1].n}`)});
      const d=(Z:number[])=>Math.min(...target.map(x=>Math.abs(x-(Z[0]+Z.at(-1)!)/2))); c.n++; c.A+=target.some(x=>A.includes(x))?1:0; c.B+=target.some(x=>B.includes(x))?1:0; dA.push(d(A)); dB.push(d(B)); } }
    function segStart(x:any){ return starts.get(x) ?? 0; }
   }
@@ -33,3 +35,4 @@ for(const w of WORKS as any[]) for(const f of fs.existsSync(`${D}/${w.id}`)?fs.r
  }
 }
 const med=(z:number[])=>z.sort((a,b)=>a-b); console.log(c,"line distance median",med(dA)[dA.length>>1],med(dB)[dB.length>>1],"exact line A",dA.filter(x=>x===0).length,"B",dB.filter(x=>x===0).length);
+if(ROWS) fs.writeFileSync(ROWS,JSON.stringify(rows));

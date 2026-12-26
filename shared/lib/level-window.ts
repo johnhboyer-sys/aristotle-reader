@@ -1,8 +1,9 @@
-// The English beside a Greek search hit, placed by the level-column pairs: a Greek word and the English word that
-// renders it, several to a line, for each translation (lib/data fetchLevel). The hit's place is read off the pairs
+// The English beside a Greek search hit, and the Greek beside an English one, placed by the level-column pairs: a
+// Greek word and the English word that renders it, several to a line, for each translation (lib/data fetchLevel).
+// The hit's place is read off the pairs
 // on either side of it, where the Bekker numbers alone (paired-hit pairEnglishWindow) stand five lines apart.
 //
-// The pairs are approximate, so they only say where the passage is cut. Nothing here marks an English word.
+// The pairs are approximate, so they only say where the passage is cut. Nothing here marks a word.
 // Every answer can be null, and the caller then goes by the numbers.
 import type { BookData, LevelAnchor, LevelData, Segment } from './data';
 import { plainEnglish } from './english-hit';
@@ -10,6 +11,7 @@ import { overlayPieces } from './english-place';
 import { MATCHED, resolveWords } from './level-columns';
 import { lineIndex, printedOrder } from './moved-lines';
 import { cutEnglish } from './paired-hit';
+import { englishWords } from './search';
 import type { TranslationRef } from './works';
 
 type Ref = Pick<TranslationRef, 'id' | 'slot'>;
@@ -21,11 +23,14 @@ export const MAX_GAP = 60;
 /** How far past the Bekker numbers either side of the hit's line its place may fall, in English characters (about
  * ten words). Further, and the pairs have lost their way there: the numbers were checked, the pairs were not. */
 export const SLACK = 60;
+/** The same the other way: how far past those numbers' lines the Greek may fall, in Greek words. */
+export const GREEK_SLACK = 7;
 
 /** Words of English shown about the hits of a shared passage, both sides together. */
 const ABOUT = 20;
 
 interface Chapter {
+  chapter: string;
   /** Its Greek, as places in the book's words: [from, to). */
   from: number; to: number;
   text: string;
@@ -34,9 +39,14 @@ interface Chapter {
   /** The same for its Bekker numbers: the first word of the line, and where the number stands. */
   ticks: [number, number][];
 }
+/** A text of the translation in a segment, and the chapters' parts of it: the character `from` of the text stands at
+ * `base` in its chapter's. */
+interface Piece { text: string; cuts: { chapter: string; from: number; base: number }[] }
 export interface LevelPlaces {
   /** Segment id → the place of its first Greek word. */
   first: Map<string, number>;
+  /** Segment id → its texts, in the order the index counts their words (translationTexts). */
+  pieces: Map<string, Piece[]>;
   chapters: Chapter[];
   t: Ref;
 }
@@ -48,31 +58,35 @@ export const levelPairs = (data: LevelData | null | undefined, t: Ref): LevelAnc
 type Text = { text: string; ticks: { line: string; at: number }[] };
 
 // A translation's text by chapter, its pieces joined across the columns, as the pairs' word numbers count it.
-function chapterTexts(book: Pick<BookData, 'segments'>, t: Ref): Map<string, Text> {
+function chapterTexts(book: Pick<BookData, 'segments'>, t: Ref, pieces: Map<string, Piece[]>): Map<string, Text> {
   const out = new Map<string, Text>();
   let chapter = 'null';
   for (const seg of book.segments) {
+    const own: Piece[] = [];
+    pieces.set(seg.id, own);
     const add = (whole: string, ticks: Tick[] = [], from = 0, to = whole.length) => {
       const raw = plainEnglish(whole.slice(from, to));
       const text = raw.trim();
       if (!text) return;
-      const own = out.get(chapter) ?? out.set(chapter, { text: '', ticks: [] }).get(chapter)!;
-      if (own.text) own.text += ' ';
-      const base = own.text.length - (raw.length - raw.trimStart().length);
+      const into = out.get(chapter) ?? out.set(chapter, { text: '', ticks: [] }).get(chapter)!;
+      if (into.text) into.text += ' ';
+      const base = into.text.length - (raw.length - raw.trimStart().length);
+      own.at(-1)!.cuts.push({ chapter, from, base });
       for (const tick of ticks) {
         // Only a number the translator's text really has, and this column's own.
         if (tick.real && !tick.column && tick.offset >= from && tick.offset < to) {
-          own.ticks.push({ line: `${seg.column} ${tick.n}`, at: base + plainEnglish(whole.slice(from, tick.offset)).length });
+          into.ticks.push({ line: `${seg.column} ${tick.n}`, at: base + plainEnglish(whole.slice(from, tick.offset)).length });
         }
       }
-      own.text += text;
+      into.text += text;
     };
     if (t.slot !== 'english') {
-      for (const piece of overlayPieces(seg, t)) { chapter = String(piece.chapter); add(piece.text, piece.bekker); }
+      for (const piece of overlayPieces(seg, t)) { chapter = String(piece.chapter); own.push({ text: piece.text, cuts: [] }); add(piece.text, piece.bekker); }
       continue;
     }
     if (!seg.english) continue;
     const { text, bekker } = seg.english;
+    own.push({ text, cuts: [] });
     let at = 0;
     const cuts = (seg.chapterStarts ?? []).filter(c => c.engOffset != null).sort((a, b) => a.engOffset - b.engOffset);
     for (const cut of cuts) {
@@ -108,7 +122,8 @@ export function levelPlaces(book: Pick<BookData, 'segments' | 'turnFlow'>, t: Re
   }
   const byChapter = new Map<string, LevelAnchor[]>();
   for (const a of anchors) (byChapter.get(String(a[3])) ?? byChapter.set(String(a[3]), []).get(String(a[3]))!).push(a);
-  const texts = chapterTexts(book, t);
+  const pieces = new Map<string, Piece[]>();
+  const texts = chapterTexts(book, t, pieces);
   starts.sort((a, b) => a.at - b.at);
   const chapters = starts.flatMap(({ chapter, at }, i): Chapter[] => {
     const own = byChapter.get(chapter);
@@ -132,9 +147,9 @@ export function levelPlaces(book: Pick<BookData, 'segments' | 'turnFlow'>, t: Re
       return line === undefined || !word || word.distance > 3 ? [] : [[line + a[2], word.start] as [number, number]];
     }));
     const ticks = ascending(english.ticks.flatMap(({ line, at }) => lines.has(line) ? [[lines.get(line)!, at] as [number, number]] : []));
-    return pairs.length ? [{ from: at, to, text: english.text, pairs, ticks }] : [];
+    return pairs.length ? [{ chapter, from: at, to, text: english.text, pairs, ticks }] : [];
   });
-  return chapters.length ? { first, chapters, t } : null;
+  return chapters.length ? { first, pieces, chapters, t } : null;
 }
 
 // The character of the chapter's English that stands level with a Greek place, read between the pairs on either
@@ -168,4 +183,40 @@ export function levelEnglish(places: LevelPlaces, seg: Segment, first: number, l
   // Hits that share a passage: their English from the first to the last, and some words about it.
   const span = to > from ? chapter.text.slice(from, to).split(/\s+/).length + ABOUT : 0;
   return cutEnglish(chapter.text, (from + to) / 2, greekWords, span);
+}
+
+/** The line of a segment's Greek level with an English word: `wordPos` counts the words of the translation's texts
+ * there, as the index does. Where the Greek stands in the column before or after, the line of this one nearest it.
+ * Null where the pairs cannot say, as levelEnglish. */
+export function levelLine(places: LevelPlaces, seg: Segment, wordPos: number): { n: number; sub?: string } | null {
+  const base = places.first.get(seg.id);
+  if (base === undefined || !seg.greek.length || (places.t.slot === 'english' && printedOrder(seg))) return null;
+  let left = wordPos;
+  for (const piece of places.pieces.get(seg.id) ?? []) {
+    const words = englishWords(piece.text);
+    if (left >= words.length) { left -= words.length; continue; }
+    const { start } = words[left];
+    const cut = piece.cuts.filter(c => c.from <= start).at(-1);
+    const chapter = cut && places.chapters.find(c => c.chapter === cut.chapter);
+    if (!chapter) return null;
+    const at = greekLevelWith(chapter, cut.base + plainEnglish(piece.text.slice(cut.from, start)).length);
+    if (at === null) return null;
+    let n = base;
+    return seg.greek.find(line => (n += line.tokens.length) > at) ?? seg.greek.at(-1)!;
+  }
+  return null;
+}
+
+// levelWith the other way: the Greek place level with a character of the chapter's English.
+function greekLevelWith(chapter: Chapter, at: number): number | null {
+  const around = (points: [number, number][]) => {
+    const all: [number, number][] = [[chapter.from, 0], ...points, [chapter.to, chapter.text.length + 1]];
+    const k = all.findIndex(([, e]) => e > at);
+    return [all[k - 1], all[k]];
+  };
+  const [before, after] = around(chapter.pairs);
+  if (!before || !after || after[0] - before[0] > MAX_GAP) return null;
+  const place = before[0] + (after[0] - before[0]) * (at - before[1]) / (after[1] - before[1]);
+  const [above, below] = around(chapter.ticks);
+  return place < above[0] - GREEK_SLACK || place > below[0] + GREEK_SLACK ? null : Math.min(Math.floor(place), chapter.to - 1);
 }
