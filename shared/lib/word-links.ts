@@ -185,13 +185,28 @@ export class WordLinks {
         && next.getAttribute('data-wl') === w.getAttribute('data-wl')) mark(w, 'data-wl-run');
     }
     mark(source, 'data-wl-src');
-    // The rest fades only when there is English to show.
-    if (english.length) {
-      const keys = new Set([...unit.greek, ...english].map((el) => this.sentence.get(el)));
+    // Its sentence stays dark in both columns and the rest fades. A word without English borrows a neighbour's place
+    // (John, 26 Dec 2026); with none to borrow nothing fades, or the whole English column would.
+    const there = english.length ? english : this.beside(unit.greek[0]);
+    if (there.length) {
+      const keys = new Set([...unit.greek, ...there].map((el) => this.sentence.get(el)));
       for (const key of keys) for (const el of this.inSentence.get(key ?? '') ?? []) mark(el, 'data-wl-ctx');
       this.body.setAttribute('data-wl-on', '');
     }
     return true;
+  }
+
+  /** For a Greek word without English: a word of the English sentence it belongs to, by the nearest word of its own
+   *  sentence that has English, Literal or Loose, else Supplied. */
+  private beside(tok: HTMLElement): HTMLElement[] {
+    const mates = this.inSentence.get(this.sentence.get(tok) ?? '') ?? [];
+    const at = mates.indexOf(tok);
+    const near = mates.map((el, i) => ({ english: this.unitOf.get(el)?.english, far: Math.abs(i - at) })).sort((a, b) => a.far - b.far);
+    for (const kinds of [['lit', 'loose'], ['sup']] as Kind[][]) for (const { english } of near) {
+      const first = kinds.map((k) => english?.[k][0]).find(Boolean);
+      if (first) return [first];
+    }
+    return [];
   }
 
   clear() {

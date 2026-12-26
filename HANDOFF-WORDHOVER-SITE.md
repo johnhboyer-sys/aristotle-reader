@@ -187,6 +187,14 @@ Chromium, 4,800 words; WebKit on Linux agrees on about 4,000. In both the pair e
 and everything went back. With Level columns on, 14 to 54 taps in 100 found a far partner; with it off, 66 to 95. **Not tried on a real iPhone.**
 With word links off, 12 pages are the same as before to the pixel, and the 5,370 pairs of Level columns stand where they stood.
 
+## A word with no English fades the rest too (26 December, its own commit)
+
+John, on τινὰ at 1094a5: "The sentence should still be highlighted", "I mean the others greyed out". The word's own sentence stays dark, and so does
+the English sentence of the nearest word in it that has English, Literal or Loose first, else Supplied (`beside` in `word-links.ts`).
+
+- With no such word nothing fades, as before: 14 of 1,214 tried, those looked at nearly all in bracketed Greek that Ostwald leaves out.
+- Where one Greek sentence is two of his, the nearest word decides, the earlier of two as near: the two sides disagree for 28 of 1,017.
+
 ## The small words read again (25 December, its own commit)
 
 The managing session had all 3,421 small Greek words with Loose or Supplied English reread in the ten books, then 1,000 fresh links drawn and judged.
