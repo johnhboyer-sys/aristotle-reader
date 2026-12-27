@@ -15,6 +15,27 @@ The env var is `PUBLIC_SHOW_PRIVATE` (unset or `0` = private translations hidden
 
 **Before committing an app-only deploy, restore every live file the local `build/dist` does not have.** `rsync --delete` stages them for deletion and the count alone will not tell you: read the deletions BY CATEGORY. Two are known — `data/reports` (76 of 88 files, pipeline output, untracked, caught 2026-08-19) and `data/Meta/quotations.json` (generated in the quirky-sanderson worktree on 2026-08-22 and never landed in the main checkout, caught 2026-08-30). Both are restored with `git checkout HEAD -- <path>` inside the gh-pages clone. Expect a third: anything a past deploy built in a worktree lives only on the live site.
 
+## 2026-12-26, second deploy — DEPLOYED to Cloudflare: main at 4b7b262a00
+
+John: "Fix that shit", then "Yes" to the push and the deploy. App-only build in the same worktree, with the same data (the joint hash
+again `6e6e9ce7…dd0170`). The commits went straight to `main`, without a PR; CI passed on 4b7b262a00 (run 52034968679) before the deploy.
+
+**What shipped:** a link to a Greek line that ends one chapter and begins the next (`?loc=1139a:17`, `#1139a17`) opens at the chapter
+that begins there; it went to the end of the chapter before. 201 chapters begin partway through a line. Search links still go to the
+line they name, and the *Athenian Constitution*'s links still go by section. Codex (gpt-6.2-sol) reviewed it: two findings fixed, and
+the tests made stricter.
+
+**Gates (the script's):** pages 7,562 in the build against 7,561 in the live sitemap; link integrity 0 broken; all eight data gates ok.
+Data: 0 to upload; the 24 keys in the bucket and not the build are kept. Worker version `437f7a91`. Tag `deploy/2026-12-26.2` at
+4b7b262a00, pushed by the script.
+
+**Live-verified:** all 9,885 data files, 252 pages, and all 30 `_astro` files match the build. `/EN/book/6/?loc=1139a:17` opens at VI.2
+at 402x714 and 1280x800; the dictionary and its LSJ entry, `/search/?l=nous` (119 chapters, 270 hits), and Rhetoric 1377b20 going to
+book II all work.
+
+**Swept:** on a local copy of the same build, in Chromium at 1280x800, all 201 split-line links land on the right line on screen, and all
+162 book pages draw their Greek, with no script errors seen. Not checked in WebKit.
+
 ## 2026-12-26 — DEPLOYED to Cloudflare: main at fc81720775 (#266)
 
 John: "Yes", after the rehearsal's result. App-only build in the worktree `.claude/worktrees/deploy-2026-12-26`, on Node 22.23.5.
@@ -36,8 +57,7 @@ entries) and all 30 `_astro` files match it too, leaving out Cloudflare's beacon
 of the good man"; `/search?e=entanglement&w=Poet` gives one result, marked; a low Greek word tapped at phone size stays above the
 dictionary; no sign of word links. Not checked in WebKit.
 
-**To know:** `/EN/book/6/?loc=1139a:17` lands on the end of VI.1, with VI.2 just below it and "Chapter 1" in the bar. Line 1139a17 is
-split between the two chapters, and the link goes to its first half.
+**To know:** `/EN/book/6/?loc=1139a:17` landed on the end of VI.1. The second deploy of the day, above, fixed it.
 
 ## 2026-12-24 — DEPLOYED to Cloudflare: main at f2b5ca7393 (#260, #261, #262, #263)
 
