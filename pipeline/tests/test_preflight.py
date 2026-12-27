@@ -2,6 +2,9 @@ import subprocess
 import sys
 from pathlib import Path
 
+import pytest
+
+from aristotle_pipeline import preflight
 
 ROOT = Path(__file__).resolve().parents[2]
 FIXTURES = ROOT / "pipeline" / "tests" / "fixtures" / "preflight"
@@ -298,3 +301,63 @@ def test_preflight_still_wants_an_unheld_work_built(tmp_path):
 
     assert result.returncode != 0
     assert "HLD" in result.stdout and "emitted work directory does not exist" in result.stdout
+
+
+# --- every piece of a second translation has a row to stand in ----------------
+
+def _seg(starts, pieces, lines=(1, 2, 3), slot="third"):
+    return {"id": "1:1a", "column": "1a", "greek": [{"n": n} for n in lines],
+            "chapterStarts": [{"chapter": c, "beforeLine": n, "wordIndex": w, "engOffset": o} for c, n, w, o in starts],
+            "english": {"text": "x"}, slot: [{"chapter": c, "cont": cont, "text": text} for c, cont, text in pieces]}
+
+
+END_AND_START = [("1", True, "the last words of one"), ("2", False, "the first of two")]
+
+
+@pytest.mark.parametrize("slot", ["secondary", "ross", "third"])
+def test_a_piece_with_no_row_is_found(slot):
+    """Chapter 2 opens the column in the Greek and the primary, and the second
+    translation still has words of chapter 1 there: the page has no row for them."""
+    seg = _seg([("2", 1, 0, 0)], END_AND_START, slot=slot)
+    assert preflight.hidden_pieces(seg) == (2, [("secondary" if slot != "third" else "third", "1", "the last words of one")])
+
+
+@pytest.mark.parametrize("starts, pieces", [
+    ([("2", 2, 0, 0)], END_AND_START),               # the Greek runs on
+    ([("2", 1, 3, 0)], END_AND_START),               # part of its first line does
+    ([("2", 1, 0, 9)], END_AND_START),               # the primary's English does
+    ([], END_AND_START[:1]),                         # no chapter opens here
+    ([("2", 1, 0, 0)], [("1", True, "  "), ("2", False, "two")]),
+    ([("2", 2, 0, 0)], [("1", False, "a chapter cut at the column"), ("2", False, "two")]),
+])
+def test_a_piece_with_a_row_passes(starts, pieces):
+    examined, hidden = preflight.hidden_pieces(_seg(starts, pieces))
+    assert examined and not hidden
+
+
+def test_a_second_piece_of_one_kind_has_no_row():
+    seg = {**_seg([], []), "overlays": {"tst": [{"chapter": "1", "cont": True, "text": "one"}, {"chapter": "1", "cont": True, "text": "two"}]}}
+    assert preflight.hidden_pieces(seg) == (2, [("tst", "1", "two")])
+
+
+def test_the_check_of_pieces_reports_and_does_not_pass_on_nothing(tmp_path):
+    manifest = preflight.WorkManifest("TST", tmp_path / "TST.yaml", {"english": {"third": {"id": "x"}}})
+    run = lambda seg: (problems := [], preflight._validate_pieces_shown(
+        manifest, {(1, "1a"): {"segment": seg, "file": "book-01.json"}}, problems))[0]
+    assert "no row to show them (the last words of one" in run(_seg([("2", 1, 0, 0)], END_AND_START))[0][2]
+    assert "no piece of one was read" in run(_seg([], []))[0][2]
+    assert not run(_seg([("2", 2, 0, 0)], END_AND_START))
+
+
+def test_two_lines_of_one_number_must_be_told_apart(tmp_path):
+    line = lambda n, **more: {"n": n, "text": "λόγος", "tokens": [], **more}
+    def run(*lines):
+        problems = []
+        preflight._validate_books(
+            preflight.WorkManifest("TST", tmp_path / "TST.yaml", {"books": [{"n": 1}]}),
+            {"book-01.json": {"book": 1, "segments": [{"id": "1:1a", "column": "1a", "greek": list(lines), "english": None}]}},
+            problems, True, {("1a", 2, 2)})
+        return [p[2] for p in problems if "stands here" in p[2]]
+    assert run(line(1), line(2), line(2)) == ["1a2 stands here for time 2, and its line says 1"]
+    assert not run(line(1), line(2), line(2, again=2))
+    assert run(line(1, again=2))

@@ -350,7 +350,7 @@ def cut_at_anchors(english: dict, spine: dict, rel: str) -> None:
     `{column}1` (and `cut: true`) entries; a column without one keeps the
     Perseus page mark. A note stays with the word before it, a paragraph,
     chapter or section mark with the word after it."""
-    from .stage1_archive import _column_starts, anchor_places
+    from .stage1_archive import _column_starts, _some_number, anchor_places
 
     prose: dict[int, str] = {}
     cuts: dict[int, dict[str, int]] = defaultdict(dict)
@@ -412,6 +412,7 @@ def cut_at_anchors(english: dict, spine: dict, rel: str) -> None:
             line_ms[f"{book}:{col}"].append((n, off - start))
         else:
             astray.append(f"{column}{n}")
+    _some_number(rel, len(line_ms))
     english["chunks"], english["_line_ms"] = chunks, dict(line_ms)
     print(f"  {rel}: {sum(len(e['anchors']) for e in amap.values())} column breaks, "
           f"{len(places) - len(astray)} numbers"
