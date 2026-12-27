@@ -14,7 +14,7 @@ Every hit in 47 works and 62 public translations, on the data live since 26 Dece
 - **No translation is worse than before.** With "1 line" chosen the English goes from 89.7% to 99.1% (a sample of 32,311).
 - **Length:** English passages average 44.6 words, from 40.2: at least 22 words stand either side of the hit's place.
 - **More Greek lines:** where counting by words and by lines gives places one or two lines apart, the lines about both are shown:
-  four lines instead of three for about one hit in five, seldom five.
+  four lines instead of three for 12 hits in 100, five for 2.
 - **Lost hits:** `worse-english.tsv` and `worse-greek.tsv` list every one. English: 358 where the translator puts the words in another
   order, 342 that stop a few words short, 74 further out. Greek: all 80 where the two ways are over two lines apart.
 - **Still wrong:** English 3,270, of them 2,496 wrong before too (1,555 reordered, 956 just outside, 550 further out, 209 in columns printed
