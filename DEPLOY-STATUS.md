@@ -15,6 +15,30 @@ The env var is `PUBLIC_SHOW_PRIVATE` (unset or `0` = private translations hidden
 
 **Before committing an app-only deploy, restore every live file the local `build/dist` does not have.** `rsync --delete` stages them for deletion and the count alone will not tell you: read the deletions BY CATEGORY. Two are known — `data/reports` (76 of 88 files, pipeline output, untracked, caught 2026-08-19) and `data/Meta/quotations.json` (generated in the quirky-sanderson worktree on 2026-08-22 and never landed in the main checkout, caught 2026-08-30). Both are restored with `git checkout HEAD -- <path>` inside the gh-pages clone. Expect a third: anything a past deploy built in a worktree lives only on the live site.
 
+## 2026-12-26 — DEPLOYED to Cloudflare: main at fc81720775 (#266)
+
+John: "Yes", after the rehearsal's result. App-only build in the worktree `.claude/worktrees/deploy-2026-12-26`, on Node 22.23.5.
+`build/dist` is the `data/` of CI's `aristotle-bundle` for the same commit (run 52025701822): 9,885 files, whose joint hash in
+`app/dist/data` is the one the release was tested with (`6e6e9ce7…dd0170`).
+
+**What shipped:** #266, new Bekker numbers for 59 translations, with chapter breaks put right (*Ethics* VI.2 now begins at 1139a17);
+the Updates page and the home page's line for the newest post; phone and search fixes. Word links are held back.
+
+**Gates (the script's):** pages 7,562 in the build against 7,560 in the live sitemap; link integrity 0 broken (7,565 pages,
+429,505 links); file names, leak check, gated slots, public translations, held works, search indexes, search shards, and word links
+all ok. Data: 4,091 files uploaded and read back (0 new), with no 429; the 24 keys in the bucket and not the build are kept.
+App: 7,593 files uploaded, Worker version `17a4a4d6`. Tag `deploy/2026-12-26` at fc81720775, pushed by the script.
+
+**Live-verified:** all 9,885 data files match the build by MD5; 252 pages (every page outside the lexicon, and a sample of lexicon
+entries) and all 30 `_astro` files match it too, leaving out Cloudflare's beacon script. `/word-links/`, `/bonitz/`, and
+`EN/word-links/ostwald-01.json` on the data address 404. In the app's built-in browser (Chromium) at 1280x800 and 402x714:
+`/updates/` has seven posts and nine pictures; the home page has its line; Jowett's 1277a1 stands at "the virtue of the citizen and
+of the good man"; `/search?e=entanglement&w=Poet` gives one result, marked; a low Greek word tapped at phone size stays above the
+dictionary; no sign of word links. Not checked in WebKit.
+
+**To know:** `/EN/book/6/?loc=1139a:17` lands on the end of VI.1, with VI.2 just below it and "Chapter 1" in the bar. Line 1139a17 is
+split between the two chapters, and the link goes to its first half.
+
 ## 2026-12-24 — DEPLOYED to Cloudflare: main at f2b5ca7393 (#260, #261, #262, #263)
 
 John: "Make a new build from the newest main (f2b5ca7) … Run the deploy rehearsal and the check for in-copyright text. If both
