@@ -46,7 +46,7 @@
   import { joinEnglish, searchRunningText } from '../lib/running-text';
   import { englishPlace, englishMarked, markEnglishHtml, markWordsHtml, plainEnglish, translationTexts, turnTranslationTexts } from '../lib/english-hit';
   import {
-    pairGreekWindow, pairEnglishWindow, PAIR_GREEK_LINES, bekkerEnglish, pairContext, pairUnits, printedAt, sectionEnglish, sectionSpans, SPAN_GAP, unitAtEnglish, unitAtGreek, unitEnglish, unitPieces,
+    lineSpan, pairGreekWindow, pairEnglishWindow, PAIR_GREEK_LINES, bekkerEnglish, pairContext, pairUnits, printedAt, sectionEnglish, sectionSpans, SPAN_GAP, unitAtEnglish, unitAtGreek, unitEnglish, unitPieces,
     type PairIndex, type PairUnit,
   } from '../lib/paired-hit';
   import { AUTHENTIC_IDS, HAS_SPEAKERS } from '../lib/works';
@@ -78,7 +78,7 @@
   import { FULL, addSaved, findSaved, savedAvailable, summarizeSearch } from '../lib/saved-searches';
   import { betaQueryToGreek, betaToGreek, liveGreek } from '../lib/betacode';
   import { addMark, deleteBack, GREEK_MARKS, insertText, KEY_ROWS, type KeyEdit } from '../lib/greek-keys';
-  import { lineOfPosition, lineTokens, sectionsAfter, segTokens, subOfPosition } from '../lib/greek-lines';
+  import { lineOfPosition, lineRef, lineTokens, sameLine, sectionsAfter, segTokens, standingOfPosition, subOfPosition } from '../lib/greek-lines';
   import { tailChapter, tickLine } from '../lib/moved-lines';
   import { formGroups } from '../lib/form-panel';
   import { lineRenderParts } from '../lib/speakers';
@@ -107,6 +107,7 @@
     column: string;
     line: number;
     sub?: string;
+    again?: number;    // the line's standing, where its number stands twice (GreekLine.again); 1 for any other
     ref: string;       // e.g. "34b"
     html: string;      // KWIC snippet
     jumpUrl: string;
@@ -2756,7 +2757,7 @@
   }
 
   // What grouping reads of an outline entry: its label and where it starts.
-  type OutlineRef = Pick<ChapterRef, 'chapter' | 'column' | 'line' | 'tail'>;
+  type OutlineRef = Pick<ChapterRef, 'chapter' | 'column' | 'line' | 'tail' | 'back'>;
 
   // Stephanus works (all of Plato) ship an EMPTY chapters.json — they're cited by
   // page+section, so the outline lives in sections.json instead. Adapt a book's
@@ -2940,6 +2941,10 @@
     const grkByUnit = new Map<PairUnit, Instance[]>();
     const engByUnit = new Map<PairUnit, Map<string, Instance>>();
     const firstLine = (unit: PairUnit) => unit.greek[0]?.n ?? 1;
+    // What a link adds to a line's number: its letter, and the mark of a second standing (lineRef).
+    const lineMark = (l?: { sub?: string; again?: number }) => l ? lineRef(0, l.sub, (l.again ?? 1) > 1 ? l.again : undefined).slice(1) : '';
+    // A link to a unit's first line. The letter is left off, as ever: the column's nearest line is that one.
+    const secondStanding = (unit: PairUnit) => lineMark({ again: unit.greek[0]?.again });
     // What each Greek hit shows, as token places in its section (a match run
     // on past the section counts on, as hitTokens does), and how to draw
     // another stretch of the same words with other marks: the overlap merge
@@ -2976,6 +2981,7 @@
           const pos = own[0];
           const line = lineOfPosition(seg, pos);
           const sub = subOfPosition(seg, pos);
+          const again = standingOfPosition(seg, pos);
           // Every word of the hit, a window's later terms as much as its first.
           // r.grammar runs parallel to grkPositions on a grammatical search.
           // Where the parse doesn't settle the reading, say so on the hit
@@ -2990,25 +2996,25 @@
           const unit = unitAtGreek(ix, seg, pos);
           const surface = toks[pos];
           const spelling = own.map(p => toks[p] ?? '').join(' ');
-          const inst: Instance = { lang: 'grk', work: r.work, book: r.meta.book, seg: r.meta.id, surface, form: greekFold(surface ?? ''), group: formKey(spelling), spellings: [spelling], column: seg.column, line, sub, ref: formatCite(r.work, seg.column, line, sub), html: windows?.length
+          const inst: Instance = { lang: 'grk', work: r.work, book: r.meta.book, seg: r.meta.id, surface, form: greekFold(surface ?? ''), group: formKey(spelling), spellings: [spelling], column: seg.column, line, sub, again, ref: formatCite(r.work, seg.column, line, sub), html: windows?.length
             ? greekKwic(r.work, seg, kept, greekReach, [own[0], own[own.length - 1]], after)
             : greekKwic(r.work, seg, [pos], greekReach),
-            toks: own, grkHits: 1, jumpUrl: jumpFor(r.work, r.meta.book, seg.column, line, undefined, kept) + (sub ? sub : ''), held, speaker, unit, at: pos, ch: places.grk(r, pos) };
+            toks: own, grkHits: 1, jumpUrl: jumpFor(r.work, r.meta.book, seg.column, line, undefined, kept) + lineMark({ sub, again }), held, speaker, unit, at: pos, ch: places.grk(r, pos) };
           // Drawn by whole lines, a window runs on to its last word's line;
           // a window that runs on into the next section keeps its words.
           const last = own[own.length - 1];
           if (!books.get(pair)!.turnFlow && seg.english?.bekker?.length && !isChapterSection(getWork(r.work))
             && last < segTokens(seg).length) {
-            const win = pairGreekWindow(seg, unit, line, textContext, windows?.length ? last : undefined, sub);
+            const win = pairGreekWindow(seg, unit, line, textContext, windows?.length ? last : undefined, sub, again);
             inst.html = pairGreekHtml(r.work, seg, win, true, new Set(own));
             // By whole lines: the stretch is the lines it touches.
             const span = lineTokens(seg);
-            const lines = win.greek.map(l => span.get(`${l.n}${l.sub ?? ''}`)).filter((x): x is [number, number] => !!x);
+            const lines = win.greek.map(l => span.get(lineRef(l.n, l.sub, l.again))).filter((x): x is [number, number] => !!x);
             if (lines.length && !windows?.length) shownOf.set(inst, {
               key: `${pair}:${seg.id}:lines`, from: lines[0][0], to: lines.at(-1)![1], turns: false,
               draw: (from, to, marked) => pairGreekHtml(r.work, seg, { ...unit, greek: seg.greek
-                .filter(l => { const t = span.get(`${l.n}${l.sub ?? ''}`); return !!t && t[0] < to && t[1] > from; })
-                .map(l => ({ n: l.n, sub: l.sub, from: 0, to: l.text.length, text: l.text })) }, true, marked),
+                .filter(l => { const t = span.get(lineRef(l.n, l.sub, l.again)); return !!t && t[0] < to && t[1] > from; })
+                .map(lineSpan) }, true, marked),
             });
           } else if (!windows?.length) {
             // A window of several words (phrase, proximity) keeps its own
@@ -3121,7 +3127,7 @@
                 html,
                 // Named wherever there is a choice, so a reader's saved choice of
                 // the other translation does not open the hit in the wrong words.
-                jumpUrl: jumpFor(r.work, r.meta.book, unit.section, line, several ? t.id : undefined),
+                jumpUrl: jumpFor(r.work, r.meta.book, unit.section, line, several ? t.id : undefined) + secondStanding(unit),
                 hits: j ? 0 : n,
               }));
             if (!rows.length) continue;
@@ -3244,13 +3250,13 @@
         const ref = ts.find(t => t.slot === 'english') ?? ts[0];
         const seg = books.get(`${work}:${book}`)!.segments.find(s => s.column === inst.column)!;
         const display = pairContext(ix, seg, inst.unit!, textContext);
-        const greekWindow = pairGreekWindow(seg, display, inst.line ?? firstLine(inst.unit!), textContext, undefined, inst.sub);
+        const greekWindow = pairGreekWindow(seg, display, inst.line ?? firstLine(inst.unit!), textContext, undefined, inst.sub, inst.again);
         const words = greekWindow.greek.reduce((n, l) => n + l.text.split(/\s+/).length, 0);
         const pairEnglish: PairEnglish[] = [];
         for (const t of ts) {
           const textFor = (near: boolean) => {
             const paired = unitEnglish(ix, display, t.id, near);
-            const at = printedAt(books.get(`${work}:${book}`)!.segments, seg, t, inst.line ?? firstLine(inst.unit!));
+            const at = printedAt(books.get(`${work}:${book}`)!.segments, seg, t, inst.line ?? firstLine(inst.unit!), inst.again);
             return context === 's' ? plainEnglish(paired) : pairEnglishWindow(at.seg, t,
               { ...display, english: { ...display.english, [t.id]: paired } }, at.line, words);
           };
@@ -3258,7 +3264,7 @@
           if (!text) continue;
           pairEnglish.push({
             translation: t.id, text, label: t.short, title: t.name,
-            jumpUrl: jumpFor(work, book, inst.unit!.section, firstLine(inst.unit!), ts.length > 1 ? t.id : undefined),
+            jumpUrl: jumpFor(work, book, inst.unit!.section, firstLine(inst.unit!), ts.length > 1 ? t.id : undefined) + secondStanding(inst.unit!),
           });
         }
         if (pairEnglish.length) {
@@ -3949,7 +3955,7 @@
     const index = new Map<Token, number>();
     segTokens(seg).forEach((tok, i) => index.set(tok, i));
     const spans = unit.greek.filter(span => span.text);
-    const lineIndex = (span: PairUnit['greek'][number]) => seg.greek.findIndex(l => l.n === span.n && l.sub === span.sub);
+    const lineIndex = (span: PairUnit['greek'][number]) => seg.greek.findIndex(l => sameLine(l, span));
     const lines = spans.slice(0, full ? undefined : PAIR_GREEK_LINES).map(span => {
       const line = seg.greek[lineIndex(span)];
       if (!line) return esc(span.text);

@@ -23,8 +23,8 @@
 export interface GreekTarget {
   kind: 'greek';
   book: number;
-  start: { column: string; line: number; word: number; sub?: string };  // word = .tok index in line
-  end: { column: string; line: number; word: number; sub?: string };    // inclusive
+  start: { column: string; line: number; word: number; sub?: string; again?: number };  // word = .tok index in line
+  end: { column: string; line: number; word: number; sub?: string; again?: number };    // inclusive
 }
 
 export interface EnglishTarget {
@@ -227,11 +227,11 @@ export function newId(): string {
 
 // ── capture: DOM selection → target ─────────────────────────────────────────
 
-const lineIdOf = (el: Element | null): { column: string; line: number; sub?: string } | null => {
+const lineIdOf = (el: Element | null): { column: string; line: number; sub?: string; again?: number } | null => {
   const host = el?.closest?.('.greek-line[id], tr[id^="L"]');
-  const m = host?.id.match(/^L(.+?)-(\d+)([a-z])?(?:-c)?$/);
+  const m = host?.id.match(/^L(.+?)-(\d+)([a-z])?(?:~(\d+))?(?:-c)?$/);
   if (!m) return null;
-  return { column: m[1], line: Number(m[2]), ...(m[3] ? { sub: m[3] } : {}) };
+  return { column: m[1], line: Number(m[2]), ...(m[3] ? { sub: m[3] } : {}), ...(m[4] ? { again: Number(m[4]) } : {}) };
 };
 
 const nodeEl = (n: Node): Element | null =>
@@ -469,12 +469,12 @@ export function captureSelection(book: number, activeTranslation: string): Captu
 // ── resolve: target → Range, and paint via CSS Custom Highlights ───────────
 
 export function greekRange(t: GreekTarget): Range[] {
-  const hostOf = (column: string, line: number, sub?: string): Element | null => {
-    const id = lineAnchor(column, line, sub);
+  const hostOf = (column: string, line: number, sub?: string, again?: number): Element | null => {
+    const id = lineAnchor(column, line, sub, again);
     return document.getElementById(id) ?? document.getElementById(`${id}-c`);
   };
-  const sh = hostOf(t.start.column, t.start.line, t.start.sub);
-  const eh = hostOf(t.end.column, t.end.line, t.end.sub);
+  const sh = hostOf(t.start.column, t.start.line, t.start.sub, t.start.again);
+  const eh = hostOf(t.end.column, t.end.line, t.end.sub, t.end.again);
   if (!sh || !eh) return [];
 
   // One sub-range PER LINE, each spanning only that line's `.tok` run. Painting

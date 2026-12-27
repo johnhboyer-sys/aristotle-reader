@@ -1595,9 +1595,9 @@
   const citedLine = (id: string) =>
     (chapterSection || hlGrkFolds.length || hlEngUnits.length || hitCol ? null : document.getElementById(`${id}-c`)) ?? document.getElementById(id);
 
-  function scrollToCitation(column: string, line: number, sub?: string) {
+  function scrollToCitation(column: string, line: number, sub?: string, again?: number) {
     suppressArmUntil = Date.now() + 800;
-    const lineEl = citedLine(lineAnchor(column, line, sub));
+    const lineEl = citedLine(lineAnchor(column, line, sub, again));
     if (chapterSection) {
       // English only: the Greek line is hidden, so open at the English section tick.
       const target = view === 'english'
@@ -1786,7 +1786,7 @@
     let text = line.text.slice(tokenPos(line, fromW), tokenPos(line, toW));
     if (fromW > 0) text = text.replace(/^\s+/, '');
     if (toW < line.tokens.length) text = text.replace(/\s+$/, '');
-    return { n: line.n, text, tokens: line.tokens.slice(fromW, toW), cont: fromW > 0 };
+    return { n: line.n, ...(line.again ? { again: line.again } : {}), text, tokens: line.tokens.slice(fromW, toW), cont: fromW > 0 };
   }
 
   // A cut (Bekker tick, paragraph break, chapter start) must never land inside
@@ -2254,12 +2254,12 @@
         } else if (hash) {
           const ref = parseBekker(hash);
           if (ref) {
-            scrollToCitation(ref.column, ref.line, ref.sub);
+            scrollToCitation(ref.column, ref.line, ref.sub, ref.again);
             // The rows level when their anchors arrive, which moves a line in a sliding column: land on it again then.
-            const id = lineAnchor(ref.column, ref.line, ref.sub);
+            const id = lineAnchor(ref.column, ref.line, ref.sub, ref.again);
             const cited = chapterSection ? null : citedLine(id);
             if (cited) holdCitation(cited);
-            lastCite = `${ref.column}${lineRef(ref.line, ref.sub)}`;
+            lastCite = `${ref.column}${lineRef(ref.line, ref.sub, ref.again)}`;
             // Tint the cited line so a shared link makes the passage obvious.
             targetId = cited?.id ?? id;
           } else {
@@ -2611,7 +2611,7 @@
                   <!-- Greek inline table (the TLG ⎪ column square, e.g. De Int 22a). -->
                   <table class="greek-table"><tbody>
                     {#each item.rows as row, ri}
-                      <tr id={lineAnchor(seg.column, row.n, row.sub)} class:target={targetId === lineAnchor(seg.column, row.n, row.sub)}>
+                      <tr id={lineAnchor(seg.column, row.n, row.sub, row.again)} class:target={targetId === lineAnchor(seg.column, row.n, row.sub, row.again)}>
                         <td class="line-num" data-bekker-column={seg.column} data-bekker-line={lineRef(row.n, row.sub)}>{(li === 0 && ri === 0 ? chapterOpen(seg.column, block)?.label : undefined) ?? showLineNum(row.n, row.sub)}</td>
                         {#each (row.cells ?? []) as cell}
                           <td class="line-text" lang="grc">{@render greekToks(cellParts(cell))}</td>
@@ -2642,9 +2642,9 @@
                        a break on the line before; held to the chit's text it cannot.
                        Drawn from data-chit by ::before so copying and the offset
                        walkers never see it. -->
-                  <div class="greek-line" id={item.line.cont ? `${lineAnchor(seg.column, item.line.n, item.line.sub)}-c` : lineAnchor(seg.column, item.line.n, item.line.sub)} class:target={targetId === `${lineAnchor(seg.column, item.line.n, item.line.sub)}${item.line.cont ? '-c' : ''}`} class:cont={item.line.cont} class:b-gl={b}
+                  <div class="greek-line" id={item.line.cont ? `${lineAnchor(seg.column, item.line.n, item.line.sub, item.line.again)}-c` : lineAnchor(seg.column, item.line.n, item.line.sub, item.line.again)} class:target={targetId === `${lineAnchor(seg.column, item.line.n, item.line.sub, item.line.again)}${item.line.cont ? '-c' : ''}`} class:cont={item.line.cont} class:b-gl={b}
                     >{#if b && runningGreek && num}<span class="b-chit" data-chit={chitLabel(seg.column, item.line)} aria-hidden="true"></span>{/if}<span class="line-num" data-bekker-column={seg.column} data-bekker-line={lineRef(item.line.n, item.line.sub)} class:b-ln={b} class:col={b && !nonBekker && num.startsWith(seg.column)}>{num}</span
-                    >{#if !item.line.cont && !item.line.sub && quoteStarts.has(`${seg.column}:${item.line.n}`)}<span class="quotation-sigla" class:has-num={showLineNum(item.line.n) !== ''}
+                    >{#if !item.line.cont && !item.line.sub && !item.line.again && quoteStarts.has(`${seg.column}:${item.line.n}`)}<span class="quotation-sigla" class:has-num={showLineNum(item.line.n) !== ''}
                       >{#each quoteStarts.get(`${seg.column}:${item.line.n}`) ?? [] as q}<QuotationMarker quotation={q} />{/each}</span
                     >{/if}<span class="line-text" class:b-lt={b} lang="grc">{@render greekToks(lineParts(item.line))}</span
                   >{#if b && runningGreek}{' '}{/if}</div>

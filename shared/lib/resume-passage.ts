@@ -1,5 +1,6 @@
 import type { BookData, OverlayPiece } from './data';
-import { FOREIGN, awayColumn, placeIn, placedTicks, printedOrder } from './moved-lines';
+import { sameLine } from './greek-lines';
+import { FOREIGN, awayLine, placeIn, placedTicks, printedOrder } from './moved-lines';
 import type { Work } from './works';
 
 export interface ResumePassage { greek: string; english: string | null; chapter: string | null; }
@@ -38,13 +39,13 @@ function lineOffset(text: string, ticks: { n: number; offset: number }[] | undef
 /** The same segment slots as the reader, without fetching or touching storage. */
 export function resumePassage(data: BookData | null | undefined, work: Pick<Work, 'translations' | 'defaultTranslation'>, cite: string | null): ResumePassage | null {
   try {
-    const ref = cite?.match(/^(\d+[ab])(\d+)([a-z])?$/);
+    const ref = cite?.match(/^(\d+[ab])(\d+)([a-z])?(?:~(\d+))?$/);
     if (!ref || !Array.isArray(data?.segments)) return null;
     const index = data.segments.findIndex(s => s.column === ref[1]);
     const seg = data.segments[index];
     if (!seg || !Array.isArray(seg.greek)) return null;
     const line = Number(ref[2]);
-    const li = seg.greek.findIndex(l => l.n === line && (l.sub ?? '') === (ref[3] ?? ''));
+    const li = seg.greek.findIndex(l => sameLine(l, { n: line, sub: ref[3], again: ref[4] ? Number(ref[4]) : undefined }));
     if (li < 0) return null;
     const chapter = seg.chapterStarts?.find(c => c.beforeLine === line);
     // Include earlier text to distinguish a line that starts a sentence from
@@ -62,12 +63,13 @@ export function resumePassage(data: BookData | null | undefined, work: Pick<Work
       let text = '', start = 0;
       if (translation.slot === 'english' && seg.english) {
         // A line the translation prints in another column is read there.
-        const away = data.segments.findIndex(s => s.column === awayColumn(seg, line));
+        const run = awayLine(seg, seg.greek[li]);
+        const away = data.segments.findIndex(s => s.column === run?.column);
         const at = away < 0 ? index : away, host = data.segments[at];
         text = host.english?.text ?? '';
         const order = printedOrder(host), place = placeIn(order);
         start = chapter?.engOffset ?? lineOffset(text, placedTicks(order, host.english?.bekker ?? [], text.length),
-          place(away < 0 ? line : FOREIGN + line), order ? order.length - 1 : host.greek.at(-1)?.n || line);
+          place(away < 0 ? line : FOREIGN + run!.n), order ? order.length - 1 : host.greek.at(-1)?.n || line);
         const before = data.segments.slice(0,at).map(s => s.english?.text || '').join(' ');
         if (before) { start += before.length + 1; text = before + ' ' + text; }
         text += ' ' + data.segments.slice(at + 1).map(s => s.english?.text || '').join(' ');

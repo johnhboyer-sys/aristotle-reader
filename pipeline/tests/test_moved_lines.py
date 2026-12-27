@@ -18,7 +18,7 @@ import yaml
 from aristotle_pipeline import stage1_archive, stage1_chapters, stage1_greek, stage7_emit
 from aristotle_pipeline.config import REPO_ROOT, Manifest
 from aristotle_pipeline.preflight import KNOWN_BACK, _validate_printed_order, validate
-from aristotle_pipeline.refs import printed_order
+from aristotle_pipeline.refs import line_place, printed_order
 
 FIXTURES = REPO_ROOT / "pipeline" / "tests" / "fixtures" / "preflight"
 
@@ -80,6 +80,39 @@ def test_the_chapter_spans_follow_the_greek(meta):
     assert spans[(7, "4")] == "1029b1–1030b13"
     assert stage7_emit.chapter_tails(meta.spine, meta.chapters) == {
         (7, "3"): {"column": "1029b", "from": 3, "to": 12}}
+
+
+@pytest.mark.parametrize("work, public, want", [
+    ("Phys", False, {(7, "2"): {"column": "243a", "from": 11, "to": 20}}),
+    ("APr", False, {(2, "27"): {"column": "70a", "from": 3, "to": 9}}),
+    ("Meta", True, {}),
+])
+def test_the_lines_after_an_opening_with_lower_numbers_are_that_chapters(work, public, want):
+    """243a runs 30-40 and then 11-20, and Physics VII.2 opens at 243a32. Every
+    line of the work must come out in the chapter the page prints it in."""
+    manifest = Manifest.for_work(work, public=public)
+    spine = stage1_greek.parse_spine(stage1_greek.spine_source(manifest), manifest)
+    cfg = manifest.data["chapters"]
+    chapters = stage1_chapters.extract_chapters_grc(spine, cfg["grc_tei"], cfg.get("chapter_subtype", "chapter"),
+                                                    cfg.get("book_subtype", "book"), cfg.get("chapter_marker", "div"), cfg.get("grc_book"))
+    backs, tails = stage7_emit.chapter_backs(spine, chapters), stage7_emit.chapter_tails(spine, chapters)
+    assert backs == want
+    checked = 0
+    for book in {s["book"] for s in spine["segments"]}:
+        own = [c for c in chapters if c["book"] == book]
+        cols = [s for s in spine["segments"] if s["book"] == book]
+        at = {s["column"]: i for i, s in enumerate(cols)}
+        printed = own[0]["chapter"]
+        opens = {(c["column"], line_place(cols[at[c["column"]]]["lines"], int(c["line"]))): c["chapter"] for c in own}
+        for s in cols:
+            for i, n in enumerate(l["n"] for l in s["lines"]):
+                printed = opens.get((s["column"], i), printed)
+                runs = [(c["chapter"], r) for c in own for r in (tails.get((book, c["chapter"])), backs.get((book, c["chapter"]))) if r]
+                by_run = [c for c, r in runs if r["column"] == s["column"] and r["from"] <= n <= r["to"]]
+                by_number = [c["chapter"] for c in own if (at[c["column"]], int(c["line"])) <= (at[s["column"]], n)]
+                assert (by_run or by_number[-1:] or [own[0]["chapter"]])[0] == printed, f"{s['column']}{n}"
+                checked += 1
+    assert checked > 1000
 
 
 # --- the declaration itself -------------------------------------------------

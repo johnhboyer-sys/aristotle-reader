@@ -1,9 +1,21 @@
 // A segment's Greek as the index counts it: token places, lines, and the
 // sections a match runs on into. Moved here from the results page so the
 // row table (lib/row-table) counts with the same code that draws the rows.
-import type { Segment, Token } from './data';
+import type { GreekLine, Segment, Token } from './data';
 
 type Lines = Pick<Segment, 'greek'>;
+
+// The identity of one Bekker line, as the reader's anchor ids and citations
+// spell it: the suffix belongs to the line, so 244b5 and 244b5a are two lines
+// and not one written twice. A number that does stand twice (Physics 227a10)
+// keeps its plain address for the first, which every old link means; the second
+// is 227a10~2. Only an address carries that: a citation is 227a10 for both.
+export function lineRef(n: number, sub?: string, again?: number): string {
+  return `${n}${sub ?? ''}${again ? `~${again}` : ''}`;
+}
+/** One line and no other: number, letter, and standing. */
+export const sameLine = (a: Pick<GreekLine, 'n' | 'sub' | 'again'>, b: Pick<GreekLine, 'n' | 'sub' | 'again'>): boolean =>
+  a.n === b.n && (a.sub ?? '') === (b.sub ?? '') && (a.again ?? 1) === (b.again ?? 1);
 
 /** A segment's Greek tokens in the order the index counts them. */
 export const segTokens = (seg: Lines): Token[] => seg.greek.flatMap(line => line.tokens);
@@ -20,19 +32,27 @@ export function lineOfPosition(seg: Lines, pos: number): number {
   return seg.greek[seg.greek.length - 1]?.n ?? 1;
 }
 
-/** The lettered line's suffix of the token at `pos` ("5a" → "a"), undefined
- * for a plain line or a place past the last line. */
-export function subOfPosition(seg: Lines, pos: number): string | undefined {
+// The line of the token at `pos`, undefined past the last line.
+function lineAt<L extends { tokens: unknown[] }>(greek: L[], pos: number): L | undefined {
   let left = pos;
-  for (const l of seg.greek) { if (left < l.tokens.length) return l.sub; left -= l.tokens.length; }
+  for (const l of greek) { if (left < l.tokens.length) return l; left -= l.tokens.length; }
   return undefined;
 }
 
-/** Each line's tokens in that order: number and suffix → [first, past last). */
+/** The lettered line's suffix of the token at `pos` ("5a" → "a"), undefined
+ * for a plain line or a place past the last line. */
+export const subOfPosition = (seg: Lines, pos: number): string | undefined => lineAt(seg.greek, pos)?.sub;
+
+/** Which standing of its number the line of the token at `pos` is: 1, or 2 for
+ * the second 227a10 (GreekLine.again). */
+export const standingOfPosition = (seg: Lines, pos: number): number => lineAt(seg.greek, pos)?.again ?? 1;
+
+/** Each line's tokens in that order: its number, suffix and standing (lineRef)
+ * → [first, past last). */
 export function lineTokens(seg: Lines): Map<string, [number, number]> {
   const out = new Map<string, [number, number]>();
   let at = 0;
-  for (const line of seg.greek) { out.set(`${line.n}${line.sub ?? ''}`, [at, at + line.tokens.length]); at += line.tokens.length; }
+  for (const line of seg.greek) { out.set(lineRef(line.n, line.sub, line.again), [at, at + line.tokens.length]); at += line.tokens.length; }
   return out;
 }
 

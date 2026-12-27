@@ -150,7 +150,7 @@ const structuredData = Astro.site
   </script>
   <script>
     import { fitPoster, initPosters } from '../lib/poster-fit';
-    import { lastRead, resumeFor } from '@shared/lib/resume';
+    import { citeShown, lastRead, resumeFor } from '@shared/lib/resume';
     import { fetchBook, fetchChapters, fetchColumns } from '@shared/lib/data';
     import { initReturningLayout, updateTouchVerb, resolveHomePlace } from '../lib/home-resume';
 
@@ -188,7 +188,7 @@ const structuredData = Astro.site
         const location = resume.querySelector('.b-resume-location')!;
         const showLocation = (chapter?: string) => {
           location.textContent = [
-            w.books > 1 ? `Book ${w.bookLabels[book-1]}${chapter ? `, chapter ${chapter}` : ''}` : chapter ? `Chapter ${chapter}` : '', cite,
+            w.books > 1 ? `Book ${w.bookLabels[book-1]}${chapter ? `, chapter ${chapter}` : ''}` : chapter ? `Chapter ${chapter}` : '', cite && citeShown(last.work, cite),
           ].filter(Boolean).join(' · ');
         };
         showLocation(chapter);

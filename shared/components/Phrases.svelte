@@ -573,7 +573,7 @@
                 // and cites the bare number, as it always did).
                 line: lineRef(ref.line, ref.sub),
                 book: ref.book,
-                href: `${BASE_URL}${workPath(work, ref.book)}?loc=${ref.column}:${lineRef(ref.line, ref.sub)}`,
+                href: `${BASE_URL}${workPath(work, ref.book)}?loc=${ref.column}:${lineRef(ref.line, ref.sub, ref.again)}`,
               }));
           }
           groups[index] = { ...groups[index], citations };

@@ -209,3 +209,19 @@ test('a lettered Bekker target is checked, not skipped', async () => {
     rmSync(dist, { recursive: true, force: true });
   }
 });
+
+// Physics 227a prints a line 10 twice; the second is addressed 227a:10~2.
+test('the second line of a number is checked, not skipped', async () => {
+  const dist = writeFixture({
+    'Phys/book/5/index.html': '<div id="col-227a"><span id="L227a-10"></span><span id="L227a-10~2"></span></div>',
+    'lemma/logos/index.html':
+      `<a href="${BASE}/Phys/book/5?loc=227a:10~2">present</a>` +
+      `<a href="${BASE}/Phys/book/5?loc=227a:11~2">absent</a>`,
+  });
+  try {
+    const r = await checkDist(dist);
+    assert.deepEqual(r.broken.map((b) => b.href), [`${BASE}/Phys/book/5?loc=227a:11~2`]);
+  } finally {
+    rmSync(dist, { recursive: true, force: true });
+  }
+});

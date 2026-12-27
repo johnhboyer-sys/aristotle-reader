@@ -1,5 +1,6 @@
 import type { WordLinkData } from './word-links';
 import { schemeFor } from './citation';
+import { lineRef } from './greek-lines';
 // Data-fetch helpers. All paths relative to /data (public symlink to
 // build/dist/ne). Every fetcher is memoised through lib/memo.ts so a single
 // click won't re-fetch the same shard twice in a session — and so a failure is
@@ -19,6 +20,10 @@ export interface GreekLine {
   // number. The suffix is part of the line's identity — its anchor id, its
   // gutter label and any citation of it — and stage3 keeps it for that.
   sub?: string;
+  // Which standing of its number this is, from the second on: Ross's Physics
+  // prints 227a10 at the head of the column and again after 227a6. Its own part
+  // of the line's anchor and address (lineRef), never of a citation a reader sees.
+  again?: number;
   text: string;
   joined?: boolean;
   tokens: Token[];
@@ -106,6 +111,8 @@ export interface ChapterRef {
   bekker: string;
   // Its last lines, where their numbers pass the next chapter's first (tailChapter).
   tail?: { column: string; from: number; to: number };
+  // Lines after its opening whose numbers are lower than the opening's.
+  back?: { column: string; from: number; to: number };
 }
 
 export interface BookData {
@@ -312,20 +319,17 @@ export function fetchBekkerIndex(): Promise<Record<string, BekkerRef[]>> {
 // ("244b5a" → 244b, 5, "a"). Returns null if it isn't a citation.
 // The page can be one digit: the Categories run 1a–15b and De Interpretatione
 // 16a–24b, so "16a5" is a citation as much as "1097a15" is.
-export function parseBekker(raw: string): { column: string; line: number; sub?: string } | null {
-  const m = raw.trim().toLowerCase().replace(/\s+/g, '').match(/^(\d{1,4})([ab])\.?(\d+)([a-z])?$/);
+// An address of ours can end "~2": the second line of that number (lineRef).
+export function parseBekker(raw: string): { column: string; line: number; sub?: string; again?: number } | null {
+  const m = raw.trim().toLowerCase().replace(/\s+/g, '').match(/^(\d{1,4})([ab])\.?(\d+)([a-z])?(?:~(\d+))?$/);
   if (!m) return null;
-  return { column: m[1] + m[2], line: Number(m[3]), ...(m[4] ? { sub: m[4] } : {}) };
+  return { column: m[1] + m[2], line: Number(m[3]), ...(m[4] ? { sub: m[4] } : {}), ...(Number(m[5]) > 1 ? { again: Number(m[5]) } : {}) };
 }
 
-// The identity of one Bekker line, as the reader's anchor ids and citations
-// spell it: the suffix belongs to the line, so 244b5 and 244b5a are two lines
-// and not one written twice.
-export function lineRef(n: number, sub?: string): string {
-  return `${n}${sub ?? ''}`;
-}
-export function lineAnchor(column: string, n: number, sub?: string): string {
-  return `L${column}-${lineRef(n, sub)}`;
+// One Bekker line's anchor id. lineRef lives in greek-lines.ts, which stays free of this module.
+export { lineRef, sameLine } from './greek-lines';
+export function lineAnchor(column: string, n: number, sub?: string, again?: number): string {
+  return `L${column}-${lineRef(n, sub, again)}`;
 }
 
 // The chapter.section labels (isChapterSection, isNonBekker, citeLabel,
@@ -345,7 +349,8 @@ export function tickCite(segmentId: string, text: string): string | null {
 // (`L1094a-3-c`, `L775a-11a-c`). The column is everything before the line
 // hyphen, so a Busse page ("1a", the Isagoge's columns) cites the same way a
 // Bekker column does: L1a-3 → 1a3. Anything else is not a line anchor.
-const LINE_ANCHOR_ID = /^L(.+)-(\d+)([a-z])?(?:-c)?$/;
+// The second line of a number cites as the first does (L227a-10~2 → 227a10).
+const LINE_ANCHOR_ID = /^L(.+)-(\d+)([a-z])?(~\d+)?(?:-c)?$/;
 
 export function anchorCite(id: string): string | null {
   const m = LINE_ANCHOR_ID.exec(id);
@@ -356,11 +361,13 @@ export function anchorCite(id: string): string | null {
 // What the scroll spy may write into the URL. A continuation line is not a
 // scroll target (the spy used to reject any id that did not end in digits,
 // which also dropped lettered lines — those are cited, continuations are not).
-// A segment id `col-<column>` cites as the bare column.
+// A segment id `col-<column>` cites as the bare column. An address, so the
+// second line of a number keeps its mark, and a reload comes back to it.
 export function citeOfId(id: string): string | null {
   if (id.startsWith('L')) {
     if (id.endsWith('-c')) return null;
-    return anchorCite(id);
+    const cite = anchorCite(id);
+    return cite && cite + (LINE_ANCHOR_ID.exec(id)![4] ?? '');
   }
   const cm = /^col-(.+)$/.exec(id);
   return cm ? cm[1] : null;

@@ -320,6 +320,38 @@ def chapter_tails(spine, chapters) -> dict[tuple, dict]:
     return tails
 
 
+def chapter_backs(spine, chapters) -> dict[tuple, dict]:
+    """(book, chapter) -> {column, from, to}: the lines that follow a chapter's
+    opening although their numbers are lower than the line it opens at (243a
+    runs 30-40 and then 11-20, and Physics VII.2 opens at 243a32). The other
+    way about from chapter_tails: looked up by number alone, these would go to
+    the chapter before."""
+    lines = {(s["book"], s["column"]): s["lines"] for s in spine["segments"]}
+    by_book: dict[int, list[dict]] = defaultdict(list)
+    for ch in chapters:
+        by_book[ch["book"]].append(ch)
+    backs: dict[tuple, dict] = {}
+    for book, chs in by_book.items():
+        for i, ch in enumerate(chs):
+            col, n = lines.get((book, ch["column"]), []), int(ch["line"])
+            nxt = chs[i + 1] if i + 1 < len(chs) and chs[i + 1]["column"] == ch["column"] else None
+            own = col[line_place(col, n):line_place(col, int(nxt["line"])) if nxt else None]
+            if under := [l["n"] for l in own if l["n"] < n]:
+                backs[(book, ch["chapter"])] = {"column": ch["column"], "from": min(under), "to": max(under)}
+    return backs
+
+
+def standings(lines: list[dict]) -> list[int]:
+    """Which standing of its number (and letter) each line of a column is: 1,
+    or 2 for the second 227a10 of Ross's Physics."""
+    seen: dict[tuple, int] = defaultdict(int)
+    out = []
+    for line in lines:
+        seen[key := (line["n"], line.get("sub") or "")] += 1
+        out.append(seen[key])
+    return out
+
+
 def _paired_tokens(seg: dict, tok_seg: dict) -> list[list[dict]]:
     """This segment's token lists, one per spine line, in spine order.
 
@@ -394,11 +426,12 @@ def emit_books(spine, tokens_doc, english, range_map, out_dir: Path, ross=None,
                         "n": line["n"],
                         "text": line["text"],
                         **({"sub": line["sub"]} if line.get("sub") else {}),
+                        **({"again": again} if again > 1 else {}),
                         **({"joined": True} if line.get("joined") else {}),
                         "tokens": toks,
                         **({"cells": cells} if (cells := _greek_cells(line["text"], toks)) else {}),
                     }
-                    for line, toks in zip(seg["lines"], tok_lines)
+                    for line, toks, again in zip(seg["lines"], tok_lines, standings(seg["lines"]))
                 ],
                 "english": (
                     {
@@ -636,6 +669,7 @@ def run(manifest: Manifest) -> Path:
 
     range_map = chapter_ranges(spine, english.get("chapters", []))
     tails = chapter_tails(spine, english.get("chapters", []))
+    backs = chapter_backs(spine, english.get("chapters", []))
     book_stats = emit_books(spine, tokens_doc, english, range_map, out_dir, ross, third, overlays)
     analyses_stats = emit_analyses(out_dir)
 
@@ -649,6 +683,7 @@ def run(manifest: Manifest) -> Path:
                 "line": ch["line"],
                 "bekker": range_map[(ch["book"], ch["chapter"])],
                 **({"tail": tail} if (tail := tails.get((ch["book"], ch["chapter"]))) else {}),
+                **({"back": back} if (back := backs.get((ch["book"], ch["chapter"]))) else {}),
             }
         )
     (out_dir / "chapters.json").write_text(

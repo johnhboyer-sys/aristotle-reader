@@ -1512,7 +1512,7 @@ async function searchWork(
 // segment's `column`, so the citation falls out of the segment lookup alone.
 // `line_runs` is deliberately NOT consulted: Plato has no user-facing line
 // numbers, and there is nothing finer than the section to cite.
-export interface OffsetRef { seg_idx: number; pos: number; book: number; column: string; line: number; sub?: string }
+export interface OffsetRef { seg_idx: number; pos: number; book: number; column: string; line: number; sub?: string; again?: number }
 
 export function offsetRef(offsets: Offsets, global: number): OffsetRef | null {
   const base = offsets.seg_base_offset;
@@ -1521,9 +1521,12 @@ export function offsetRef(offsets: Offsets, global: number): OffsetRef | null {
   const seg = offsets.segments[seg_idx];
   if (!seg) return null;
   let left = pos;
-  for (const [line, count, sub] of seg.line_runs) {
+  const runs = seg.line_runs;
+  for (const [i, [line, count, sub]] of runs.entries()) {
     if (left < count) {
-      return { seg_idx, pos, book: seg.book, column: seg.column, line, ...(sub ? { sub } : {}) };
+      // A number that stands twice in the column (GreekLine.again).
+      const again = runs.slice(0, i + 1).filter(([n, , s]) => n === line && (s ?? '') === (sub ?? '')).length;
+      return { seg_idx, pos, book: seg.book, column: seg.column, line, ...(sub ? { sub } : {}), ...(again > 1 ? { again } : {}) };
     }
     left -= count;
   }

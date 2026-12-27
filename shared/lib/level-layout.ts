@@ -259,7 +259,8 @@ export function setupLevel(body: HTMLElement, anchors: readonly LevelAnchor[], v
         const lines = new Map<string, HTMLElement[]>();
         // Keep continuation tokens in source order even when laid out in another row.
         for (const { follower } of rows) for (const line of follower.querySelectorAll('[id^="L"]')) {
-          const id = line.id.replace(/-c$/, '');
+          // The pairs name a line by its number, so both lines of a number that stands twice go under it.
+          const id = line.id.replace(/(~\d+)?(-c)?$/, '');
           if (!lines.has(id)) lines.set(id, []);
           lines.get(id)!.push(...line.querySelectorAll<HTMLElement>('.tok'));
         }

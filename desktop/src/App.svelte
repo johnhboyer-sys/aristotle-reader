@@ -862,7 +862,7 @@
 
   function annJump(a: Annotation) {
     if (a.target.kind === 'greek') {
-      nav(workId, a.target.book, { loc: `${a.target.start.column}:${lineRef(a.target.start.line, a.target.start.sub)}` });
+      nav(workId, a.target.book, { loc: `${a.target.start.column}:${lineRef(a.target.start.line, a.target.start.sub, a.target.start.again)}` });
     } else {
       const col = a.target.column;
       nav(workId, a.target.book).then(() => {

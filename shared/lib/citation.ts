@@ -53,9 +53,11 @@ export function citeLabel(work: Cited, column: string, line?: string): string {
 }
 
 // The same for a cite the reader writes as one string — a URL hash, a saved
-// position, an anchor's cite ("49a3", "49a"). Anything else passes through.
+// position, an anchor's cite ("49a3", "49a"). The mark an address gives the
+// second line of a number ("227a10~2", lib/data lineRef) is dropped: both are
+// cited 227a10. Anything else passes through.
 export function citeLabelOf(work: Cited, cite: string): string {
-  if (!isChapterSection(work)) return cite;
+  if (!isChapterSection(work)) return cite.replace(/^(\d+[ab]\d+[a-z]?)~\d+$/, '$1');
   const m = /^(\d+a)(\d+)?$/.exec(cite);
   return m ? citeLabel(work, m[1], m[2]) : cite;
 }
