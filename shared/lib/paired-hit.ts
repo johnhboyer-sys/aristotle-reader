@@ -11,7 +11,7 @@
 // Pure: no Svelte, no fetching. Ported between the sister readers as one file.
 import type { BookData, Segment } from './data';
 import { englishPlace, overlayPieces, plainEnglish, translationTexts } from './english-hit';
-import { sameLine } from './greek-lines';
+import { sameLine, type LineName } from './greek-lines';
 import { FOREIGN, awayLine, foreignColumn, placeIn, printedOrder, tickLine } from './moved-lines';
 import { englishWords } from './search';
 import type { TranslationRef } from './works';
@@ -437,14 +437,17 @@ export function unitAtLine(index: PairIndex, seg: Segment, line: number | undefi
   const own = units.filter(u => u.greek.some(l => l.n === n));
   if (own.length < 2) return own[0] ?? wholeSection(index, seg);
   // A number that stands twice, in two units: the English that prints it in another column means the half that went
-  // there, and its own English the half the text runs on from (the next number follows: 205a25-28, 227a10-33).
+  // there. In its own column a number the English prints means the half the text runs on from (the next line follows:
+  // 205a25-28, 227a10-33), and a line only reckoned from the numbers before it the half that follows on from them
+  // (226b23 after 22, 226b27 after 26).
   const home = index.book.segments.find(s => s.column === own[0].section)!;
   const away = (u: PairUnit) => !!awayLine(home, u.greek[0]);
-  const runsOn = (u: PairUnit) => {
+  const step = home.english?.bekker?.some(t => t.n === n && !t.column) ? 1 : -1;
+  const joins = (u: PairUnit) => {
     const l = u.greek.find(g => g.n === n)!;
-    return home.greek[home.greek.findIndex(g => sameLine(g, l)) + 1]?.n === n! + 1;
+    return home.greek[home.greek.findIndex(g => sameLine(g, l)) + step]?.n === n! + step;
   };
-  return (foreign ? own.find(away) : own.find(u => !away(u) && runsOn(u)) ?? own.find(u => !away(u))) ?? own[0];
+  return (foreign ? own.find(away) : own.find(u => !away(u) && joins(u)) ?? own.find(u => !away(u))) ?? own[0];
 }
 
 /** The whole section as one unit (unitAtGreek's answer where no unit holds
@@ -538,6 +541,23 @@ export function pairGreekWindow(seg: Segment, unit: PairUnit, line: number, cont
   return { ...unit, greek: seg.greek.slice(from, to).map(lineSpan) };
 }
 
+/** The Greek about a line that two ways of placing it put on `a` and on `b`: the lines about both where they are
+ * one or two apart, so a line either side of each, and about `a` alone where they are further off or the reader
+ * asked for one line. `a` is the line itself, its standing with it; `b` is a number, and where that stands twice
+ * the nearer to `a` is meant. */
+export function pairGreekBoth(seg: Segment, unit: PairUnit, a: LineName, b: LineName, context: '1' | '3' | 's'): PairUnit {
+  const window = (l: LineName) => pairGreekWindow(seg, unit, l.n, context, undefined, l.sub, l.again ?? 1);
+  const one = window(a);
+  if (context !== '3') return one;
+  const at = (l: LineName) => seg.greek.findIndex(x => sameLine(x, l));
+  const near = seg.greek.filter(l => l.n === b.n && (l.sub ?? '') === (b.sub ?? ''))
+    .reduce<LineName>((best, l) => (Math.abs(at(l) - at(a)) < Math.abs(at(best) - at(a)) ? l : best), b);
+  const [first, second] = [one, window(near)].map(u => u.greek.map(at));
+  if (Math.abs(first[0] - second[0]) > 2) return one;
+  const greek = seg.greek.slice(Math.min(first[0], second[0]), Math.max(first.at(-1)!, second.at(-1)!) + 1);
+  return { ...unit, greek: greek.map(lineSpan) };
+}
+
 /** English window within the aligned span. A hit supplies its character
  * offset; otherwise ticks place the Greek line in this translator's text
  * (`seg` and `line` as printedAt gives them). */
@@ -566,12 +586,33 @@ export function pairEnglishWindow(seg: Segment, t: Ref, unit: PairUnit, line: nu
       if (anchor && inSpan >= 0) { center = inSpan + plainEnglish(piece.text.slice(before.offset, Math.round(offset))).length; break; }
     }
   }
-  const words = [...text.matchAll(/\S+/g)];
+  return cutEnglish(text, center ?? 0, greekWords);
+}
+
+/** A passage of `text` around the character `centre`, sized to the Greek beside it: 30 to 80 words. */
+export function cutEnglish(text: string, centre: number, greekWords: number): string {
+  return cutWords(text, (words, wordAt) => {
+    const count = englishCount(greekWords);
+    const from = Math.max(0, Math.min(wordAt(centre) - Math.floor(count / 2), words - count));
+    return [from, from + count];
+  });
+}
+export const MOST_ENGLISH = 80;
+export const englishCount = (greekWords: number) => Math.min(MOST_ENGLISH, Math.max(30, Math.round(greekWords * 1.4)));
+
+/** Where the words of a text stand, for a text cut more than once. */
+export const wordSpans = (text: string): [number, number][] =>
+  Array.from(text.matchAll(/\S+/g), w => [w.index, w.index + w[0].length]);
+
+/** The words of `text` that `pick` chooses, [from, to), with dots where words are left out. `pick` is given how
+ * many there are, and the word at a character. */
+export function cutWords(text: string, pick: (words: number, wordAt: (offset: number) => number) => [number, number], words = wordSpans(text)): string {
   if (!words.length) return '';
-  const count = Math.min(80, Math.max(30, Math.round(greekWords * 1.4)));
-  const found = words.findIndex(w => w.index! + w[0].length > (center ?? 0));
-  const at = found < 0 ? words.length - 1 : found;
-  const from = Math.max(0, Math.min(at - Math.floor(count / 2), words.length - count));
-  const to = Math.min(words.length, from + count);
-  return (from ? '… ' : '') + text.slice(words[from].index, words[to - 1].index! + words[to - 1][0].length) + (to < words.length ? ' …' : '');
+  const [first, end] = pick(words.length, offset => {
+    const found = words.findIndex(w => w[1] > offset);
+    return found < 0 ? words.length - 1 : found;
+  });
+  const from = Math.max(0, first);
+  const to = Math.min(words.length, end);
+  return (from ? '… ' : '') + text.slice(words[from][0], words[to - 1][1]) + (to < words.length ? ' …' : '');
 }

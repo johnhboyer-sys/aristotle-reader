@@ -13,8 +13,9 @@ type Lines = Pick<Segment, 'greek'>;
 export function lineRef(n: number, sub?: string, again?: number): string {
   return `${n}${sub ?? ''}${again ? `~${again}` : ''}`;
 }
-/** One line and no other: number, letter, and standing. */
-export const sameLine = (a: Pick<GreekLine, 'n' | 'sub' | 'again'>, b: Pick<GreekLine, 'n' | 'sub' | 'again'>): boolean =>
+/** What tells a line from every other of its column: number, letter, and standing. */
+export type LineName = Pick<GreekLine, 'n' | 'sub' | 'again'>;
+export const sameLine = (a: LineName, b: LineName): boolean =>
   a.n === b.n && (a.sub ?? '') === (b.sub ?? '') && (a.again ?? 1) === (b.again ?? 1);
 
 /** A segment's Greek tokens in the order the index counts them. */
