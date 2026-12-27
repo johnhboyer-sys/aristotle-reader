@@ -16,6 +16,7 @@ import { siteLd } from '../lib/site-ld';
 import '@shared/styles/global.css';
 import '@shared/styles/b.css';
 import { shareCard } from '../lib/og';
+import { plainTitle, shortDate, updates } from '../lib/updates';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
@@ -128,6 +129,7 @@ const structuredData = Astro.site
           <a class="b-resume-passage" hidden><p lang="grc"></p><p lang="en"></p></a>
         </section>
         </div>
+        <p class="b-news"><a href={`${base}/updates/#${updates[0].date}`}>Updated {shortDate(updates[0].date)}: {plainTitle(updates[0].title)}</a></p>
         <nav class="b-subjects" aria-label="Subjects">{divisions.map((d,i) => <a href={`#division-${d.numeral}`}><span>{DIVISION_NAMES[d.title]}</span><span class="b-subject-range">{subjectRanges[i]}</span></a>)}</nav>
         {divisions.map(d => <section id={`division-${d.numeral}`} class="b-div" data-division={d.numeral}>
           <h2 class="b-dh">{DIVISION_NAMES[d.title]}</h2>

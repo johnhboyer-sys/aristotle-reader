@@ -5,6 +5,17 @@ f2b5ca73 (which is also what `deploy/2026-12-24` put live). **Not merged, not de
 own yes. He would like it in an update he announces on Saturday 26 December 2026; the cutoff is Friday evening, Central.
 If it is not ready it goes out later.
 
+## HELD BACK (26 December 2026)
+
+**John took word links out of the release of 26 December.** He found a link that breaks the rule he expects: the links follow two rules for repeated
+words, and he has looked at only a few of the corrections. They wait; they are not dropped.
+
+- **One setting:** Ostwald's `wordLinks` list in `shared/lib/works.ts`. Without it there is no switch, no note at Aa, no line on the work page, no `/word-links/`
+  page, no data files, and the deploy refuses any that are left over. Its place and value are in a comment there.
+- **To bring them back:** put the list back, build the Ethics (or run `python -m aristotle_pipeline.word_links` in `pipeline/`), build the app, and turn round
+  the lines in three tests that say "held back since 26 Dec 2026". Below is how things stood when they were taken out.
+- **What stays in the reader for everyone:** on a phone the dictionary no longer covers the tapped word ("Where the page goes after a tap").
+
 ## Where it stands (2026-12-25)
 
 - **Data: done.** All ten books: 92,904 links with the corrections (1,977 rows), 91,103 before them; none dropped, 92,902 written, two pairs joined in one word each. Ostwald's words have not changed since the
@@ -186,6 +197,29 @@ John: "When the linked English is far away, tapping on the Greek (or English) ma
 Chromium, 4,800 words; WebKit on Linux agrees on about 4,000. In both the pair ended within 1 px of level, the tapped word moved 0 px,
 and everything went back. With Level columns on, 14 to 54 taps in 100 found a far partner; with it off, 66 to 95. **Not tried on a real iPhone.**
 With word links off, 12 pages are the same as before to the pixel, and the 5,370 pairs of Level columns stand where they stood.
+
+## Where the page goes after a tap (26 December, its own commit)
+
+John: "If it's covering the word you just tapped, the word you just tapped should scroll above it", and "Add scroll to match when word is tapped in
+link mode". `shared/lib/tap-scroll.ts` decides, one place for both; `showTapped` and `pinAcrossReflow(el, true)` in Reader.svelte move the page.
+
+- **Nothing moves while word and match are in sight.** Else the page goes the shortest way to where both are, with a line to spare at the edges if there is
+  one. Where they can't both fit, the word stays and its match comes as near as it can; the arrow is there for the rest.
+- **After the slide.** The column slides first (above); only a match it could not bring is scrolled to. Pointing never scrolls.
+- **The dictionary on a phone** is a sheet over the lower 60%. The word is lifted above it as it opens, by the code that holds the word still through a reflow,
+  so there is one movement. The same for Previous and Next word, with links on or off, in any view. On a computer nothing changed.
+- **A phone turned sideways** has the dictionary at the side, over the English. That is as it was.
+- **Safari's engine found what Chromium did not:** where its frames are few the whole way is one step, and Level columns can hold the Greek back to a quarter
+  of the page's pace. So the position is searched for (`scrollPlacing`), never reached by the word's own rate, and the search looks four times as far.
+- **Test:** `tap-cases.mjs <base> [part]`, real taps on the built site. Parts: kyria, sheet, alone, match, computer.
+
+## A word with no English fades the rest too (26 December, its own commit)
+
+John, on τινὰ at 1094a5: "The sentence should still be highlighted", "I mean the others greyed out". The word's own sentence stays dark, and so does
+the English sentence of the nearest word in it that has English, Literal or Loose first, else Supplied (`beside` in `word-links.ts`).
+
+- With no such word nothing fades, as before: 14 of 1,214 tried, those looked at nearly all in bracketed Greek that Ostwald leaves out.
+- Where one Greek sentence is two of his, the nearest word decides, the earlier of two as near: the two sides disagree for 28 of 1,017.
 
 ## The small words read again (25 December, its own commit)
 

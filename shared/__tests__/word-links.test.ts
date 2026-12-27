@@ -69,6 +69,32 @@ describe('WordLinks', () => {
     expect(new WordLinks(body, data({ words: [7], units: [[[['1094a1', 1, 'τέχνη']], [[1, 'art']], [[2, 'or']], []]] })).report.links).toBe(2);
   });
 
+  it('keeps the sentence dark for a word without English, by its nearest neighbour that has some (τινὰ, 1094a5)', () => {
+    const greek = (n: number, words: string) => `<div class="greek-line" id="L1094a-${n}"><span class="line-text">${words.split(' ').map((w) => w.replace(/^([^.·,]+)(.*)$/, '<span class="tok">$1</span>$2')).join(' ')}</span></div>`;
+    body.innerHTML = `<div class="seg-row" data-chapter="1"><div class="greek-col">${greek(4, 'ἔργα τινά.')}${greek(5, "ὧν δ’ εἰσὶ τέλη τινὰ παρὰ τὰς πράξεις, βελτίω. τε μέν.")}</div>
+      <div class="english-col" data-trans="ostwald"><div class="overlay-prose">${seg('It is a product. In cases where the end lies beyond the action it is better. More.')}</div></div></div>`;
+    // It 0, product 3, In 4, beyond 10, action 12, better 15, More 16.
+    const links = new WordLinks(body, { v: 1, work: 'EN', book: 1, translation: 'ostwald', groups: [{ chapters: ['1'], words: [17], units: [
+      [[['1094a4', 0, 'ἔργα']], [[3, 'product']], [], []],
+      [[['1094a4', 1, 'τινά']], [], [], []],
+      [[['1094a5', 3, 'τέλη']], [], [], [[16, 'More']]],            // only Supplied: a poor guide to the place
+      [[['1094a5', 4, 'τινὰ']], [], [], []],
+      [[['1094a5', 5, 'παρὰ'], ['1094a5', 6, 'τὰς'], ['1094a5', 7, 'πράξεις']], [[10, 'beyond'], [12, 'action']], [], []],
+      [[['1094a5', 9, 'τε']], [], [], []], [[['1094a5', 10, 'μέν']], [], [], []],
+    ] }] });
+    expect(links.report).toEqual({ links: 4, skipped: 0, chaptersOut: [] });
+    const dark = (sel: string) => [...body.querySelectorAll(`${sel}[data-wl-ctx]`)].map((e) => e.textContent).join(' ');
+    links.show(tok('τινὰ'));
+    expect(body.hasAttribute('data-wl-on')).toBe(true);
+    expect(dark('.tok')).toBe('ὧν δ’ εἰσὶ τέλη τινὰ παρὰ τὰς πράξεις βελτίω');
+    expect(dark('.wl-w')).toBe('In cases where the end lies beyond the action it is better');
+    expect([...body.querySelectorAll('[data-wl]')].map((e) => e.textContent)).toEqual(['τινὰ']);    // no English lights
+    expect([links.partners(), links.spoken()]).toEqual([[], 'No English for this word']);
+    // A sentence in which no word has English: nothing fades, as before.
+    links.show(tok('τε'));
+    expect([body.hasAttribute('data-wl-on'), dark('.tok'), dark('.wl-w')]).toEqual([false, '', '']);
+  });
+
   it('names the nearest Literal partner to bring level, or the nearest of any kind when none is Literal', () => {
     draw(seg('Every art or craft, beyond the activity itself'));
     const links = new WordLinks(body, data({ units: [

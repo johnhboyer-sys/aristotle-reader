@@ -107,6 +107,9 @@ export class WordSlide {
   /** Where it will stand once a move under way is over. */
   rest(el: HTMLElement): number { return offsetAt(this.held.get(el)?.knots ?? [], window.scrollY); }
 
+  /** Where it will stand at another scroll position. */
+  restAt(el: HTMLElement, scroll: number): number { return offsetAt(this.held.get(el)?.knots ?? [], scroll); }
+
   /** Moves columns to these offsets, from where they stand (or from `from`), in one go. An empty list is home. */
   move(els: readonly HTMLElement[], knots: Knot[], { still = false, from }: { still?: boolean; from?: number } = {}) {
     // Before anything is measured: text slid past the end of the book must not make the page longer (b.css).

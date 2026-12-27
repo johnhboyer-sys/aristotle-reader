@@ -5,7 +5,8 @@
   import { lineIndex, runTick } from '../lib/moved-lines';
   import { hitTokens, fetchBook, parseBekker, lineAnchor, lineRef, nearestLineAnchor, fetchSidenotes, fetchFigures, fetchQuotations, fetchLevel, fetchWordLinks, type LevelData, type Segment, type GreekLine, type Token, type BookData, type OverlayPiece, type Quotation, anchorCite, citeOfId, citeLabelOf, isChapterSection, isNonBekker, tickCite } from '../lib/data';
   import { curveAt, levelBoxHeight, READ } from '../lib/level-columns';
-  import { planSlide, slidingBoxes, WordSlide } from '../lib/word-slide';
+  import { planSlide, slidingBox, slidingBoxes, WordSlide } from '../lib/word-slide';
+  import { scrollPlacing, tapScroll, type Placed } from '../lib/tap-scroll';
   import { animateLevel, centreTarget, clearLevel, focusIsVisible, levelViewportHeight, scrollToPlace, setupLevel, stopLevelAnimation, updateLevel, watchBekkerTick, type LeveledRow } from '../lib/level-layout';
   import { englishQueryUnits, greekFold } from '../lib/search';
   import { markEnglishHtml, overlayPieces } from '../lib/english-hit';
@@ -199,7 +200,7 @@
   const TRANS_KEY = `reader-trans-${work}`;
   const CITE_KEY  = 'reader-cite-copy';
   const LEVEL_KEY = 'reader-level';
-  // The "ℹ︎ Bekker numbers" popover (upright = fixed, italic = estimate).
+  // The "ℹ︎ Bekker numbers" popover (upright = placed, italic = estimate).
   let bekkerInfoOpen = false;
   let citeCopy = true;
   function saveCiteCopy() { try { localStorage.setItem(CITE_KEY, String(citeCopy)); } catch {} }
@@ -421,7 +422,8 @@
   let levelFrame = 0;
   let levelResizeTimer: ReturnType<typeof setTimeout>;
   let pinFrame = 0;
-  let reflowPoint: { pointY: () => number; startY: number } | null = null;
+  // `goal`: a place the point is brought to meanwhile, instead of being held where it is.
+  let reflowPoint: { pointY: () => number; startY: number; goal?: { from: number; to: number; begun: number } } | null = null;
 
   let levelBook = '';
   async function loadLevel(workId: string, book: number) {
@@ -473,12 +475,18 @@
   // The reader taking over the scroll (wheel, touch, keys, or a press such as on the scrollbar) drops a cited jump
   // still in flight, and a scroll ends the word panel's pin, whose steps would otherwise scroll back against it.
   const SCROLL_KEYS = new Set([' ', 'PageUp', 'PageDown', 'Home', 'End', 'ArrowUp', 'ArrowDown']);
+  const onPanel = (e: Event) => e.target instanceof Element && !!e.target.closest('.b-side');
+  const panelScrolls = () => { const body = document.querySelector('.b-side-b'); return !!body && body.scrollHeight > body.clientHeight; };
   const dropCitedJump = (e: Event) => {
-    citedJump = null;
-    const scrolls = e.type === 'wheel' || e.type === 'touchstart'
+    if (e.type !== 'touchmove') citedJump = null;
+    const scrolls = e.type === 'wheel'
+      // A finger on the word panel scrolls the panel (b.css keeps that from the page), or the page if it moves on a
+      // panel with nothing to scroll.
+      || (e.type === 'touchstart' && !onPanel(e)) || (e.type === 'touchmove' && onPanel(e) && !panelScrolls())
       // A key the page handled itself (Space opening the word panel), or one typed or pressed on a control, is no scroll.
       || (e instanceof KeyboardEvent && SCROLL_KEYS.has(e.key) && !e.defaultPrevented
         && !(e.target instanceof Element && e.target.closest('input, textarea, select, button, a, [contenteditable], [role="button"], .tok')));
+    if (scrolls) stopGlide();
     if (scrolls && reflowPoint) {
       // The page has not reported this scroll yet: stamp it, so the rebuild waits for the gesture to end.
       lastScrollAt = performance.now();
@@ -489,7 +497,7 @@
       scheduleEven();
     }
   };
-  const takeoverEvents = ['wheel', 'touchstart', 'keydown', 'pointerdown'] as const;
+  const takeoverEvents = ['wheel', 'touchstart', 'touchmove', 'keydown', 'pointerdown'] as const;
 
   // Content that changes height after setup (a figure or sidenote rendered late, a web font arriving) leaves the
   // slide's ends wrong: watch each levelled column's content and rebuild when its height changes.
@@ -844,7 +852,7 @@
     if (!next) return;
     next.click();
     rove(next);
-    next.scrollIntoView({ block: 'nearest' });
+    if (!sheetScreen()) next.scrollIntoView({ block: 'nearest' });     // over the sheet, handleTokenClick has seen to it
   }
   // Where the open word stands: "Book I, chapter 1 · 1094a1".
   function wordPlace(el: HTMLElement): string {
@@ -987,8 +995,10 @@
   const FAR = 3.5;     // half a line, because the columns mostly stand whole lines apart
   const slide = new WordSlide(() => scrollTimelineSupported, () => { if (links?.lit) placeEdge(); },
     (on) => readerBody?.toggleAttribute('data-wl-slid', on));
+  // The word panel is a sheet over the foot of the page on a phone (b.css), and beside the text on anything wider.
+  const sheetScreen = () => b && window.innerWidth <= 700;
   function linksBottom() {
-    const sheet = popup && vw <= 700 ? document.querySelector('.b-side')?.getBoundingClientRect().top : undefined;
+    const sheet = popup && sheetScreen() ? document.querySelector('.b-side')?.getBoundingClientRect().top : undefined;
     return Math.min(window.innerHeight, sheet ?? Infinity);
   }
   // What the way out depends on: where the column's chapter begins and ends, and when the tapped word leaves.
@@ -1052,6 +1062,54 @@
     if (knots) slide.move(boxes, knots);
     else if (!seen || again) slide.move(boxes, []);
   }
+  // ── Where the page goes after a tap (John, 26 Dec 2026) ── The word panel must not cover the word that opened it,
+  // and a match its column could not slide to is scrolled to instead. One movement, and none when all is in sight.
+  /** A word's first line, wherever the page is scrolled to. */
+  function placed(el: HTMLElement): Placed {
+    const scroll = window.scrollY;
+    const { top, height } = firstLine(el);
+    const column = el.closest<HTMLElement>('.greek-col, .english-col, .overlay-col');
+    const box = column && slidingBox(column);
+    const curve = leveledRows.find(({ follower }) => follower === column)?.curve;
+    const own = (s: number) => (curve ? curveAt(curve, s) : 0);
+    const still = top + scroll - own(scroll) - (box ? slide.now(box) : 0);
+    return { height, at: (s) => still - s + own(s) + (box ? slide.restAt(box, s) : 0) };
+  }
+  const maxScroll = () => document.documentElement.scrollHeight - levelViewportHeight();
+  /** The scroll position that shows a tapped word, and its match where both fit, and where on the screen the word is then; null to stay. */
+  function tapTarget(word: HTMLElement): { to: number; y: number } | null {
+    const scroll = window.scrollY;
+    const top = readingTop(), bottom = linksBottom();
+    const match = links?.lit?.source === word && (slide.moving || links.away(top, bottom)) ? links.nearest() : null;
+    const max = maxScroll();
+    const line = placed(word);
+    const to = tapScroll(line, match && placed(match), { scroll, max, top, bottom, spare: parseFloat(getComputedStyle(word).lineHeight) || 28 });
+    return to === null ? null : { to, y: line.at(to) };
+  }
+  const GLIDE = 320;     // as long as a column's slide
+  const eased = (t: number) => (t >= 1 ? 1 : t * t * (3 - 2 * t));
+  const lessMotion = () => !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  let glideFrame = 0;
+  function stopGlide() { if (glideFrame) cancelAnimationFrame(glideFrame); glideFrame = 0; }
+  function showTapped(word: HTMLElement) {
+    if (!word.isConnected) return;        // the reader closed before this was reached
+    // The panel's own movement is still under way, for another word: it turns to this one.
+    if (reflowPoint) { pinAcrossReflow(word, true); return; }
+    stopGlide();
+    const to = tapTarget(word)?.to;
+    if (to === undefined) return;
+    suppressArmUntil = Date.now() + 800;
+    const from = window.scrollY, begun = performance.now();
+    if (lessMotion()) { window.scrollTo({ top: to, behavior: 'instant' }); placeEdge(); return; }
+    const step = () => {
+      const t = eased((performance.now() - begun) / GLIDE);
+      window.scrollTo({ top: from + (to - from) * t, behavior: 'instant' });
+      glideFrame = t < 1 ? requestAnimationFrame(step) : 0;
+      if (!glideFrame) placeEdge();
+    };
+    glideFrame = requestAnimationFrame(step);
+    placeEdge();
+  }
   function releaseLight(atOnce = false) {
     clearTimeout(hoverTimer);
     slide.release(atOnce);
@@ -1067,8 +1125,8 @@
       const col = links.lit.source.closest('.seg-row')?.querySelector(`:is(.english-col, .overlay-col)[data-trans="${linkTrans}"]`)?.getBoundingClientRect();
       if (col) alone = { text: links.spoken(), left: Math.max(12, Math.round(col.left)), at: window.innerHeight - bottom + 16 };
     }
-    // Not while a column is on its way: placed again when it stops.
-    const away = slide.moving ? null : links?.away(top, bottom);
+    // Not while a column or the page is on its way: placed again when it stops.
+    const away = slide.moving || glideFrame || reflowPoint?.goal ? null : links?.away(top, bottom);
     if (!away) { edge = null; edgeEl = null; return; }
     const col = away.el.closest('.english-col, .overlay-col, .greek-col')!.getBoundingClientRect();
     edgeEl = away.el;
@@ -1083,6 +1141,7 @@
     clearTimeout(hoverTimer);
     still = { x: e.clientX, y: e.clientY };
     suppressArmUntil = Date.now() + 800;
+    stopGlide();
     slide.release(true);
     centreOn(edgeEl);
     placeEdge();
@@ -1119,7 +1178,7 @@
     if (!links) return;
     if (window.getSelection()?.toString()) return;
     const el = links.wordAt(e.target);
-    if (el && !(held && links.lit?.source === el)) light(el, true); else releaseLight();
+    if (el && !(held && links.lit?.source === el)) { light(el, true); showTapped(el); } else releaseLight();
   }
   // The first tap or click on a Greek word: light it and stop there. False lets the dictionary open.
   function takesFirstTap(el: HTMLElement): boolean {
@@ -1530,9 +1589,15 @@
     } else window.scrollTo({ top: s, behavior: 'instant' });
   }
 
+  // A line that ends one chapter and begins the next is drawn in two halves
+  // (linesFor); a citation of it opens at the chapter that begins there. A
+  // search link goes to the line its hit is on, not to the chapter.
+  const citedLine = (id: string) =>
+    (chapterSection || hlGrkFolds.length || hlEngUnits.length || hitCol ? null : document.getElementById(`${id}-c`)) ?? document.getElementById(id);
+
   function scrollToCitation(column: string, line: number, sub?: string) {
     suppressArmUntil = Date.now() + 800;
-    const lineEl = document.getElementById(lineAnchor(column, line, sub));
+    const lineEl = citedLine(lineAnchor(column, line, sub));
     if (chapterSection) {
       // English only: the Greek line is hidden, so open at the English section tick.
       const target = view === 'english'
@@ -1544,7 +1609,8 @@
       return;
     }
     // English view, rows joined: the English tick for that line, if it has one.
-    const tickAt = (n: number) => document.querySelector<HTMLElement>(`.bk-num[data-cite="${column}${n}"]`);
+    // A line in two halves can have it in both chapters: the last is the one that begins.
+    const tickAt = (n: number) => [...document.querySelectorAll<HTMLElement>(`.bk-num[data-cite="${column}${n}"]`)].at(lineEl?.id.endsWith('-c') ? -1 : 0) ?? null;
     // A line the primary prints elsewhere is not down its column: go to its run's own number (1456a7 to 1456a10).
     const run = sub || (trans === 'compare' ? compareLeft : trans) !== engSlot?.id ? null : runTick(segments, column, line);
     const tickEl = sub ? null : tickAt(line) ?? (run === null ? null : tickAt(run));
@@ -1564,6 +1630,8 @@
     unHead?.();
     clearTimeout(hoverTimer);
     if (edgeFrame) cancelAnimationFrame(edgeFrame);
+    stopGlide();
+    clearTimeout(resizeTimer);
     slide.release(true);
     spyObserver?.disconnect();
     levelRequest++;
@@ -1584,6 +1652,7 @@
       readerBody?.removeEventListener('focusin', revealFocus);
       if (levelFrame) cancelAnimationFrame(levelFrame);
       if (pinFrame) cancelAnimationFrame(pinFrame);
+      reflowPoint = null;
       if (_onToggleSettings) window.removeEventListener('toggle-settings', _onToggleSettings);
       if (_onCloseSettings)  window.removeEventListener('close-settings',  _onCloseSettings);
       document.removeEventListener('mouseup', checkCopyBtn);
@@ -2158,7 +2227,8 @@
           levelObserver.observe(readerBody);
         }
         if (targetId) {
-          let el = document.getElementById(targetId);
+          let el = citedLine(targetId);
+          if (el) targetId = el.id;
           // Snap to the nearest existing line in the column if the exact
           // citation line isn't a Greek line break (e.g. mid-line citations).
           if (!el && locCol && !Number.isNaN(locLine)) {
@@ -2186,11 +2256,12 @@
           if (ref) {
             scrollToCitation(ref.column, ref.line, ref.sub);
             // The rows level when their anchors arrive, which moves a line in a sliding column: land on it again then.
-            const cited = chapterSection ? null : document.getElementById(lineAnchor(ref.column, ref.line, ref.sub));
+            const id = lineAnchor(ref.column, ref.line, ref.sub);
+            const cited = chapterSection ? null : citedLine(id);
             if (cited) holdCitation(cited);
             lastCite = `${ref.column}${lineRef(ref.line, ref.sub)}`;
             // Tint the cited line so a shared link makes the passage obvious.
-            targetId = lineAnchor(ref.column, ref.line, ref.sub);
+            targetId = cited?.id ?? id;
           } else {
             // Column-level citations (the scroll-spy writes bare "#1107a" when
             // the Greek column is hidden) target the segment element col-<col>.
@@ -2245,10 +2316,13 @@
 
   // Capture before changing popup, then compensate as its width change
   // reflows the text. Refresh anchors again at the end of the transition.
-  function pinAcrossReflow(el: HTMLElement | null) {
+  // `reveal`: the word panel may be about to cover the point. It is brought clear in the same movement.
+  function pinAcrossReflow(el: HTMLElement | null, reveal = false) {
     if (!el || typeof window === 'undefined') return;
+    stopGlide();
     if (pinFrame) cancelAnimationFrame(pinFrame);
     const pointY = () => el.getBoundingClientRect().top;
+    const scrolled = window.scrollY;
     reflowPoint = { pointY, startY: pointY() };
     if (scrollTimelineSupported) {
       stopLevelAnimation(leveledRows);
@@ -2256,15 +2330,29 @@
     }
     suppressArmUntil = Date.now() + 500;
     const until = Date.now() + 360;
+    let asked = !reveal;
     const step = () => {
       if (!reflowPoint) return;
-      const { pointY, startY } = reflowPoint;
+      const { pointY } = reflowPoint;
       const reflowing = Date.now() < until;
+      if (!asked) {                         // the panel is drawn by now, and has its height
+        asked = true;
+        const target = tapTarget(el);
+        // From where the word is, if the page was still scrolling under the tap: that scroll is the reader's.
+        reflowPoint.startY -= window.scrollY - scrolled;
+        if (target) reflowPoint.goal = { from: reflowPoint.startY, to: target.y + pointY() - firstLine(el).top, begun: performance.now() };
+      }
+      const { goal } = reflowPoint;
+      if (goal) reflowPoint.startY = goal.from + (goal.to - goal.from) * (!reflowing || lessMotion() ? 1 : eased((performance.now() - goal.begun) / (GLIDE - 20)));
+      const { startY } = reflowPoint;
       if (!reflowing && levelData) setupColumns(true);
       else if (leveledRows.length) updateLevel(leveledRows);
       const delta = pointY() - startY;
       if (Math.abs(delta) >= 0.5) {
-        if (leveledRows.length) restorePlace(pointY, startY);
+        if (goal && leveledRows.length) {
+          window.scrollTo({ top: scrollPlacing(placed(el), startY + firstLine(el).top - pointY(), window.scrollY, maxScroll()), behavior: 'instant' });
+          updateLevel(leveledRows);
+        } else if (leveledRows.length) restorePlace(pointY, startY);
         else window.scrollBy(0, delta);
       }
       pinFrame = reflowing ? requestAnimationFrame(step) : 0;
@@ -2272,6 +2360,8 @@
         reflowPoint = null;
         playLevelAnimation();
         if (slide.active && held) bringLevel(true);
+        if (reveal && links?.lit) placeEdge();
+        if (reveal && popup) showTapped(el);        // nothing, unless the window changed under it (Safari's bar)
       }
     };
     pinFrame = requestAnimationFrame(step);
@@ -2310,16 +2400,18 @@
     if (!token) return;
     e.stopPropagation();
     const el = e.currentTarget as HTMLElement;
-    if (links && takesFirstTap(el)) { if (b) rove(el); return; }
+    if (links && takesFirstTap(el)) { if (b) rove(el); showTapped(el); return; }
     const rect = el.getBoundingClientRect();
     // Only the first open reflows the body (adds .word-open); switching words
     // while the sidebar is already open changes nothing about the layout.
     // B at the top of the page keeps the page top still, as the kit does: the
     // book head stays where it was and the word moves with the reflow.
-    if (!popup) { pinnedTok = el; if (leveledRows.length || !b || window.scrollY > 0) pinAcrossReflow(el); }
+    const opening = !popup;
+    if (opening) { pinnedTok = el; if (leveledRows.length || !b || window.scrollY > 0 || sheetScreen()) pinAcrossReflow(el, sheetScreen()); }
     if (b) { popupPlace = wordPlace(el); rove(el); }
     popup = { token, anchor: { x: rect.left, y: rect.bottom } };
     if (links?.lit) tick().then(placeEdge);
+    if (!opening && (sheetScreen() || links?.lit)) tick().then(() => { if (popup) showTapped(el); });
   }
 
   function closePopup() {
@@ -2550,7 +2642,7 @@
                        a break on the line before; held to the chit's text it cannot.
                        Drawn from data-chit by ::before so copying and the offset
                        walkers never see it. -->
-                  <div class="greek-line" id={item.line.cont ? `${lineAnchor(seg.column, item.line.n, item.line.sub)}-c` : lineAnchor(seg.column, item.line.n, item.line.sub)} class:target={!item.line.cont && targetId === lineAnchor(seg.column, item.line.n, item.line.sub)} class:cont={item.line.cont} class:b-gl={b}
+                  <div class="greek-line" id={item.line.cont ? `${lineAnchor(seg.column, item.line.n, item.line.sub)}-c` : lineAnchor(seg.column, item.line.n, item.line.sub)} class:target={targetId === `${lineAnchor(seg.column, item.line.n, item.line.sub)}${item.line.cont ? '-c' : ''}`} class:cont={item.line.cont} class:b-gl={b}
                     >{#if b && runningGreek && num}<span class="b-chit" data-chit={chitLabel(seg.column, item.line)} aria-hidden="true"></span>{/if}<span class="line-num" data-bekker-column={seg.column} data-bekker-line={lineRef(item.line.n, item.line.sub)} class:b-ln={b} class:col={b && !nonBekker && num.startsWith(seg.column)}>{num}</span
                     >{#if !item.line.cont && !item.line.sub && quoteStarts.has(`${seg.column}:${item.line.n}`)}<span class="quotation-sigla" class:has-num={showLineNum(item.line.n) !== ''}
                       >{#each quoteStarts.get(`${seg.column}:${item.line.n}`) ?? [] as q}<QuotationMarker quotation={q} />{/each}</span
@@ -2763,11 +2855,15 @@
         >ℹ︎ Bekker numbers</button>
         {#if bekkerInfoOpen}
           <div class="bekker-info-pop" role="note" transition:fade={{ duration: 120 }}>
-            Greek line numbers are exact. The translations carry no Bekker
-            numbers of their own, so those beside the English are aligned to
-            the Greek: <span class="bk-fixed">upright</span> = fixed (anchored
-            to this point in the text), <span class="bk-approx">italic grey</span>
-            = approximate (interpolated estimate).
+            Greek line numbers are exact. The numbers beside the English were
+            placed by AI models, according to scholarly rules developed from
+            human review of multiple translations against the Greek.
+            <span class="bk-fixed">Upright</span> numbers stand next to the
+            words that translate the start of the Greek line; if a translation
+            has a different word order, they may be off by a few words. A
+            <span class="bk-approx">grey italic</span> number is an estimate.
+            When citing a line of English, we still recommend checking it
+            against the Greek.
           </div>
         {/if}
       </div>

@@ -109,13 +109,22 @@ def test_a_book_the_reader_offers_must_be_written(tmp_path):
     (src / "ostwald.json").write_text(json.dumps(SOURCE), encoding="utf-8")
     emit = lambda **promised: wl.emit_word_links(work_id="EN", out_dir=out, source_dir=tmp_path / "src", promised=promised)
     assert len(wl.emit_word_links(work_id="EN", out_dir=out, source_dir=tmp_path / "src", promised={("EN", "ostwald"): [1]})) == 1
-    assert len(emit()) == 1                                     # offered nowhere: written all the same, and no error
+    written = out / "word-links" / "ostwald-01.json"
+    other = out / "word-links" / "notes.json"
+    other.write_text("{}", encoding="utf-8")
+    assert written.exists()
+    assert emit() == [] and not written.exists() and other.exists()        # offered nowhere: no file, and none left from before
+    other.unlink()
+    assert emit() == [] and not (out / "word-links").exists()
     with pytest.raises(wl.WordLinkError, match=r"\('ostwald', 2\)"):
         wl.emit_word_links(work_id="EN", out_dir=out, source_dir=tmp_path / "src", promised={("EN", "ostwald"): [1, 2]})
 
 
 def test_the_readers_list_is_read():
-    assert wl.promised_books(wl.WORKS_TS.read_text(encoding="utf-8"))["EN", "ostwald"] == list(range(1, 11))
+    works = wl.WORKS_TS.read_text(encoding="utf-8")
+    assert wl.promised_books(works) == {}                                  # held back since 26 Dec 2026
+    back = works.replace("short: 'Ostwald', slot: 'third' }", "short: 'Ostwald', slot: 'third', wordLinks: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] }")
+    assert wl.promised_books(back) == {("EN", "ostwald"): list(range(1, 11))}
     assert wl.promised_books("    id: 'EN',\n      { id: 'ross', name: 'x' },\n  wordLinks?: number[];\n") == {}
     with pytest.raises(wl.WordLinkError, match="cannot read"):
         wl.promised_books("    id: 'EN',\n      { id: 'ross', wordLinks: ALL },\n")
