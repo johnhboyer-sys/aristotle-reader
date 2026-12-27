@@ -1,7 +1,10 @@
 // The English beside a Greek hit, placed by the level-column pairs (lib/level-window).
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { BookData, LevelAnchor, Segment } from '../lib/data';
-import { levelEnglish, levelLine, levelPairs, levelPlaces } from '../lib/level-window';
+import { ABOUT, levelEnglish, levelLine, levelPairs, levelPlaces, PAIRED_WORKS } from '../lib/level-window';
+import { pairGreekBoth, type PairUnit } from '../lib/paired-hit';
 
 const T = { id: 'ross', slot: 'secondary' as const };
 const PRIMARY = { id: 'main', slot: 'english' as const };
@@ -45,8 +48,10 @@ describe('levelEnglish', () => {
     for (const t of [T, PRIMARY]) {
       const places = levelPlaces(b, t, pairs())!;
       expect(places).not.toBeNull();
-      const got = levelEnglish(places, b.segments[0], 41, 41, 24);
-      expect(words(got)).toHaveLength(34);
+      const got = levelEnglish(places, b.segments[0], 41, 41, 28);
+      expect(words(got)).toHaveLength(2 * ABOUT + 1);
+      // Less beside a single line of Greek.
+      expect(words(levelEnglish(places, b.segments[0], 41, 41, 8))).toHaveLength(37);
       expect(Math.abs(all.indexOf(middle(got)) - 41)).toBeLessThanOrEqual(1);
     }
   });
@@ -82,14 +87,32 @@ describe('levelEnglish', () => {
     const first = all.slice(0, half), second = all.slice(half);
     const ticks: [Tick[], Tick[]] = [[tick(first, 1, 0), tick(first, 5, 32), tick(first, 10, 72)], [tick(second, 1, 0), tick(second, 5, 32)]];
     const at = [book(ticks), book()].map(b => levelEnglish(levelPlaces(b, T, lost)!, b.segments[0], 20, 20, 24));
-    expect(at[0]).toBeNull();
-    expect(at[1]).not.toBeNull();   // the case is a real one: without numbers the lost pairs would be believed
-    // An estimated number has no say.
-    const guessed = book(ticks.map(c => c.map(x => ({ ...x, real: false }))) as [Tick[], Tick[]]);
-    expect(levelEnglish(levelPlaces(guessed, T, lost)!, guessed.segments[0], 20, 20, 24)).not.toBeNull();
+    expect(words(at[0])).toContain(all[20]);
+    expect(words(at[1])).not.toContain(all[20]);   // the case is a real one: without numbers the lost pairs are believed
+    // An estimated number has no say, nor the first number of a column of them.
+    const guessed = book(ticks.map((c, k) => c.map((x, i) => ({ ...x, real: !i && !k }))) as [Tick[], Tick[]]);
+    expect(levelEnglish(levelPlaces(guessed, T, lost)!, guessed.segments[0], 20, 20, 24)).not.toContain(` ${all[20]} `);
   });
 
-  it('gives no answer in a wide gap between pairs', () => {
+  it('stretches to cover both places where the pairs and the numbers differ', () => {
+    // Pairs ten words ahead of the numbers, inside the room the numbers leave.
+    const ahead = pairs(4, i => (i >= 12 && i < 60 ? i + 10 : i)).filter((p, k, list) => !k || p[4] > list[k - 1][4]);
+    const first = all.slice(0, half);
+    const b = book([[tick(first, 1, 0), tick(first, 10, 72)], []]);
+    const got = words(levelEnglish(levelPlaces(b, T, ahead)!, b.segments[0], 32, 32, 28));
+    for (const i of [32 - ABOUT + 2, 32, 42, 42 + ABOUT - 2]) expect(got).toContain(all[i]);
+    expect(got.length).toBeLessThanOrEqual(80);
+  });
+
+  it('goes by the numbers, word by word, where there are no pairs', () => {
+    const first = all.slice(0, half), second = all.slice(half);
+    const b = book([[tick(first, 1, 0), tick(first, 10, 72)], [tick(second, 1, 0)]]);
+    const places = levelPlaces(b, T, undefined)!;
+    expect(Math.abs(all.indexOf(middle(levelEnglish(places, b.segments[0], 39, 39, 24))) - 39)).toBeLessThanOrEqual(2);
+    expect(levelLine(places, b.segments[0], 39)?.n).toBe(5);
+  });
+
+  it('gives no answer in a wide gap between pairs, without numbers', () => {
     const b = book();
     const gappy = pairs().filter(p => p[0] === '2a' || Number(p[1]) < 2);
     const places = levelPlaces(b, T, gappy)!;
@@ -133,7 +156,7 @@ describe('levelLine', () => {
     expect(levelLine(levelPlaces(b, T, pairs())!, b.segments[0], 41)?.n).toBe(lineOf(41));
   });
 
-  it('gives no answer in a gap, past the text, in a column out of order, or where the numbers rule it out', () => {
+  it('gives no answer in a gap, past the text, or in a column out of order, and goes by numbers that rule it out', () => {
     const b = book();
     const places = levelPlaces(b, T, pairs())!;
     expect(levelLine(places, b.segments[0], 999)).toBeNull();
@@ -143,14 +166,30 @@ describe('levelLine', () => {
     const lost = pairs(4, i => (i >= 16 && i < half ? Math.min(i + 40, half - 1) : i)).filter((p, k, list) => !k || p[4] > list[k - 1][4]);
     const first = all.slice(0, half);
     const marked = book([[tick(first, 1, 0), tick(first, 5, 32), tick(first, 10, 72)], []]);
-    expect(levelLine(levelPlaces(marked, T, lost)!, marked.segments[0], 60)).toBeNull();
+    expect(levelLine(levelPlaces(marked, T, lost)!, marked.segments[0], 60)?.n).toBe(lineOf(60));
     const bare = book();
-    expect(levelLine(levelPlaces(bare, T, lost)!, bare.segments[0], 60)).not.toBeNull();
+    expect(levelLine(levelPlaces(bare, T, lost)!, bare.segments[0], 60)?.n).not.toBe(lineOf(60));
+  });
+});
+
+describe('pairGreekBoth', () => {
+  const seg = book().segments[0];
+  const lines = (a: number, b: number, context: '1' | '3' | 's' = '3') =>
+    pairGreekBoth(seg, { greek: [] } as unknown as PairUnit, { n: a }, { n: b }, context).greek.map(l => l.n);
+  it('shows the lines about both places where they are by each other', () => {
+    expect(lines(5, 5)).toEqual([4, 5, 6]);
+    expect(lines(5, 6)).toEqual([4, 5, 6, 7]);
+    expect(lines(6, 4)).toEqual([3, 4, 5, 6, 7]);
+    expect(lines(1, 3)).toEqual([1, 2, 3, 4]);
+  });
+  it('keeps to the first place where they are apart, or one line is asked for', () => {
+    expect(lines(8, 3)).toEqual([7, 8, 9]);
+    expect(lines(5, 6, '1')).toEqual([5]);
   });
 });
 
 describe('levelPlaces', () => {
-  it('is null without pairs, for another text’s pairs, and in a book cut by turns', () => {
+  it('is null without pairs or numbers, for another text’s pairs, and in a book cut by turns', () => {
     const b = book();
     expect(levelPlaces(b, T, undefined)).toBeNull();
     expect(levelPlaces(b, T, [])).toBeNull();
@@ -171,5 +210,22 @@ describe('levelPlaces', () => {
     expect(levelPairs(data, { id: 'peters', slot: 'overlay' })).toBe(a);
     expect(levelPairs(data, PRIMARY)).toBeUndefined();
     expect(levelPairs(null, T)).toBeUndefined();
+  });
+});
+
+const DIST = resolve(process.cwd(), '../build/dist');
+describe('PAIRED_WORKS', () => {
+  it.skipIf(!existsSync(`${DIST}/Isa/book-01.json`))('names the works whose numbers are mostly guesses (needs the built corpus)', () => {
+    const guessed: string[] = [];
+    let read = 0;
+    for (const work of readdirSync(DIST, { withFileTypes: true }).filter(d => d.isDirectory()).map(d => d.name)) {
+      const books = readdirSync(`${DIST}/${work}`, { withFileTypes: true }).filter(f => /^book-\d+\.json$/.test(f.name));
+      const ticks = books.flatMap(f => (JSON.parse(readFileSync(`${DIST}/${work}/${f.name}`, 'utf8')) as BookData).segments.flatMap(s => s.english?.bekker ?? []));
+      if (!ticks.length) continue;
+      read++;
+      if (ticks.filter(t => !t.real).length * 2 > ticks.length) guessed.push(work);
+    }
+    expect(read).toBeGreaterThan(40);
+    expect(guessed).toEqual([...PAIRED_WORKS]);
   });
 });

@@ -1,21 +1,28 @@
-// The English beside a Greek search hit, and the Greek beside an English one, placed by the level-column pairs: a
-// Greek word and the English word that renders it, several to a line, for each translation (lib/data fetchLevel).
-// The hit's place is read off the pairs
-// on either side of it, where the Bekker numbers alone (paired-hit pairEnglishWindow) stand five lines apart.
+// The English beside a Greek search hit, and the Greek beside an English one, placed by the hit's word. The place is
+// read between the Bekker numbers on either side of it, counting words, where paired-hit's pairEnglishWindow counts
+// lines and takes a word for its line's start.
 //
-// The pairs are approximate, so they only say where the passage is cut. Nothing here marks a word.
-// Every answer can be null, and the caller then goes by the numbers.
+// A work whose English numbers are guesses (PAIRED_WORKS) goes by the level-column pairs as well: a Greek word and
+// the English word that renders it, several to a line (lib/data fetchLevel). They would serve every work a little
+// better, but cost a slow phone one to two seconds before its first results
+// (docs/search-counting/english-beside). They are approximate, so numbers that are no guess check them.
+//
+// All this only says where a passage is cut. Nothing here marks a word. Every answer can be null, and the caller
+// then goes by the line.
 import type { BookData, LevelAnchor, LevelData, Segment } from './data';
 import { plainEnglish } from './english-hit';
 import { overlayPieces } from './english-place';
 import { MATCHED, resolveWords } from './level-columns';
 import { lineIndex, printedOrder } from './moved-lines';
-import { cutEnglish } from './paired-hit';
+import { cutWords, englishCount, MOST_ENGLISH } from './paired-hit';
 import { englishWords } from './search';
 import type { TranslationRef } from './works';
 
 type Ref = Pick<TranslationRef, 'id' | 'slot'>;
 type Tick = { n: number; offset: number; real: boolean; column?: string };
+
+/** The works whose English Bekker numbers are mostly guesses, placed by the level-column pairs instead. */
+export const PAIRED_WORKS: ReadonlySet<string> = new Set(['Isa']);
 
 /** The widest gap between two pairs, in Greek words, that a hit is placed in: about six lines. */
 export const MAX_GAP = 60;
@@ -26,8 +33,9 @@ export const SLACK = 60;
 /** The same the other way: how far past those numbers' lines the Greek may fall, in Greek words. */
 export const GREEK_SLACK = 7;
 
-/** Words of English shown about the hits of a shared passage, both sides together. */
-const ABOUT = 20;
+/** The fewest words of English shown either side of a place that may be the hit's; fewer beside a single line of
+ * Greek. At 18 the right English was there in 99.3 hits of 100, at 22 in 99.5. */
+export const ABOUT = 22;
 
 interface Chapter {
   chapter: string;
@@ -72,6 +80,8 @@ function chapterTexts(book: Pick<BookData, 'segments'>, t: Ref, pieces: Map<stri
       if (into.text) into.text += ' ';
       const base = into.text.length - (raw.length - raw.trimStart().length);
       own.at(-1)!.cuts.push({ chapter, from, base });
+      // A column whose numbers are mostly guesses (the Isagoge's) has none to go by: its first is no surer.
+      if (ticks.filter(tick => !tick.real).length * 2 > ticks.length) ticks = [];
       for (const tick of ticks) {
         // Only a number the translator's text really has, and this column's own.
         if (tick.real && !tick.column && tick.offset >= from && tick.offset < to) {
@@ -99,10 +109,9 @@ function chapterTexts(book: Pick<BookData, 'segments'>, t: Ref, pieces: Map<stri
   return out;
 }
 
-/** One translation's pairs, tied to this book's text. Null where there are none, or too few of their words stand
- * where the pairs say: they were made for another text. */
+/** One translation's pairs and Bekker numbers, tied to this book's text. Null where there are neither. */
 export function levelPlaces(book: Pick<BookData, 'segments' | 'turnFlow'>, t: Ref, anchors: readonly LevelAnchor[] | undefined): LevelPlaces | null {
-  if (!anchors?.length || book.turnFlow) return null;
+  if (book.turnFlow) return null;
   const first = new Map<string, number>();
   const lines = new Map<string, number>();          // `${column} ${line}` → the place of its first word
   const starts: { chapter: string; at: number }[] = [];
@@ -121,17 +130,18 @@ export function levelPlaces(book: Pick<BookData, 'segments' | 'turnFlow'>, t: Re
     }
   }
   const byChapter = new Map<string, LevelAnchor[]>();
-  for (const a of anchors) (byChapter.get(String(a[3])) ?? byChapter.set(String(a[3]), []).get(String(a[3]))!).push(a);
+  for (const a of anchors ?? []) (byChapter.get(String(a[3])) ?? byChapter.set(String(a[3]), []).get(String(a[3]))!).push(a);
   const pieces = new Map<string, Piece[]>();
   const texts = chapterTexts(book, t, pieces);
   starts.sort((a, b) => a.at - b.at);
   const chapters = starts.flatMap(({ chapter, at }, i): Chapter[] => {
-    const own = byChapter.get(chapter);
     const english = texts.get(chapter);
-    if (!own || !english) return [];
+    if (!english) return [];
     const to = starts[i + 1]?.at ?? n;
-    const found = resolveWords([{ textContent: english.text }], own.map(a => ({ word: a[4], text: a[5] })));
-    if (found.filter(w => w && w.distance <= 3).length < MATCHED * own.length) return [];
+    // Pairs whose words do not stand where they say were made for another text: the numbers alone, then.
+    let own = byChapter.get(chapter) ?? [];
+    const found = own.length ? resolveWords([{ textContent: english.text }], own.map(a => ({ word: a[4], text: a[5] }))) : [];
+    if (found.filter(w => w && w.distance <= 3).length < MATCHED * own.length) own = [];
     // In order in both languages, as the pairs are written; one that isn't is passed over.
     const ascending = (points: [number, number][]) => {
       const out: [number, number][] = [];
@@ -147,47 +157,61 @@ export function levelPlaces(book: Pick<BookData, 'segments' | 'turnFlow'>, t: Re
       return line === undefined || !word || word.distance > 3 ? [] : [[line + a[2], word.start] as [number, number]];
     }));
     const ticks = ascending(english.ticks.flatMap(({ line, at }) => lines.has(line) ? [[lines.get(line)!, at] as [number, number]] : []));
-    return pairs.length ? [{ chapter, from: at, to, text: english.text, pairs, ticks }] : [];
+    return pairs.length || ticks.length ? [{ chapter, from: at, to, text: english.text, pairs, ticks }] : [];
   });
   return chapters.length ? { first, pieces, chapters, t } : null;
 }
 
-// The character of the chapter's English that stands level with a Greek place, read between the pairs on either
-// side of it. Null in a gap between pairs, or where the Bekker numbers rule the place out.
-function levelWith(chapter: Chapter, at: number): number | null {
+// The characters of the chapter's English that may stand level with a Greek place, the likeliest first: read
+// between the pairs on either side of it, and between the Bekker numbers. The numbers alone in a gap between
+// pairs, or where they rule the pairs' place out.
+function levelWith(chapter: Chapter, at: number): number[] {
   // The chapter's own ends are level with each other.
   const around = (points: [number, number][]) => {
     const all: [number, number][] = [[chapter.from - 1, 0], ...points, [chapter.to, chapter.text.length]];
     const k = all.findIndex(([g]) => g > at);
     return [all[k - 1], all[k]];
   };
-  const [before, after] = around(chapter.pairs);
-  if (after[0] - before[0] > MAX_GAP) return null;
-  const place = before[1] + (after[1] - before[1]) * (at - before[0]) / (after[0] - before[0]);
-  const [above, below] = around(chapter.ticks);
-  return place < above[1] - SLACK || place > below[1] + SLACK ? null : place;
+  const between = ([before, after]: [number, number][]) =>
+    before[1] + (after[1] - before[1]) * (at - before[0]) / (after[0] - before[0]);
+  const numbers = around(chapter.ticks);
+  const byNumbers = chapter.ticks.length ? [between(numbers)] : [];
+  const pairs = around(chapter.pairs);
+  if (!chapter.pairs.length || pairs[1][0] - pairs[0][0] > MAX_GAP) return byNumbers;
+  const place = between(pairs);
+  return place < numbers[0][1] - SLACK || place > numbers[1][1] + SLACK ? byNumbers : [place, ...byNumbers];
 }
 
 /** The English to print beside a Greek hit whose words run from `first` to `last` (word places in the segment, as
  * the index counts them): a passage about them, sized to the `greekWords` shown, that runs on into the next column
- * where the chapter does. Null where the pairs cannot say: a chapter without them, a gap in them, a place the
- * Bekker numbers rule out, or a column whose English is printed out of the order of its lines. */
+ * where the chapter does, and stretched, to 80 words at most, where the pairs and the numbers put a word in
+ * different places. Null where neither can say: a chapter without them, or a column whose English is printed out
+ * of the order of its lines. */
 export function levelEnglish(places: LevelPlaces, seg: Segment, first: number, last: number, greekWords: number): string | null {
   const base = places.first.get(seg.id);
   if (base === undefined || (places.t.slot === 'english' && printedOrder(seg))) return null;
   const chapter = places.chapters.find(c => base + first >= c.from && base + first < c.to);
   if (!chapter) return null;
-  const from = levelWith(chapter, base + first);
-  const to = last === first ? from : levelWith(chapter, Math.min(base + last, chapter.to - 1));
-  if (from === null || to === null) return null;
-  // Hits that share a passage: their English from the first to the last, and some words about it.
-  const span = to > from ? chapter.text.slice(from, to).split(/\s+/).length + ABOUT : 0;
-  return cutEnglish(chapter.text, (from + to) / 2, greekWords, span);
+  const ends = [levelWith(chapter, base + first), levelWith(chapter, Math.min(base + last, chapter.to - 1))];
+  if (ends.some(e => !e.length)) return null;
+  return cutWords(chapter.text, (words, wordAt) => {
+    const [a, b] = ends.map(e => wordAt(e[0])).sort((x, y) => x - y);
+    const count = Math.min(words, englishCount(greekWords));
+    const middle = Math.max(0, Math.min(Math.floor((a + b) / 2) - Math.floor(count / 2), words - count));
+    const others = ends.flat().map(wordAt);
+    const about = Math.min(ABOUT, Math.round(count * .6));
+    const from = Math.max(0, Math.min(middle, Math.min(...others) - about));
+    const to = Math.min(words, Math.max(middle + count, Math.max(...others) + about + 1));
+    if (to - from <= MOST_ENGLISH) return [from, to];
+    // Too far apart to show both: as much toward the other as there is room for.
+    const start = Math.max(from, Math.min(Math.floor((a + b) / 2) - MOST_ENGLISH / 2, to - MOST_ENGLISH));
+    return [start, start + MOST_ENGLISH];
+  });
 }
 
 /** The line of a segment's Greek level with an English word: `wordPos` counts the words of the translation's texts
  * there, as the index does. Where the Greek stands in the column before or after, the line of this one nearest it.
- * Null where the pairs cannot say, as levelEnglish. */
+ * Null where neither the pairs nor the numbers can say, as levelEnglish. */
 export function levelLine(places: LevelPlaces, seg: Segment, wordPos: number): { n: number; sub?: string } | null {
   const base = places.first.get(seg.id);
   if (base === undefined || !seg.greek.length || (places.t.slot === 'english' && printedOrder(seg))) return null;
@@ -207,16 +231,22 @@ export function levelLine(places: LevelPlaces, seg: Segment, wordPos: number): {
   return null;
 }
 
-// levelWith the other way: the Greek place level with a character of the chapter's English.
+// levelWith the other way: the Greek place level with a character of the chapter's English. Between the Bekker
+// numbers in a gap between pairs, or where they rule the pairs' place out.
 function greekLevelWith(chapter: Chapter, at: number): number | null {
   const around = (points: [number, number][]) => {
     const all: [number, number][] = [[chapter.from, 0], ...points, [chapter.to, chapter.text.length + 1]];
     const k = all.findIndex(([, e]) => e > at);
     return [all[k - 1], all[k]];
   };
-  const [before, after] = around(chapter.pairs);
-  if (!before || !after || after[0] - before[0] > MAX_GAP) return null;
-  const place = before[0] + (after[0] - before[0]) * (at - before[1]) / (after[1] - before[1]);
-  const [above, below] = around(chapter.ticks);
-  return place < above[0] - GREEK_SLACK || place > below[0] + GREEK_SLACK ? null : Math.min(Math.floor(place), chapter.to - 1);
+  const between = ([before, after]: [number, number][]) =>
+    before[0] + (after[0] - before[0]) * (at - before[1]) / (after[1] - before[1]);
+  const inside = (place: number) => Math.min(Math.floor(place), chapter.to - 1);
+  const numbers = around(chapter.ticks);
+  if (!numbers[0] || !numbers[1]) return null;
+  const byNumbers = chapter.ticks.length ? inside(between(numbers)) : null;
+  const pairs = around(chapter.pairs);
+  if (!chapter.pairs.length || pairs[1][0] - pairs[0][0] > MAX_GAP) return byNumbers;
+  const place = between(pairs);
+  return place < numbers[0][0] - GREEK_SLACK || place > numbers[1][0] + GREEK_SLACK ? byNumbers : inside(place);
 }

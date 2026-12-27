@@ -11,14 +11,13 @@ State on 17 Nov, evening: **everything John ruled is built, merged, and live** (
 `a2c5545d6a`; DEPLOY-STATUS.md). Nothing is in flight on this track. The next track is the port,
 `HANDOFF-SEARCH-PORT.md`.
 
-**Built 26 Dec, not merged** (branch `claude/search-english-by-word-matches`, cut from the release branch at
-`ee27f274`): the English beside a Greek hit is placed by the level-column pairs, not the Bekker numbers alone
-(`shared/lib/level-window.ts`). Right English shown 94.0% → 98.5%; figures, method and tools in
-`docs/search-counting/english-beside/`. It falls back to the numbers for a missing file, a gap, a place the numbers rule
-out, or a column printed out of order. No English word is marked, by John's ruling on word hover. Page 1 of ἀρετή +
-virtue reads 1.02 MB more unzipped (0.26 MB gzip), which would pass R-S8's 10 MB, so the pairs have a bound of their own
-there (1.1 MB). The Greek beside an English hit goes by the pairs too (`levelLine`; right Greek 94.9% → 98.5%), so an
-English search reads them as well: 1.16 MB more unzipped on page 1 of "virtue".
+**Built 26-27 Dec, not merged** (branch `claude/search-english-by-word-matches`, up to date with main at `7de1a855`): the passage beside
+a hit is found by the hit's word, counting words between the Bekker numbers, in both directions (`shared/lib/level-window.ts`). Right
+English 94.1% → 99.5%, right Greek 94.8% → 99.0%, over every hit; no translation worse. Nothing more is downloaded, but the Isagoge's
+level-column file. The first version loaded those files for every work; it was dropped for speed. Figures, what got worse and the
+tools: `docs/search-counting/english-beside/`. No word of the passage is marked, by John's ruling on word hover. John's yes to a pull
+request (27 Dec) is for when the outside review is done: `docs/reviews/2026-12-27-search-passages-prompt.md`. Not done: 1,820 English
+hits whose Greek stands over the edge of the next column.
 
 **What is live:**
 

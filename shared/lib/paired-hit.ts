@@ -511,6 +511,19 @@ export function pairGreekWindow(seg: Segment, unit: PairUnit, line: number, cont
   return { ...unit, greek: seg.greek.slice(from, to).map(l => ({ n: l.n, sub: l.sub, from: 0, to: l.text.length, text: l.text })) };
 }
 
+/** The Greek about a line that two ways of placing it put on `a` and on `b`: the lines about both where they are
+ * one or two apart, so a line either side of each, and about `a` alone where they are further off or the reader
+ * asked for one line. */
+export function pairGreekBoth(seg: Segment, unit: PairUnit, a: { n: number; sub?: string }, b: { n: number; sub?: string }, context: '1' | '3' | 's'): PairUnit {
+  const [one, two] = [a, b].map(l => pairGreekWindow(seg, unit, l.n, context, undefined, l.sub));
+  if (context !== '3') return one;
+  const at = (l: { n: number; sub?: string }) => seg.greek.findIndex(x => x.n === l.n && x.sub === l.sub);
+  const [first, second] = [one, two].map(u => u.greek.map(at));
+  if (Math.abs(first[0] - second[0]) > 2) return one;
+  const greek = seg.greek.slice(Math.min(first[0], second[0]), Math.max(first.at(-1)!, second.at(-1)!) + 1);
+  return { ...unit, greek: greek.map(l => ({ n: l.n, sub: l.sub, from: 0, to: l.text.length, text: l.text })) };
+}
+
 /** English window within the aligned span. A hit supplies its character
  * offset; otherwise ticks place the Greek line in this translator's text
  * (`seg` and `line` as printedAt gives them). */
@@ -542,15 +555,27 @@ export function pairEnglishWindow(seg: Segment, t: Ref, unit: PairUnit, line: nu
   return cutEnglish(text, center ?? 0, greekWords);
 }
 
-/** A passage of `text` around the character `centre`, sized to the Greek beside it: 30 to 80 words, and `least`
- * where the hits it stands beside need more. */
-export function cutEnglish(text: string, centre: number, greekWords: number, least = 0): string {
+/** A passage of `text` around the character `centre`, sized to the Greek beside it: 30 to 80 words. */
+export function cutEnglish(text: string, centre: number, greekWords: number): string {
+  return cutWords(text, (words, wordAt) => {
+    const count = englishCount(greekWords);
+    const from = Math.max(0, Math.min(wordAt(centre) - Math.floor(count / 2), words - count));
+    return [from, from + count];
+  });
+}
+export const MOST_ENGLISH = 80;
+export const englishCount = (greekWords: number) => Math.min(MOST_ENGLISH, Math.max(30, Math.round(greekWords * 1.4)));
+
+/** The words of `text` that `pick` chooses, [from, to), with dots where words are left out. `pick` is given how
+ * many there are, and the word at a character. */
+export function cutWords(text: string, pick: (words: number, wordAt: (offset: number) => number) => [number, number]): string {
   const words = [...text.matchAll(/\S+/g)];
   if (!words.length) return '';
-  const count = Math.min(80, Math.max(30, least, Math.round(greekWords * 1.4)));
-  const found = words.findIndex(w => w.index! + w[0].length > centre);
-  const at = found < 0 ? words.length - 1 : found;
-  const from = Math.max(0, Math.min(at - Math.floor(count / 2), words.length - count));
-  const to = Math.min(words.length, from + count);
+  const [first, end] = pick(words.length, offset => {
+    const found = words.findIndex(w => w.index! + w[0].length > offset);
+    return found < 0 ? words.length - 1 : found;
+  });
+  const from = Math.max(0, first);
+  const to = Math.min(words.length, end);
   return (from ? '… ' : '') + text.slice(words[from].index, words[to - 1].index! + words[to - 1][0].length) + (to < words.length ? ' …' : '');
 }

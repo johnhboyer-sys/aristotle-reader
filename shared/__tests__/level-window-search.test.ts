@@ -49,25 +49,26 @@ afterEach(() => { vi.clearAllMocks(); window.history.replaceState(null, '', '/')
 
 async function draw(url: string, data: LevelData | null | Error, result: Partial<SearchResult> = { grkMatch: true, grkPositions: [HIT] }) {
   const { search } = await import('../lib/search');
+  const work = new URL(url, 'http://x').searchParams.get('w')!;
   const { fetchLevel } = await import('../lib/data');
   if (data instanceof Error) vi.mocked(fetchLevel).mockRejectedValue(data);
   else vi.mocked(fetchLevel).mockResolvedValue(data);
   vi.mocked(search).mockResolvedValueOnce({
-    results: [{ work: 'EN', meta: { id: '1:70a', book: 1, column: '70a' }, grkMatch: false, engMatch: false, grkPositions: [], ...result }], failedWorks: [],
+    results: [{ work, meta: { id: '1:70a', book: 1, column: '70a' }, grkMatch: false, engMatch: false, grkPositions: [], ...result }], failedWorks: [],
   });
   window.history.replaceState(null, '', url);
   const { container } = render(Search);
   await vi.waitFor(() => expect(container.querySelector('li.instance')).not.toBeNull());
   return { row: container.querySelector('li.instance')!, fetchLevel: vi.mocked(fetchLevel) };
 }
-const G = `/search?g=${encodeURIComponent('δ')}&w=EN`;
+const G = `/search?g=${encodeURIComponent('δ')}&w=Isa`;
 const shown = (row: Element) => row.querySelector('.inst-pair-text')?.textContent ?? '';
 const own = english[100 + HIT];
 
 describe('Search.svelte: the English beside a Greek hit', () => {
   it('stands about the hit’s own word where the book has pairs, and marks no English', async () => {
     const { row, fetchLevel } = await draw(G, level('english', 'secondary'));
-    expect(fetchLevel).toHaveBeenCalledExactlyOnceWith('EN', 1);
+    expect(fetchLevel).toHaveBeenCalledExactlyOnceWith('Isa', 1);
     expect(shown(row).split(' ')).toContain(own);
     expect(row.querySelector('.inst-pair mark')).toBeNull();
     expect(row.querySelector('.inst-pair [data-a], .inst-pair .wl-w')).toBeNull();
@@ -85,6 +86,19 @@ describe('Search.svelte: the English beside a Greek hit', () => {
     expect(new Set(texts).size).toBe(1);
   });
 
+  it('asks for no pairs where the numbers are no guess, and counts words between them', async () => {
+    // The numbers at 1 and 10 put δ, the third word of line 10, at the third English word after the number.
+    const seg = fixture.segments[0];
+    const ticks = [{ n: 1, offset: 0, real: true }, { n: 10, offset: english.slice(0, 100 + 54).join(' ').length + 1, real: true }];
+    const before = [seg.english!.bekker, seg.ross![0].bekker];
+    seg.english!.bekker = seg.ross![0].bekker = ticks;
+    try {
+      const { row, fetchLevel } = await draw(G.replace('w=Isa', 'w=EN'), level('english'));
+      expect(fetchLevel).not.toHaveBeenCalled();
+      expect(shown(row).split(' ')).toContain(own);
+    } finally { [seg.english!.bekker, seg.ross![0].bekker] = before; }
+  });
+
   it('asks for no pairs for whole sections', async () => {
     const { fetchLevel } = await draw(`${G}&ctx=s`, level('english'));
     expect(fetchLevel).not.toHaveBeenCalled();
@@ -94,13 +108,13 @@ describe('Search.svelte: the English beside a Greek hit', () => {
 
 describe('Search.svelte: the Greek beside an English hit', () => {
   // The English of δ, on line 10; its first letters stand for its place.
-  const E = `/search?e=${own}&w=EN`;
-  const hit: Partial<SearchResult> = { engMatch: true, engHits: [{ translation: 'rackham', positions: [100 + HIT] }] };
+  const E = `/search?e=${own}&w=Isa`;
+  const hit: Partial<SearchResult> = { engMatch: true, engHits: [{ translation: 'owen', positions: [100 + HIT] }] };
   const greek = (row: Element) => row.querySelector('.inst-pair[lang="grc"]');
 
   it('stands about the line level with the word, and marks no Greek', async () => {
     const { row, fetchLevel } = await draw(E, level('english'), hit);
-    expect(fetchLevel).toHaveBeenCalledExactlyOnceWith('EN', 1);
+    expect(fetchLevel).toHaveBeenCalledExactlyOnceWith('Isa', 1);
     expect(greek(row)?.textContent).toContain('δ');
     expect(greek(row)?.querySelector('mark')).toBeNull();
     // Cited as before: the pairs move the passage, not the reference.
