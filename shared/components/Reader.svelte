@@ -1589,9 +1589,15 @@
     } else window.scrollTo({ top: s, behavior: 'instant' });
   }
 
+  // A line that ends one chapter and begins the next is drawn in two halves
+  // (linesFor); a citation of it opens at the chapter that begins there. A
+  // search link goes to the line its hit is on, not to the chapter.
+  const citedLine = (id: string) =>
+    (chapterSection || hlGrkFolds.length || hlEngUnits.length || hitCol ? null : document.getElementById(`${id}-c`)) ?? document.getElementById(id);
+
   function scrollToCitation(column: string, line: number, sub?: string) {
     suppressArmUntil = Date.now() + 800;
-    const lineEl = document.getElementById(lineAnchor(column, line, sub));
+    const lineEl = citedLine(lineAnchor(column, line, sub));
     if (chapterSection) {
       // English only: the Greek line is hidden, so open at the English section tick.
       const target = view === 'english'
@@ -1603,7 +1609,8 @@
       return;
     }
     // English view, rows joined: the English tick for that line, if it has one.
-    const tickAt = (n: number) => document.querySelector<HTMLElement>(`.bk-num[data-cite="${column}${n}"]`);
+    // A line in two halves can have it in both chapters: the last is the one that begins.
+    const tickAt = (n: number) => [...document.querySelectorAll<HTMLElement>(`.bk-num[data-cite="${column}${n}"]`)].at(lineEl?.id.endsWith('-c') ? -1 : 0) ?? null;
     // A line the primary prints elsewhere is not down its column: go to its run's own number (1456a7 to 1456a10).
     const run = sub || (trans === 'compare' ? compareLeft : trans) !== engSlot?.id ? null : runTick(segments, column, line);
     const tickEl = sub ? null : tickAt(line) ?? (run === null ? null : tickAt(run));
@@ -2220,7 +2227,8 @@
           levelObserver.observe(readerBody);
         }
         if (targetId) {
-          let el = document.getElementById(targetId);
+          let el = citedLine(targetId);
+          if (el) targetId = el.id;
           // Snap to the nearest existing line in the column if the exact
           // citation line isn't a Greek line break (e.g. mid-line citations).
           if (!el && locCol && !Number.isNaN(locLine)) {
@@ -2248,11 +2256,12 @@
           if (ref) {
             scrollToCitation(ref.column, ref.line, ref.sub);
             // The rows level when their anchors arrive, which moves a line in a sliding column: land on it again then.
-            const cited = chapterSection ? null : document.getElementById(lineAnchor(ref.column, ref.line, ref.sub));
+            const id = lineAnchor(ref.column, ref.line, ref.sub);
+            const cited = chapterSection ? null : citedLine(id);
             if (cited) holdCitation(cited);
             lastCite = `${ref.column}${lineRef(ref.line, ref.sub)}`;
             // Tint the cited line so a shared link makes the passage obvious.
-            targetId = lineAnchor(ref.column, ref.line, ref.sub);
+            targetId = cited?.id ?? id;
           } else {
             // Column-level citations (the scroll-spy writes bare "#1107a" when
             // the Greek column is hidden) target the segment element col-<col>.
@@ -2633,7 +2642,7 @@
                        a break on the line before; held to the chit's text it cannot.
                        Drawn from data-chit by ::before so copying and the offset
                        walkers never see it. -->
-                  <div class="greek-line" id={item.line.cont ? `${lineAnchor(seg.column, item.line.n, item.line.sub)}-c` : lineAnchor(seg.column, item.line.n, item.line.sub)} class:target={!item.line.cont && targetId === lineAnchor(seg.column, item.line.n, item.line.sub)} class:cont={item.line.cont} class:b-gl={b}
+                  <div class="greek-line" id={item.line.cont ? `${lineAnchor(seg.column, item.line.n, item.line.sub)}-c` : lineAnchor(seg.column, item.line.n, item.line.sub)} class:target={targetId === `${lineAnchor(seg.column, item.line.n, item.line.sub)}${item.line.cont ? '-c' : ''}`} class:cont={item.line.cont} class:b-gl={b}
                     >{#if b && runningGreek && num}<span class="b-chit" data-chit={chitLabel(seg.column, item.line)} aria-hidden="true"></span>{/if}<span class="line-num" data-bekker-column={seg.column} data-bekker-line={lineRef(item.line.n, item.line.sub)} class:b-ln={b} class:col={b && !nonBekker && num.startsWith(seg.column)}>{num}</span
                     >{#if !item.line.cont && !item.line.sub && quoteStarts.has(`${seg.column}:${item.line.n}`)}<span class="quotation-sigla" class:has-num={showLineNum(item.line.n) !== ''}
                       >{#each quoteStarts.get(`${seg.column}:${item.line.n}`) ?? [] as q}<QuotationMarker quotation={q} />{/each}</span

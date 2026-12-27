@@ -1105,6 +1105,82 @@ describe('Reader.svelte', () => {
     expect(container.querySelector('.greek-line.target')!.id).toBe('L1094a-9');
   });
 
+  describe('a citation of a line that ends one chapter and begins the next', () => {
+    // Ethics 1139a17: "… τὸ οἰκεῖον." closes VI.1 and "Τρία δή ἐστιν …" opens VI.2.
+    const splitBook = (): BookData => {
+      const book: BookData = structuredClone(fixtureBook);
+      book.segments[0].greek = [
+        { n: 16, text: 'λόγος', tokens: [{ t: 'λόγος', o: 0, k: 'logos' }] },
+        { n: 17, text: 'οἰκεῖον. Τρία', tokens: [{ t: 'οἰκεῖον', o: 0, k: 'oikeion' }, { t: 'Τρία', o: 9, k: 'tria' }] },
+        { n: 18, text: 'φύσις', tokens: [{ t: 'φύσις', o: 0, k: 'fusis' }] },
+      ];
+      book.segments[0].chapterStarts = [
+        { chapter: '1', beforeLine: 16, wordIndex: 0, engOffset: 0, bekker: '1094a16' },
+        { chapter: '2', beforeLine: 17, wordIndex: 1, engOffset: 5, bekker: '1094a17' },
+      ];
+      return book;
+    };
+    afterEach(() => window.scrollTo(0, 0));   // landing scrolls the page, which outlives the test
+    // Which line is tinted, and which element the reader scrolled to. `rects`
+    // gives every element its own height on the page, so a landing names it.
+    const landed = async (address: string, props = {}, book = splitBook()) => {
+      window.history.replaceState(null, '', address);
+      vi.mocked(Element.prototype.scrollIntoView).mockClear();
+      const { container } = render(Reader, { props: { work: 'EN', bookNum: 1, bookData: book, ...props } });
+      const rects = vi.spyOn(Element.prototype, 'getBoundingClientRect').mockImplementation(function (this: Element) {
+        return new DOMRect(0, this.id === 'L1094a-17-c' ? 3000 : this.id === 'L1094a-17' ? 2000 : 0, 10, 10);
+      });
+      await vi.waitFor(() => expect(container.querySelector('.greek-line.target')).not.toBeNull());
+      await new Promise(done => setTimeout(done, 20));   // the reader lands on a timer, after the first tint
+      rects.mockRestore();
+      return { container, tinted: [...container.querySelectorAll('.greek-line.target')].map(el => el.id), scrolledTo: [...vi.mocked(Element.prototype.scrollIntoView).mock.contexts] as Element[] };
+    };
+
+    it('opens ?loc= at the chapter that begins there', async () => {
+      const { tinted, scrolledTo } = await landed('/EN/book/1?loc=1094a:17');
+      expect(tinted).toEqual(['L1094a-17-c']);
+      expect(scrolledTo.map(el => el.id)).toEqual(['L1094a-17-c']);
+    });
+
+    it('opens a #citation at the chapter that begins there', async () => {
+      const { tinted } = await landed('/EN/book/1#1094a17');
+      expect(tinted).toEqual(['L1094a-17-c']);
+      expect(window.scrollY).toBeGreaterThan(2400);
+    });
+
+    it('opens a #citation in the English alone at the second of its two numbers', async () => {
+      localStorage.setItem('reader-view', 'english');
+      const book = splitBook();
+      book.segments[0].english = { ...book.segments[0].english!, text: 'Alpha beta gamma delta.',
+        bekker: [{ n: 17, offset: 6, real: true }, { n: 17, offset: 11, real: true }] };
+      book.segments[0].chapterStarts![1].engOffset = 11;
+      // happy-dom has no layout: only the hidden Greek is without an offsetParent.
+      Object.defineProperty(HTMLElement.prototype, 'offsetParent', { configurable: true, get(this: HTMLElement) { return this.closest('.greek-col') ? null : document.body; } });
+      try {
+        const { container, scrolledTo } = await landed('/EN/book/1?trans=rackham#1094a17', { b: true }, book);
+        const ticks = [...container.querySelectorAll('.bk-num[data-cite="1094a17"]')];
+        expect(ticks).toHaveLength(2);
+        expect(scrolledTo.map(el => ticks.indexOf(el))).toEqual([1]);
+      } finally { delete (HTMLElement.prototype as { offsetParent?: unknown }).offsetParent; localStorage.removeItem('reader-view'); }
+    });
+
+    it('leaves a search link on the line it names', async () => {
+      for (const query of ['hlg=οἰκεῖον', 'hle=virtue', 'hlt=1094a:1']) {
+        const { tinted, scrolledTo } = await landed(`/EN/book/1?${query}&loc=1094a:17`);
+        expect(tinted, query).toEqual(['L1094a-17']);
+        expect(scrolledTo.map(el => el.id), query).toContain('L1094a-17');
+        expect(scrolledTo.map(el => el.id), query).not.toContain('L1094a-17-c');
+        cleanup();
+        expect((await landed(`/EN/book/1?${query}#1094a17`)).tinted, query).toEqual(['L1094a-17']);
+        cleanup();
+      }
+    });
+
+    it('leaves every other line alone', async () => {
+      expect((await landed('/EN/book/1?loc=1094a:18')).tinted).toEqual(['L1094a-18']);
+    });
+  });
+
   it('sanitizes an inline figure before injecting it', async () => {
     // figures.json is corpus HTML like a footnote, and it went in raw.
     const { fetchFigures } = await import('../lib/data');
