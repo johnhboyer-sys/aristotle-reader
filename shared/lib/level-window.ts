@@ -14,8 +14,8 @@ import { plainEnglish } from './english-hit';
 import { overlayPieces } from './english-place';
 import { MATCHED, resolveWords } from './level-columns';
 import { lineIndex, printedOrder } from './moved-lines';
-import { cutWords, englishCount, MOST_ENGLISH } from './paired-hit';
-import { englishWords } from './search';
+import { cutWords, englishCount, MOST_ENGLISH, wordSpans } from './paired-hit';
+import { englishWords, type EnglishWord } from './search';
 import type { TranslationRef } from './works';
 
 type Ref = Pick<TranslationRef, 'id' | 'slot'>;
@@ -42,6 +42,8 @@ interface Chapter {
   /** Its Greek, as places in the book's words: [from, to). */
   from: number; to: number;
   text: string;
+  /** Where its words stand, once a passage has been cut from it. */
+  words?: [number, number][];
   /** Greek word place, English character offset; both ascending. */
   pairs: [number, number][];
   /** The same for its Bekker numbers: the first word of the line, and where the number stands. */
@@ -49,7 +51,7 @@ interface Chapter {
 }
 /** A text of the translation in a segment, and the chapters' parts of it: the character `from` of the text stands at
  * `base` in its chapter's. */
-interface Piece { text: string; cuts: { chapter: string; from: number; base: number }[] }
+interface Piece { text: string; words?: EnglishWord[]; cuts: { chapter: string; from: number; base: number }[] }
 export interface LevelPlaces {
   /** Segment id → the place of its first Greek word. */
   first: Map<string, number>;
@@ -66,6 +68,9 @@ export const levelPairs = (data: LevelData | null | undefined, t: Ref): LevelAnc
 type Text = { text: string; ticks: { line: string; at: number }[] };
 
 // A translation's text by chapter, its pieces joined across the columns, as the pairs' word numbers count it.
+// The length of a stretch as the reader sees it. Most hold no footnote or section mark, and are as long as they are.
+const shownLength = (text: string, from: number, to: number) =>
+  text.slice(from, to).includes('[') ? plainEnglish(text.slice(from, to)).length : to - from;
 function chapterTexts(book: Pick<BookData, 'segments'>, t: Ref, pieces: Map<string, Piece[]>): Map<string, Text> {
   const out = new Map<string, Text>();
   let chapter = 'null';
@@ -85,7 +90,7 @@ function chapterTexts(book: Pick<BookData, 'segments'>, t: Ref, pieces: Map<stri
       for (const tick of ticks) {
         // Only a number the translator's text really has, and this column's own.
         if (tick.real && !tick.column && tick.offset >= from && tick.offset < to) {
-          into.ticks.push({ line: `${seg.column} ${tick.n}`, at: base + plainEnglish(whole.slice(from, tick.offset)).length });
+          into.ticks.push({ line: `${seg.column} ${tick.n}`, at: base + shownLength(whole, from, tick.offset) });
         }
       }
       into.text += text;
@@ -206,7 +211,7 @@ export function levelEnglish(places: LevelPlaces, seg: Segment, first: number, l
     // Too far apart to show both: as much toward the other as there is room for.
     const start = Math.max(from, Math.min(Math.floor((a + b) / 2) - MOST_ENGLISH / 2, to - MOST_ENGLISH));
     return [start, start + MOST_ENGLISH];
-  });
+  }, chapter.words ??= wordSpans(chapter.text));
 }
 
 /** The line of a segment's Greek level with an English word: `wordPos` counts the words of the translation's texts
@@ -217,13 +222,13 @@ export function levelLine(places: LevelPlaces, seg: Segment, wordPos: number): {
   if (base === undefined || !seg.greek.length || (places.t.slot === 'english' && printedOrder(seg))) return null;
   let left = wordPos;
   for (const piece of places.pieces.get(seg.id) ?? []) {
-    const words = englishWords(piece.text);
+    const words = piece.words ??= englishWords(piece.text);
     if (left >= words.length) { left -= words.length; continue; }
     const { start } = words[left];
     const cut = piece.cuts.filter(c => c.from <= start).at(-1);
     const chapter = cut && places.chapters.find(c => c.chapter === cut.chapter);
     if (!chapter) return null;
-    const at = greekLevelWith(chapter, cut.base + plainEnglish(piece.text.slice(cut.from, start)).length);
+    const at = greekLevelWith(chapter, cut.base + shownLength(piece.text, cut.from, start));
     if (at === null) return null;
     let n = base;
     return seg.greek.find(line => (n += line.tokens.length) > at) ?? seg.greek.at(-1)!;

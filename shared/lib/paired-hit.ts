@@ -566,16 +566,19 @@ export function cutEnglish(text: string, centre: number, greekWords: number): st
 export const MOST_ENGLISH = 80;
 export const englishCount = (greekWords: number) => Math.min(MOST_ENGLISH, Math.max(30, Math.round(greekWords * 1.4)));
 
+/** Where the words of a text stand, for a text cut more than once. */
+export const wordSpans = (text: string): [number, number][] =>
+  Array.from(text.matchAll(/\S+/g), w => [w.index, w.index + w[0].length]);
+
 /** The words of `text` that `pick` chooses, [from, to), with dots where words are left out. `pick` is given how
  * many there are, and the word at a character. */
-export function cutWords(text: string, pick: (words: number, wordAt: (offset: number) => number) => [number, number]): string {
-  const words = [...text.matchAll(/\S+/g)];
+export function cutWords(text: string, pick: (words: number, wordAt: (offset: number) => number) => [number, number], words = wordSpans(text)): string {
   if (!words.length) return '';
   const [first, end] = pick(words.length, offset => {
-    const found = words.findIndex(w => w.index! + w[0].length > offset);
+    const found = words.findIndex(w => w[1] > offset);
     return found < 0 ? words.length - 1 : found;
   });
   const from = Math.max(0, first);
   const to = Math.min(words.length, end);
-  return (from ? '… ' : '') + text.slice(words[from].index, words[to - 1].index! + words[to - 1][0].length) + (to < words.length ? ' …' : '');
+  return (from ? '… ' : '') + text.slice(words[from][0], words[to - 1][1]) + (to < words.length ? ' …' : '');
 }
