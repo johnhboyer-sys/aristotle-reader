@@ -21,6 +21,9 @@ for (const w of (WORKS as any[]).filter(w=>!ONLY||ONLY.includes(w.id))) for (con
   const ix=pairUnits(book,ts);
   const toks:any[]=[];
   book.segments.forEach((seg:any)=>{ let p=0; for(const l of seg.greek) l.tokens.forEach((t:any,i:number)=>{ toks.push({seg,l,i,p:p++,t:t.t}); }); });
+  // The matches name a word by its line's number, so the two lines of a number that stands twice share one answer: they
+  // are counted apart, and judged by the tests of the real books (shared/__tests__/repeated-lines-search.test.ts).
+  const twice=new Set<string>(book.segments.flatMap((s:any)=>s.greek.filter((l:any)=>l.again).map((l:any)=>`${s.column}|${l.n}${l.sub??''}`)));
   const ordOf=new Map(toks.map((t,i)=>[t,i]));
   for (const t of ts) {
     const key=t.slot==='overlay'?`overlay:${t.id}`:t.slot; const y=yard[key]; if(!y) continue;
@@ -34,7 +37,7 @@ for (const w of (WORKS as any[]).filter(w=>!ONLY||ONLY.includes(w.id))) for (con
       for(let r=0;r<flat.length;r++){ for(const s of r?[near-r,near+r]:[near]) if(s>=0&&s+ws.length<=flat.length&&flat[s]===ws[0]){ let k=1; while(k<ws.length&&flat[s+k]===ws[k])k++; if(k===ws.length){best=s;break;} } if(best>=0||r>4000)break; }
       return best<0?null:[best,best+ws.length]; };
     for(let q=0;q<want;q++){
-      const k=ALL?pool[q]:pool[Math.floor(rnd()*pool.length)]; const y1=y[`${k.seg.column}|${k.l.n}${k.l.sub??''}|${k.i}`];
+      const k=ALL?pool[q]:pool[Math.floor(rnd()*pool.length)]; if(twice.has(`${k.seg.column}|${k.l.n}${k.l.sub??''}`)){ rows.push({w:w.id,b:n,t:t.id,none:'repeated'}); continue; } const y1=y[`${k.seg.column}|${k.l.n}${k.l.sub??''}|${k.i}`];
       if(!y1) { rows.push({w:w.id,b:n,t:t.id,none:'notcovered'}); continue; }
       const target=y1[0].length?y1[0]:y1[1]; if(!target.length){ rows.push({w:w.id,b:n,t:t.id,none:'noenglish'}); continue; }
       const unit=unitAtGreek(ix,k.seg,k.p); const out:any={w:w.id,b:n,t:t.id,src:la?.src??'none',col:k.seg.column,line:k.l.n,sub:k.l.sub??'',i:k.i,g:k.t,lit:y1[0].length?1:0,target};

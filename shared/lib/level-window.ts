@@ -9,7 +9,7 @@
 //
 // All this only says where a passage is cut. Nothing here marks a word. Every answer can be null, and the caller
 // then goes by the line.
-import type { BookData, LevelAnchor, LevelData, Segment } from './data';
+import type { BookData, ChapterStart, LevelAnchor, LevelData, Segment } from './data';
 import { plainEnglish } from './english-hit';
 import { overlayPieces } from './english-place';
 import type { LineName } from './greek-lines';
@@ -63,20 +63,44 @@ export interface LevelPlaces {
 }
 
 /** The pairs a book's level file holds for one translation. */
-export const levelPairs = (data: LevelData | null | undefined, t: Ref): LevelAnchor[] | undefined =>
-  data?.t[t.slot === 'overlay' ? `overlay:${t.id}` : t.slot]?.a;
+export function levelPairs(data: LevelData | null | undefined, t: Ref): LevelAnchor[] | undefined {
+  const pairs: unknown = data?.t?.[t.slot === 'overlay' ? `overlay:${t.id}` : t.slot]?.a;
+  if (!Array.isArray(pairs)) return undefined;
+  return pairs.every(isPair) ? pairs : pairs.filter(isPair);
+}
+// A file is read as it comes: an entry of another shape is no pair, and the numbers place what it would have.
+const isPlace = (x: unknown) => Number.isInteger(x) && (x as number) >= 0;
+const isName = (x: unknown) => typeof x === 'string' || typeof x === 'number';
+const isPair = (a: unknown): a is LevelAnchor => Array.isArray(a) && typeof a[0] === 'string' && isName(a[1])
+  && isPlace(a[2]) && isName(a[3]) && isPlace(a[4]) && typeof a[5] === 'string';
+
+// A column's chapter starts in the order of its English; one without a place there, after the last that opens on a line
+// before it.
+function startsInEnglish(seg: Segment): ChapterStart[] {
+  const starts = seg.chapterStarts ?? [];
+  const out = starts.filter(c => c.engOffset != null).sort((a, b) => a.engOffset - b.engOffset);
+  const greek = (c: ChapterStart) => lineIndex(seg.greek, c.beforeLine) * 1000 + (c.wordIndex ?? 0);
+  for (const c of starts.filter(x => x.engOffset == null).sort((a, b) => greek(a) - greek(b))) {
+    let i = out.length;
+    while (i && greek(out[i - 1]) > greek(c)) i--;
+    out.splice(i, 0, c);
+  }
+  return out;
+}
 
 // `opens`: a sentence of the English begins at the number.
 type Text = { text: string; ticks: { line: string; at: number; opens: boolean }[] };
 const sentenceEnds = (before: string, stop: RegExp) => stop.test(before.trimEnd());
 const ENGLISH_STOP = /[.?!][’”'")\]]*$/, GREEK_STOP = /[.;\u037e][>\])]*$/;
 
-// A translation's text by chapter, its pieces joined across the columns, as the pairs' word numbers count it.
 // The length of a stretch as the reader sees it. Most hold no footnote or section mark, and are as long as they are.
 const shownLength = (text: string, from: number, to: number) =>
   text.slice(from, to).includes('[') ? plainEnglish(text.slice(from, to)).length : to - from;
+// A translation's text by chapter, its pieces joined across the columns, as the pairs' word numbers count it. A
+// chapter whose start the English does not place is left out, and the one before it, whose end that would be.
 function chapterTexts(book: Pick<BookData, 'segments'>, t: Ref, pieces: Map<string, Piece[]>): Map<string, Text> {
   const out = new Map<string, Text>();
+  const unsure = new Set<string>();
   let chapter = 'null';
   for (const seg of book.segments) {
     const own: Piece[] = [];
@@ -104,18 +128,18 @@ function chapterTexts(book: Pick<BookData, 'segments'>, t: Ref, pieces: Map<stri
       for (const piece of overlayPieces(seg, t)) { chapter = String(piece.chapter); own.push({ text: piece.text, cuts: [] }); add(piece.text, piece.bekker); }
       continue;
     }
-    if (!seg.english) continue;
-    const { text, bekker } = seg.english;
+    const { text, bekker } = seg.english ?? { text: '' };
     own.push({ text, cuts: [] });
     let at = 0;
-    const cuts = (seg.chapterStarts ?? []).filter(c => c.engOffset != null).sort((a, b) => a.engOffset - b.engOffset);
-    for (const cut of cuts) {
-      add(text, bekker, at, cut.engOffset);
-      at = cut.engOffset;
+    for (const cut of startsInEnglish(seg)) {
+      // In a column with no English the chapter opens all the same, and the next column's English is its own.
+      if (seg.english && cut.engOffset == null) { unsure.add(chapter); unsure.add(String(cut.chapter)); }
+      else if (seg.english) { add(text, bekker, at, cut.engOffset); at = cut.engOffset; }
       chapter = String(cut.chapter);
     }
     add(text, bekker, at);
   }
+  for (const c of unsure) out.delete(c);
   return out;
 }
 

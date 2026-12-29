@@ -86,6 +86,13 @@ describe('Search.svelte: the English beside a Greek hit', () => {
     expect(new Set(texts).size).toBe(1);
   });
 
+  it.each([['an object', {}], ['a null entry', [null]]])('goes by the numbers where the file’s list is %s', async (_name, a) => {
+    const plain = shown((await draw(G, null)).row);
+    document.body.replaceChildren();
+    const { row } = await draw(G, { v: 1, t: { english: { src: 'opus', a }, secondary: { src: 'opus', a } } } as unknown as LevelData);
+    expect(shown(row)).toBe(plain);
+  });
+
   it('asks for no pairs where the numbers are no guess, and counts words between them', async () => {
     // The numbers at 1 and 10 put δ, the third word of line 10, at the third English word after the number.
     const seg = fixture.segments[0];

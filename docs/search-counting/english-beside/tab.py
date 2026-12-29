@@ -8,7 +8,8 @@ def line(name,x,c='3'):
     med=lambda Z:sorted(z.get('d',999) for z in Z)[len(Z)//2]; p90=lambda Z:sorted(z.get('d',999) for z in Z)[int(len(Z)*.9)]
     fixed=sum(a['in']!=1 and b['in']==1 for a,b in zip(A,B)); broke=sum(a['in']==1 and b['in']!=1 for a,b in zip(A,B))
     print(f"{name:28} n={len(x):6} A in {f(A)[0]/len(x):6.1%} (unloc {f(A)[1]}) med {med(A):4} p90 {p90(A):5} | B in {f(B)[0]/len(x):6.1%} (unloc {f(B)[1]}) med {med(B):4} p90 {p90(B):5} | B used {cov/len(x):.0%} fixed {fixed} broke {broke}")
-for c in '31':
+# An `all` run measures three lines alone.
+for c in (c for c in '31' if any('A'+c in x for x in r)):
     print('context',c); line('all',r,c)
     for k in sorted({x['src'] for x in r}): line('src '+k,[x for x in r if x['src']==k],c)
     for g in range(5): line(f'lines after tick {g}',[x for x in r if x['tickgap']==g],c)

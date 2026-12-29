@@ -126,11 +126,10 @@
     // first row's. A Greek instance carries rows when the English query matched
     // in the same aligned unit: one instance, each side with its marks.
     rows?: TransRow[];
-    // The other language's side of the hit, from the same aligned unit
-    // (lib/paired-hit): the English of a Greek hit in each translation, or the
-    // Greek of an English one. Neither is marked: no word of it matched.
+    // The other language's side of a Greek hit, from the same aligned unit
+    // (lib/paired-hit): the English in each translation. Not marked: no word
+    // of it matched. An English hit's Greek is with its row, each its own.
     pairEnglish?: PairEnglish[];
-    pairGreek?: string;   // HTML: its words are buttons, as a hit's are
     // The unit the hit stands in, and where in its section, for merging and
     // for order within a line.
     unit?: PairUnit;
@@ -187,6 +186,10 @@
     html: string;
     jumpUrl: string;
     hits: number;          // the words it matched here, each a hit
+    // The Greek beside it (HTML: its words are buttons, as a hit's are): the
+    // lines this translator's words stand level with, another's not always
+    // the same. Drawn when the row is first shown.
+    pairGreek?: () => string;
   }
   // All instances within one chapter (the `chapter` of the sister repo's
   // shape): the heading its rows are drawn under, and the CSV's page column.
@@ -779,6 +782,8 @@
     if (!rows?.length) return undefined;
     return rows.find(row => row.translation === chosen.get(inst)) ?? orderedRows(rows, order)[0];
   }
+  // Worked out at most once.
+  const once = (make: () => string) => { let made: string | undefined; return () => (made ??= make()); };
   function showTrans(inst: Instance, id: string) {
     shownTrans.set(inst, id);
     shownTrans = shownTrans;
@@ -2912,10 +2917,14 @@
 
     // Each translation's Bekker numbers and pairs, tied to the book's text once (lib/level-window).
     const placesIx = new Map<string, LevelPlaces | null>();       // work:book:id
+    // A fault in placing a passage costs its place, not the results: the line's own way stands in.
+    const orNull = <T,>(find: () => T): T | null => {
+      try { return find(); } catch (err) { console.error('Search: a passage was not placed by its word', err); return null; }
+    };
     const placesOf = (pair: string, t: Pick<TranslationRef, 'id' | 'slot'>) => {
       const key = `${pair}:${t.id}`;
       let places = placesIx.get(key);
-      if (places === undefined) { places = levelPlaces(books.get(pair)!, t, levelPairs(levels.get(pair), t)); placesIx.set(key, places); }
+      if (places === undefined) { places = orNull(() => levelPlaces(books.get(pair)!, t, levelPairs(levels.get(pair), t))); placesIx.set(key, places); }
       return places;
     };
 
@@ -2963,7 +2972,9 @@
     // What a link adds to a line's number: its letter, and the mark of a second standing (lineRef).
     const lineMark = (l?: { sub?: string; again?: number }) => l ? lineRef(0, l.sub, (l.again ?? 1) > 1 ? l.again : undefined).slice(1) : '';
     // A link to a unit's first line. The letter is left off, as ever: the column's nearest line is that one.
-    const secondStanding = (unit: PairUnit) => lineMark({ again: unit.greek[0]?.again });
+    // `at`: the line the passage stands on. Where that is the second of the number the link names, the link goes there.
+    const secondStanding = (unit: PairUnit, at?: { n: number; sub?: string; again?: number } | null) =>
+      lineMark({ again: at && !at.sub && at.n === firstLine(unit) ? at.again : unit.greek[0]?.again });
     // What each Greek hit shows, as token places in its section (a match run
     // on past the section counts on, as hitTokens does), and how to draw
     // another stretch of the same words with other marks: the overlap merge
@@ -3124,7 +3135,7 @@
             // The Greek about the line level with the first of the words, counted by words between
             // the numbers, and about the line counted by lines where that is by it.
             const pairsAt = home === seg && words.length ? placesOf(pair, t) : null;
-            const level = pairsAt && levelLine(pairsAt, seg, words[0]);
+            const level = pairsAt && orNull(() => levelLine(pairsAt, seg, words[0]));
             const greekWindow = books.get(pair)!.turnFlow ? display
               : level ? pairGreekBoth(home, display, level, { n: hitLine, sub: place?.sub }, textContext)
               : pairGreekWindow(home, display, hitLine, textContext);
@@ -3154,8 +3165,9 @@
                 html,
                 // Named wherever there is a choice, so a reader's saved choice of
                 // the other translation does not open the hit in the wrong words.
-                jumpUrl: jumpFor(r.work, r.meta.book, unit.section, line, several ? t.id : undefined) + secondStanding(unit),
+                jumpUrl: jumpFor(r.work, r.meta.book, unit.section, line, several ? t.id : undefined) + secondStanding(unit, level),
                 hits: j ? 0 : n,
+                pairGreek: books.get(pair)!.turnFlow ? undefined : () => pairGreekHtml(r.work, home, greekWindow, true),
               }));
             if (!rows.length) continue;
             // Every translation's hit in one unit shares one instance: the
@@ -3163,7 +3175,7 @@
             const inUnit = engByUnit.get(unit) ?? engByUnit.set(unit, new Map()).get(unit)!;
             let inst = inUnit.get(at.key);
             if (!inst) {
-              inst = { lang: 'eng', work: r.work, book: r.meta.book, column: unit.section, line, ref: formatCite(r.work, unit.section, englishCiteLine(r.work, books.get(pair)!.turnFlow, line)), html: '', jumpUrl: '', rows: [], unit, at: unit.first, ch: at, pairGreek: books.get(pair)!.turnFlow ? undefined : pairGreekHtml(r.work, home, greekWindow, true) };
+              inst = { lang: 'eng', work: r.work, book: r.meta.book, column: unit.section, line, ref: formatCite(r.work, unit.section, englishCiteLine(r.work, books.get(pair)!.turnFlow, line)), html: '', jumpUrl: '', rows: [], unit, at: unit.first, ch: at };
               inUnit.set(at.key, inst);
               made.push({ work: r.work, book: r.meta.book, inst });
             }
@@ -3196,7 +3208,11 @@
       if (grk) { grk.rows = inst.rows; merged.add(inst); }
       else {
         const seg = books.get(`${work}:${book}`)?.segments.find(x => x.column === inst.unit!.section);
-        inst.pairGreek = inst.pairGreek || (seg && pairGreekHtml(work, seg, pairContext(pairsOf(`${work}:${book}`, work), seg, inst.unit!, textContext), !books.get(`${work}:${book}`)!.turnFlow)) || undefined;
+        const lines = once(() => seg ? pairGreekHtml(work, seg, pairContext(pairsOf(`${work}:${book}`, work), seg, inst.unit!, textContext), !books.get(`${work}:${book}`)!.turnFlow) : '');
+        for (const row of inst.rows!) {
+          const own = row.pairGreek;
+          row.pairGreek = once(() => own?.() || lines());
+        }
       }
     }
     // Hits whose passages share words are one instance, every hit of them
@@ -3290,12 +3306,12 @@
             return context === 's' ? plainEnglish(paired) : pairEnglishWindow(at.seg, t,
               { ...display, english: { ...display.english, [t.id]: paired } }, at.line, words);
           };
-          const text = (places && levelEnglish(places, seg, own[0], own.at(-1)!, words))
+          const text = (places && orNull(() => levelEnglish(places, seg, own[0], own.at(-1)!, words)))
             || textFor(false) || (t === ref ? textFor(true) : '');
           if (!text) continue;
           pairEnglish.push({
             translation: t.id, text, label: t.short, title: t.name,
-            jumpUrl: jumpFor(work, book, inst.unit!.section, firstLine(inst.unit!), ts.length > 1 ? t.id : undefined) + secondStanding(inst.unit!),
+            jumpUrl: jumpFor(work, book, inst.unit!.section, firstLine(inst.unit!), ts.length > 1 ? t.id : undefined) + secondStanding(inst.unit!, { n: inst.line, sub: inst.sub, again: inst.again }),
           });
         }
         if (pairEnglish.length) {
@@ -4655,6 +4671,7 @@
             ?? pairs?.find(p => p.translation === transFilter)
             ?? pairs?.find(p => p.translation === ref?.id) ?? pairs?.[0]}
           {@const shown = shownRow(inst, rows, transOrder, shownTrans)}
+          {@const beside = !whole && inst.lang === 'eng' && !(compact && !openRows.has(inst)) ? shown?.pairGreek?.() : ''}
           {#if compact && !openRows.has(inst)}
             {@const grk = inst.lang === 'grk' || !shown}
             <li class="instance cmp">
@@ -4701,10 +4718,10 @@
                   {@render names(inst, pairs ?? [], pair.translation, new Map())}
                 </div>
               {/if}
-              {#if !whole && inst.lang === 'eng' && rows?.length && inst.pairGreek}
+              {#if beside}
                 <div class="inst-pair greek" lang="grc">
                   <!-- eslint-disable-next-line svelte/no-at-html-tags -->
-                  {@html inst.pairGreek}
+                  {@html beside}
                 </div>
               {/if}
               {#if !inst.isSection && inst.whole}

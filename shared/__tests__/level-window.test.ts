@@ -229,3 +229,43 @@ describe('PAIRED_WORKS', () => {
     expect(guessed).toEqual([...PAIRED_WORKS]);
   });
 });
+
+describe('a chapter whose start the English does not place', () => {
+  // Three columns: chapter 1 in the first, chapter 2 from the first line of the second on.
+  const made = (second: 'none' | 'unplaced', overlay = false): BookData => {
+    const b = book([[tick(all.slice(0, half), 1, 0)], [tick(all.slice(half), 1, 0)]]);
+    const [one, three] = b.segments;
+    const start = { chapter: '2', beforeLine: 1, wordIndex: 0, engOffset: undefined, bekker: '' };
+    const two = { ...one, id: '1:1b', column: '1b', chapterStarts: [start], ross: [],
+      english: second === 'none' ? null : { text: Array(half).fill('middle').join(' '), notes: [], markers: [], bekker: [{ n: 1, offset: 0, real: true }] } };
+    if (overlay) three.ross = three.ross!.map(p => ({ ...p, chapter: '2', cont: true }));
+    return { ...b, segments: [one, two, three] } as unknown as BookData;
+  };
+  const chapterOf = (b: BookData, t: typeof T | typeof PRIMARY) => Object.fromEntries(levelPlaces(b, t, undefined)!.chapters.map(c => [c.chapter, c.text]));
+
+  it('goes on to the new chapter in a column with no English', () => {
+    const b = made('none');
+    expect(chapterOf(b, PRIMARY)).toEqual({ 1: all.slice(0, half).join(' '), 2: all.slice(half).join(' ') });
+    const places = levelPlaces(b, PRIMARY, undefined)!;
+    expect(levelEnglish(places, b.segments[2], 0, 0, 8)).not.toContain(all[half - 1]);
+    expect(levelLine(places, b.segments[2], 0)?.n).toBe(1);
+  });
+  it('says nothing of either chapter where the column has English and the start no place in it', () => {
+    const b = made('unplaced');
+    const places = levelPlaces(b, PRIMARY, undefined);
+    expect(places).toBeNull();
+    // A third chapter, placed, is still its own.
+    b.segments[2].chapterStarts = [{ chapter: '3', beforeLine: 1, wordIndex: 0, engOffset: 0, bekker: '' }];
+    const with3 = levelPlaces(b, PRIMARY, undefined)!;
+    expect(with3.chapters.map(c => c.chapter)).toEqual(['3']);
+    expect(levelEnglish(with3, b.segments[0], 5, 5, 8)).toBeNull();
+    expect(levelEnglish(with3, b.segments[1], 5, 5, 8)).toBeNull();
+    expect(levelLine(with3, b.segments[1], 5)).toBeNull();
+    expect(levelLine(with3, b.segments[2], 0)?.n).toBe(1);
+  });
+  it('takes no start of the primary’s for a translation that names its own chapters', () => {
+    for (const second of ['none', 'unplaced'] as const) {
+      expect(chapterOf(made(second, true), T)).toEqual({ 1: all.slice(0, half).join(' '), 2: all.slice(half).join(' ') });
+    }
+  });
+});

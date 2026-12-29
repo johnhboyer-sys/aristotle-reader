@@ -20,6 +20,30 @@ Every hit in 47 works and 62 public translations, on the data live since 26 Dece
 - **Still wrong:** English 3,270, of them 2,496 wrong before too (1,555 reordered, 956 just outside, 550 further out, 209 in columns printed
   out of order, which keep the old way). Greek 5,699, of them 1,820 where the Greek stands over the edge of the next column.
 
+## What a reader saw (29 December)
+
+The 99.00% above takes **one translation at a time**: each word beside the Greek its own translator's text finds. That is what the page
+showed only where one translation had the word. Where two or more did, it drew the Greek of the first translation in the work's list,
+whichever name was on show, and choosing another name changed the English alone. Each translation's row now has its own Greek.
+
+One English word in four, each searched by itself over the whole corpus; a result is right if the Greek it shows holds the line of the
+translator on show (`shown.ts`):
+
+| The Greek on show is right | Judged | By lines (live since 26 Dec) | By words, first translation's | Now, its own |
+|---|---|---|---|---|
+| As a result opens | 107,789 | 94.67% | 98.30% | **98.94%** |
+| Those with several translations | 15,913 | 91.98% | 95.15% | **99.49%** |
+| Those opening on another than the first | 11,287 | 90.51% | 93.43% | **99.55%** |
+| After another name is chosen | 18,508 | 93.16% | 96.46% | **99.29%** |
+
+So 99.00% did not quite hold for what a reader saw: 98.30% as the results opened, and 95.15% where there was a choice of translators. In
+23 of 100 of those the first translation's passage was not the one the shown translator's words call for. Ostwald's Ethics is not in this
+table, nor Rackham's.
+
+**Lines that stand twice** (*Physics* 227a10 and six more) are not in any of these figures. The matches name a word by column, number,
+letter and place, so the two lines share one answer. The tools count them apart (`repeated`). They are 53 Greek words and 31 English of 1.2 million
+and move no percentage here (0.01%); those lines rest on tests of the real books, `shared/__tests__/repeated-lines-search.test.ts`.
+
 ## Why not the level-column pairs
 
 The first version (3f31897e, 7ef5cc19) loaded the level-column files. Tried again once words were counted: the pairs add 0.3 points at
@@ -39,4 +63,6 @@ first results** on a slow phone. They are kept for the one work whose Bekker num
 - `yard.py <releases folder>` writes `yard/`, the yardstick. It needs `data/` of releases `deploy/2026-11-23`, `-12-04`, `-12-06` and `-12-11`
   as folders `11-23`, `12-04`, `12-06`, `12-11`: the texts the matches were made from.
 - `run.sh measure` and `run.sh back` judge each way; `all` in place of a share, or `SHARE=1`, takes every hit. `PAIRS=1` gives every work its pairs.
+- `shown.ts` judges the Greek a result shows, translators together: `OUT=part.json run.sh shown <build/dist> <yard> [works]`, then
+  `run.sh shown sum part.json …`. `ONE_IN=4` takes one word in four.
 - `battery.mjs` reads every row of 43 searches from a served build. Two builds side by side show what changed.

@@ -1,6 +1,7 @@
 """Yardstick: every word match, moved onto the English of this branch's build.
 yard/<Work>-<book>.json = {key: {"col|line|tok": [[lit word ordinals],[loose]]}}; ordinals count WORD over the
-translation's text in segment order (footnote/section markers removed)."""
+translation's text in segment order (footnote/section markers removed). A key has no standing: where a number stands
+twice in a column, the two lines share it, and the tools here count its words apart."""
 import json,re,sys,glob,difflib,collections,os
 from pathlib import Path
 from multiprocessing import Pool
