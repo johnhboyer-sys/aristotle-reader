@@ -8,17 +8,19 @@ Every hit in 47 works and 62 public translations, on the data live since 26 Dece
 
 | | Hits | Before | Now | Gained | Lost |
 |---|---|---|---|---|---|
-| Right English beside a Greek hit | 646,573 | 94.09% | **99.49%** | 35,692 | 774 |
-| Right Greek beside an English hit | 568,802 | 94.78% | **99.00%** | 24,055 | 80 |
+| Right English beside a Greek hit | 646,573 | 94.09% | **99.50%** | 35,696 | 743 |
+| Right Greek beside an English hit | 568,802 | 94.78% | **99.01%** | 24,057 | 33 |
 
 - **No translation is worse than before.** With "1 line" chosen the English goes from 89.7% to 99.1% (a sample of 32,311).
 - **Length:** English passages average 44.6 words, from 40.2: at least 22 words stand either side of the hit's place.
 - **More Greek lines:** where counting by words and by lines gives places one or two lines apart, the lines about both are shown:
   four lines instead of three for 12 hits in 100, five for 2.
-- **Lost hits:** `worse-english.tsv` and `worse-greek.tsv` list every one. English: 358 where the translator puts the words in another
-  order, 342 that stop a few words short, 74 further out. Greek: all 80 where the two ways are over two lines apart.
-- **Still wrong:** English 3,270, of them 2,496 wrong before too (1,555 reordered, 956 just outside, 550 further out, 209 in columns printed
-  out of order, which keep the old way). Greek 5,699, of them 1,820 where the Greek stands over the edge of the next column.
+- **Lost hits:** `worse-english.tsv` and `worse-greek.tsv` list every one. English: 355 where the translator puts the words in another
+  order, 339 that stop a few words short, 49 further out. Greek: 30 where the two ways are over two lines apart, three beside 70a10 and 68a10.
+  The Greek ones are nearly all one line off, most in dull places. The one likely search among them is "third man" (*Sophistical
+  Refutations* 178b36). Of the English, Wallace's "images" sentence (*De Anima* 431b2-4) stops one to four words short.
+- **Still wrong:** English 3,235, of them 2,492 wrong before too (with the lost: 1,550 reordered, 953 just outside, 523 further out, 209 in columns
+  printed out of order, which keep the old way). Greek 5,659, of them 1,820 where the Greek stands over the edge of the next column.
 
 ## What a reader saw (29 December)
 
@@ -31,14 +33,19 @@ translator on show (`shown.ts`):
 
 | The Greek on show is right | Judged | By lines (live since 26 Dec) | By words, first translation's | Now, its own |
 |---|---|---|---|---|
-| As a result opens | 107,789 | 94.67% | 98.30% | **98.94%** |
+| As a result opens | 107,789 | 94.67% | 98.30% | **98.95%** |
 | Those with several translations | 15,913 | 91.98% | 95.15% | **99.49%** |
 | Those opening on another than the first | 11,287 | 90.51% | 93.43% | **99.55%** |
-| After another name is chosen | 18,508 | 93.16% | 96.46% | **99.29%** |
+| After another name is chosen | 18,508 | 93.16% | 96.46% | **99.30%** |
 
 So 99.00% did not quite hold for what a reader saw: 98.30% as the results opened, and 95.15% where there was a choice of translators. In
 23 of 100 of those the first translation's passage was not the one the shown translator's words call for. Ostwald's Ethics is not in this
 table, nor Rackham's.
+
+**Lines printed out of number order.** Ross sets *Prior Analytics* 70a10 before 3, and 68a9-10 after 16, and no translation's text says so.
+Until 57a83f8e a number was tied to its line where it is printed, and the good numbers after it were passed over: *enthymeme* at 70a10
+found the sentence on probability, and 50 of the 80 Greek losses first listed were in these two columns. A translation whose own numbers
+rise there now has the column in number order (`numberOrder`); Owen's at 68a run 5, 15, 10, 20, as Ross prints it, and are left so.
 
 **Lines that stand twice** (*Physics* 227a10 and six more) are not in any of these figures. The matches name a word by column, number,
 letter and place, so the two lines share one answer. The tools count them apart (`repeated`). They are 53 Greek words and 31 English of 1.2 million

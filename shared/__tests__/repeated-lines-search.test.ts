@@ -6,7 +6,7 @@ import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { BookData, GreekLine, Segment } from '../lib/data';
 import { englishPlace, translationTexts } from '../lib/english-hit';
-import { levelEnglish, levelLine, levelPlaces } from '../lib/level-window';
+import { levelEnglish, levelLine, levelPlaces, numberOrder } from '../lib/level-window';
 import { pairContext, pairEnglishWindow, pairGreekBoth, pairGreekWindow, pairUnits, printedAt, unitAtEnglish, unitAtGreek, type PairUnit } from '../lib/paired-hit';
 import { englishWords } from '../lib/search';
 import { getWork } from '../lib/works';
@@ -34,6 +34,25 @@ describe('pairGreekBoth, where a number stands twice', () => {
   it('takes the other place, a number alone, for the nearer of the two', () => {
     expect(both('17', '16', '3')).toEqual(['10', '16~2', '17', '18']);
     expect(both('15', '16', '3')).toEqual(['15', '16', '9']);
+  });
+});
+
+describe('a column printed out of number order', () => {
+  const order = (...specs: Spec[]) => {
+    const greek = specs.map(line);
+    const words = greek.flatMap(l => l.tokens.map(t => t.t));
+    return numberOrder(greek)?.map(i => words[i]).join(' ') ?? null;
+  };
+  it('is put in it, each word once', () => {
+    expect(order(['1', 'α'], ['2', 'β'], ['5', 'ε ζ'], ['3', 'γ'], ['4', 'δ'], ['6', 'η'])).toBe('α β γ δ ε ζ η');
+    expect(order(['3', 'γ'], ['1', 'α'], ['2', 'β'])).toBe('α β γ');
+  });
+  it("moves the words in the editor's brackets, wherever they open and close", () => {
+    expect(order(['1', 'α'], ['5', '<ε,> β'], ['2', 'γ'], ['3', 'δ'], ['6', 'ζ'])).toBe('α β γ δ ε ζ');
+    expect(order(['1', 'α'], ['4', 'δ'], ['5', 'ε. <β'], ['2', 'γ>.'], ['5~2', 'ζ'])).toBe('α β γ δ ε ζ');
+  });
+  it('is nothing where the numbers rise, once or twice the same', () => {
+    expect(order(['1', 'α'], ['2', 'β'], ['2a', 'γ'], ['2~2', 'δ'], ['3', 'ε'])).toBeNull();
   });
 });
 
@@ -87,7 +106,8 @@ describe.skipIf(!existsSync(`${DIST}/Phys/book-05.json`))('the six places (needs
   };
 
   it.each([
-    ['APr', 2, '68a', 'jenkinson', 'syllogisms have been put', '68a16~2'],
+    ['APr', 2, '68a', 'jenkinson', 'syllogisms have been put', '68a11'],
+    ['APr', 2, '68a', 'jenkinson', 'When A belongs to the whole', '68a16~2'],
     ['APr', 2, '68a', 'owen', 'when A is present with the whole', '68a16~2'],
     ['APr', 2, '68a', 'owen', 'impossible; as if what', '68a16'],
     ['DA', 3, '430b', 'smith', 'Points and similar', '430b20~2'],
@@ -106,19 +126,80 @@ describe.skipIf(!existsSync(`${DIST}/Phys/book-05.json`))('the six places (needs
     expect(greekBeside(at('Phys', 5, '227a', 'hardie'), 'must imply a pair of contraries', '3')).toContain('227a10');
   });
   it.each([
-    ['APr', 2, '68a', 'jenkinson', '16', 'uncreated is incorruptible'],
+    ['APr', 2, '68a', 'jenkinson', '16', 'But this is impossible'],
+    ['APr', 2, '68a', 'jenkinson', '16~2', 'When A belongs to the whole'],
     ['APr', 2, '68a', 'owen', '16~2', 'when A is present with the whole'],
-    ['DA', 3, '430b', 'smith', '20', 'the whole of length'],
+    ['DA', 3, '430b', 'smith', '20', 'whether temporal or spatial'],
     ['DA', 3, '430b', 'smith', '20~2', 'Points and similar'],
     ['DA', 3, '430b', 'wallace', '20', 'whether it be so in time or space'],
     ['Phys', 3, '205a', 'hardie', '25~2', 'none of the physicists'],
     ['Phys', 3, '205b', 'hardie', '1', 'an empty space'],
     ['Phys', 3, '205b', 'hardie', '1~2', 'Anaxagoras'],
-    ['Phys', 5, '226b', 'hardie', '27', 'at least three things'],
+    ['Phys', 5, '226b', 'hardie', '27', 'it is the contrary'],
     ['Phys', 5, '227a', 'hardie', '10', 'pair of contraries'],
     ['Phys', 5, '227a', 'hardie', '10~2', "The 'continuous'"],
   ] as const)('%s %i, %s in %s: beside %s stands "%s"', (work, n, column, id, name, want) => {
     expect(englishBeside(at(work, n, column, id), name)).toContain(want);
+  });
+
+  // Two columns no translation's list of moved lines names. Ross prints 70a10 before 3, and 68a9-10 after 16; both
+  // translators have Bekker's order at 70a, and at 68a Jenkinson has it and Owen Ross's. The answers are read from
+  // the Greek and the English, not from what the page shows.
+  it.each([
+    // δύο γὰρ συλλογισμοὶ σύγκεινται; πάλιν εἰ παντὶ; εἰ δὲ τὸ Α, καὶ τὸ Γ; τοῦτο δ' ἀδύνατον
+    ['68a', 'jenkinson', 'two syllogisms have been put', ['11']],
+    ['68a', 'jenkinson', 'Again if A or B belongs', ['11', '12']],
+    ['68a', 'jenkinson', 'But if A then C', ['15']],
+    ['68a', 'jenkinson', 'But this is impossible', ['16']],
+    // τὸ ἄφθαρτον ἀγένητον, ἀνάγκη τὸ γενόμενον φθαρτὸν καὶ τὸ φθαρτὸν γεγονέναι
+    ['68a', 'jenkinson', 'it is necessary that what is created', ['9']],
+    ['68a', 'jenkinson', 'what is corruptible', ['10']],
+    ['68a', 'owen', 'for two syllogisms are', ['11']],
+    ['68a', 'owen', 'But if A is, C also', ['15']],
+    ['68a', 'owen', 'the corruptible begotten', ['10']],
+    // εἰκὸς δὲ καὶ σημεῖον οὐ ταὐτόν; τὸ μισεῖν τοὺς φθονοῦντας; τοῦτο σημεῖόν ἐστι τοῦ γεγονέναι ἢ εἶναι
+    ['70a', 'jenkinson', 'A probability and a sign', ['10']],
+    ['70a', 'jenkinson', 'the envious hate', ['5', '6']],
+    ['70a', 'jenkinson', "is a sign of the other's being", ['9']],
+    ['70a', 'jenkinson', 'enthymeme is a syllogism', ['10']],
+    ['70a', 'jenkinson', 'sign may be taken in three', ['11']],
+    ['70a', 'jenkinson', 'she has milk is in the first', ['14']],
+    ['70a', 'owen', 'Likelihood and sign', ['10']],
+    ['70a', 'owen', 'the envious hate', ['5', '6']],
+    ['70a', 'owen', 'is a sign of a thing happening', ['9']],
+    ['70a', 'owen', 'Enthymeme is a syllogism', ['10']],
+    ['70a', 'owen', 'sign is assumed triply', ['11']],
+    ['70a', 'owen', 'has milk is from the first', ['14']],
+  ] as const)('%s, printed out of number order, in %s: beside "%s" stands %s', (column, id, phrase, want) => {
+    const beside = greekBeside(at('APr', 2, column, id), phrase);
+    expect(want.map(l => `${column}${l}`)).toContain(beside[0]);
+    expect(beside).toHaveLength(1);
+  });
+  it.each([
+    ['68a', 'jenkinson', '11', 'two syllogisms have been put together'],
+    ['68a', 'jenkinson', '15', 'But if A then C'],
+    ['68a', 'jenkinson', '9', 'it is necessary that what is created'],
+    ['68a', 'owen', '11', 'for two syllogisms are conjoined'],
+    ['68a', 'owen', '15', 'But if A is, C also will be'],
+    ['68a', 'owen', '10', 'the corruptible begotten'],
+    // The words printed as line 10 stand before chapter 27, and the sentence they are in the English of it.
+    ['70a', 'jenkinson', '10', 'Now an enthymeme is a syllogism'],
+    ['70a', 'jenkinson', '3', 'a sign are not identical'],
+    ['70a', 'jenkinson', '9', "is a sign of the other's being"],
+    ['70a', 'jenkinson', '11', 'a sign may be taken in three ways'],
+    ['70a', 'owen', '10', 'Now an Enthymeme is a syllogism'],
+    ['70a', 'owen', '3', 'sign, however, are not the same'],
+    ['70a', 'owen', '9', 'this is a sign of a thing happening'],
+    ['70a', 'owen', '11', 'a sign is assumed triply'],
+  ] as const)('%s, printed out of number order, in %s: beside %s stands "%s"', (column, id, name, want) => {
+    expect(englishBeside(at('APr', 2, column, id), name)).toContain(want);
+  });
+  it('turns only the columns a translation contradicts', () => {
+    const turned = ['jenkinson', 'owen'].map(id => {
+      const { book, places } = at('APr', 2, '68a', id);
+      return book.segments.filter(s => places!.turned.has(places!.first.get(s.id)!)).map(s => s.column);
+    });
+    expect(turned).toEqual([['68a', '70a'], ['70a']]);
   });
   it('shows no English word a line other than the one level with it', () => {
     let examined = 0;

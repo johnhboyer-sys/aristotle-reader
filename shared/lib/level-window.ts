@@ -60,6 +60,10 @@ export interface LevelPlaces {
   pieces: Map<string, Piece[]>;
   chapters: Chapter[];
   t: Ref;
+  /** In a column this translation has in another order than the Greek prints it (numberOrder): the place a Greek word
+   * takes there, and back. The chapters' places are the translation's; everywhere else the two are the same. */
+  turned: Map<number, number>;
+  printed: Map<number, number>;
 }
 
 /** The pairs a book's level file holds for one translation. */
@@ -143,6 +147,43 @@ function chapterTexts(book: Pick<BookData, 'segments'>, t: Ref, pieces: Map<stri
   return out;
 }
 
+/** Where an editor prints lines out of the order of their numbers, the column's words in that order, for a translator
+ * who kept it: Ross sets Prior Analytics 70a10 before 3, and 68a9-10 after 16. The lines moved are the fewest that
+ * leave the rest rising; of a line, the words moved are those in the editor's angle brackets, which can open in the
+ * line before (68a16) and close inside the last (70a10). Null where the numbers rise as they stand. */
+export function numberOrder(greek: Segment['greek']): number[] | null {
+  if (greek.every((l, i) => !i || greek[i - 1].n <= l.n)) return null;
+  // The longest run of rising numbers stays: for each line, the length of the best that ends there, and its last but one.
+  const best: number[] = [], back: number[] = [];
+  greek.forEach((l, i) => {
+    best[i] = 1; back[i] = -1;
+    for (let j = 0; j < i; j++) if (greek[j].n <= l.n && best[j] >= best[i]) { best[i] = best[j] + 1; back[i] = j; }
+  });
+  const kept = new Set<number>();
+  for (let i = best.indexOf(Math.max(...best)); i >= 0; i = back[i]) kept.add(i);
+  const at: number[] = [0];
+  for (const l of greek) at.push(at.at(-1)! + l.tokens.length);
+  const wordsTo = (i: number, offset: number) => at[i] + greek[i].tokens.filter(t => t.o < offset).length;
+  const runs: { from: number; to: number; before: number }[] = [];
+  for (let i = 0; i < greek.length; i++) {
+    if (kept.has(i)) continue;
+    let end = i;
+    while (end + 1 < greek.length && !kept.has(end + 1)) end++;
+    const ahead = i ? greek[i - 1].text : '';
+    const opens = ahead.lastIndexOf('<'), closes = greek[end].text.lastIndexOf('>');
+    const next = greek.findIndex((l, k) => kept.has(k) && l.n > greek[i].n);
+    runs.push({ from: opens > ahead.lastIndexOf('>') ? wordsTo(i - 1, opens) : at[i],
+      to: closes < 0 ? at[end + 1] : wordsTo(end, closes), before: at[next < 0 ? greek.length : next] });
+    i = end;
+  }
+  const out: number[] = [];
+  for (let w = 0; w <= at.at(-1)!; w++) {
+    for (const run of runs) if (run.before === w) for (let k = run.from; k < run.to; k++) out.push(k);
+    if (w < at.at(-1)! && !runs.some(run => w >= run.from && w < run.to)) out.push(w);
+  }
+  return out;
+}
+
 /** One translation's pairs and Bekker numbers, tied to this book's text. Null where there are neither. */
 export function levelPlaces(book: Pick<BookData, 'segments' | 'turnFlow'>, t: Ref, anchors: readonly LevelAnchor[] | undefined): LevelPlaces | null {
   if (book.turnFlow) return null;
@@ -177,10 +218,24 @@ export function levelPlaces(book: Pick<BookData, 'segments' | 'turnFlow'>, t: Re
       starts.push({ chapter: String(c.chapter), at: (at[lineIndex(seg.greek, c.beforeLine)] ?? n) + (c.wordIndex ?? 0) });
     }
   }
-  const byChapter = new Map<string, LevelAnchor[]>();
-  for (const a of anchors ?? []) (byChapter.get(String(a[3])) ?? byChapter.set(String(a[3]), []).get(String(a[3]))!).push(a);
   const pieces = new Map<string, Piece[]>();
   const texts = chapterTexts(book, t, pieces);
+  // A column the Greek prints out of number order, where this translation's own numbers rise and so contradict it, is
+  // taken in number order. One whose numbers follow the Greek (Owen's at 68a: 5, 15, 10, 20) is left as it stands.
+  const turned = new Map<number, number>(), printed = new Map<number, number>();
+  for (const seg of book.segments) {
+    const order = printedOrder(seg) ? null : numberOrder(seg.greek);
+    if (!order) continue;
+    const own = [...texts.values()].flatMap(c => c.ticks).map(tick => tick.line).filter(l => l.startsWith(`${seg.column} `) && lines.has(l));
+    const rise = (values: number[]) => values.every((v, i) => !i || values[i - 1] < v);
+    if (!rise(own.map(l => parseInt(l.slice(seg.column.length + 1), 10))) || rise(own.map(l => lines.get(l)!))) continue;
+    const base = first.get(seg.id)!;
+    order.forEach((from, to) => { turned.set(base + from, base + to); printed.set(base + to, base + from); });
+  }
+  const placeOf = (greek: number) => turned.get(greek) ?? greek;
+  for (const start of starts) start.at = placeOf(start.at);
+  const byChapter = new Map<string, LevelAnchor[]>();
+  for (const a of anchors ?? []) (byChapter.get(String(a[3])) ?? byChapter.set(String(a[3]), []).get(String(a[3]))!).push(a);
   starts.sort((a, b) => a.at - b.at);
   const chapters = starts.flatMap(({ chapter, at }, i): Chapter[] => {
     const english = texts.get(chapter);
@@ -202,16 +257,16 @@ export function levelPlaces(book: Pick<BookData, 'segments' | 'turnFlow'>, t: Re
     const pairs = ascending(own.flatMap((a, k) => {
       const line = lines.get(`${a[0]} ${a[1]}`);
       const word = found[k];
-      return line === undefined || !word || word.distance > 3 ? [] : [[line + a[2], word.start] as [number, number]];
+      return line === undefined || !word || word.distance > 3 ? [] : [[placeOf(line + a[2]), word.start] as [number, number]];
     }));
     const ticks = ascending(english.ticks.flatMap(({ line, at, opens }) => {
       const second = opens ? seconds.get(line) : undefined;
       const places = second ? [second.ended, second.at] : [lines.get(line)];
-      return places.filter(place => place !== undefined).map((place): [number, number] => [place, at]);
+      return places.filter(place => place !== undefined).map((place): [number, number] => [placeOf(place), at]);
     }));
     return pairs.length || ticks.length ? [{ chapter, from: at, to, text: english.text, pairs, ticks }] : [];
   });
-  return chapters.length ? { first, pieces, chapters, t } : null;
+  return chapters.length ? { first, pieces, chapters, t, turned, printed } : null;
 }
 
 // The characters of the chapter's English that may stand level with a Greek place, the likeliest first: read
@@ -242,9 +297,10 @@ function levelWith(chapter: Chapter, at: number): number[] {
 export function levelEnglish(places: LevelPlaces, seg: Segment, first: number, last: number, greekWords: number): string | null {
   const base = places.first.get(seg.id);
   if (base === undefined || (places.t.slot === 'english' && printedOrder(seg))) return null;
-  const chapter = places.chapters.find(c => base + first >= c.from && base + first < c.to);
+  const [from, to] = [first, last].map(word => places.turned.get(base + word) ?? base + word);
+  const chapter = places.chapters.find(c => from >= c.from && from < c.to);
   if (!chapter) return null;
-  const ends = [levelWith(chapter, base + first), levelWith(chapter, Math.min(base + last, chapter.to - 1))];
+  const ends = [levelWith(chapter, from), levelWith(chapter, Math.max(chapter.from, Math.min(to, chapter.to - 1)))];
   if (ends.some(e => !e.length)) return null;
   return cutWords(chapter.text, (words, wordAt) => {
     const [a, b] = ends.map(e => wordAt(e[0])).sort((x, y) => x - y);
@@ -275,8 +331,9 @@ export function levelLine(places: LevelPlaces, seg: Segment, wordPos: number): L
     const cut = piece.cuts.filter(c => c.from <= start).at(-1);
     const chapter = cut && places.chapters.find(c => c.chapter === cut.chapter);
     if (!chapter) return null;
-    const at = greekLevelWith(chapter, cut.base + shownLength(piece.text, cut.from, start));
-    if (at === null) return null;
+    const level = greekLevelWith(chapter, cut.base + shownLength(piece.text, cut.from, start));
+    if (level === null) return null;
+    const at = places.printed.get(level) ?? level;
     let n = base;
     return seg.greek.find(line => (n += line.tokens.length) > at) ?? seg.greek.at(-1)!;
   }
