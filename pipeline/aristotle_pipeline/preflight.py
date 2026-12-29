@@ -11,8 +11,9 @@ from typing import Any
 
 import yaml
 
-from .refs import column_key, line_key, ref_key, runs_back
+from .refs import column_key, line_key, line_place, ref_key, runs_back
 from .sigma import count_words, final_inside
+from .stage1_archive import _moved_lines
 
 
 Problem = tuple[str, str, str]
@@ -224,6 +225,9 @@ def _validate_work_data(data_dir: Path, manifest: WorkManifest, problems: list[P
     _validate_emitted_manifest(manifest, loaded.get("manifest.json"), problems)
     segments, anchors, token_keys = _validate_books(manifest, loaded, problems, bekker_native, expected_gaps)
     _validate_chapters(manifest, loaded.get("chapters.json"), segments, anchors, problems, bekker_native)
+    if bekker_native:
+        _validate_moves(manifest, segments, problems)
+    _validate_pieces_shown(manifest, segments, problems)
     _validate_columns(manifest, loaded.get("columns.json"), segments, problems)
     _validate_analyses(manifest, data_dir, loaded.get("analyses.json"), token_keys, problems)
     _validate_footnotes(manifest, work_dir, loaded, problems)
@@ -692,6 +696,11 @@ def _validate_books(
                     problems.append((manifest.work_id, name,
                                      f"duplicate Bekker anchor {column}{n}{sub or ''}"))
                 placed.add((anchor, sub))
+                # Two lines of one number and letter are told apart by `again`.
+                standing = sum(1 for l in greek[:j + 1] if isinstance(l, dict) and (l.get("n"), l.get("sub")) == (n, sub))
+                if line.get("again", 1) != standing:
+                    problems.append((manifest.work_id, name,
+                                     f"{column}{n}{sub or ''} stands here for time {standing}, and its line says {line.get('again', 1)}"))
                 anchors.add(anchor)
                 line_numbers.add(n)
                 _collect_token_keys(manifest, name, seg_id or f"segments[{i}]", line, token_keys, problems)
@@ -803,7 +812,8 @@ KNOWN_BACK: set[tuple[str, str]] = set()
 def _validate_printed_order(manifest: WorkManifest, file_name: str, segment: dict[str, Any],
                             problems: list[Problem]) -> None:
     """The numbers down an archive primary (its columns are cut at the Greek's,
-    so each segment holds one column) rise, except as `moved_lines` declares."""
+    so each segment holds one column) rise, except as `moved_lines` declares.
+    The runs are read from the segment; _validate_moves holds them to the manifest."""
     english = segment.get("english")
     if not (manifest.data.get("english") or {}).get("primary") or not isinstance(english, dict):
         return
@@ -818,6 +828,97 @@ def _validate_printed_order(manifest: WorkManifest, file_name: str, segment: dic
         problems.append((manifest.work_id, file_name,
                          f"{seg_id}: English Bekker numbers run back at {back}; declare the move in "
                          "the manifest (moved_lines) or mend the anchor"))
+
+
+def _validate_moves(manifest: WorkManifest, segments: dict[tuple[int, str], dict[str, Any]],
+                    problems: list[Problem]) -> None:
+    """The runs a book says are moved are those the manifest's `moved_lines`
+    declare, no more and no fewer; every column they name is in the work; a
+    number of another column belongs to such a run; and each book of an archive
+    primary has numbers at all, or _validate_printed_order examined nothing."""
+    cfg = (manifest.data.get("english") or {}).get("primary") or {}
+    if not cfg:
+        return
+    say = lambda name, text: problems.append((manifest.work_id, name, text))
+    try:
+        declared = _moved_lines(cfg.get("moved_lines") or [])
+    except (KeyError, TypeError, AttributeError) as exc:
+        say(manifest.path.name, f"moved_lines unreadable: {exc!r}")
+        return
+    columns = {column for _, column in segments}
+    if unknown := sorted(set(declared) - columns):
+        say(manifest.path.name, f"moved_lines names {unknown}, which the work does not have")
+    read: dict[str, list[int]] = {}
+    for (_, column), held in segments.items():
+        english = held["segment"].get("english")
+        if not isinstance(english, dict):
+            continue
+        seg_id, want = held["segment"].get("id"), declared.get(column)
+        for key, theirs in (("moved", want and want["runs"]), ("away", want and want["away"])):
+            if (english.get(key) or []) != (theirs or []) or (key == "moved" and (key in english) != (want is not None)):
+                say(held["file"], f"{seg_id}: `{key}` is {english.get(key)}, and the manifest's moved_lines make it {theirs}")
+        ticks = [t for t in english.get("bekker") or [] if isinstance(t, dict)]
+        for t in ticks:
+            if "column" in t and not any(r.get("column") == t["column"] and r["from"] <= t.get("n", 0) <= r["to"]
+                                         for r in (want or {}).get("runs", [])):
+                say(held["file"], f"{seg_id}: the number {t['column']}{t.get('n')} stands here and no declared move brings it")
+        words, numbers = read.setdefault(held["file"], [0, 0])
+        read[held["file"]] = [words + len(str(english.get("text") or "").split()), numbers + len(ticks)]
+    for name, (words, numbers) in read.items():
+        if words and not numbers:
+            say(name, "the English has no Bekker numbers: their order was not checked")
+
+
+def hidden_pieces(segment: dict[str, Any]) -> tuple[int, list[tuple[str, str, str]]]:
+    """How many pieces with words a segment's other translations have in it, and
+    those the reader draws in no row, as (slot, chapter, first words). By the
+    reader's own rule (splitSegment in shared/components/Reader.svelte,
+    row-groups.ts): a row for each chapter that starts here, with the first piece
+    that opens it, and a row before them for the chapter running on, with the
+    first piece that runs on, only where the Greek or the primary does."""
+    greek = [line["n"] for line in segment["greek"]]
+    starts = sorted(segment.get("chapterStarts") or [], key=lambda c: (c["beforeLine"], c.get("wordIndex") or 0))
+    runs_on = True
+    if starts:
+        first = starts[0]
+        runs_on = bool(line_place(segment["greek"], first["beforeLine"]) > 0
+                       or first.get("wordIndex") or (first.get("engOffset") or 0) > 0)
+    opening = [c["chapter"] for c in starts]
+    slots = {"secondary": segment.get("secondary") or segment.get("ross"), "third": segment.get("third"),
+             **(segment.get("overlays") or {})}
+    examined, hidden = 0, []
+    for slot, pieces in slots.items():
+        pieces = pieces or []
+        drawn = [next((p for p in pieces if not p.get("cont") and p["chapter"] == c), None) for c in opening]
+        if runs_on:
+            drawn.append(next((p for p in pieces if p.get("cont")), None)
+                         or next((p for p in pieces if p["chapter"] not in opening), None))
+        for p in pieces:
+            if not p["text"].strip():
+                continue
+            examined += 1
+            if not any(p is d for d in drawn):
+                hidden.append((slot, p["chapter"], " ".join(p["text"].split()[:6])))
+    return examined, hidden
+
+
+def _validate_pieces_shown(manifest: WorkManifest, segments: dict[tuple[int, str], dict[str, Any]],
+                           problems: list[Problem]) -> None:
+    """Every piece of a second translation that has words has a row to stand in."""
+    english = manifest.data.get("english") or {}
+    examined = 0
+    for held in segments.values():
+        try:
+            count, hidden = hidden_pieces(held["segment"])
+        except (AttributeError, KeyError, TypeError) as exc:
+            problems.append((manifest.work_id, held["file"], f"{held['segment'].get('id')}: pieces unreadable: {exc!r}"))
+            continue
+        examined += count
+        problems.extend((manifest.work_id, held["file"],
+                         f"{held['segment'].get('id')}: the {slot} translation's chapter {chapter} has words here "
+                         f"and no row to show them ({words} …)") for slot, chapter, words in hidden)
+    if not examined and (english.get("secondary") or english.get("third") or english.get("overlays")):
+        problems.append((manifest.work_id, "book-*.json", "the manifest has a second translation and no piece of one was read"))
 
 
 def _validate_chapter_starts(

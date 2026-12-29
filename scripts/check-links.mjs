@@ -175,7 +175,8 @@ export async function checkDist(dist, { base = BASE } = {}) {
       // only `\d+` did not reject `775a:11a` — it stopped looking at it, and a
       // check that silently declines to look reports green on a link it never
       // verified.
-      const match = value.match(/^([^:]+):(\d+[a-z]?)$/);
+      // The second line of a number that stands twice ends "~2" (lineRef too).
+      const match = value.match(/^([^:]+):(\d+[a-z]?(?:~\d+)?)$/);
       if (match) {
         const ids = await idsFor(target);
         if (!ids?.has(`L${match[1]}-${match[2]}`) && !ids?.has(`L${match[1]}-${match[2]}-c`)) {

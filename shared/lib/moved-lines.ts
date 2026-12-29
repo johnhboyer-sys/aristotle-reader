@@ -17,6 +17,20 @@ export const foreignColumn = (seg: Lines): string | undefined => seg.english?.mo
 export const awayColumn = (seg: Lines, line: number): string | undefined =>
   seg.english?.away?.find(r => line >= r.from && line <= r.to)?.column;
 
+/** The run a line of the segment is printed in when that is another column, and the number it goes by there.
+ * Where the number just past a run stands twice, its first half stands with the run and went with it: Ross's
+ * 227a7-10 has the start of line 10, and the English 10 of 227a is the second half's. */
+export function awayLine(seg: Lines, line: Pick<GreekLine, 'n' | 'sub' | 'again'>): { column: string; n: number; run: object } | undefined {
+  const again = (line.again ?? 1) > 1;
+  for (const run of seg.english?.away ?? []) {
+    if (line.n >= run.from && line.n <= run.to) return { column: run.column, n: line.n, run };
+    if (line.n !== run.to + 1 || line.sub || again) continue;
+    const at = seg.greek.findIndex(l => l.n === line.n);
+    if (seg.greek[at - 1]?.n === run.to && seg.greek.some(l => l.n === line.n && l.again)) return { column: run.column, n: run.to, run };
+  }
+  return undefined;
+}
+
 /** For a line inside a moved run that has no number of its own in the English (1456a7 of Fyfe's 1456a7-10): the
  * run's number to go to, the last at or before it, else the first after. Null for a line that is not moved. */
 export function runTick(segs: readonly Placed[], column: string, line: number): number | null {
@@ -76,10 +90,10 @@ export function lineIndex(greek: Pick<GreekLine, 'n'>[], n: number): number {
   return i < 0 ? greek.length : i;
 }
 
-/** The chapter whose `tail` holds a line: lines that end a chapter though the
- * next one opens at a lower number (1029b5 is in VII.3; VII.4 opens at 1029b1). */
-export function tailChapter<C extends { tail?: { column: string; from: number; to: number } }>(
-  chapters: readonly C[], column: string, line: number,
-): C | undefined {
-  return chapters.find(({ tail }) => tail && tail.column === column && line >= tail.from && line <= tail.to);
+type Run = { column: string; from: number; to: number };
+/** The chapter that holds a line though its number says another: a line of its `tail`, which ends it though the next
+ * one opens at a lower number (1029b5 is in VII.3; VII.4 opens at 1029b1), or of its `back`, which follows its
+ * opening with a lower number (243a11 is in Physics VII.2, which opens at 243a32). */
+export function tailChapter<C extends { tail?: Run; back?: Run }>(chapters: readonly C[], column: string, line: number): C | undefined {
+  return chapters.find(({ tail, back }) => [tail, back].some(run => run && run.column === column && line >= run.from && line <= run.to));
 }

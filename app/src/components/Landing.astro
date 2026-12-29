@@ -307,8 +307,12 @@ const breadcrumbLd = Astro.site
       const links = [...document.querySelectorAll<HTMLAnchorElement>('.b-chs a')];
       const ref = parseBekker(value.replace(/\s+/g, '').toLowerCase());
       const key = (column: string, line: number) => Number(column.slice(0,-1))*10000 + (column.endsWith('b') ? 1000 : 0) + line;
-      const target = ref ? links.filter(a => {
-        const start = parseBekker(a.querySelector('.b-cb')!.textContent!.split('–')[0]);
+      const startOf = (a: HTMLAnchorElement) => parseBekker(a.querySelector('.b-cb')!.textContent!.split('–')[0]);
+      // A chapter that holds the line against its number (243a11), found by where that chapter opens.
+      const outline: any[] = Object.values(JSON.parse(document.querySelector<HTMLElement>('.b-ctas')!.dataset.chapters!)).flat();
+      const own = ref && tailChapter<any>(outline, ref.column, ref.line);
+      const target = ref ? (own && links.find(a => { const s = startOf(a); return s && s.column === own.column && s.line === Number(own.line); })) ?? links.filter(a => {
+        const start = startOf(a);
         return start && key(start.column,start.line) <= key(ref.column,ref.line);
       }).at(-1) : /^\d+$/.test(value) ? links[Number(value)-1] : null;
       if (target) location.href = target.href;

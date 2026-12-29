@@ -11,6 +11,14 @@ State on 17 Nov, evening: **everything John ruled is built, merged, and live** (
 `a2c5545d6a`; DEPLOY-STATUS.md). Nothing is in flight on this track. The next track is the port,
 `HANDOFF-SEARCH-PORT.md`.
 
+**Built 26-27 Dec, not merged** (branch `claude/search-english-by-word-matches`, up to date with main at `7de1a855`): the passage beside
+a hit is found by the hit's word, counting words between the Bekker numbers, in both directions (`shared/lib/level-window.ts`). Right
+English 94.1% → 99.5%, right Greek 94.8% → 99.0%, over every hit; no translation worse. Nothing more is downloaded, but the Isagoge's
+level-column file. The first version loaded those files for every work; it was dropped for speed. Figures, what got worse and the
+tools: `docs/search-counting/english-beside/`. No word of the passage is marked, by John's ruling on word hover. John's yes to a pull
+request (27 Dec) is for when the outside review is done: `docs/reviews/2026-12-27-search-passages-prompt.md`. Not done: 1,820 English
+hits whose Greek stands over the edge of the next column.
+
 **What is live:**
 
 - **#197, counting.** Chapters, not columns. Both + "and" means both terms anywhere in one chapter

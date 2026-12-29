@@ -41,6 +41,48 @@ def _load_prose(cfg: dict) -> dict[tuple[int, int], str]:
     )
 
 
+# The anchors whose phrase was cut by characters, inside its last word
+# (tools/build_ee_rackham.py takes 80). They are read without that word.
+CUT_PHRASES = {"ee-rackham/anchors.yaml": {"1221a1", "1221a5", "1221a10"}}
+
+
+def _phrase_pattern(words: str | list[str]) -> str:
+    """The pattern of an anchor's phrase: its words with any whitespace between
+    them, neither end inside a word of the text: "justice is hard" is not in
+    "injustice is hard". Letters do not run on into letters nor figures into
+    figures; a line can begin between the two, as Ross's 1093a1 does, inside
+    "2X5X3X6"."""
+    words = words.split() if isinstance(words, str) else words
+    if not words:
+        raise ValueError("anchors: an entry has no words")
+    same = lambda c: r"[^\W\d_]" if c.isalpha() else r"\d" if c.isdigit() else None
+    before, after = same(words[0][0]), same(words[-1][-1])
+    first, *rest = (re.escape(w) for w in words)
+    # The edge before the first word is looked for after it: a pattern that opens
+    # on a look-behind is tried at every letter, some fifty times slower.
+    edge = f"(?<!{before}{first})" if before else ""
+    return r"\s+".join([first + edge, *rest]) + (f"(?!{after})" if after else "")
+
+
+def _anchor_entries(rel: str) -> list[dict]:
+    """The entries of the anchors file a manifest names. One that is missing,
+    or that has no entry to number a line by, raises: the translation would
+    print no numbers and nobody would be told."""
+    path = SOURCES_DIR / rel
+    if not path.exists():
+        raise ValueError(f"anchors: {rel}: the manifest names it and it is not there")
+    entries = yaml.safe_load(path.read_text(encoding="utf-8")) or []
+    if not any(e.get("number") is not False for e in entries):
+        raise ValueError(f"anchors: {rel}: no entry gives a number")
+    cut = CUT_PHRASES.get(rel, set())
+    return [{**e, "at": e["at"].rsplit(None, 1)[0]} if str(e["bekker"]).strip() in cut else e for e in entries]
+
+
+def _some_number(rel: str, placed: int) -> None:
+    if not placed:
+        raise ValueError(f"anchors: {rel}: none of its numbers has a place in the text")
+
+
 def _resolve_anchors(rel: str, chunks: list[dict],
                      orders: dict[str, list[int]] | None = None,
                      moved: dict[str, dict] | None = None) -> dict[str, list]:
@@ -53,10 +95,7 @@ def _resolve_anchors(rel: str, chunks: list[dict],
     moves: an anchor of a line printed in another column is looked for there. One
     with `number: false` only places a column break.
     """
-    path = SOURCES_DIR / rel
-    if not path.exists():
-        return {}
-    entries = yaml.safe_load(path.read_text(encoding="utf-8")) or []
+    entries = _anchor_entries(rel)
     by_col: dict[str, list[int]] = {}
     for i, c in enumerate(chunks):
         by_col.setdefault(c["column"], []).append(i)
@@ -75,13 +114,16 @@ def _resolve_anchors(rel: str, chunks: list[dict],
             if n is not None and r["from"] <= n <= r["to"]:
                 column, n = r["column"], n + FOREIGN
                 break
-        hit = None
+        hit = short = None
         # A column that ends one book and opens the next has a chunk for each, and
         # a phrase cut short can stand in the wrong one: "Why is it that" (Problems).
         own = by_col.get(column, [])
         find = _find_phrase if len(own) == 1 else _find_whole
         for i in own:
-            off = find(chunks[i]["text"], phrase)
+            try:
+                off = find(chunks[i]["text"], phrase)
+            except ShortMatch as exc:      # unless the whole phrase stands across the cut
+                short, off = exc, -1
             if off >= 0:
                 hit = (chunks[i]["id"], off)
                 break
@@ -92,6 +134,8 @@ def _resolve_anchors(rel: str, chunks: list[dict],
                     pinned.append((chunks[i]["id"], n, off, ref))
                     break
             else:
+                if short:
+                    raise ShortMatch(f"anchors: {rel}: {ref}: {short}") from None
                 missing.append(ref)
         elif hit and n is not None:
             line_ms.setdefault(hit[0], []).append((n, hit[1]))
@@ -130,7 +174,7 @@ def _pin_across_cut(chunks: list[dict], i: int, phrase: str, n: int) -> int | No
     start = len(before) + 1
     # The whole phrase, not _find_phrase's short prefixes: a four-word prefix
     # can recur in a neighbour and stand in for words the text no longer has.
-    m = re.search(r"\s+".join(re.escape(w) for w in phrase.split()),
+    m = re.search(_phrase_pattern(phrase),
                   f"{before} {own['text']} {near(i + 1)}")
     if not m:
         return None
@@ -148,15 +192,20 @@ _BEKKER = re.compile(r"^(\d{1,4}[ab])(\d{1,3})$")
 
 def _find_whole(text: str, phrase: str) -> int:
     """Offset of the whole of `phrase` in `text`, across line ends, or -1."""
-    m = re.search(r"\s+".join(re.escape(w) for w in phrase.split()), text)
+    m = re.search(_phrase_pattern(phrase), text)
     return m.start() if m else -1
 
 
+class ShortMatch(ValueError):
+    """An anchor's first words stand in its column, and the rest does not follow."""
+
+
 def _find_phrase(text: str, phrase: str) -> int:
-    """Offset of `phrase` in `text`, falling back to progressively shorter
-    word-prefixes when the full phrase isn't found verbatim — e.g. when the
-    proportional column cut split the anchor phrase across two chunks. Returns
-    -1 if even a 4-word prefix is absent.
+    """Offset of `phrase` in `text`, or of the most of its first words (four at
+    least) that end `text`, where the proportional column cut split the phrase
+    across two chunks. Returns -1 if even a 4-word prefix is absent. First words
+    that stand anywhere else, or twice, raise ShortMatch: the phrase and the
+    text have parted, and four words found elsewhere are not its line.
 
     Anchor phrases are stored whitespace-COLLAPSED (see
     tools/gloss_map_to_anchors.py `_phrase`), so a phrase spanning a paragraph
@@ -166,17 +215,17 @@ def _find_phrase(text: str, phrase: str) -> int:
     resolve corpus-wide (HA 24, Phys 24, DA 8, Mete 3, ...), which were being
     written off as column straddles. The remaining 2 are real straddles.
     """
-    off = text.find(phrase)
+    off = _find_whole(text, phrase)
     if off >= 0:
         return off
     words = phrase.split()
-    for k in (None, 8, 6, 5, 4):
-        part = words if k is None else words[:k]
-        if k is not None and len(words) <= k:
-            continue
-        m = re.search(r"\s+".join(re.escape(w) for w in part), text)
-        if m:
-            return m.start()
+    for k in range(len(words) - 1, 3, -1):
+        hits = list(re.finditer(_phrase_pattern(words[:k]), text))
+        if len(hits) == 1 and not text[hits[0].end():].strip():
+            return hits[0].start()
+        if hits:
+            raise ShortMatch(f"only the first {k} words of {phrase!r} are in the column's text, "
+                             f"{'more than once' if len(hits) > 1 else 'and not at its end'}")
     return -1
 
 
@@ -188,14 +237,13 @@ def _inject_real_ticks(chunks: dict[str, list[dict]], anchors_rel: str,
     its Bekker column and becomes a real tick at that offset. Dense anchors give
     a secondary/third translation the same precise gutter the primary gets from
     _resolve_anchors. Pieces with no anchor render as a single un-numbered row."""
-    path = SOURCES_DIR / anchors_rel
-    entries = yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else []
-    _no_number_twice(anchors_rel, entries or [])
+    entries = _anchor_entries(anchors_rel)
+    _no_number_twice(anchors_rel, entries)
     for pieces in chunks.values():           # drop the proportional interpolation
         for p in pieces:
             p["bekker"] = []
     missing = []
-    for e in entries or []:
+    for e in entries:
         ref = str(e["bekker"]).strip()
         m = _BEKKER.match(ref)
         if not m:
@@ -208,12 +256,12 @@ def _inject_real_ticks(chunks: dict[str, list[dict]], anchors_rel: str,
         # any-piece scan below. Match on the column suffix instead, which also
         # picks up both pieces of a mid-column book start (DA's 424b).
         own = [p for sid, ps in chunks.items() if sid.endswith(f":{column}") for p in ps]
-        hit = None
-        for p in own:
-            off = _find_phrase(p["text"], phrase)
-            if off >= 0:
-                hit = (p, off)
-                break
+        # The whole phrase in any piece, before its first words at the end of one.
+        hit = next(((p, off) for p in own if (off := _find_whole(p["text"], phrase)) >= 0), None)
+        try:
+            hit = hit or next(((p, off) for p in own if (off := _find_phrase(p["text"], phrase)) >= 0), None)
+        except ShortMatch as exc:
+            raise ShortMatch(f"anchors: {anchors_rel}: {ref}: {exc}") from None
         if not hit:
             # The phrase spilled past the proportional column cut. Do NOT drop the
             # tick into another column's piece: pieces carry no column of their
@@ -226,14 +274,16 @@ def _inject_real_ticks(chunks: dict[str, list[dict]], anchors_rel: str,
                 continue
             p = own[-1]
             bounds = [m.end() for m in re.finditer(r'[.?!][")\']?\s', p["text"])]
-            off = bounds[-1] if bounds else len(p["text"])
+            hit = p, bounds[-1] if bounds else len(p["text"])
+        p, off = hit
         p["bekker"] = [t for t in p["bekker"] if t["n"] != line]
         p["bekker"].append({"n": line, "offset": off, "real": True})
         p["bekker"].sort(key=lambda t: t["offset"])
     if missing:
-        print(f"  {label} anchors: {len(missing)}/{len(entries or [])} unresolved: {missing[:10]}")
+        print(f"  {label} anchors: {len(missing)}/{len(entries)} unresolved: {missing[:10]}")
     else:
-        print(f"  {label} anchors: all {len(entries or [])} resolved")
+        print(f"  {label} anchors: all {len(entries)} resolved")
+    _some_number(anchors_rel, sum(len(p["bekker"]) for ps in chunks.values() for p in ps))
 
 
 def _attach_tables(chunks: dict[str, list[dict]], cfg: dict) -> None:
@@ -360,7 +410,7 @@ def _column_starts(rel: str, prose: dict[tuple[int, int], str],
     stands further down, is none. With `every` false only those columns, and
     the entries marked `cut: true`, are cut."""
     opens = opens or {}
-    entries = yaml.safe_load((SOURCES_DIR / rel).read_text(encoding="utf-8")) or []
+    entries = _anchor_entries(rel)
     listed = {str(e["bekker"]).strip() for e in entries}
     if lacking := [f"{col}{n}" for col, n in opens.items() if f"{col}{n}" not in listed]:
         raise ValueError(f"anchor cuts: {rel}: no entry for {lacking}, the first line moved lines "
@@ -380,7 +430,7 @@ def _column_starts(rel: str, prose: dict[tuple[int, int], str],
             continue
         if first is not None and not cut:
             continue
-        pattern = r"\s+".join(re.escape(w) for w in e["at"].split())
+        pattern = _phrase_pattern(e["at"])
         hits = [(key, h.start()) for key, text in prose.items()
                 for h in re.finditer(pattern, text)]
         if len(hits) != 1:
@@ -429,11 +479,11 @@ def anchor_places(rel: str, prose: dict) -> list[tuple]:
     the whole phrase in `prose` ({key: text}). A phrase that is not there exactly
     once raises; one with `number: false` only places a break."""
     places, bad = [], []
-    entries = yaml.safe_load((SOURCES_DIR / rel).read_text(encoding="utf-8")) or []
+    entries = _anchor_entries(rel)
     _no_number_twice(rel, entries)
     for e in entries:
         m = _BEKKER.match(str(e["bekker"]).strip())
-        pattern = r"\s+".join(re.escape(w) for w in e["at"].split())
+        pattern = _phrase_pattern(e["at"])
         hits = [(key, h.start()) for key, text in prose.items() for h in re.finditer(pattern, text)]
         if not m or len(hits) != 1:
             bad.append(f"{e['bekker']} ({len(hits)} matches)")
@@ -482,6 +532,7 @@ def cut_at_anchors(spine: dict, chapters: list[dict], prose: dict[tuple[int, int
                 break
         else:
             astray.append(f"{column_}{n}")
+    _some_number(rel, placed)
     for pieces in chunks.values():
         for p in pieces:
             p["bekker"].sort(key=lambda t: t["offset"])
@@ -599,13 +650,17 @@ def build_english(manifest: Manifest, spine: dict, chapters: list[dict],
         raise ValueError(f"anchor cuts: {cfg['anchors']}: {missed} did not become "
                          "column breaks")
 
+    line_ms = {}
+    if cfg.get("anchors"):
+        line_ms = _resolve_anchors(cfg["anchors"], chunks, orders, moved)
+        _some_number(cfg["anchors"], len(line_ms))
     english = {
         "work": manifest.work_id,
         "source": cfg.get("dir") or cfg.get("source", ""),
         "translation": cfg["name"],
         "chunks": [c for c in chunks if c["text"].strip()],
         "chapters": chapters,
-        "_line_ms": _resolve_anchors(cfg["anchors"], chunks, orders, moved) if cfg.get("anchors") else {},
+        "_line_ms": line_ms,
     }
     # Dense gutter (tick at every resolved anchor line) when the translation is
     # hand-anchored per Bekker segment; otherwise the plain 5-line cadence.

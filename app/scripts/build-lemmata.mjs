@@ -157,16 +157,20 @@ function chaptersFor(work) {
     const byBook = {};
     for (const [book, list] of Object.entries(raw)) {
       byBook[book] = list
-        .map((c, i) => ({ chapter: c.chapter, bekker: c.bekker, pos: posOf(c.column, Number(c.line)), order: i }))
+        .map((c, i) => ({ chapter: c.chapter, bekker: c.bekker, pos: posOf(c.column, Number(c.line)), order: i, runs: [c.tail, c.back].filter(Boolean) }))
         .sort((a, b) => a.pos - b.pos);
     }
     _chapters.set(work, byBook);
   }
   return _chapters.get(work);
 }
-// The chapter a (book, col, line) falls in: the last chapter whose start ≤ it.
+// The chapter a (book, col, line) falls in: the last chapter whose start ≤ it,
+// but for the lines chapters.json gives a chapter against their numbers
+// (tailChapter in shared/lib/moved-lines.ts).
 function resolveChapter(work, book, col, line) {
   const starts = chaptersFor(work)[String(book)] ?? [];
+  const own = starts.find(s => s.runs.some(r => r.column === col && line >= r.from && line <= r.to));
+  if (own) return own;
   const p = posOf(col, line);
   let cur = starts[0] ?? null;
   for (const s of starts) { if (s.pos <= p) cur = s; else break; }

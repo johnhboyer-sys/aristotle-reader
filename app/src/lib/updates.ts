@@ -1,7 +1,7 @@
 // The posts on /updates/ (../data/updates.json, newest first). A body is plain
 // text: a line starting with "- " is a bullet, *stars* are italics, **two** are
 // bold, and a line that is all bold is a small heading. [words](/path) is a
-// link, and a line ![caption](/updates/name.png) is a picture in
+// link (its address may hold brackets in pairs, as Wikipedia's do), and a line ![caption](/updates/name.png) is a picture in
 // public/updates. Everything else is printed as typed.
 import posts from '../data/updates.json';
 
@@ -13,13 +13,17 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 
 export function inlineHtml(text: string, base = ''): string {
   return esc(text)
-    .replace(/\[([^\]]+)\]\((\/[^)\s]*|https:\/\/[^)\s]+)\)/g, (_m, words, url) =>
+    .replace(/\[([^\]]+)\]\(((?:\/|https:\/\/(?=[^)\s]))(?:\([^()\s]*\)|[^)\s])*)\)/g, (_m, words, url) =>
       `<a href="${(url.startsWith('/') ? base + url : url).replaceAll('*', '%2A')}">${words}</a>`)
     .replace(/\*\*(.+?)\*\*(?!\*)/g, '<strong>$1</strong>')
     .replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
 }
 
 export const plainTitle = (title: string) => title.replace(/\*/g, '');
+
+/** The home page's line for the newest post, or null where there is none. */
+export const newsLine = ([newest]: Update[], base = '') => newest
+  ? { href: `${base}/updates/#${newest.date}`, text: `Updated ${shortDate(newest.date)}: ${plainTitle(newest.title)}` } : null;
 
 const HEADING = /^\*\*((?:(?!\*\*).)+)\*\*$/;
 const PICTURE = /^!\[(.*)\]\((\/updates\/[\w-]+\.png)\)$/;

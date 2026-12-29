@@ -15,7 +15,7 @@ import type { BookData, Segment } from './data';
 import type { ChapterAt, ChapterPlaces } from './chapter-pages';
 import { englishWordLines } from './english-place';
 import { translationTexts, turnTranslationTexts } from './english-hit';
-import { lineOfPosition, lineTokens, sectionsAfter, segTokens, subOfPosition } from './greek-lines';
+import { lineOfPosition, lineRef, lineTokens, sectionsAfter, segTokens, standingOfPosition, subOfPosition } from './greek-lines';
 import { pairGreekWindow, pairUnits, sectionUnit, unitAtEnglish, unitAtGreek, unitAtLine, type PairUnit } from './paired-hit';
 import { englishWords, type SearchResult } from './search';
 import type { TranslationRef } from './works';
@@ -30,6 +30,8 @@ export interface RowSeg {
   l: number[];
   /** Line index → the lettered line's suffix. */
   s?: Record<string, string>;
+  /** Line index → which standing of its number it is, from the second on. */
+  a?: Record<string, number>;
   /** 1 where the reference English carries Bekker ticks. */
   b?: 1;
   /** The unit of each Greek word, run-length: unit, words, unit, words, … */
@@ -88,6 +90,7 @@ export function encodeRowBook(book: Pick<BookData, 'segments' | 'turnFlow'>, tra
     seg.greek.forEach((line, i) => {
       row.l.push(line.n, line.tokens.length);
       if (line.sub) (row.s ??= {})[String(i)] = line.sub;
+      if (line.again) (row.a ??= {})[String(i)] = line.again;
     });
     if (seg.english?.bekker?.length) row.b = 1;
     const tokens = segTokens(seg).length;
@@ -127,7 +130,7 @@ function skeleton(book: RowBook): Segment[] {
     segs = book.s.map(s => {
       const greek: Segment['greek'] = [];
       for (let i = 0; i < s.l.length; i += 2) {
-        greek.push({ n: s.l[i], sub: s.s?.[String(i / 2)], text: '', tokens: new Array(s.l[i + 1]).fill(null) });
+        greek.push({ n: s.l[i], sub: s.s?.[String(i / 2)], again: s.a?.[String(i / 2)], text: '', tokens: new Array(s.l[i + 1]).fill(null) });
       }
       return { id: s.id, column: s.c, greek, english: null } as Segment;
     });
@@ -213,9 +216,9 @@ export function countRows(results: SearchResult[], book: RowBook, o: RowCountOpt
         // The whole section is one row however its hits lie: no window.
         if (o.context === 's') { /* no passage to share */ }
         else if (!turnFlow && row.b && !o.chapterSection && last < tokens) {
-          const win = pairGreekWindow(seg, {} as PairUnit, line, o.context, windows?.length ? last : undefined, subOfPosition(seg, pos));
+          const win = pairGreekWindow(seg, {} as PairUnit, line, o.context, windows?.length ? last : undefined, subOfPosition(seg, pos), standingOfPosition(seg, pos));
           const span = lineTokens(seg);
-          const lines = win.greek.map(l => span.get(`${l.n}${l.sub ?? ''}`)).filter((x): x is [number, number] => !!x);
+          const lines = win.greek.map(l => span.get(lineRef(l.n, l.sub, l.again))).filter((x): x is [number, number] => !!x);
           if (lines.length && !windows?.length) inst.sh = { key: `${seg.id}:lines`, from: lines[0][0], to: lines[lines.length - 1][1], turns: false };
         } else if (!windows?.length) {
           const words = tokens + after.reduce((n, s) => n + segTokens(s).length, 0);

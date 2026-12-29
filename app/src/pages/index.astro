@@ -16,9 +16,11 @@ import { siteLd } from '../lib/site-ld';
 import '@shared/styles/global.css';
 import '@shared/styles/b.css';
 import { shareCard } from '../lib/og';
-import { plainTitle, shortDate, updates } from '../lib/updates';
+import { newsLine, updates } from '../lib/updates';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+// Null while there is no post: the line is then left out.
+const news = newsLine(updates, base);
 
 // Home-page SEO + social card (absolute URLs need Astro.site, set in config).
 const homeDescription =
@@ -129,7 +131,7 @@ const structuredData = Astro.site
           <a class="b-resume-passage" hidden><p lang="grc"></p><p lang="en"></p></a>
         </section>
         </div>
-        <p class="b-news"><a href={`${base}/updates/#${updates[0].date}`}>Updated {shortDate(updates[0].date)}: {plainTitle(updates[0].title)}</a></p>
+        {news && <p class="b-news"><a href={news.href}>{news.text}</a></p>}
         <nav class="b-subjects" aria-label="Subjects">{divisions.map((d,i) => <a href={`#division-${d.numeral}`}><span>{DIVISION_NAMES[d.title]}</span><span class="b-subject-range">{subjectRanges[i]}</span></a>)}</nav>
         {divisions.map(d => <section id={`division-${d.numeral}`} class="b-div" data-division={d.numeral}>
           <h2 class="b-dh">{DIVISION_NAMES[d.title]}</h2>
@@ -150,7 +152,7 @@ const structuredData = Astro.site
   </script>
   <script>
     import { fitPoster, initPosters } from '../lib/poster-fit';
-    import { lastRead, resumeFor } from '@shared/lib/resume';
+    import { citeShown, lastRead, resumeFor } from '@shared/lib/resume';
     import { fetchBook, fetchChapters, fetchColumns } from '@shared/lib/data';
     import { initReturningLayout, updateTouchVerb, resolveHomePlace } from '../lib/home-resume';
 
@@ -188,7 +190,7 @@ const structuredData = Astro.site
         const location = resume.querySelector('.b-resume-location')!;
         const showLocation = (chapter?: string) => {
           location.textContent = [
-            w.books > 1 ? `Book ${w.bookLabels[book-1]}${chapter ? `, chapter ${chapter}` : ''}` : chapter ? `Chapter ${chapter}` : '', cite,
+            w.books > 1 ? `Book ${w.bookLabels[book-1]}${chapter ? `, chapter ${chapter}` : ''}` : chapter ? `Chapter ${chapter}` : '', cite && citeShown(last.work, cite),
           ].filter(Boolean).join(' · ');
         };
         showLocation(chapter);

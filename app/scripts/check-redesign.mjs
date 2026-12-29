@@ -2607,6 +2607,8 @@ if (stage >= 3) Object.assign(gates, {
     const applied = await p.locator('.reader-body').evaluate(e => [e.style.getPropertyValue('--fs'), e.style.getPropertyValue('--lh')]);
     assert(Number(applied[0]) === fs && Number(applied[1]) === lh, `P390 text size ${fs} line spacing ${lh} not applied: --fs=${applied[0]} --lh=${applied[1]}`);
     if (prove && proofCase === 'english-size') await style(p, '.dir-b .b-ec .bk-num{font-size:8px!important}');
+    // The phone's Both as it stood before 11 December: the red column number alone.
+    if (prove && proofCase === 'red-only') await style(p, '.dir-b .b-text[data-view="both"] .b-ec .bk-num:not(.col-num){display:none!important}');
     if (prove && proofCase === 'greek-low') await style(p, '.dir-b .b-text[data-view="greek"] .b-ln{top:calc(var(--b-number-top) + 6px)!important}');
     // Right at 100% (Greek view, 11px numbers), wrong at every other size and spacing.
     if (prove && proofCase === 'fixed-top') await style(p, '.dir-b .b-ln, .dir-b .b-ec .bk-num{--b-number-top:13px!important}');
@@ -2614,10 +2616,11 @@ if (stage >= 3) Object.assign(gates, {
      await setView(p, view);
      const r = await p.evaluate(readNumberBaselines);
      const kinds = view === 'both' ? ['Greek', 'English'] : view === 'greek' ? ['Greek'] : ['English'];
-     // Reader round 6 A: in phone Both the English margin keeps only the red column
-     // number (no grey 5, 10, 15), so Both need show no English number at all.
-     for (const k of kinds) if (!(view === 'both' && k === 'English')) assert(r.some(x => x.kind === k), `fs=${fs} lh=${lh}: P390 ${view} examined=0 ${k} line numbers`);
-     if (view === 'both') for (const x of r.filter(x => x.kind === 'English' && !RED_NUMBER.includes(x.color))) bad.push(`both English number "${x.text}" shown in the phone's English margin (round 6 A: only the red column number), color=${x.color}`);
+     for (const k of kinds) assert(r.some(x => x.kind === k), `fs=${fs} lh=${lh}: P390 ${view} examined=0 ${k} line numbers`);
+     // Since 11 December (c7f02c80, Level columns) the phone's Both has the grey 5, 10, 15 beside the
+     // English as well as the red column number, so the eye can pair them with the Greek's. Before that,
+     // reader round 6 A kept the red one alone.
+     if (view === 'both' && !r.some(x => x.kind === 'English' && !RED_NUMBER.includes(x.color))) bad.push('both shows no grey English number (11 Dec: 5, 10, 15 beside the English)');
      for (const k of kinds) {
       // Reader round 3 PAR (kept in round 4): the phone's Both column label hangs in the
       // margin level with its line, like every other number; the old phone row set it
@@ -4438,7 +4441,7 @@ const screenOf = size => { const [w, h] = sizes[size]; return w <= 700 ? 'phone'
 function finalLayout(size, view, C) {
  const [W] = sizes[size], k = screenOf(size);
  if (k === 'phone') return view === 'both'
-  ? {l: 48, r: 26, gap: 14, why: 'round 5 L 48px left; round 3 PAR 26px right, 14px gap'}
+  ? {l: 48, r: 30, gap: 14, why: 'round 5 L 48px left; 11 Dec 30px right, for the English numbers; round 3 PAR 14px gap'}
   : {l: 54, r: 18, why: 'round 5 L 54px left'};
  if (k === 'side') return {
   l: view === 'both' ? 60 : view === 'greek' ? Math.max(52, (C - 600) / 2) : Math.max(60, (C - 664) / 2),
@@ -4509,7 +4512,8 @@ function readFinalLayout(lineStartsSrc) {
   bar: {h: rh.offsetHeight, pl: rhs.paddingLeft, pr: rhs.paddingRight, bottom: rh.getBoundingClientRect().bottom},
   fade: {content: after.content, position: after.position, top: after.top, height: after.height, bg: after.backgroundImage, events: after.pointerEvents, left: after.left, right: after.right},
   english: ecs.slice(0, 5).map(e => { const s = getComputedStyle(e); return {lh: s.lineHeight, hyphens: s.hyphens || s.webkitHyphens, limit: s.hyphenateLimitChars ?? s.getPropertyValue('hyphenate-limit-chars'), lang: e.closest('[lang]')?.lang}; }),
-  numsShown: nums.filter(shown).map(n => ({text: n.textContent.trim(), color: getComputedStyle(n).color})), numsHidden: nums.filter(n => !shown(n)).length,
+  numsShown: nums.filter(shown).map(n => ({text: n.textContent.trim(), color: getComputedStyle(n).color})), numsHidden: nums.filter(n => !shown(n)).map(n => ({text: n.textContent.trim(), over: 'overprinted' in n.dataset})),
+  numsAstray: nums.filter(shown).filter(n => { const r = n.getBoundingClientRect(); return r.left < n.closest('.b-ec').getBoundingClientRect().right - 1 || ink(n) > innerWidth; }).map(n => n.textContent.trim()),
   lnGaps, hangs,
  };
 }
@@ -4643,6 +4647,9 @@ if (stage >= 5) Object.assign(gates, {
      await p.waitForTimeout(200);
      if (prove && proofCase === 'wrong-gap' && size === 'D1440' && view === 'both') await style(p, '.dir-b .b-text[data-view="both"] .b-row{column-gap:88px!important}');
      if (prove && proofCase === 'stacked-phone' && size === 'P390' && view === 'both') await style(p, '.dir-b .b-text[data-view="both"] .b-row{grid-template-columns:minmax(0,1fr)!important}');
+     if (prove && proofCase === 'red-only' && size === 'P390' && view === 'both') await style(p, '.dir-b .b-text[data-view="both"] .b-ec .bk-num:not(.col-num){display:none!important}');
+     if (prove && proofCase === 'old-right' && size === 'P390' && view === 'both') await style(p, '.dir-b .b-text[data-view="both"]{padding-right:26px!important}');
+     if (prove && proofCase === 'number-astray' && size === 'P390' && view === 'both') await style(p, '.dir-b .b-text[data-view="both"] .b-ec .bk-num{right:4px!important}');
      if (prove && proofCase === 'tall-side-bar' && size === 'S844') await style(p, '.dir-b .b-rd{--head-h:60px!important}');
      if (prove && proofCase === 'no-fade' && size === 'D1440') await style(p, '.dir-b .b-rh::after{content:none!important}');
      if (prove && proofCase === 'dark-chb' && theme === 'dark' && size === 'D1152') await style(p, '.dir-b .b-chb{color:var(--faint)!important}');
@@ -4743,11 +4750,14 @@ if (stage >= 5) Object.assign(gates, {
         if (!/^en\b/i.test(e.lang || '')) bad(`phone English lang=${e.lang}: hyphenation needs an English language`);
        }
       }
-      // Phone Both: the English margin keeps only the red column number (round 6 A).
+      // Phone Both: the grey 5, 10, 15 stand in the English margin beside the red column number
+      // (11 Dec, c7f02c80; round 6 A had kept only the red one). A number is left out only where
+      // it would print over another (markOverprintedTicks).
       if (k === 'phone' && view === 'both') {
-       if (!r.numsHidden) bad('examined=0 hidden English margin numbers (5, 10, 15)');
-       const grey = r.numsShown.filter(x => !RED.includes(x.color));
-       if (grey.length) bad(`${grey.length} grey English margin numbers shown, e.g. "${grey[0].text}" (round 6 A: only the red column number)`);
+       const grey = r.numsShown.filter(x => !RED.includes(x.color)), lost = r.numsHidden.filter(x => !x.over);
+       if (!grey.length) bad('shows no grey English margin number (11 Dec: 5, 10, 15 beside the English)');
+       if (lost.length) bad(`${lost.length} English margin numbers hidden with none printed over them, e.g. "${lost[0].text}"`);
+       if (r.numsAstray.length) bad(`${r.numsAstray.length} English margin numbers outside the right margin, e.g. "${r.numsAstray[0]}"`);
       }
       // Wrapped Greek hangs 8px on the phone (round 5 C).
       if (k === 'phone' && view !== 'english') {
@@ -5482,7 +5492,7 @@ const stageThreeProofs = {
     'R-R12': {'both-gap': /both paragraph break before ".*" height=16\.6px, expected 0/, 'english-gap': /english paragraph break before ".*" height=1\d\.\dpx, expected 0/, 'no-indent': /both paragraph ".*" first line indent=0px, expected 1\.3em=25\.4/},
     'R-R13': {'flush': /D1440 greek continued line L1094a-18-c text starts 0px in, expected 2em=\d+(\.\d)?/},
     'R-R14': {'fixed-top': /fs=0\.75 lh=0\.8: \d+ line numbers wrong: greek Greek column label "1094a" baseline below its line by [2-9]\.\dpx/, 'old-greek': /fs=1 lh=1: \d+ line numbers wrong: greek Greek column label "1094a" baseline below its line by 2\.9px/, 'old-english': /fs=1 lh=1: \d+ line numbers wrong: both English number "1" baseline above its line by [89]\.\dpx/, 'faint': /fs=1 lh=1: \d+ line numbers wrong: greek Greek number "5" color=rgb\(93, 92, 87\), expected --faint/, 'col-faint': /fs=1 lh=1: \d+ line numbers wrong: greek Greek column label "1094a" color=rgb\(106, 105, 100\), expected red/, 'small': /fs=1 lh=1: .*both English number "1" 15px Literata, expected 15px Sofia Sans/},
-    'R-R15': {'english-size': /english English number "\d+" font-size=8px, expected 11px/, 'greek-low': /greek Greek number "[^"]+" baseline below its line by [6-9](\.\d)?px/, 'fixed-top': /fs=0\.75 lh=0\.8: P390 \d+ line numbers wrong: greek Greek number "[^"]+" baseline below its line by [5-9](\.\d)?px/},
+    'R-R15': {'red-only': /P390 \d+ line numbers wrong: both shows no grey English number/, 'english-size': /english English number "\d+" font-size=8px, expected 11px/, 'greek-low': /greek Greek number "[^"]+" baseline below its line by [6-9](\.\d)?px/, 'fixed-top': /fs=0\.75 lh=0\.8: P390 \d+ line numbers wrong: greek Greek number "[^"]+" baseline below its line by [5-9](\.\d)?px/},
     'R-R16': {'pinned': /footnote 1\.\d+ box left its marker: gap 8px at open, 208px after a 200px scroll/, 'stays-open': /footnote 1\.\d+ box still open with its marker out of view/},
     'R-R17': {'title-red': /light \.b-bk-t color=rgb\(226, 56, 46\), expected --ink/, 'head-red': /light \.b-rh-ch \[data-ctx-n\] color=rgb\(180, 36, 25\), expected --ink/, 'chn-ink': /light \.b-chn color=rgb\(20, 20, 19\), expected red/, 'cht-red': /light red text outside the allowed set: \d+ runs, .*\.b-cht/, 'dark-title': /dark \.b-bk-t color=rgb\(255, 90, 77\), expected --ink/},
     'R-A5': {'nested-clip': /\/EN\/book\/1 D1440 greek clipped text: .*SPAN\.b-rh-ch .*nested text overruns its box by [1-9]/, 'title-1.2': /\/EN\/book\/1 D1440 greek clipped text: I "The good as the aim of action" scrollHeight=\d+ clientHeight=20, text overruns its box by [1-9]\.\dpx/},
@@ -5516,7 +5526,7 @@ const stageFiveProofs = {
     'R-L4': {'hash-link':/invalid By work search: #/},
     'R-R18': {'old-paper': /light \/search\?q=ἀρετή --paper=#fbfbf9 expected #f1f0eb/, 'old-ink': /dark \/lemma\/\S+ --ink=#ecebe6 expected #e0dfd9/, 'reader-paper': /light \/EN\/book\/1 \.b-text background=rgb\(251, 251, 249\) expected rgb\(241, 240, 235\)/},
     'R-R19': {'literata-default': /D1152 no saved face: greek \d+ of \d+ elements not Gentium Book Plus 400, e\.g\. .* family="?Literata/, 'saved-ignored': /D1152 saved cardo\/garamond: data-gfont=gentium, expected cardo/},
-    'R-R20': {'wrong-gap': /D1440 light both row 1 of \d+: column gap=88 expected 64/, 'stacked-phone': /P390 light both row 1 of \d+: column gap=-[\d.]+ expected 14/, 'later-row': /D1440 light both row 3 of \d+: Greek column [\d.]+px, English [\d.]+px: not equal columns/, 'tall-side-bar': /S844 light both bar height=60 expected 44 \(round 4 SHORTBAR\)/, 'no-fade': /D1440 light both no 12px fade under the bar \(round 7 K\)/, 'dark-chb': /D1152 dark both dark \.b-chb color=.* expected rgb\(164, 163, 156\) \(round 7 L\)/, 'phone-rule': /P390 light both row 1 of \d+: a phone row has a rule under it/},
+    'R-R20': {'red-only': /P390 light both shows no grey English margin number.*P390 light both \d+ English margin numbers hidden with none printed over them/, 'old-right': /P390 light both \.b-text padding-right=26 expected 30/, 'number-astray': /P390 light both \d+ English margin numbers outside the right margin/, 'wrong-gap': /D1440 light both row 1 of \d+: column gap=88 expected 64/, 'stacked-phone': /P390 light both row 1 of \d+: column gap=-[\d.]+ expected 14/, 'later-row': /D1440 light both row 3 of \d+: Greek column [\d.]+px, English [\d.]+px: not equal columns/, 'tall-side-bar': /S844 light both bar height=60 expected 44 \(round 4 SHORTBAR\)/, 'no-fade': /D1440 light both no 12px fade under the bar \(round 7 K\)/, 'dark-chb': /D1152 dark both dark \.b-chb color=.* expected rgb\(164, 163, 156\) \(round 7 L\)/, 'phone-rule': /P390 light both row 1 of \d+: a phone row has a rule under it/},
     'R-R21': {'no-fit': /\/Mirab\/book\/1 D1152 both chapter \d{3} \(56px\) is [\d.]+px wide for a [\d.]+px margin and could step down/, 'low-number': /\/EN\/book\/1 D1440 both chapter \d+ \(56px\) baseline below the \.b-chb baseline by/, 'overstep': /\/Mirab\/book\/1 D1920 both chapter \d{3} \(30px\) stepped down though 32px fits/, 'sticky-size': /\/Mirab\/book\/1 D1152→1920: \d+ chapter numbers kept a stepped size/},
     'R-R22': {'bar-title': /EN D1920 the bar holds 1 chapter-title element/, 'ethics': /EN P390 short work name "Ethics", expected "EN"/, 'menu-stays': /EN P390 the view menu stayed open after a choice/, 'old-spy': /EN D1152 chapter \d head at y=[\d.]+ .*the bar names "Chapter \d", expected chapter \d/},
     'R-R23': {'no-hide': /S844 after a 400px scroll down: bar away=false/, 'no-tap': /S844 after a tap in the top 44px: bar away=true/, 'hides-over-menu': /S844 scrolled down with the Aa panel open: bar away=true/},

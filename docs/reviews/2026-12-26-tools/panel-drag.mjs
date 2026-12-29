@@ -1,0 +1,10 @@
+// native drags on the panel, through the browser's own touch pipeline
+import {createRequire} from 'node:module'; const {chromium}=createRequire(process.env.NODE_PATH+'/x.js')('playwright');const b=await chromium.launch();const B='http://127.0.0.1:'+process.argv[2];
+for(const where of ['header','body','page']){const c=await b.newContext({viewport:{width:390,height:700},isMobile:true,hasTouch:true});const p=await c.newPage();await p.addInitScript(()=>{for(const [k,v] of Object.entries({'reader-view':'both','reader-level-notice':'1','reader-word-links-notice':'1'}))localStorage.setItem(k,v)});
+await p.goto(B+'/EN/book/6/');await p.waitForFunction(()=>document.querySelectorAll('.reader-body .tok').length>500);await p.waitForTimeout(1200);
+await p.evaluate(async()=>{const e=[...document.querySelectorAll('.greek-col .tok')][900];window.__e=e;for(let q=0;q<14;q++){scrollTo({top:scrollY+e.getBoundingClientRect().top-500,behavior:'instant'});await new Promise(r=>requestAnimationFrame(r))}});await p.waitForTimeout(300);
+const s=await c.newCDPSession(p);const t=(type,x,y)=>s.send('Input.dispatchTouchEvent',{type,touchPoints:type==='touchEnd'?[]:[{x,y}]});
+const st=()=>p.evaluate(()=>({y:Math.round(scrollY),word:Math.round(__e.getBoundingClientRect().bottom),sheet:Math.round(document.querySelector('.b-side')?.getBoundingClientRect().top??-1),body:Math.round(document.querySelector('.b-side-b')?.scrollTop??-1),over:(e=>e?e.scrollHeight-e.clientHeight:-1)(document.querySelector('.b-side-b'))}));
+await p.evaluate(()=>__e.click());await p.waitForTimeout(700);const a=await st();const y0=where==='header'?a.sheet+20:where==='body'?a.sheet+150:150;
+for(const dir of [-1]){await t('touchStart',150,y0);for(let i=1;i<=10;i++){await t('touchMove',150,y0+dir*i*12);await p.waitForTimeout(16)}await t('touchEnd');await p.waitForTimeout(500)}
+const d=await st();console.log(process.argv[2],where,'page moved',d.y-a.y,'word',a.word,'->',d.word,'sheet',a.sheet,'body scroll',d.body,'of',d.over);await c.close()}await b.close();

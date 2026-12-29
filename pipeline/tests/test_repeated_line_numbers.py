@@ -129,3 +129,12 @@ def test_the_guard_cannot_see_two_identically_keyed_lines_swapped(tmp_path):
     lines[1], lines[4] = lines[4], lines[1]
     greek = _emit(tmp_path, _spine(), tokens_doc)["segments"][0]["greek"]
     assert [t["t"] for t in greek[1]["tokens"]][:2] == ["ἡ", "δὲ"]
+
+
+def test_the_second_standing_of_a_number_is_marked(tmp_path):
+    """The reader names a line by number, letter and standing: without the mark
+    the page has two elements of one id, and a link reaches only the first."""
+    greek = _emit(tmp_path, _spine(), _tokens_doc())["segments"][0]["greek"]
+    assert [(l["n"], l.get("sub"), l.get("again")) for l in greek] == [
+        (19, None, None), (20, None, None), (20, "a", None), (20, "b", None), (20, None, 2)]
+    assert len({(l["n"], l.get("sub"), l.get("again")) for l in greek}) == len(greek)
