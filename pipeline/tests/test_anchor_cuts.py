@@ -13,6 +13,7 @@ import sys
 from types import SimpleNamespace
 
 import pytest
+import yaml
 
 from aristotle_pipeline import stage1_archive
 
@@ -180,10 +181,27 @@ def test_a_phrase_does_not_begin_or_end_inside_a_word(text, phrase, at):
     assert stage1_archive._find_whole(text, phrase) == (-1 if at is None else at)
 
 
-def test_a_phrase_cut_by_characters_may_end_inside_a_word():
+def test_a_long_phrase_is_held_to_whole_words_like_any_other():
     phrase = "One two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen"[:79]
-    assert len(phrase) == stage1_archive.CUT_PHRASE
-    assert stage1_archive._find_whole(f"The {phrase}n and more", phrase) == 4
+    assert stage1_archive._find_whole(f"The {phrase}n and more", phrase) == -1
+    assert stage1_archive._find_whole(f"The {phrase}, and more", phrase) == 4
+
+
+def test_only_the_phrases_known_to_be_cut_are_read_without_their_last_word():
+    """The tool that wrote ee-rackham/anchors.yaml took 80 characters, and three
+    of its phrases stop inside a word."""
+    [(rel, cut)] = stage1_archive.CUT_PHRASES.items()
+    entries = {str(e["bekker"]): e["at"] for e in stage1_archive._anchor_entries(rel)}
+    source = {str(e["bekker"]): e["at"] for e in yaml.safe_load((stage1_archive.SOURCES_DIR / rel).read_text(encoding="utf-8"))}
+    assert cut <= set(source)
+    assert {ref for ref in source if entries[ref] != source[ref]} == cut
+    prose = " ".join(stage1_archive.parse_translation(stage1_archive.SOURCES_DIR / "ee-rackham", 5, "number").values())
+    for ref in cut:
+        assert source[ref].startswith(entries[ref] + " ") and len(entries[ref].split()) > 1
+        # The words left are whole, stand once, and stand where the cut phrase does.
+        assert len(re.findall(stage1_archive._phrase_pattern(entries[ref]), prose)) == 1
+        assert stage1_archive._find_whole(prose, source[ref]) == -1
+        assert stage1_archive._find_whole(prose, entries[ref]) == re.search(r"\s+".join(map(re.escape, source[ref].split())), prose).start()
 
 
 def test_no_column_breaks_inside_a_word(tmp_path, monkeypatch):

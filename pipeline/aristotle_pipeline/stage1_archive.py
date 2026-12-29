@@ -41,9 +41,9 @@ def _load_prose(cfg: dict) -> dict[tuple[int, int], str]:
     )
 
 
-# An anchor's phrase this long was cut by characters (tools/build_ee_rackham.py
-# takes 80), and its last word may be half of one.
-CUT_PHRASE = 79
+# The anchors whose phrase was cut by characters, inside its last word
+# (tools/build_ee_rackham.py takes 80). They are read without that word.
+CUT_PHRASES = {"ee-rackham/anchors.yaml": {"1221a1", "1221a5", "1221a10"}}
 
 
 def _phrase_pattern(words: str | list[str]) -> str:
@@ -61,8 +61,7 @@ def _phrase_pattern(words: str | list[str]) -> str:
     # The edge before the first word is looked for after it: a pattern that opens
     # on a look-behind is tried at every letter, some fifty times slower.
     edge = f"(?<!{before}{first})" if before else ""
-    whole = after and len(" ".join(words)) < CUT_PHRASE
-    return r"\s+".join([first + edge, *rest]) + (f"(?!{after})" if whole else "")
+    return r"\s+".join([first + edge, *rest]) + (f"(?!{after})" if after else "")
 
 
 def _anchor_entries(rel: str) -> list[dict]:
@@ -75,7 +74,8 @@ def _anchor_entries(rel: str) -> list[dict]:
     entries = yaml.safe_load(path.read_text(encoding="utf-8")) or []
     if not any(e.get("number") is not False for e in entries):
         raise ValueError(f"anchors: {rel}: no entry gives a number")
-    return entries
+    cut = CUT_PHRASES.get(rel, set())
+    return [{**e, "at": e["at"].rsplit(None, 1)[0]} if str(e["bekker"]).strip() in cut else e for e in entries]
 
 
 def _some_number(rel: str, placed: int) -> None:
