@@ -17,8 +17,8 @@ Every hit in 47 works and 62 public translations, on the data live since 26 Dece
   four lines instead of three for 12 hits in 100, five for 2.
 - **Lost hits:** `worse-english.tsv` and `worse-greek.tsv` list every one. English: 355 where the translator puts the words in another
   order, 339 that stop a few words short, 49 further out. Greek: 30 where the two ways are over two lines apart, three beside 70a10 and 68a10.
-  The Greek ones are nearly all one line off, most in dull places. The one likely search among them is "third man" (*Sophistical
-  Refutations* 178b36). Of the English, Wallace's "images" sentence (*De Anima* 431b2-4) stops one to four words short.
+  The Greek ones are nearly all one line off, and none is a likely search. "Third man" (*Sophistical Refutations* 178b36) is
+  among them for the word *man* by itself; searched as a phrase it shows τρίτος ἄνθρωπος. Of the English, Wallace's "images" sentence (*De Anima* 431b2-4) stops one to four words short.
 - **Still wrong:** English 3,235, of them 2,492 wrong before too (with the lost: 1,550 reordered, 953 just outside, 523 further out, 209 in columns
   printed out of order, which keep the old way). Greek 5,659, of them 1,820 where the Greek stands over the edge of the next column.
 
