@@ -92,3 +92,13 @@ html { scroll-padding-top: 70px; } body { margin: 0; }
 .wc-bar .wc-sizes [data-size=s], .wc-sizes [data-size=s] { font-size: 13px; } .wc-bar .wc-sizes [data-size=m], .wc-sizes [data-size=m] { font-size: 17px; } .wc-bar .wc-sizes [data-size=l], .wc-sizes [data-size=l] { font-size: 22px; }
 #wide .wc-sizes { border: 0; padding: 0; margin: 0 0 12px; } #wide .wc-sizes button { width: 48px; height: 44px; border: 1px solid var(--mid); background: none; margin-right: -1px; color: var(--mid); } #wide .wc-sizes [aria-pressed=true] { color: var(--ink); box-shadow: inset 0 -3px 0 var(--red); }
 .wc .wc-l { text-wrap: pretty; }
+
+/* The LSJ entry, against the card's edge */
+.wc-entry { position: absolute; left: 0; right: 0; box-sizing: border-box; overflow-y: auto; overscroll-behavior: contain; padding: 10px 18px 16px; background: var(--paper); border-top: 1px solid var(--ink); font-size: var(--d); z-index: 1; animation: wc-up .16s ease-out; }
+.wc-entry.up { bottom: 100%; } .wc-entry.down { top: 100%; }
+.wc-sheet .wc-entry { border-bottom: 1px solid var(--line); box-shadow: 0 -4px 18px rgba(0,0,0,.12); }
+.wc-pop .wc-entry { left: -1px; right: -1px; padding: 8px 12px 14px; border: 1px solid var(--ink); } .wc-pop .wc-entry.up { border-bottom-color: var(--line); } .wc-pop .wc-entry.down { border-top-color: var(--line); }
+.wc-entry .wc-place { padding: 0; margin: 0 0 6px; font-size: 13px; } .wc-e + .wc-e { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 10px; }
+.wc-eh { margin: 0; font: 600 var(--f)/1.3 var(--sans); } .wc-eh a { color: var(--red-ink); display: inline-flex; min-height: 44px; align-items: center; }
+.wc-row[aria-expanded=true] { box-shadow: inset 0 -2px 0 var(--red); }
+@keyframes wc-up { from { opacity: 0; } } @media (prefers-reduced-motion: reduce) { .wc-entry { animation: none; } }

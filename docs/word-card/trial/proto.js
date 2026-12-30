@@ -28,7 +28,7 @@ function start() {
   $('#wide')?.remove();
   $('#reader').hidden = false;
   const W = window.WORDS;
-  let mode = NAMES[frameMode] ? frameMode : 'a', tok = null, tall = false, open = '', card = null, before = null;
+  let mode = NAMES[frameMode] ? frameMode : 'a', tok = null, open = '', card = null, before = null;
   const less = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   const barFoot = () => $('.wc-bar').getBoundingClientRect().bottom;
   const X = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>';
@@ -69,7 +69,7 @@ function start() {
   // One row a headword: νέω A, B and C are one row, so that νόος is in sight beside them.
   function grouped(cs) {
     const by = new Map();
-    for (const c of cs) { const g = by.get(c.head); if (!g) by.set(c.head, { ...c, hom: '', glosses: [c.gloss], rows: [...c.rows] }); else { if (!g.glosses.includes(c.gloss)) g.glosses.push(c.gloss); for (const x of c.rows) if (!g.rows.some((y) => y.text === x.text && y.dialect === x.dialect)) g.rows.push(x); } }
+    for (const c of cs) { const g = by.get(c.head); g?.ids.push(c.id); if (!g) by.set(c.head, { ...c, ids: [c.id], hom: '', glosses: [c.gloss], rows: [...c.rows] }); else { if (!g.glosses.includes(c.gloss)) g.glosses.push(c.gloss); for (const x of c.rows) if (!g.rows.some((y) => y.text === x.text && y.dialect === x.dialect)) g.rows.push(x); } }
     return [...by.values()].map((g) => ({ ...g, gloss: g.glosses.filter(Boolean).join(' / ') }));
   }
   const lemma = (c) => `<p class="wc-l"><b lang="grc">${esc(c.head)}</b>${c.hom ? `<sup>${c.hom}</sup>` : ''}<i>${esc(c.gloss)}</i></p>`;
@@ -82,37 +82,30 @@ function start() {
   const times = (c) => c.ref ? `<a href="https://aristotle.johnhboyer.com/lemma/${c.ref.slug}/">${c.ref.count.toLocaleString('en-US')} times in Aristotle</a>` : '';
   const step = `<span class="wc-n"><button type="button" data-step="-1" aria-label="Previous word">${LEFT}</button><button type="button" data-step="1" aria-label="Next word">${RIGHT}</button></span>`;
   const shut = `<button type="button" class="wc-x" data-close aria-label="Close">${X}</button>`;
-  const grab = () => `<div class="wc-top"><button type="button" class="wc-grab" data-grab aria-expanded="${tall}" aria-label="${tall ? 'Show less' : 'Show more'}"></button></div>`;
+  const grab = () => `<div class="wc-top"><button type="button" class="wc-grab" data-grab aria-expanded="false" aria-label="Show the LSJ entry"></button></div>`;
 
   function body(cs) {
     if (!cs.length) return `<div class="wc-b fits"><div class="wc-one"><p class="wc-l"><b lang="grc" style="color:inherit">${esc(tok.textContent)}</b></p><p class="wc-p">${place(tok)}</p></div></div><div class="wc-f">${step}</div>`;
-    if (cs.length === 1) return `<div class="wc-b"><div class="wc-one">${lemma(cs[0])}<p class="wc-p">${said(cs[0].rows)}</p></div></div><div class="wc-f">${cs[0].key ? `<button type="button" class="lsj" data-entry="${esc(cs[0].id)}">LSJ entry</button>` : ''}${mode === 'b' ? times(cs[0]).replace(' times in Aristotle', ' uses') : times(cs[0])}${step}</div>`;
-    return `<div class="wc-b wc-many">${grouped(cs).map((c) => `<button type="button" class="wc-row" data-entry="${esc(c.id)}">${lemma(c)}<p class="wc-p">${said(c.rows)}</p></button>`).join('')}</div><div class="wc-f"><button type="button" class="lsj" data-grab>LSJ entries</button>${step}</div>`;
+    if (cs.length === 1) return `<div class="wc-b"><div class="wc-one">${lemma(cs[0])}<p class="wc-p">${said(cs[0].rows)}</p></div></div><div class="wc-f">${cs[0].key ? `<button type="button" class="lsj" data-lsj="0" aria-expanded="false">LSJ entry</button>` : ''}${mode === 'b' ? times(cs[0]).replace(' times in Aristotle', ' uses') : times(cs[0])}${step}</div>`;
+    return `<div class="wc-b wc-many">${grouped(cs).map((c, i) => `<button type="button" class="wc-row" data-lsj="${i}" aria-expanded="false">${lemma(c)}<p class="wc-p">${said(c.rows)}</p></button>`).join('')}</div><div class="wc-f"><button type="button" class="lsj" data-lsj="0" aria-expanded="false">LSJ entry</button>${step}</div>`;
   }
 
   function draw(fresh) {
-    const cs = cardsFor(tok.dataset.k), was = card?.isConnected ? card.offsetHeight : 0, asSheet = mode === 'a' || mode === 'c' || tall;
+    const cs = cardsFor(tok.dataset.k), was = card?.isConnected ? card.offsetHeight : 0;
     const el = document.createElement('aside');
     el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', `Word: ${tok.textContent}`); el.tabIndex = -1;
     if (mode === 'today') {
       el.className = 'b-side';
       el.innerHTML = `<div class="b-side-h"><p class="b-w" lang="grc">${esc(tok.textContent)}</p><p class="b-loc">${place(tok)}</p><button type="button" class="b-x" data-close aria-label="Close">${X}</button></div><div class="b-side-b">${full(cs)}<p class="b-keys"><button type="button" data-step="-1">← Previous word</button><button type="button" data-step="1">Next word →</button></p></div>`;
-    } else if (asSheet && tall) {
-      el.className = 'wc wc-sheet tall';
-      el.innerHTML = `${grab()}${shut}<div class="wc-b"><p class="wc-place"><span lang="grc">${esc(tok.textContent)}</span> · ${place(tok)}</p>${full(cs)}</div><div class="wc-f">${step}</div>`;
     } else if (mode === 'a') {
       el.className = 'wc wc-sheet';
       el.innerHTML = `${grab()}${shut}${body(cs)}`;
-    } else if (mode === 'c') {
-      el.className = 'wc wc-sheet wc-line';
-      const top = cs.length > 1 ? `<p class="wc-l">${grouped(cs).map((c) => `<b lang="grc">${esc(c.head)}</b><i>${esc(c.gloss)}</i>`).join(' &nbsp; ')}</p>` : cs.length ? lemma(cs[0]) : `<p class="wc-l"><b lang="grc" style="color:inherit">${esc(tok.textContent)}</b></p>`;
-      const foot = cs.length > 1 ? `${grouped(cs).length} dictionary words` : cs.length ? said(cs[0].rows) : place(tok);
-      el.innerHTML = `<button type="button" class="wc-open" data-grab aria-expanded="false"><span style="min-width:0">${top}<p class="wc-p">${foot}</p></span>${UP}</button>${shut}`;
     } else {
       el.className = 'wc wc-pop';
       el.innerHTML = `<span class="wc-tip"></span>${shut}${body(cs)}`;
     }
     const focusIn = card?.contains(document.activeElement), label = document.activeElement?.getAttribute?.('aria-label');
+    shown = -1;
     const kept = !fresh && card ? $('.wc-b, .b-side-b', card)?.scrollTop : 0;
     card?.remove(); app.append(el); card = el;
     if (fresh) el.classList.add('new');
@@ -125,6 +118,30 @@ function start() {
     const m = $('.grammata-mount', el); if (m) entry(m);
     clear();
   }
+  // ── The LSJ entry. A panel against the card's edge: the card and the text stay where they are (John, 30 Dec 2026).
+  // Its height is settled before the entry is fetched, so a late entry moves nothing.
+  let shown = -1;
+  const groups = () => { const cs = cardsFor(tok.dataset.k); return cs.length === 1 ? [{ ...cs[0], ids: [cs[0].id] }] : grouped(cs); };
+  function panelPlace() {
+    const c = card.getBoundingClientRect(), w = tok.getClientRects()[0], above = c.top - barFoot() - 5, below = innerHeight - c.bottom - 8;
+    if (card.classList.contains('wc-sheet')) { const clearOf = c.top - w.bottom - 6; return ['up', clearOf >= 220 ? Math.min(clearOf, 360) : Math.min(above, 300)]; }
+    const up = card.classList.contains('up'), away = up ? above : below, other = up ? below : above;
+    const side = away >= 180 || away >= other ? up : !up;
+    return [side ? 'up' : 'down', Math.min(side ? above : below, 360)];
+  }
+  function lsj(i) {
+    $('.wc-entry', card)?.remove();
+    shown = i === shown ? -1 : i;
+    const cs = cardsFor(tok.dataset.k), g = groups()[shown];
+    if (g) {
+      const [side, h] = panelPlace(), el = document.createElement('section'), all = cs.filter((c) => g.ids.includes(c.id) && c.key);
+      el.className = `wc-entry ${side}`; el.style.height = `${Math.round(h)}px`; el.tabIndex = 0; el.setAttribute('aria-label', `LSJ entry: ${g.head}`);
+      el.innerHTML = `<p class="wc-place"><span lang="grc">${esc(tok.textContent)}</span> · ${place(tok)}</p>${all.map((c) => `<div class="wc-e">${cs.length > 1 && times(c) ? `<p class="wc-eh">${times(c)}</p>` : ''}<div class="grammata-mount" data-key="${esc(c.key)}">Looking up…</div></div>`).join('') || '<p>No LSJ entry for this word.</p>'}`;
+      card.append(el); el.querySelectorAll('.grammata-mount').forEach(entry);
+    }
+    for (const b of card.querySelectorAll('[data-lsj]')) { const on = shown >= 0 && (b.classList.contains('lsj') || +b.dataset.lsj === shown); b.setAttribute('aria-expanded', on); if (b.classList.contains('lsj')) b.textContent = on ? 'Hide entry' : 'LSJ entry'; }
+    const gr = $('.wc-grab', card); if (gr) { gr.setAttribute('aria-expanded', shown >= 0); gr.setAttribute('aria-label', shown >= 0 ? 'Hide the LSJ entry' : 'Show the LSJ entry'); }
+  }
   const shards = new Map();
   async function entry(m) {
     const n = W.S[m.dataset.key];
@@ -133,13 +150,11 @@ function start() {
       const html = (await shards.get(n))[m.dataset.key];
       if (!m.isConnected) return;
       m.innerHTML = html || 'Word data is not available here.';
-      const holder = m.closest('.wc-b, .b-side-b'), sec = m.closest('.b-card');
-      if (holder && mode !== 'today') holder.scrollTop = Math.max(0, sec.offsetTop - holder.offsetTop + 6);
     } catch { shards.delete(n); m.textContent = 'Word data is not available here.'; }
   }
   function putBeside() {
     const r = tok.getClientRects()[0], h = card.offsetHeight, w = card.offsetWidth, gap = 11;
-    const up = r.bottom + gap + h > innerHeight - 10 && r.top - gap - h > barFoot() + 6;
+    const below = innerHeight - 10 - (r.bottom + gap + h), above = r.top - gap - h - barFoot() - 6, up = above >= 0 && below < 180 && above > below;
     const left = Math.min(Math.max(12, r.left + r.width / 2 - w / 2), innerWidth - w - 12);
     card.classList.toggle('up', up);
     card.style.left = `${left}px`; card.style.top = `${scrollY + (up ? r.top - gap - h : r.bottom + gap)}px`;
@@ -161,17 +176,16 @@ function start() {
   }
 
   function show(t) {
-    const fresh = !card, back = card && tall && mode !== 'today';
+    const fresh = !card;
     tok?.classList.remove('active'); tok = t; t.classList.add('active'); open = '';
-    if (fresh) { before = t; tall = false; } else if (back && mode === 'b') tall = false;
+    if (fresh) before = t;
     draw(fresh);
   }
   function close() {
     if (!card) return;
-    const t = tok; card.remove(); card = null; tall = false; open = ''; t.classList.remove('active'); tok = null;
+    const t = tok; card.remove(); card = null; open = ''; t.classList.remove('active'); tok = null;
     t.focus({ preventScroll: true });
   }
-  const size = (t) => { tall = t; if (!t) open = ''; draw(false); };
   const toks = [...document.querySelectorAll('.tok')];
   let dragged = false;
   function act(e) {
@@ -181,10 +195,11 @@ function start() {
     if (t.classList.contains('tok')) { if (!getSelection().toString()) show(t); }
     else if ('close' in t.dataset) close();
     else if (t.dataset.step) { const n = toks[toks.indexOf(tok) + +t.dataset.step]; if (n) show(n); }
-    else if ('grab' in t.dataset) size(!tall);
-    else if (t.dataset.entry) { open = open === t.dataset.entry ? '' : t.dataset.entry; if (mode !== 'today') tall = true; draw(false); }
+    else if (t.dataset.lsj) lsj(t.classList.contains('lsj') && shown >= 0 ? shown : +t.dataset.lsj);
+    else if ('grab' in t.dataset) lsj(shown >= 0 ? shown : 0);
+    else if (t.dataset.entry) { open = open === t.dataset.entry ? '' : t.dataset.entry; draw(false); }
     else if (t.dataset.size) setSize(t.dataset.size);
-    else if (t.dataset.mode) { mode = t.dataset.mode; tall = false; open = ''; bar(); if (tok) draw(false); }
+    else if (t.dataset.mode) { mode = t.dataset.mode; open = ''; bar(); if (tok) draw(false); }
     else if (t.dataset.try) tryWord(t.dataset.try);
   }
   document.addEventListener('click', act);
@@ -192,7 +207,7 @@ function start() {
   const tryWord = (w) => { const t = toks.find((x) => x.textContent === w); if (!t) return; scrollTo(0, scrollY + t.getBoundingClientRect().top - innerHeight * .45); show(t); };
   addEventListener('message', (e) => { if (e.data?.tryWord) tryWord(e.data.tryWord); if (SIZES[e.data?.size]) { root.dataset.size = e.data.size; if (tok) draw(false); } });
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') close();
+    if (e.key === 'Escape') { if (shown >= 0 && card) lsj(shown); else close(); }
     if ((e.key === 'Enter' || e.key === ' ') && e.target.classList?.contains('tok')) { e.preventDefault(); show(e.target); }
   });
   // A tap on the text closes. By pointer, because an iPhone sends no click for plain text.
@@ -208,8 +223,7 @@ function start() {
   let g = null;
   document.addEventListener('pointerdown', (e) => {
     if (!card?.classList.contains('wc-sheet') || !card.contains(e.target) || e.button) return;
-    if (!e.target.closest('.wc-top, .wc-open, .wc-b.fits') && !(e.target.closest('.wc-f') && !tall)) return;
-    if (tall && !e.target.closest('.wc-top')) return;
+    if (e.target.closest('.wc-entry') || !e.target.closest('.wc-top, .wc-b.fits, .wc-f')) return;
     g = { y: e.clientY, id: e.pointerId, t: performance.now(), on: false };
   });
   document.addEventListener('pointermove', (e) => {
@@ -226,8 +240,8 @@ function start() {
     setTimeout(() => { dragged = false; }, 60);
     card.style.transform = '';
     if (e.type === 'pointercancel') return;
-    if (dy > 40 || (dy > 14 && v > .4)) { if (tall && mode !== 'b') size(false); else close(); }
-    else if (!tall && (dy < -24 || (dy < -10 && v < -.3))) size(true);
+    if (dy > 40 || (dy > 14 && v > .4)) { if (shown >= 0) lsj(shown); else close(); }
+    else if (shown < 0 && groups().length && (dy < -24 || (dy < -10 && v < -.3))) lsj(0);
   };
   document.addEventListener('pointerup', drop); document.addEventListener('pointercancel', drop);
   addEventListener('resize', () => { if (card?.classList.contains('wc-pop')) putBeside(); });

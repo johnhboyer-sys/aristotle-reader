@@ -15,6 +15,15 @@ on Apple's and Google's handbooks. What they say: `docs/word-card/HANDBOOKS.md`.
   - Every possible word has a row with its meaning and all its parses, wrapped, not cut. οὗ (four words) fits without scrolling at every size at 393x659:
     42% of the screen in the sheet, 44% beside. One word: 15-20%.
   - Buttons keep 44px of height at every size. No overflow at 320px. When built, the card's type should follow the Aa Size setting.
+- **New requirement (30 Dec), relayed by the managing session as John's words: "opening the full entry should not make the text shift."**
+  - Live site, measured frame by frame at 393x659 and 1280x900, Both view, Level columns on and off, with the entry 3.5s late: the page and the first card's
+    form, gloss and parse move 0px on opening and closing (`trial/entry.js`). By its layout, an open entry pushes the cards of the other possible words down.
+  - The trial did move: the text 129px, the headword about 300px. Fixed in both new cards. The entry is now a panel against the card's edge, its height set
+    before the fetch: above the sheet; for Beside, on the side away from the word where there is room. `trial/still.js`: 36 cases, entry 1.2s late, 0px.
+  - **The cost, for John's choice:** the text never scrolls to make room, so the panel covers the tapped word when the word is in the middle or lower part of
+    the screen (sheet), or in the middle (Beside).
+  - For the build: a test that the scroll position, the word and the card's own lines are the same before, during and after, with a late entry, Level columns on
+    and off. Write it to fail on the first trial (`git show 5f9cd334:docs/word-card/trial/proto.js`).
 - **Next:** desktop and sideways versions of the one he picks; then build with tests; then a review prompt for Codex or Grok.
 - **Not tried on a real iPhone or in Safari.** Checked in Chromium at 393x659 with touch, light and dark.
 
