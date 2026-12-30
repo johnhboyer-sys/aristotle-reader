@@ -24,6 +24,7 @@ from pathlib import Path
 
 from .config import BUILD_DIR, REPO_ROOT, SOURCES_DIR, Manifest
 from .parse_filter import apply_morphology_override, filter_parses
+from .word_card import dress
 from .refs import line_place
 from .stage6_search import emit_translation_indexes
 from .word_links import emit_word_links
@@ -569,7 +570,7 @@ def emit_analyses(out_dir: Path) -> dict:
         ]
         kept = resolve_parses(parses, short_defs, stored_key)
         dropped += len(parses) - len(kept)
-        merged[token_key] = kept
+        merged[token_key] = dress(token_key, kept)
     (out_dir / "analyses.json").write_text(
         json.dumps(merged, ensure_ascii=False), encoding="utf-8"
     )
