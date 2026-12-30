@@ -1,6 +1,6 @@
 # Handoff: the word card (tap a Greek word)
 
-Branch `claude/word-card-refine`, from main at db90bf71. **Design stage. No site code changed, nothing merged or deployed.**
+Branch `claude/word-card-refine`, from main at db90bf71. **The card design is still at the drawing stage; the definitions are built. Nothing merged or deployed.**
 John asked (29 Dec 2026) for a refined, less obtrusive way for parse and definition to come up, above all on a phone, drawing
 on Apple's and Google's handbooks. What they say: `docs/word-card/HANDBOOKS.md`.
 
@@ -36,43 +36,44 @@ on Apple's and Google's handbooks. What they say: `docs/word-card/HANDBOOKS.md`.
 
 John, of ἰατρικός shown as "of": **"Regardless of which style, a summary def like this as "of" is unacceptable."** Asked whether to
 rewrite the 1,000 commonest words and every broken one: **"Go."** Then: **"Let's fix this and see if it's broken on the other readers too."**
+Then, asked whether to fix Plato, Homer and the plays: **"Yep. Have subagents do through audit."**
 
-**Built on this branch, not merged, not deployed:** `pipeline/aristotle_pipeline/word_card.py`, applied last in stage 7, with two tables.
+**Built in all four readers. Not merged, not deployed.** Here on this branch; in the others on `claude/word-card-definitions`, each with
+its own `docs/word-card.md`. In each: `word_card.py`, run last in stage 7, and two tables, its own.
 
-- `word_definitions.json`, 1,796 words. The fault was upstream: Morpheus's glosses stop at the first Greek word of the LSJ entry, or give LSJ's
+- `word_definitions.json`. The fault was upstream: Morpheus's glosses stop at the first Greek word of the LSJ entry, come out blank, or give LSJ's
   oldest sense. This goes beyond `morphology_overrides.json`'s rule ("does not rewrite a gloss that names one sense of the right word"),
-  on John's Go. That file is untouched, so Moerbeke is unaffected.
-- `reading_order.json`, 1,782 forms. Readings came in alphabetical order, so ψυχῆς opened on ψυχάζω, τρεῖς on τρέω. Begun by a rule (non-Attic
-  readings last; a word Aristotle hardly uses can't outrank one he uses often), then corrected by hand.
-- **Who checked:** written by an AI model; four fresh AI readers then read every definition against LSJ and every reordered form, many in
-  context. About 240 of their corrections are in. The last 180 or so (names, and words newly first) had no second reader. **John has not read them.**
-- Many proper names are filed by Morpheus under a common word (Ὅμηρος "pledge, surety, hostage", Καλλίας "tame ape"). About 130 now say "(name) ...".
-  The headword on the card can still be the common word's (Σωκράτης under σωκρατέω).
+  on John's Go. That file is untouched, so Moerbeke is unaffected. A gloss written for one form (crasis, dialect, an override) is kept.
+- `reading_order.json`. Readings came in alphabetical order, so ψυχῆς opened on ψυχάζω, τρεῖς on τρέω, πάλαι on "nugget".
 
-| Live Aristotle data, 995,770 running words | Before | After |
-|---|---|---|
-| No definition at all (names apart) | 3,979 | under 40 |
-| First word shown changes | - | 24,633 |
-| First definition shown changes | - | 436,644 |
+| Live data | Aristotle | Plato | Homer | Plays |
+|---|---|---|---|---|
+| Running words | 995,770 | 561,531 | 199,080 | 342,002 |
+| Definitions in the table | 2,957 | 2,918 | 2,705 | 4,366 |
+| Forms reordered | 2,446 | 1,769 | 1,728 | 3,616 |
+| Blank first card, before | 10,985 | 10,430 | 9,337 | 14,894 |
+| Blank first card, after | 1 | 2 | 0 | 3 |
+| Opens on another headword | 27,916 | 9,261 | 9,839 | 33,892 |
+| Opens on another definition | 438,757 | 366,017 | 131,144 | 263,792 |
+| Lexicon headwords that lose every use / gain one | 753 / 221 | 622 / 195 | 509 / 168 | 828 / 238 |
 
+- **Who checked:** AI agents wrote the tables, and other AI agents checked the order, the definitions, the words that came first only after reordering,
+  and the proper names. The last lines (names filed under a common word, about 270) had one writer and my own read-through, no second auditor. **John has not read them.**
+- **Names** were the last hole found: Μενέλαος "Abiding-men", Λοξίας "the zodiac", Περικλῆς "twist round". About 2,900 are written. Where a name is under 3%
+  of a common word's uses (Δικαία the mare, under δίκαιος), the card keeps the common word only.
 - **To put it on the site:** a rebuild does it. Without Diogenes: `python -m aristotle_pipeline.word_card apply <dist>`, then `check`, then the
-  lemma pages and search indexes must be rebuilt too. **The order moves lexicon counts:** 333 lemma pages lose every use (ψυχάζω, ἀρετάω, Γαῖα to γῆ) and 122
-  words gain one; ψυχή goes from 445 to 908. Decide what the 333 old addresses do (they would be 404) before a deploy.
-- 1,438 running words are names with no definition. The search page says "proper name"; the reader says nothing.
+  lemma pages and search indexes must be rebuilt too. **Decide before any deploy** what the lexicon addresses that lose every use should do (they would be 404).
 
-### The other readers (live data, read only; nothing changed there)
+**Known gaps**
 
-| Reader | Definitions blank / Greek or code in them / cut short | Order of readings |
-|---|---|---|
-| Plato | 1,004 / 129 / 5 | mostly right (`rank_parses` and 430-odd overrides); ἡμέρας and ὕπνον still wrong |
-| Homer | 558 / 50 / 3 | alphabetical: ψυχῆς opens on ψυχάζω |
-| Plays | 1,569 / 170 / 12 | alphabetical |
-
-- **Plato shows raw code** on the live card: ἀπορία reads `being <foreign lang="greek">ἄπορος</foreign>` (67 words). Aristotle strips the tag in stage 4.
-- The oldest-sense fault is in all of them (the glosses are the same Morpheus table).
-- **What carries over:** the code as it is; most of the definitions of rare and broken words. **What doesn't:** the Aristotelian senses (ὕλη "matter" is wrong for Homer), the names, and the
-  order table, which each reader must make from its own counts (`docs/word-card/glosses/`).
-- `history-reader` has no site yet.
+- Forms with no right reading among their choices, which need an override. Aristotle: ὤτων, ὦτος, νεῷ, οἷ, Ἀργώ, Ἑρμείου (Hermias), Κλεομένης, Ἡρακλείδης. The other readers' are in their own notes.
+- A form written with a capital anywhere keeps only its capitalised reading (Aristotle 53 forms, 215 uses). The definitions give the plain sense first; the real fix is in the parse filter.
+- Juv. 468b32 Πέρη looks like a misprint for Μέρη in our Greek. Not touched. Vent. 973b16 Πηγαῖον may be Pangaeum.
+- Aristotle and Plato file ἡδέως, ταχέως, εὐθέως and μακράν differently.
+- **Plato's live card shows raw code**: ἀπορία reads `being <foreign lang="greek">ἄπορος</foreign>`. Fixed on its branch (stage 4).
+- `history-reader` has no site yet; it will want the same.
+- How the lists were made: `docs/word-card/glosses/` (Aristotle, first round), `docs/word-card/readers/` (all four: the briefs the agents had, and the scripts, which
+  point at a scratch folder that is gone).
 
 ## Decisions to keep
 
