@@ -1,7 +1,7 @@
 /* The trial page only. The reader's own styles are in site.css. */
 .frame.dir-b { container-type: normal; }
 html { scroll-padding-top: 70px; } body { margin: 0; }
-.dir-b { --bar: calc(54px + env(safe-area-inset-top, 0px)); --foot: env(safe-area-inset-bottom, 0px); }
+.dir-b { --bar: calc(54px + env(safe-area-inset-top, 0px)); --foot: max(0px, env(safe-area-inset-bottom, 0px) - 14px); }
 .wc-bar { position: fixed; inset: 0 0 auto; z-index: 40; height: var(--bar); padding: env(safe-area-inset-top, 0px) 10px 0; display: flex; background: var(--bg); border-bottom: 1px solid var(--line); }
 .wc-bar button { flex: 1 1 auto; min-width: 0; height: 54px; border: 0; background: none; padding: 0 4px; font: 500 15px/1 var(--sans); color: var(--mid); white-space: nowrap; }
 .wc-bar button[aria-pressed=true] { color: var(--ink); font-weight: 650; box-shadow: inset 0 -3px 0 var(--red); }

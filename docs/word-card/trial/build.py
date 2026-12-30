@@ -14,7 +14,7 @@ for f in re.findall(r'@font-face\s*{[^}]*}',fonts):
     if m and m.group(1) in have: keep.append(re.sub(r'url\(["\']?[^)"\']*?([\w-]+\.woff2)["\']?\)',r'url(fonts/\1)',f))
 open(p+'/site.css','w').write('\n'.join(keep)+'\n'+site+'\n'+open(p+'/lsj.css').read())
 text=open(p+'/text.html').read(); print(len(keep),'faces; view attr:',re.search(r'<div class="reader-body[^>]*>',text).group(0))
-chips='<div class="wc-chips"><button type="button" data-try="λέγει">One meaning</button><button type="button" data-try="νοῦν">Four meanings</button><button type="button" data-try="Περικλέα">A name</button></div>'
+chips='<div class="wc-chips"><button type="button" data-try="λέγει">One meaning</button><button type="button" data-try="νοῦν">Four meanings</button><button type="button" data-try="ἰατρικὴ">ἰατρικὴ</button><button type="button" data-try="φρόνησις">φρόνησις</button></div>'
 desc='''<ul><li><b>Small sheet.</b> As tall as what it holds. My pick.</li><li><b>Beside.</b> A small card next to the word.</li><li><b>One line.</b> A strip at the foot. Tap it for the rest.</li><li><b>Today.</b> The live card.</li></ul>'''
 def page(framed):
     return f'''<!DOCTYPE html>
@@ -24,7 +24,7 @@ def page(framed):
 <link rel="stylesheet" href="site.css"><link rel="stylesheet" href="proto.css"></head>
 <body><div class="frame dir-b pg-reader" id="app">
 <div id="reader" hidden><nav class="wc-bar" aria-label="Designs"></nav>
-<div class="wc-in" id="intro"><h1>Which word card for the phone?</h1><p>Choose a design at the top, then tap any Greek word.</p>{desc}<p>Close it by swiping down, tapping the text, or the ×. Today’s has no swipe.</p>{chips}<small>Ethics VI.1–7. The English is Peters (1893). Level columns is off on this page.</small></div>
+<div class="wc-in" id="intro"><h1>Which word card for the phone?</h1><p>Choose a design at the top, then tap any Greek word.</p>{desc}<p>Close it by swiping down, tapping the text, or the ×. Today’s has no swipe.</p>{chips}<p><b>New:</b> the short definitions are rewritten in the three new designs. Today keeps the live ones.</p><small>Ethics VI.1–7. The English is Peters (1893). Level columns is off on this page.</small></div>
 <div class="b-rd">{text}</div></div>
 <div id="wide" class="wc-wide" hidden><div class="wc-in"><h1>Which word card for the phone?</h1><p>Four phones, same passage. Click any Greek word, or open one word in all four:</p>{chips}{desc}</div><div class="row"></div></div>
 </div><script>window.FRAMED={'true' if framed else 'false'}</script><script src="words.js"></script><script src="proto.js"></script></body></html>'''

@@ -42,7 +42,9 @@ function start() {
   }
   function cardsFor(k) {
     const out = [], by = new Map();
-    for (const a of W.A[k] || []) {
+    const live = mode === 'today', f = live ? '' : W.F[k], all = W.A[k] || [];
+    for (const r of [...all.filter((x) => x.lemma === f), ...all.filter((x) => x.lemma !== f)]) {
+      const a = live ? r : { ...r, gloss: r.n ?? r.gloss };
       const keys = a.lsj.length ? a.lsj : [''], exact = keys.length === 1;
       for (const q of keys) {
         const id = a.page ? `page:${a.page}` : q || `lemma:${a.lemma}`;
