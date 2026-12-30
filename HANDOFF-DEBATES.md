@@ -1,6 +1,6 @@
 # HANDOFF: scholarly debates (pilot on analogy)
 
-State on 26 December 2026. Branch `claude/scholarly-debates-analogy`. No merge, no deploy, no change to the site's data.
+State on 29 December 2026. Branch `claude/scholarly-debates-analogy`. No merge, no deploy, no change to the site's data.
 
 ## What this is
 
@@ -69,9 +69,16 @@ reading stay out of this public repository.
 | `.../tools/packet.py`, `cmp.py` | Make a blind packet; set the two readings side by side (set `DEBATES_SCRATCH`) |
 | `.../tools/count_analogia.py` | The count of words in ἀναλογ- on the page |
 
-The texts that were opened lived in the session's scratch folder and are gone when it ends. `opened_url` in
-`works.json` says where each came from. `build_page.py` needs those texts and the full records again, so after
-this session change the page by editing `page.html`, or fetch the texts and redo the records you change.
+The texts that were opened and the full reading records, with their quotations, are in a private page that only John can open:
+https://claude.ai/artifact/FWgzPnhoBCgT89324MfMKd (saved 29 December 2026). They are not in this repository because many are in copyright, and
+that page must stay private. It holds 234 records, 291 texts (many of them only the pages that were copied), notes, the second readings, the
+readers' and checkers' reports, and the Greek and Latin that the builder checks against.
+
+To rebuild or correct the page in a new session: save that page's files to a folder with `read_file` (use `paths`, one file at a time for the large ones), rename
+`restore.py.txt` to `restore.py`, run `python3 restore.py SAVED_FOLDER OUT`, then `python3 tools/build_page.py OUT/rec OUT/prim page/page.html`
+in `docs/scholarly-debates`. This was tested on 29 December from the same files: it gave the committed `page.html` exactly. When records or texts change, update that page too.
+The downloaded PDFs and web pages (305 files, about 205 MB) were not saved. `sources-not-saved.json` there lists them with checksums, and `opened_url` in
+`works.json` says where the open ones came from.
 
 ## How it was made
 
