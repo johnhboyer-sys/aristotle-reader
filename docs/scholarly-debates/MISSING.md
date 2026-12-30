@@ -18,7 +18,9 @@ work, are in `notes/part-a.md` to `part-d.md` (the section called "Wanted").
 | 10 | Alan Code | Owen on the Development of Aristotle's Metaphysics | in Wians, Aristotle's Philosophical Development, 1996 (pages to be checked) | all | The case against Owen's story |
 | 11 | Laura M. Castelli and Robert Roreitner | Aristotle (book notes) | Phronesis 71.4 (2026), 521–555. Browser | all | May review Zingano's book and name others |
 
-## Opened, but with pages missing from the copy
+## Opened, but with pages not yet read
+
+Most of these pages were not copied to the cloud session. The full extracted texts are on John's Mac (see HANDOFF-DEBATES.md).
 
 | Work | Pages still wanted |
 |---|---|

@@ -77,6 +77,10 @@ readers' and checkers' reports, and the Greek and Latin that the builder checks 
 To rebuild or correct the page in a new session: save that page's files to a folder with `read_file` (use `paths`, one file at a time for the large ones), rename
 `restore.py.txt` to `restore.py`, run `python3 restore.py SAVED_FOLDER OUT`, then `python3 tools/build_page.py OUT/rec OUT/prim page/page.html`
 in `docs/scholarly-debates`. This was tested on 29 December from the same files: it gave the committed `page.html` exactly. When records or texts change, update that page too.
+The full extracted text of the works from John's library is on his Mac, in `Documents/Said in many ways - library texts` (70 works, 16 MB, saved
+30 December). For the longer works the private page has only the pages that were copied to the cloud. So the "missing" pages of Owens, Shields, Ward, McInerny,
+Montagnes, Long, and Dewan are mostly pages that were not copied, not gaps in John's copies: read them from that folder. `Owens-ocr.txt` is the usable Owens.
+
 The downloaded PDFs and web pages (305 files, about 205 MB) were not saved. `sources-not-saved.json` there lists them with checksums, and `opened_url` in
 `works.json` says where the open ones came from.
 
