@@ -24,7 +24,7 @@ def page(framed):
 <link rel="stylesheet" href="site.css"><link rel="stylesheet" href="proto.css"></head>
 <body><div class="frame dir-b pg-reader" id="app">
 <div id="reader" hidden><nav class="wc-bar" aria-label="Designs"></nav>
-<div class="wc-in" id="intro"><h1>Which word card for the phone?</h1><p>Choose a design at the top, then tap any Greek word.</p>{desc}<p>Close it by swiping down, tapping the text, or the ×. Today’s has no swipe.</p>{chips}<p><b>New:</b> the short definitions are rewritten in the three new designs. Today keeps the live ones.</p><small>Ethics VI.1–7. The English is Peters (1893). Level columns is off on this page.</small></div>
+<div class="wc-in" id="intro"><h1>Which word card for the phone?</h1><p>Choose a design at the top, then tap any Greek word.</p>{desc}<p>Close it by swiping down, tapping the text, or the ×. Today’s has no swipe.</p>{chips}<p><b>New:</b> the three new designs use the rewritten definitions, with the likeliest word first. Today keeps the live ones.</p><small>Ethics VI.1–7. The English is Peters (1893). Level columns is off on this page.</small></div>
 <div class="b-rd">{text}</div></div>
 <div id="wide" class="wc-wide" hidden><div class="wc-in"><h1>Which word card for the phone?</h1><p>Four phones, same passage. Click any Greek word, or open one word in all four:</p>{chips}{desc}</div><div class="row"></div></div>
 </div><script>window.FRAMED={'true' if framed else 'false'}</script><script src="words.js"></script><script src="proto.js"></script></body></html>'''

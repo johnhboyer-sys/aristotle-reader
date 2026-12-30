@@ -32,24 +32,47 @@ on Apple's and Google's handbooks. What they say: `docs/word-card/HANDBOOKS.md`.
 - **`word-sidebar` is still used** by the search page (`rail` and `searchSheet` in Search.svelte). Don't remove it.
 - No reading is marked "less likely" in the Ethics data, and the `b` branch would not label one.
 
-## The short definitions (John, 30 December 2026)
+## The definitions and the order of readings (30 December 2026)
 
-John, of ἰατρικός shown as "of": **"Regardless of which style, a summary def like this as "of" is unacceptable."**
+John, of ἰατρικός shown as "of": **"Regardless of which style, a summary def like this as "of" is unacceptable."** Asked whether to
+rewrite the 1,000 commonest words and every broken one: **"Go."** Then: **"Let's fix this and see if it's broken on the other readers too."**
 
-- **Cause.** Glosses come from Morpheus's table: the first italic run of the LSJ entry, which stops at the first Greek word ("of or for an
-  ἰατρός" becomes "of"). `derive_short_def` (stage5_lsj.py) gives up on the same entries, so `merge_short_def` can't repair them.
-- **Three kinds of fault** across 16,597 lemma-and-entry pairs in the live data:
-  - cut to little words (ἰατρικός and ἀνδρεία "of"), or wrong (τύχη "act");
-  - untranslated Greek, 201 (θεωρέω "to be a θεωρός I", ἀπορία "being ἄπορος");
-  - blank: 404 lemmas that have an LSJ entry leave at least one form with no definition (ζάω, σῴζω, ἀπορέω).
-- **The larger one:** LSJ's oldest sense, not Aristotle's. φρόνησις "purpose, intention"; στοιχεῖον "the shadow of the gnomon"; οὐσία
-  "one's substance, property"; συλλογισμός "computation"; ὕλη "forest, woodland"; συμβαίνω "stand with the feet together".
-- **Done:** 172 rewritten for the trial passage, `docs/word-card/glosses/drafts-EN6.json` (old and new). They are drafts by an AI model, word-matched
-  to LSJ by script, not yet read by John. The trial shows them in the three new designs; Today keeps the live ones. It also puts νόος before νέω for νοῦν, and ἄριστος before ἄριστον.
-- **Waiting for John:** whether to do the 1,000 commonest lemmas (85% of running words on the lemma counts), and every blank, cut or Greek-bearing one besides. This
-  changes a standing rule in `parse_filter.py`: an override "does not rewrite a gloss that names one sense of the right word".
-- **To build:** a table by lemma, applied in stage 7 after `merge_short_def` (`morphology_overrides.json` is by surface form). Tell Moerbeke, which reads that
-  file too. Lemma pages and search may show the same glosses: check them.
+**Built on this branch, not merged, not deployed:** `pipeline/aristotle_pipeline/word_card.py`, applied last in stage 7, with two tables.
+
+- `word_definitions.json`, 1,796 words. The fault was upstream: Morpheus's glosses stop at the first Greek word of the LSJ entry, or give LSJ's
+  oldest sense. This goes beyond `morphology_overrides.json`'s rule ("does not rewrite a gloss that names one sense of the right word"),
+  on John's Go. That file is untouched, so Moerbeke is unaffected.
+- `reading_order.json`, 1,782 forms. Readings came in alphabetical order, so ψυχῆς opened on ψυχάζω, τρεῖς on τρέω. Begun by a rule (non-Attic
+  readings last; a word Aristotle hardly uses can't outrank one he uses often), then corrected by hand.
+- **Who checked:** written by an AI model; four fresh AI readers then read every definition against LSJ and every reordered form, many in
+  context. About 240 of their corrections are in. The last 180 or so (names, and words newly first) had no second reader. **John has not read them.**
+- Many proper names are filed by Morpheus under a common word (Ὅμηρος "pledge, surety, hostage", Καλλίας "tame ape"). About 130 now say "(name) ...".
+  The headword on the card can still be the common word's (Σωκράτης under σωκρατέω).
+
+| Live Aristotle data, 995,770 running words | Before | After |
+|---|---|---|
+| No definition at all (names apart) | 3,979 | under 40 |
+| First word shown changes | - | 24,633 |
+| First definition shown changes | - | 436,644 |
+
+- **To put it on the site:** a rebuild does it. Without Diogenes: `python -m aristotle_pipeline.word_card apply <dist>`, then `check`, then the
+  lemma pages and search indexes must be rebuilt too. **The order moves lexicon counts:** 333 lemma pages lose every use (ψυχάζω, ἀρετάω, Γαῖα to γῆ) and 122
+  words gain one; ψυχή goes from 445 to 908. Decide what the 333 old addresses do (they would be 404) before a deploy.
+- 1,438 running words are names with no definition. The search page says "proper name"; the reader says nothing.
+
+### The other readers (live data, read only; nothing changed there)
+
+| Reader | Definitions blank / Greek or code in them / cut short | Order of readings |
+|---|---|---|
+| Plato | 1,004 / 129 / 5 | mostly right (`rank_parses` and 430-odd overrides); ἡμέρας and ὕπνον still wrong |
+| Homer | 558 / 50 / 3 | alphabetical: ψυχῆς opens on ψυχάζω |
+| Plays | 1,569 / 170 / 12 | alphabetical |
+
+- **Plato shows raw code** on the live card: ἀπορία reads `being <foreign lang="greek">ἄπορος</foreign>` (67 words). Aristotle strips the tag in stage 4.
+- The oldest-sense fault is in all of them (the glosses are the same Morpheus table).
+- **What carries over:** the code as it is; most of the definitions of rare and broken words. **What doesn't:** the Aristotelian senses (ὕλη "matter" is wrong for Homer), the names, and the
+  order table, which each reader must make from its own counts (`docs/word-card/glosses/`).
+- `history-reader` has no site yet.
 
 ## Decisions to keep
 
