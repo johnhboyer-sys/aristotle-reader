@@ -24,8 +24,38 @@ on Apple's and Google's handbooks. What they say: `docs/word-card/HANDBOOKS.md`.
     the screen (sheet), or in the middle (Beside).
   - For the build: a test that the scroll position, the word and the card's own lines are the same before, during and after, with a late entry, Level columns on
     and off. Write it to fail on the first trial (`git show 5f9cd334:docs/word-card/trial/proto.js`).
-- **Next:** desktop and sideways versions of the one he picks; then build with tests; then a review prompt for Codex or Grok.
+- **Next, once John picks both:** the sideways-phone version, then the build with tests, then a review prompt for Codex or Grok.
 - **Not tried on a real iPhone or in Safari.** Checked in Chromium at 393x659 with touch, light and dark.
+
+## The desktop (30 December 2026)
+
+Relayed by the managing session as John's words: **"the side drawer thing on desktop is good because it doesn't cover greek, but it does take up too much
+space. we want best of all worlds here with minimal trade offs. come up with best options."**
+
+- **Waiting for John:** which desktop design. Private page: https://claude.ai/artifact/TZWgftCorZBAhDXU44UqBk (slug d717b2fe-9d82-46ef-b79e-2258fe871737).
+- **Today's cost** (`trial/desk_live.js`, live, chapter 3 of Ethics VI). The panel is always 400px and full height, and 53-66% empty for φρόνησις.
+
+| Window | View | Greek slides | Column narrows | Bekker lines wrapped, of 23 | Chapter's height |
+|---|---|---|---|---|---|
+| 1280 | Both | 285px | 550 to 352 | 0 to 22 | 1140 to 1844 |
+| 1280 | Compare | | 337 to 216 | 22 to 23 | 1744 to 2783 |
+| 1440 | Both | 393px | 588 to 432 | 0 to 15 | 1073 to 1475 |
+| 1440 | Compare | | 371 to 269 | 22 to 22 | 1610 to 2213 |
+| 1920 | Both, Compare | 256px | no | same | same |
+| 1280, 1440, 1920 | Greek | 296, 376, 616px | no | same | same |
+
+- **Three options, one page.** In all of them the text never moves and the Greek is not covered: 108 cases at the three widths and views, words at the top, middle, foot
+  and right end of a line, entry 0.9s late (`trial/desk_test.js`).
+  - **Corner (recommended).** One place, lower right, up to 340px wide and 102-273 tall. In the margin where there is 290px (Both at 1920, Greek alone at 1280 and up),
+    otherwise over the last English column. It goes to the top right if it would cover the English that answers the word: 0 of 72 cases covered it.
+  - **Level with the word.** Covers the English just under the line; moves with each word. Covered the matching line in 1 of 72.
+  - **Heading bar.** In the empty part of the header; covers nothing. Holds 57% of words at 1280, 84% at 1440, 3% at 1100; the rest hang a card under the header, which
+    covered the matching line in 9 of 72.
+- The matching English line is estimated from the Bekker numbers, so it is a line or so rough.
+- **All three make the Aa "Word panel" setting pointless** (his ruling, Keep English default). The page says so; he decides.
+- Open for the build: Greek alone in a window of 961 to about 1,170px has too thin a margin, and the card covers some line ends. The LSJ entry can cover the matching English.
+- Keyboard on the trial: Enter opens, arrows step, L opens the entry, Escape closes the entry and then the card, focus stays on the word. (Live gives focus to the panel; settle at the build.)
+- Level columns is off on the trial. Nothing reflows now, so the pin across a reflow (`pinAcrossReflow`) should become unnecessary on a desktop. Test it.
 
 ## Measured on the live site
 
