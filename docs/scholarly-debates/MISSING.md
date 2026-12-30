@@ -18,16 +18,9 @@ work, are in `notes/part-a.md` to `part-d.md` (the section called "Wanted").
 | 10 | Alan Code | Owen on the Development of Aristotle's Metaphysics | in Wians, Aristotle's Philosophical Development, 1996 (pages to be checked) | all | The case against Owen's story |
 | 11 | Laura M. Castelli and Robert Roreitner | Aristotle (book notes) | Phronesis 71.4 (2026), 521–555. Browser | all | May review Zingano's book and name others |
 
-## Opened, but with pages not yet read
+## Read only in part
 
-Most of these pages were not copied to the cloud session. The full extracted texts are on John's Mac (see HANDOFF-DEBATES.md).
-
-| Work | Pages still wanted |
-|---|---|
-| Owens, Doctrine of Being (3rd ed.) | 54, 58–60, 113, 116, 119, 265–267 |
-| Shields, Order in Multiplicity | 112–113, 123, 224, 246–254, 256–259, 264–265, 267 |
-| Ward, Aristotle on Homonymy | 78, 82, 87–97, 113–115, 117–120, 126–127, 129–136 |
-| McInerny, Aquinas and Analogy | 3, 29, 38–41, 48, 108–109, 126–127 |
-| Montagnes (trans. 2004) | the conclusion, and gaps throughout |
-| Long, Analogia Entis | 13–24 and 75, the argument from Aristotle |
-| Dewan, Form and Being | 83–85 |
+The full extracted texts of the works from John's library are on his Mac (see HANDOFF-DEBATES.md). The pages first missed that mattered most were read on
+30 December 2026: Long 13-24, 26-30, 75; Shields 112-113, 123, 224, 238-239, 246-254, 256-259, 264-265, 267; Ward 87-97, 113-115, 117-120, 126-127, 129-136;
+Montagnes 40-43 and the conclusion (157-165); Owens 54, 58-60, 113, 116, 119, 265-267; McInerny 29, 38-41, 163; Dewan 83-85. `read_extent` in
+`data/works.json` lists what was read of each work.

@@ -1,6 +1,6 @@
 # HANDOFF: scholarly debates (pilot on analogy)
 
-State on 29 December 2026. Branch `claude/scholarly-debates-analogy`. No merge, no deploy, no change to the site's data.
+State on 30 December 2026. Branch `claude/scholarly-debates-analogy`. No merge, no deploy, no change to the site's data.
 
 ## What this is
 
@@ -70,16 +70,16 @@ reading stay out of this public repository.
 | `.../tools/count_analogia.py` | The count of words in ἀναλογ- on the page |
 
 The texts that were opened and the full reading records, with their quotations, are in a private page that only John can open:
-https://claude.ai/artifact/FWgzPnhoBCgT89324MfMKd (saved 29 December 2026). They are not in this repository because many are in copyright, and
+https://claude.ai/artifact/FWgzPnhoBCgT89324MfMKd (last saved 30 December 2026). They are not in this repository because many are in copyright, and
 that page must stay private. It holds 234 records, 291 texts (many of them only the pages that were copied), notes, the second readings, the
 readers' and checkers' reports, and the Greek and Latin that the builder checks against.
 
 To rebuild or correct the page in a new session: save that page's files to a folder with `read_file` (use `paths`, one file at a time for the large ones), rename
 `restore.py.txt` to `restore.py`, run `python3 restore.py SAVED_FOLDER OUT`, then `python3 tools/build_page.py OUT/rec OUT/prim page/page.html`
-in `docs/scholarly-debates`. This was tested on 29 December from the same files: it gave the committed `page.html` exactly. When records or texts change, update that page too.
+in `docs/scholarly-debates`. This was tested on 30 December from the same files: it gave the committed `page.html` exactly. When records or texts change, update that page too.
 The full extracted text of the works from John's library is on his Mac, in `Documents/Said in many ways - library texts` (70 works, 16 MB, saved
-30 December). For the longer works the private page has only the pages that were copied to the cloud. So the "missing" pages of Owens, Shields, Ward, McInerny,
-Montagnes, Long, and Dewan are mostly pages that were not copied, not gaps in John's copies: read them from that folder. `Owens-ocr.txt` is the usable Owens.
+30 December). For the longer works the private page has only the pages that were copied to the cloud. The skipped pages that mattered most were read on 30 December
+and corrected several points; `read_extent` in `data/works.json` says what was read. `Owens-ocr.txt` is the usable Owens. No second reader has checked the new sentences.
 
 The downloaded PDFs and web pages (305 files, about 205 MB) were not saved. `sources-not-saved.json` there lists them with checksums, and `opened_url` in
 `works.json` says where the open ones came from.
