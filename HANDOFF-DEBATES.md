@@ -71,7 +71,7 @@ reading stay out of this public repository.
 
 The texts that were opened and the full reading records, with their quotations, are in a private page that only John can open:
 https://claude.ai/artifact/FWgzPnhoBCgT89324MfMKd (last saved 30 December 2026). They are not in this repository because many are in copyright, and
-that page must stay private. It holds 234 records, 291 texts (many of them only the pages that were copied), notes, the second readings, the
+that page must stay private. It holds 234 records, 297 texts (many of them only the pages that were copied), notes, the second readings, the
 readers' and checkers' reports, and the Greek and Latin that the builder checks against.
 
 To rebuild or correct the page in a new session: save that page's files to a folder with `read_file` (use `paths`, one file at a time for the large ones), rename
@@ -106,7 +106,7 @@ Only Claude checked any of this.
 
 - The two literatures hardly read each other. The counts are in `READS` in `page/content.py`; McInerny 1996 is the exception (discusses Owen, cites Aubenque).
 - The hinge of question 4 is God, not the name: does Aristotle ever order substances to God by reference to one?
-- Weakest parts: Zingano 2025 and Aubenque 1962, not opened; several books read in incomplete copies (`MISSING.md`).
+- Weakest parts: Zingano 2025 and Aubenque 1962, not opened; several long books read only in part (`read_extent`, `MISSING.md`).
 - Secondhand accounts mislead. Reading the originals changed what the page said of Hamlyn (a critic of focal meaning, not a
   defender of dependence in being), Dewan (not a defence of Cajetan), Hochschild (does not put proportion before order), Owen (pros hen was not
   new in Metaphysics Γ, only its use for being), and Shields (keeps only Cajetan's root idea). Treat other secondhand entries with that in mind.
