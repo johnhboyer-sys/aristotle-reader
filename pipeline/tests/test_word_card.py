@@ -55,6 +55,15 @@ def test_the_likeliest_word_comes_first_and_nothing_else_moves():
     assert json.dumps(given) == before
 
 
+def test_a_gloss_that_speaks_of_the_form_itself_stays():
+    note = [reading("ei)=ta", "then, next (crasis: καὶ εἶτα)")]
+    assert dress("ka)=ita", note, {"ei)=ta": "then"}, {}) == note
+    form, own = next((k, e) for k, e in MORPHOLOGY_OVERRIDES.items() if "gloss" in e)
+    given = [reading("x", own["gloss"]), reading("y", "g")]
+    out = dress(form, given, {"x": "new", "y": "new"}, {})
+    assert [p["gloss"] for p in out] == [own["gloss"], "new"]
+
+
 def test_an_order_naming_a_word_the_form_has_not_got_does_nothing():
     given = [reading("a"), reading("b")]
     assert dress("f", given, {}, {"f": "c"}) == given

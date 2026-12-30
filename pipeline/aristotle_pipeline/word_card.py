@@ -13,6 +13,10 @@ Two reviewed tables, applied last in stage 7, after every other step:
       order.py, then corrected by hand from a review of every form. Forms that
       morphology_overrides.json decides are not in it.
 
+A definition that belongs to one form and not to the word stays: a gloss the
+override table gives that form (ὥς "so, thus"), or one that carries a note on
+the form itself ("then, next (crasis: καὶ εἶτα)").
+
 Neither changes a reading's lemma, parse or LSJ keys. The first reading is the
 one a form is counted under, so the order moves lexicon counts as well.
 
@@ -30,6 +34,8 @@ import json
 import re
 import sys
 from pathlib import Path
+
+from .parse_filter import MORPHOLOGY_OVERRIDES
 
 _HERE = Path(__file__).parent
 _GREEK = re.compile(r"[\u0370-\u03ff\u1f00-\u1fff]")
@@ -73,6 +79,15 @@ def load_definitions() -> dict[str, str]:
 
 
 DEFINITIONS = load_definitions()
+FORM_NOTE = re.compile(r"\((?:crasis|with deictic|Scythian|Megarian|Boeotian|Laconian|Spartan|Persian)\b")
+
+
+def of_this_form(form: str, gloss: str) -> bool:
+    """Whether a gloss speaks of the form and not of the word."""
+    own = MORPHOLOGY_OVERRIDES.get(form, {})
+    return bool(FORM_NOTE.search(gloss)) or (bool(gloss) and gloss == own.get("gloss"))
+
+
 READING_ORDER = load_table("reading_order.json")
 
 
@@ -83,7 +98,8 @@ def dress(form: str, parses: list[dict],
     The other readings keep their order. Never mutates its input."""
     definitions = DEFINITIONS if definitions is None else definitions
     first = (READING_ORDER if order is None else order).get(form)
-    out = [{**p, "gloss": definitions[p["lemma"]]} if p["lemma"] in definitions else p for p in parses]
+    out = [{**p, "gloss": definitions[p["lemma"]]}
+           if p["lemma"] in definitions and not of_this_form(form, p["gloss"]) else p for p in parses]
     return sorted(out, key=lambda p: p["lemma"] != first) if any(p["lemma"] == first for p in out) else out
 
 
