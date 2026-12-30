@@ -1,17 +1,26 @@
 {
 const $ = (s, r = document) => r.querySelector(s), esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-const NAMES = { a: 'Small sheet', b: 'Beside', c: 'One line', today: 'Today' };
+const NAMES = { a: 'Small sheet', b: 'Beside', today: 'Today' };
+const SIZES = { s: 'Small type', m: 'Medium type', l: 'Large type' };
+const sizes = () => `<span class="wc-sizes" role="group" aria-label="Type size">${Object.entries(SIZES).map(([k, n]) => `<button type="button" data-size="${k}" aria-label="${n}" aria-pressed="${document.documentElement.dataset.size === k}">A</button>`).join('')}</span>`;
 const root = document.documentElement;
 const dark = matchMedia('(prefers-color-scheme: dark)');
 const theme = () => { if (!root.dataset.theme || root.dataset.auto) { root.dataset.auto = 1; root.dataset.theme = dark.matches ? 'dark' : 'light'; } };
 theme(); dark.addEventListener('change', theme);
 const framed = window.FRAMED, frameMode = location.hash.slice(1);
 const app = $('#app');
+root.dataset.size = 's';
 
 if (!framed && innerWidth > 700) {
   $('#reader').remove();
   $('#wide').hidden = false;
-  document.addEventListener('click', (e) => { const c = e.target.closest('[data-try]'); if (c) for (const f of document.querySelectorAll('iframe')) f.contentWindow.postMessage({ tryWord: c.dataset.try }, '*'); });
+  const each = (m) => { for (const f of document.querySelectorAll('iframe')) f.contentWindow.postMessage(m, '*'); };
+  document.addEventListener('click', (e) => {
+    const c = e.target.closest('[data-try]'), z = e.target.closest('[data-size]');
+    if (c) each({ tryWord: c.dataset.try });
+    if (z && z !== root) { root.dataset.size = z.dataset.size; $('#wide .wc-sizes').outerHTML = sizes(); $(`#wide [data-size=${z.dataset.size}]`).focus(); each({ size: z.dataset.size }); }
+  });
+  $('#wide .wc-in').insertAdjacentHTML('beforeend', sizes());
   $('#wide .row').innerHTML = Object.entries(NAMES).map(([k, n]) => `<figure><iframe src="phone.html#${k}" title="${n}"></iframe></figure>`).join('');
 } else start();
 
@@ -77,8 +86,8 @@ function start() {
 
   function body(cs) {
     if (!cs.length) return `<div class="wc-b fits"><div class="wc-one"><p class="wc-l"><b lang="grc" style="color:inherit">${esc(tok.textContent)}</b></p><p class="wc-p">${place(tok)}</p></div></div><div class="wc-f">${step}</div>`;
-    if (cs.length === 1) return `<div class="wc-b"><div class="wc-one">${lemma(cs[0])}<p class="wc-p">${said(cs[0].rows)}</p></div></div><div class="wc-f">${cs[0].key ? `<button type="button" class="lsj" data-entry="${esc(cs[0].id)}">LSJ entry</button>` : ''}${times(cs[0])}${step}</div>`;
-    return `<div class="wc-b wc-many">${grouped(cs).map((c) => `<button type="button" class="wc-row" data-entry="${esc(c.id)}">${lemma(c)}<p class="wc-p">${said(c.rows)}</p></button>`).join('')}</div><div class="wc-f"><button type="button" class="lsj" data-grab>Show all</button>${step}</div>`;
+    if (cs.length === 1) return `<div class="wc-b"><div class="wc-one">${lemma(cs[0])}<p class="wc-p">${said(cs[0].rows)}</p></div></div><div class="wc-f">${cs[0].key ? `<button type="button" class="lsj" data-entry="${esc(cs[0].id)}">LSJ entry</button>` : ''}${mode === 'b' ? times(cs[0]).replace(' times in Aristotle', ' uses') : times(cs[0])}${step}</div>`;
+    return `<div class="wc-b wc-many">${grouped(cs).map((c) => `<button type="button" class="wc-row" data-entry="${esc(c.id)}">${lemma(c)}<p class="wc-p">${said(c.rows)}</p></button>`).join('')}</div><div class="wc-f"><button type="button" class="lsj" data-grab>LSJ entries</button>${step}</div>`;
   }
 
   function draw(fresh) {
@@ -174,12 +183,14 @@ function start() {
     else if (t.dataset.step) { const n = toks[toks.indexOf(tok) + +t.dataset.step]; if (n) show(n); }
     else if ('grab' in t.dataset) size(!tall);
     else if (t.dataset.entry) { open = open === t.dataset.entry ? '' : t.dataset.entry; if (mode !== 'today') tall = true; draw(false); }
+    else if (t.dataset.size) setSize(t.dataset.size);
     else if (t.dataset.mode) { mode = t.dataset.mode; tall = false; open = ''; bar(); if (tok) draw(false); }
     else if (t.dataset.try) tryWord(t.dataset.try);
   }
   document.addEventListener('click', act);
+  const setSize = (z) => { root.dataset.size = z; bar(); if (tok) draw(false); };
   const tryWord = (w) => { const t = toks.find((x) => x.textContent === w); if (!t) return; scrollTo(0, scrollY + t.getBoundingClientRect().top - innerHeight * .45); show(t); };
-  addEventListener('message', (e) => { if (e.data?.tryWord) tryWord(e.data.tryWord); });
+  addEventListener('message', (e) => { if (e.data?.tryWord) tryWord(e.data.tryWord); if (SIZES[e.data?.size]) { root.dataset.size = e.data.size; if (tok) draw(false); } });
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') close();
     if ((e.key === 'Enter' || e.key === ' ') && e.target.classList?.contains('tok')) { e.preventDefault(); show(e.target); }
@@ -221,7 +232,7 @@ function start() {
   document.addEventListener('pointerup', drop); document.addEventListener('pointercancel', drop);
   addEventListener('resize', () => { if (card?.classList.contains('wc-pop')) putBeside(); });
 
-  function bar() { $('.wc-bar').innerHTML = Object.entries(NAMES).map(([k, n]) => `<button type="button" data-mode="${k}" aria-pressed="${k === mode}">${n}</button>`).join(''); }
+  function bar() { $('.wc-bar').innerHTML = Object.entries(NAMES).map(([k, n]) => `<button type="button" data-mode="${k}" aria-pressed="${k === mode}">${n}</button>`).join('') + sizes(); }
   bar();
   if (framed) { $('.wc-bar').remove(); const s = document.createElement('div'); s.className = 'wc-bar'; s.innerHTML = `<button aria-pressed="true" type="button">${NAMES[mode]}</button>`; app.append(s); $('#intro').remove(); $('.b-text').style.paddingTop = '66px'; }
 }

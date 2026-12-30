@@ -6,8 +6,15 @@ on Apple's and Google's handbooks. What they say: `docs/word-card/HANDBOOKS.md`.
 
 ## Where it stands (30 December 2026)
 
-- **Waiting for John:** which phone design. Trial page, private to him: https://claude.ai/artifact/WHa3XSGW26hG4pPRefxd9F
-  (slug ed294906-b722-4903-b895-231441ced006). Four choices at the top: Small sheet (recommended), Beside, One line, Today.
+- **John, of the first four designs (30 Dec):** "Either small sheet or beside. Multiple meanings if there are multiple possible parses. Perhaps one
+  of the issues is the size of the fonts here." One line is out.
+- **Waiting for John:** sheet or beside, and which size of type. Round two, private to him: https://claude.ai/artifact/DJFjm7Z81NYHHgDVeBNcWQ
+  (slug 639663e1-c31c-40c7-af19-30f3f7a2569d). Recommended: Small sheet, small type. Round one stays at https://claude.ai/artifact/WHa3XSGW26hG4pPRefxd9F.
+  - He was right about the type: the passage is 18px, and round one's card had a 21-24px headword and a 17-18px definition (live: 32, 27 and 18.5).
+    Round two, small / medium / large: headword 18 / 20 / 23, definition 15.5 / 16.5 / 18, parse 13 / 14 / 15.
+  - Every possible word has a row with its meaning and all its parses, wrapped, not cut. οὗ (four words) fits without scrolling at every size at 393x659:
+    42% of the screen in the sheet, 44% beside. One word: 15-20%.
+  - Buttons keep 44px of height at every size. No overflow at 320px. When built, the card's type should follow the Aa Size setting.
 - **Next:** desktop and sideways versions of the one he picks; then build with tests; then a review prompt for Codex or Grok.
 - **Not tried on a real iPhone or in Safari.** Checked in Chromium at 393x659 with touch, light and dark.
 

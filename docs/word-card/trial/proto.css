@@ -69,4 +69,26 @@ html { scroll-padding-top: 70px; } body { margin: 0; }
 @media (max-width: 1719px) { .wc-wide figure { width: 291px; height: 488px; } .wc-wide iframe { transform: scale(.74); transform-origin: 0 0; } .wc-wide .row { gap: 16px; } }
 .wc-p span { display: inline-block; } .wc-row .wc-p span, .wc-line .wc-p span { display: inline; }
 .wc-f > button, .wc-f a { white-space: nowrap; } .wc-pop .wc-f a { font-size: 13.5px; } .wc-pop .wc-f { gap: 0 10px; font-size: 13.5px; }
-.wc-row .wc-l { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+
+/* Round two: three sizes of type; the passage is 18px Greek, 17px English */
+:root { --h: 18px; --d: 15.5px; --q: 13px; --f: 13px; }
+:root[data-size=m] { --h: 20px; --d: 16.5px; --q: 14px; --f: 14px; }
+:root[data-size=l] { --h: 23px; --d: 18px; --q: 15px; --f: 14.5px; }
+.wc .wc-one .wc-l, .wc .wc-row .wc-l { font-size: var(--d); line-height: 1.35; }
+.wc .wc-one .wc-l b, .wc .wc-row .wc-l b { font-size: var(--h); line-height: 1.25; margin-right: 7px; }
+.wc .wc-l sup { margin: 0 7px 0 -4px; }
+.wc .wc-one .wc-p, .wc .wc-row .wc-p { font-size: var(--q); line-height: 1.4; margin-top: 1px; white-space: normal; overflow: visible; }
+.wc .wc-row { padding: 5px 0 6px; } .wc .wc-row .wc-p span { display: inline-block; }
+.wc .wc-f, .wc.wc-pop .wc-f, .wc.wc-pop .wc-f a { font-size: var(--f); }
+.wc .wc-f { min-height: 44px; } .wc-sheet .wc-top { height: 16px; } .wc-sheet .wc-grab::before { top: 6px; }
+.wc-sheet:not(.tall) { max-height: 50vh; max-height: 50dvh; }
+.wc.wc-pop { width: max-content; min-width: 236px; max-width: min(300px, calc(100vw - 24px)); max-height: 50vh; }
+:root[data-size=l] .wc.wc-pop { max-width: min(330px, calc(100vw - 24px)); }
+.wc-pop .wc-b { padding: 8px 12px 0; } .wc-pop .wc-f { padding: 0 2px 0 12px; } .wc-pop .wc-n button { width: 40px; }
+.wc.tall .b-lem { font-size: calc(var(--h) + 4px); } .wc.tall .b-gls { font-size: var(--d); } .wc.tall .b-prs li { font-size: calc(var(--q) + .5px); } .wc.tall .b-card-f button, .wc.tall .b-card-f a { font-size: var(--f); }
+.wc-sizes { display: flex; flex: none; border-left: 1px solid var(--line); padding-left: 4px; margin-left: 2px; align-items: stretch; }
+.wc-bar .wc-sizes button { flex: none; width: 40px; padding: 0; } .wc-sizes button { font: 500 15px/1 var(--sans); }
+.wc-bar .wc-sizes [data-size=s], .wc-sizes [data-size=s] { font-size: 13px; } .wc-bar .wc-sizes [data-size=m], .wc-sizes [data-size=m] { font-size: 17px; } .wc-bar .wc-sizes [data-size=l], .wc-sizes [data-size=l] { font-size: 22px; }
+#wide .wc-sizes { border: 0; padding: 0; margin: 0 0 12px; } #wide .wc-sizes button { width: 48px; height: 44px; border: 1px solid var(--mid); background: none; margin-right: -1px; color: var(--mid); } #wide .wc-sizes [aria-pressed=true] { color: var(--ink); box-shadow: inset 0 -3px 0 var(--red); }
+.wc .wc-l { text-wrap: pretty; }
