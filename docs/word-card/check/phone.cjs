@@ -80,9 +80,15 @@ for(const [fs,vp] of [[1.4,{width:402,height:700}],[.75,{width:402,height:700}],
     if(rows===1){const s=await still(p,1500);say(part,s.moved<=.5&&s.own>9,w,'still',JSON.stringify(s))}
     await p.screenshot({path:`${OUT}/fs${fs}-${vp.width}-${rows}.png`});await shut(p)}
   await p.close()});
+// the entry's own buttons: a long entry (λόγος) turns from one numeral to another, and the page and the card stay (John, 1 Jan 2027)
+jobs.push(async()=>{const p=await open();await p.evaluate(async()=>{const t=[...document.querySelectorAll('.tok')].find(x=>/^λόγο[νς]$/.test(x.textContent.normalize('NFC')));for(let i=0;i<20;i++){const d=t.getClientRects()[0].top-150;if(Math.abs(d)<4)break;scrollBy(0,d);await new Promise(r=>setTimeout(r,60))}t.click()});
+  await p.waitForSelector('.b-sh-lsj');await p.waitForTimeout(600);await p.tap('.b-sh-lsj');await p.waitForSelector('.b-sh-entry .t8-tabs',{timeout:20000});const y=await p.evaluate(()=>scrollY);
+  for(const d of ['II','V','I']){await p.locator(`.b-sh-entry .t8-tabs [data-div="${d}"]`).tap({timeout:4000});await p.waitForTimeout(200);
+    const o=await p.evaluate(()=>[[...document.querySelectorAll('.b-sh-entry .t8-division')].filter(e=>e.offsetHeight).map(e=>e.dataset.div).join(),scrollY,!!document.querySelector('.b-sheet')]);say('numerals',o[0]===d&&o[1]===y&&o[2],d,JSON.stringify(o))}
+  await p.close()});
 jobs.push(async()=>{const p=await open({},{width:780,height:390});await p.evaluate(()=>[...document.querySelectorAll('.tok')].find(x=>x.textContent==='φρόνησις').click());await p.waitForSelector('.b-side .b-card',{timeout:8000}).catch(()=>{});say('sideways',await p.evaluate(()=>!document.querySelector('.b-sheet')&&!!document.querySelector('.b-side .b-card')),'keeps the side panel');await p.close()});
 // three pages at a time: more, and a busy machine fails the timings
 const todo=jobs.slice();await Promise.all([0,1,2].map(async()=>{for(let j;(j=todo.shift());)await j().catch(e=>say('crash',false,e.message.slice(0,300)))}));
-const want={plain:27,level:27,'late word, level 0':2,'late word, level 1':2,swipe:7,step:1,'size 1.4 at 402':3,'size 0.75 at 402':3,'size 1 at 320':3,'size 1.4 at 320':3,sideways:1};
+const want={plain:27,level:27,'late word, level 0':2,'late word, level 1':2,swipe:7,step:1,'size 1.4 at 402':3,'size 0.75 at 402':3,'size 1 at 320':3,'size 1.4 at 320':3,sideways:1,numerals:3};
 for(const k in want)if((ran[k]||0)!==want[k]){bad++;console.log('BAD',k,'ran',ran[k]||0,'of',want[k])}
 console.log(Object.values(ran).reduce((a,x)=>a+x,0),'checks,',bad,'bad');await b.close();process.exitCode=bad?1:0})()

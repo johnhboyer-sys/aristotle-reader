@@ -17,17 +17,21 @@ L=json.load(open(S+'cap/lsj-all.json')); need=json.load(open(S+'need.json')); N=
 for k in sorted((k for k in need if k in L),key=lambda k:-len(L[k])): b=min(bins,key=lambda b:b[0]); b[0]+=len(L[k]); b[1][k]=L[k]
 at={}
 for i,(n,d) in enumerate(bins): json.dump(d,open(O+f'lsj/{i}.json','w'),ensure_ascii=False); at.update({k:i for k in d})
-open(O+'_astro/lookup.js','w').write('''// The dictionary for this test page: the entries of Ethics VI, as the site's own widget draws them.
+open(O+'_astro/lookup.js','w').write('''// The dictionary for this test page: the entries of Ethics VI as the site's own widget draws them, and that widget's own
+// code (widget.js) behind them: the numerals, the examples, the abbreviations. Looking up a further word needs the network.
+import { renderEntry } from './widget.js';
 const AT = %s;
 const files = new Map();
 export async function lookup(word, el, { key }) {
-  el.textContent = 'Looking up…';
+  try { renderEntry({ head: '' }, el, { lang: 'grc' }); } catch { /* only its listeners are wanted */ }
+  el.textContent = 'Looking up\\u2026';
   const n = AT[key];
   if (n === undefined) { el.textContent = 'No entry on this test page.'; return; }
   if (!files.has(n)) files.set(n, fetch(new URL(`../lsj/${n}.json`, import.meta.url)).then((r) => r.json()));
   el.innerHTML = (await files.get(n))[key];
 }
 '''%json.dumps(at,ensure_ascii=False))
+open(O+'_astro/widget.js','w').write(open(S+'lookup.live.js').read().replace('https://grammata.pages.dev','.'))
 css=open(S+'proto/lsj.css').read(); [shutil.copy(f,O+'fonts/') for f in glob.glob(S+'athena/*.woff2')]; css=re.sub(r'https://grammata\.pages\.dev/fonts/(AthenaLyceum-\w+\.woff2)[^)"\']*',r'fonts/\1',css); shutil.copy(S+'dev-dist/EN/columns.json',O+'data/EN/'); h=h.replace('</head>',f'<style>{css}</style></head>',1)
 open(O+'index.html','w').write(h)
 for f in glob.glob(O+'_astro/*.js'):
