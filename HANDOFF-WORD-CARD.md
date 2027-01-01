@@ -56,7 +56,8 @@ on Apple's and Google's handbooks. What they say: `docs/word-card/HANDBOOKS.md`.
   Ross. Made by `docs/word-card/check/prev.py` (one page, no in-copyright English), `ent.js` (its LSJ entries) and `pack.py` (relative paths). All 82 checks pass on it
   (`PAGE=... TRANS=peters`). John could not turn λόγος from I to II on its first version: the entries there were still copies. In the real reader the numerals always worked;
   the page now carries the widget's own code, and the check taps them. What it cannot show is Safari's own bar; the viewer's frame is not a browser tab.
-- **To check on his iPhone once there is a preview:** the sheet above Safari's own bar, and the safe area (the site's viewport tag has no `viewport-fit=cover`).
+- **The card as built: "Yeah works" (John, 1 Jan 2027, on his iPhone, on that page).** Still to see once it is on the site: how the sheet sits above Safari's own bar.
+  He did not say whether he tried VoiceOver.
 
 ### The Codex review (1 January 2027)
 
@@ -160,6 +161,8 @@ its own `docs/word-card.md`. In each: `word_card.py`, run last in stage 7, and t
   of a common word's uses (Δικαία the mare, under δίκαιος), the card keeps the common word only.
 - **To put it on the site:** a rebuild does it. Without Diogenes: `python -m aristotle_pipeline.word_card apply <dist>`, then `check`, then the
   lemma pages and search indexes must be rebuilt too. **Decide before any deploy** what the lexicon addresses that lose every use should do (they would be 404).
+  Counted on the live Aristotle site: **427 of its 7,339 lexicon pages** lose every use (the 764 above counts headwords, many too rare to have a page), and for 426 of them one other
+  word takes the uses (Γαῖα to γῆ, λευκόν to λευκός, ψυχάζω to ψυχή). Recommended to him: send each old address to that word. Not counted yet for the other readers.
 
 **Known gaps**
 
