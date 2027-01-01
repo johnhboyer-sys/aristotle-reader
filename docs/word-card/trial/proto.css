@@ -102,3 +102,14 @@ html { scroll-padding-top: 70px; } body { margin: 0; }
 .wc-eh { margin: 0; font: 600 var(--f)/1.3 var(--sans); } .wc-eh a { color: var(--red-ink); display: inline-flex; min-height: 44px; align-items: center; }
 .wc-row[aria-expanded=true] { box-shadow: inset 0 -2px 0 var(--red); }
 @keyframes wc-up { from { opacity: 0; } } @media (prefers-reduced-motion: reduce) { .wc-entry { animation: none; } }
+
+/* Swiping (1 Jan 2027). Every part of the sheet takes the finger; the entry scrolls, without the bounce. */
+.wc-sheet, .wc-sheet * { touch-action: none; } .wc-sheet .wc-entry, .wc-sheet .wc-entry *, .wc-sheet .wc-b:not(.fits), .wc-sheet .wc-b:not(.fits) * { touch-action: pan-y; }
+.wc-sheet { -webkit-user-select: none; user-select: none; } .wc-sheet .wc-entry { -webkit-user-select: text; user-select: text; }
+.wc-entry, .wc-sheet .wc-b { overscroll-behavior: none; }
+.wc-clip { position: absolute; left: 0; right: 0; overflow: hidden; z-index: 1; } .wc-clip.up { bottom: 100%; } .wc-clip.down { top: 100%; }
+.wc-clip .wc-entry { position: relative; } .wc-clip .wc-entry.up { bottom: auto; } .wc-clip .wc-entry.down { top: auto; }
+.wc-sheet .wc-clip { padding-top: 14px; pointer-events: none; } .wc-sheet .wc-clip .wc-entry { pointer-events: auto; }
+/* Clear of the phone's own pull-down strip at the very foot */
+.dir-b { --foot: calc(env(safe-area-inset-bottom, 0px) + 6px); } .wc-sheet::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 40px; background: var(--paper); }
+.wc-sheet .wc-top { height: 20px; } .wc-sheet .wc-grab::before { top: 8px; left: 24px; right: 24px; opacity: .8; }

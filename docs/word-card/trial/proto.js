@@ -1,6 +1,6 @@
 {
 const $ = (s, r = document) => r.querySelector(s), esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-const NAMES = { a: 'Small sheet', b: 'Beside', today: 'Today' };
+const NAMES = { a: 'Small sheet', today: 'Today' };
 const SIZES = { s: 'Small type', m: 'Medium type', l: 'Large type' };
 const sizes = () => `<span class="wc-sizes" role="group" aria-label="Type size">${Object.entries(SIZES).map(([k, n]) => `<button type="button" data-size="${k}" aria-label="${n}" aria-pressed="${document.documentElement.dataset.size === k}">A</button>`).join('')}</span>`;
 const root = document.documentElement;
@@ -130,14 +130,14 @@ function start() {
     return [side ? 'up' : 'down', Math.min(side ? above : below, 360)];
   }
   function lsj(i) {
-    $('.wc-entry', card)?.remove();
+    $('.wc-clip', card)?.remove();
     shown = i === shown ? -1 : i;
     const cs = cardsFor(tok.dataset.k), g = groups()[shown];
     if (g) {
       const [side, h] = panelPlace(), el = document.createElement('section'), all = cs.filter((c) => g.ids.includes(c.id) && c.key);
       el.className = `wc-entry ${side}`; el.style.height = `${Math.round(h)}px`; el.tabIndex = 0; el.setAttribute('aria-label', `LSJ entry: ${g.head}`);
       el.innerHTML = `<p class="wc-place"><span lang="grc">${esc(tok.textContent)}</span> · ${place(tok)}</p>${all.map((c) => `<div class="wc-e">${cs.length > 1 && times(c) ? `<p class="wc-eh">${times(c)}</p>` : ''}<div class="grammata-mount" data-key="${esc(c.key)}">Looking up…</div></div>`).join('') || '<p>No LSJ entry for this word.</p>'}`;
-      card.append(el); el.querySelectorAll('.grammata-mount').forEach(entry);
+      const clip = document.createElement('div'); clip.className = `wc-clip ${side}`; clip.append(el); card.append(clip); el.querySelectorAll('.grammata-mount').forEach(entry);
     }
     for (const b of card.querySelectorAll('[data-lsj]')) { const on = shown >= 0 && (b.classList.contains('lsj') || +b.dataset.lsj === shown); b.setAttribute('aria-expanded', on); if (b.classList.contains('lsj')) b.textContent = on ? 'Hide entry' : 'LSJ entry'; }
     const gr = $('.wc-grab', card); if (gr) { gr.setAttribute('aria-expanded', shown >= 0); gr.setAttribute('aria-label', shown >= 0 ? 'Hide the LSJ entry' : 'Show the LSJ entry'); }
@@ -219,31 +219,47 @@ function start() {
     if (e.target.closest?.('.tok, .wc, .b-side, .wc-bar, .wc-chips')) return;
     close();
   });
-  // ── dragging the sheet: up for more, down for less, down again to close. The buttons do the same.
+  // ── Swiping the sheet, from anywhere on it. Touch events, not pointer events: on an iPhone only a cancelled touchmove
+  // keeps the passage from scrolling behind the card, and the entry from bouncing (John's recording, 1 Jan 2027).
+  // Down on the card closes it all; down on the entry, at its top, closes the entry; up on the card opens the entry.
   let g = null;
-  document.addEventListener('pointerdown', (e) => {
-    if (!card?.classList.contains('wc-sheet') || !card.contains(e.target) || e.button) return;
-    if (e.target.closest('.wc-entry') || !e.target.closest('.wc-top, .wc-b.fits, .wc-f')) return;
-    g = { y: e.clientY, id: e.pointerId, t: performance.now(), on: false };
-  });
-  document.addEventListener('pointermove', (e) => {
-    if (!g || e.pointerId !== g.id) return;
-    const dy = e.clientY - g.y;
-    if (!g.on && Math.abs(dy) < 7) return;
-    g.on = true; dragged = true;
-    card.style.transform = dy > 0 ? `translateY(${dy}px)` : `translateY(${Math.max(-18, dy / 5)}px)`;
-  });
-  const drop = (e) => {
-    if (!g || e.pointerId !== g.id) return;
-    const dy = e.clientY - g.y, v = dy / (performance.now() - g.t), on = g.on; g = null;
-    if (!on) return;
+  const sheet = () => (card?.classList.contains('wc-sheet') ? card : null);
+  document.addEventListener('touchstart', (e) => {
+    g = null;
+    const s = sheet(); if (!s || e.touches.length > 1 || !s.contains(e.target)) return;
+    const en = e.target.closest('.wc-entry'), b = e.target.closest('.wc-b'), t = e.touches[0];
+    g = { x: t.clientX, y: t.clientY, t: performance.now(), dy: 0, on: false, en, scroller: en || (b && b.scrollHeight > b.clientHeight + 1 ? b : null) };
+  }, { passive: true });
+  document.addEventListener('touchmove', (e) => {
+    if (!g) return;
+    const t = e.touches[0], dy = t.clientY - g.y, dx = t.clientX - g.x;
+    if (!g.on) {
+      // a long entry scrolls as usual, until it is at its top and the finger goes down
+      if (g.scroller && !(dy > 0 && g.scroller.scrollTop <= 0)) { g = null; return; }
+      if (e.cancelable) e.preventDefault();
+      if (Math.abs(dy) < 5 && Math.abs(dx) < 5) return;
+      g.on = true; dragged = true;
+    }
+    if (e.cancelable) e.preventDefault();
+    g.dy = dy;
+    const what = g.en || card;
+    what.style.transition = 'none';
+    what.style.transform = dy > 0 ? `translateY(${dy}px)` : g.en ? '' : `translateY(${Math.max(-14, dy / 5)}px)`;
+  }, { passive: false });
+  // The phone may take the touch over (its own pull-down gesture near the foot of the screen): a swipe that had begun still counts.
+  const drop = () => {
+    const d = g; g = null;
+    if (!d?.on) return;
     setTimeout(() => { dragged = false; }, 60);
-    card.style.transform = '';
-    if (e.type === 'pointercancel') return;
-    if (dy > 40 || (dy > 14 && v > .4)) { if (shown >= 0) lsj(shown); else close(); }
-    else if (shown < 0 && groups().length && (dy < -24 || (dy < -10 && v < -.3))) lsj(0);
+    const what = d.en || card, v = d.dy / (performance.now() - d.t); if (!what) return;
+    const away = d.dy > 22 || (d.dy > 9 && v > .2);
+    what.style.transition = less() ? 'none' : 'transform .17s ease-out';
+    if (!away) { what.style.transform = ''; if (!d.en && shown < 0 && groups().length && (d.dy < -22 || (d.dy < -9 && v < -.25))) lsj(0); return; }
+    what.style.transform = 'translateY(110%)';
+    const end = d.en ? () => { if (what.isConnected) lsj(shown); } : () => { if (card === what) close(); };
+    if (less()) end(); else setTimeout(end, 150);
   };
-  document.addEventListener('pointerup', drop); document.addEventListener('pointercancel', drop);
+  document.addEventListener('touchend', drop); document.addEventListener('touchcancel', drop);
   addEventListener('resize', () => { if (card?.classList.contains('wc-pop')) putBeside(); });
 
   function bar() { $('.wc-bar').innerHTML = Object.entries(NAMES).map(([k, n]) => `<button type="button" data-mode="${k}" aria-pressed="${k === mode}">${n}</button>`).join('') + sizes(); }

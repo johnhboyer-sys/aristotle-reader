@@ -8,8 +8,16 @@ on Apple's and Google's handbooks. What they say: `docs/word-card/HANDBOOKS.md`.
 
 - **John, of the first four designs (30 Dec):** "Either small sheet or beside. Multiple meanings if there are multiple possible parses. Perhaps one
   of the issues is the size of the fonts here." One line is out.
-- **Waiting for John:** sheet or beside, and which size of type. Round two, private to him: https://claude.ai/artifact/DJFjm7Z81NYHHgDVeBNcWQ
-  (slug 639663e1-c31c-40c7-af19-30f3f7a2569d). Recommended: Small sheet, small type. Round one stays at https://claude.ai/artifact/WHa3XSGW26hG4pPRefxd9F.
+- **John picked the phone design (1 Jan 2027): "Small sheet for mobile. But swiping to close (at least in artifact) isn't working well."** With a recording from
+  his iPhone. Small type was recommended and is what he was using; he has not said so in words. **Desktop not picked yet.**
+- **Waiting for John:** does the new swipe work on his phone? Same page as round two, now the sheet alone: https://claude.ai/artifact/DJFjm7Z81NYHHgDVeBNcWQ
+  (slug 639663e1-c31c-40c7-af19-30f3f7a2569d). The round-two Beside card is in git (`fb3611ac`).
+  - What the recording showed: a swipe on the entry only bounced it; a swipe on the bottom row scrolled the passage; twice the iPhone's own pull-down gesture
+    (Reachability) took the swipe, and the page then dropped it.
+  - What changed: **touch events with a cancelled `touchmove`**, not pointer events, from anywhere on the sheet. Down on the card closes all of it, down on the entry
+    at its top closes the entry, up on the card opens it. 22px is enough. `touchcancel` counts as the end of the swipe, so a gesture the phone takes over still closes.
+    The sheet keeps the whole `safe-area-inset-bottom` plus 6px. No site can switch the pull-down gesture off. `trial/swipe.js`: 14 swipes.
+  - Chromium shows neither the bounce nor the pull-down, so **only his phone can pass this.**
   - He was right about the type: the passage is 18px, and round one's card had a 21-24px headword and a 17-18px definition (live: 32, 27 and 18.5).
     Round two, small / medium / large: headword 18 / 20 / 23, definition 15.5 / 16.5 / 18, parse 13 / 14 / 15.
   - Every possible word has a row with its meaning and all its parses, wrapped, not cut. οὗ (four words) fits without scrolling at every size at 393x659:

@@ -15,17 +15,17 @@ for f in re.findall(r'@font-face\s*{[^}]*}',fonts):
 open(p+'/site.css','w').write('\n'.join(keep)+'\n'+site+'\n'+open(p+'/lsj.css').read())
 text=open(p+'/text.html').read(); print(len(keep),'faces; view attr:',re.search(r'<div class="reader-body[^>]*>',text).group(0))
 chips='<div class="wc-chips"><button type="button" data-try="λέγει">One meaning</button><button type="button" data-try="οὗ">Several words</button><button type="button" data-try="νοῦν">νοῦν</button><button type="button" data-try="ἰατρικὴ">ἰατρικὴ</button><button type="button" data-try="φρόνησις">φρόνησις</button></div>'
-desc='''<ul><li><b>Small sheet.</b> Rises from the foot, as tall as what it holds.</li><li><b>Beside.</b> A small card next to the word.</li><li><b>Today.</b> The live card.</li></ul>'''
+desc='''<ul><li><b>Swipe down</b> anywhere on the card: it closes.</li><li><b>Swipe down</b> on the dictionary entry, when it is at its top: the entry closes, the card stays.</li><li><b>Swipe up</b> on the card: the entry opens.</li><li><b>Tap the passage</b>, or the ×: all of it closes.</li></ul>'''
 def page(framed):
     return f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Word card on a phone</title>
-<meta name="claude:search" content="Two working designs, in three sizes of type, for the card that opens when a Greek word is tapped in the Aristotle reader, beside the card in use today. Real text from Nicomachean Ethics VI.1-7, with parses and dictionary entries. Switch designs at the top and tap any Greek word.">
+<meta name="claude:search" content="A working sheet, in three sizes of type, for the card that opens when a Greek word is tapped in the Aristotle reader, with the card in use today. Real text from Nicomachean Ethics VI.1-7, with parses and dictionary entries. Switch designs at the top and tap any Greek word.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="site.css"><link rel="stylesheet" href="proto.css"></head>
 <body><div class="frame dir-b pg-reader" id="app">
 <div id="reader" hidden><nav class="wc-bar" aria-label="Designs"></nav>
-<div class="wc-in" id="intro"><h1>Sheet or beside, and how large?</h1><p>Choose a card at the top, then tap any Greek word. The three A’s change the size of its type.</p>{desc}<p>Close it by swiping down, tapping the text, or the ×. Today’s has no swipe.</p>{chips}<p><b>New:</b> the type starts smaller than the passage’s. When a form could be more than one word, each is listed with its own meaning and parse, none cut short. The LSJ entry opens without moving the text or the card.</p><small>Ethics VI.1–7. The English is Peters (1893). Level columns is off on this page.</small></div>
+<div class="wc-in" id="intro"><h1>The small sheet, with a new swipe</h1><p>Tap any Greek word, then try to close the card. The three A’s change the size of its type.</p>{desc}{chips}<p>The passage should never move while your finger is on the card. If the whole screen slides down, that is the iPhone’s own gesture, from its bottom edge; no site can switch it off. Start on the card’s first line and it should stay out of the way.</p><small>Ethics VI.1–7. The English is Peters (1893). Level columns is off on this page.</small></div>
 <div class="b-rd">{text}</div></div>
-<div id="wide" class="wc-wide" hidden><div class="wc-in"><h1>Sheet or beside, and how large?</h1><p>Three phones, same passage. Click any Greek word, or open one word in all three. The A’s change the size of the card’s type.</p>{chips}{desc}</div><div class="row"></div></div>
+<div id="wide" class="wc-wide" hidden><div class="wc-in"><h1>The small sheet</h1><p>Two phones, same passage. The swipe needs a real phone. Click any Greek word, or open one word in both. The A’s change the size of the card’s type.</p>{chips}{desc}</div><div class="row"></div></div>
 </div><script>window.FRAMED={'true' if framed else 'false'}</script><script src="words.js"></script><script src="proto.js"></script></body></html>'''
 open(p+'/index.html','w').write(page(False)); open(p+'/phone.html','w').write(page(True))
