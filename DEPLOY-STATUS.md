@@ -15,6 +15,24 @@ The env var is `PUBLIC_SHOW_PRIVATE` (unset or `0` = private translations hidden
 
 **Before committing an app-only deploy, restore every live file the local `build/dist` does not have.** `rsync --delete` stages them for deletion and the count alone will not tell you: read the deletions BY CATEGORY. Two are known — `data/reports` (76 of 88 files, pipeline output, untracked, caught 2026-08-19) and `data/Meta/quotations.json` (generated in the quirky-sanderson worktree on 2026-08-22 and never landed in the main checkout, caught 2026-08-30). Both are restored with `git checkout HEAD -- <path>` inside the gh-pages clone. Expect a third: anything a past deploy built in a worktree lives only on the live site.
 
+## 2026-12-29 — DEPLOYED to Cloudflare: main at bda5d624bf (#267)
+
+John: "Update and deploy". Deployed from the laptop, on John's word; the cloud session that wrote this could not reach the laptop, so it
+gives what it checked from outside, and the Worker version is not recorded here. Tag `deploy/2026-12-29` at bda5d624bf.
+
+**What shipped:** #267. The passage beside a search hit is found by the word; the Greek follows the translator chosen; seven line numbers
+that stand twice in their column have links of their own; *Prior Analytics* 68a and 70a in each translation's own order. The rest is in
+`docs/reviews/2026-12-27-left-over.md`.
+
+**Rehearsal (in the cloud session, same commit):** pages 7,562 in the build against 7,561 in the live sitemap; link integrity 0 broken (429,505
+links); all eight data gates ok. Data: 86 files to upload (0 new); the 24 keys in the bucket and not the build are kept. The data is
+the same as CI's `aristotle-bundle` for the commit (run 52456265140), all 9,885 files.
+
+**Live-verified (31 December):** all 9,885 data files match the build by MD5. In Chromium at 390 and 1440, light and dark: ἐνθύμημα and
+*enthymeme* in the *Prior Analytics* find the definition at 70a10 in both translations, with no script errors; at 390, *two syllogisms*
+stands beside 68a11. `/`, `/EN/book/6/`, `/updates/` and `/search/` answer; `/bonitz/` and `/word-links/` 404. Pages were not compared
+one by one, and Safari was not checked.
+
 ## 2026-12-26, second deploy — DEPLOYED to Cloudflare: main at 4b7b262a00
 
 John: "Fix that shit", then "Yes" to the push and the deploy. App-only build in the same worktree, with the same data (the joint hash
