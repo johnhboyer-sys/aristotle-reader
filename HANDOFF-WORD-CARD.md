@@ -68,7 +68,7 @@ Read f512aac0. Twelve of its findings held and are fixed; the thirteenth can onl
 | `check/phone.cjs` passed with failures, and several of its cases proved nothing | Rewritten: exit 1, exact words and rows, every control watched, a count of what ran. **22 of its 79 checks fail on the code before the fixes, none after** |
 | Word links were never really tested | On the site they are off, so on a phone they are tested in reader-word-links.test.ts: first tap lights, second opens, the arrow stands on the sheet's edge |
 | τῇ φιλήσει opened on the verb | `reading_order.json` takes a work ("EN filh/sei"). The same fault was in νοήσει, διαλύσει, κτήσει, σκέψει and others, in three readers: 25 forms set right |
-| γρύζω, ἀργός: true of the word, wrong for its one line | Fixed. **2 of 100 drawn at random**, so the whole class is being read again: every table word used 5 times or fewer (3 in the other readers), against each of its lines |
+| γρύζω, ἀργός: true of the word, wrong for its one line | Fixed. **2 of 100 drawn at random**, so every table word used 5 times or fewer (3 in the other readers) was read again in its own lines, 5,999 words: 131 definitions changed (Aristotle 80 of 1,610, Plato 7 of 1,031, Homer 10 of 1,232, the plays 34 of 2,126) and about 47 forms reordered |
 | `word_card check` passed on an empty file and on a missing word | It fails on both. A form that has lost the word in one work only is counted (Homer 5, plays 20: the capitals gap below) |
 
 Two traps met on the way: the site's service worker answers data requests before Playwright can delay them (`serviceWorkers: 'block'`), and `astro dev` runs on after `pkill`
@@ -142,13 +142,13 @@ its own `docs/word-card.md`. In each: `word_card.py`, run last in stage 7, and t
 | Live data | Aristotle | Plato | Homer | Plays |
 |---|---|---|---|---|
 | Running words | 995,770 | 561,531 | 199,080 | 342,002 |
-| Definitions in the table | 2,957 | 2,918 | 2,705 | 4,366 |
-| Forms reordered | 2,446 | 1,769 | 1,728 | 3,616 |
+| Definitions in the table | 2,978 | 2,919 | 2,705 | 4,377 |
+| Forms reordered | 2,477 | 1,780 | 1,728 | 3,637 |
 | Blank first card, before | 10,985 | 10,430 | 9,337 | 14,894 |
 | Blank first card, after | 1 | 2 | 0 | 3 |
-| Opens on another headword | 27,916 | 9,261 | 9,839 | 33,892 |
-| Opens on another definition | 438,757 | 366,017 | 131,144 | 263,792 |
-| Lexicon headwords that lose every use / gain one | 753 / 221 | 622 / 195 | 509 / 168 | 828 / 238 |
+| Opens on another headword | 27,927 | 9,287 | 9,831 | 33,917 |
+| Opens on another definition | 438,786 | 366,020 | 131,144 | 263,800 |
+| Lexicon headwords that lose every use / gain one | 764 / 231 | 626 / 198 | 509 / 167 | 844 / 243 |
 
 - **Who checked:** AI agents wrote the tables, and other AI agents checked the order, the definitions, the words that came first only after reordering,
   and the proper names. The last lines (names filed under a common word, about 270) had one writer and my own read-through, no second auditor. **John has not read them.**
@@ -162,6 +162,8 @@ its own `docs/word-card.md`. In each: `word_card.py`, run last in stage 7, and t
 - Forms with no right reading among their choices, which need an override. Aristotle: ὤτων, ὦτος, νεῷ, οἷ, Ἀργώ, Ἑρμείου (Hermias), Κλεομένης, Ἡρακλείδης. The other readers' are in their own notes.
 - A form written with a capital anywhere keeps only its capitalised reading (Aristotle 53 forms, 215 uses). The definitions give the plain sense first; the real fix is in the parse filter.
 - Juv. 468b32 Πέρη looks like a misprint for Μέρη in our Greek. Not touched. Vent. 973b16 Πηγαῖον may be Pangaeum.
+- **Places where our Greek itself looks misprinted**, met while reading. None touched: Prob. 934a17 ἄψιν (ὄψιν?), Prob. 885a6 θένοντες (θέοντες?), Rhet. 1416b14 οὕ (οὔ?),
+  Plant. 825a25 Τίνεται (Γίνεται?), Plant. 821a39 κάρου (καιροῦ?), Phgn. 807b35 ἀσμενής (ἀσθενής?). Check each against the edition before changing it.
 - Aristotle and Plato file ἡδέως, ταχέως, εὐθέως and μακράν differently.
 - **Plato's live card shows raw code**: ἀπορία reads `being <foreign lang="greek">ἄπορος</foreign>`. Fixed on its branch (stage 4).
 - `history-reader` has no site yet; it will want the same.

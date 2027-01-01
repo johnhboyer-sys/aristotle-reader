@@ -3,14 +3,14 @@ S='/tmp/claude-0/s/179854040096/scratchpad/'; r=sys.argv[1]
 repo,pkg={'plato':('plato-reader','plato_pipeline'),'homer':('homer-reader','homer_pipeline'),'plays':('greek-plays','drama_pipeline')}[r]
 P=f'/home/user/{repo}/pipeline/{pkg}/'; O=f'{S}other/out/{r}/'
 d=json.load(open(O+'data.json')); defs={}
-for f in ('new-1','new-2','new-gaps','new-names-1','new-names-2','hidden-defs','fixes'):
+for f in ('new-1','new-2','new-gaps','new-names-1','new-names-2','hidden-defs','fixes','new-rare-1','new-rare-2'):
     if os.path.exists(O+f+'.txt'):
         for l in open(O+f+'.txt'):
             if l.strip(): k,g=l.rstrip('\n').split('\t'); defs[k]=g
 order=json.load(open(O+'order-final.json'))
 if os.path.exists(O+'order-fixes.json'): order.update(json.load(open(O+'order-fixes.json')))
 if os.path.exists(O+'hidden-order.txt'): order.update(l.rstrip('\n').split('\t') for l in open(O+'hidden-order.txt') if l.strip())
-A=d['A']; order={k:l for k,l in order.items() if l and A.get(k) and l in [e['lemma'] for e in A[k]] and A[k][0]['lemma']!=l}
+A=d['A']; F=lambda k:k.split(' ')[-1]; order={k:l for k,l in order.items() if l and A.get(F(k)) and l in [e['lemma'] for e in A[F(k)]] and (' ' in k or A[k][0]['lemma']!=l)}
 defs={k:g for k,g in defs.items() if k in d['gloss'] and g!=d['gloss'][k][0][0] or len(d['gloss'].get(k,[]))>1}
 sys.path.insert(0,'/home/user/aristotle-reader/pipeline'); from aristotle_pipeline.word_card import fault
 print('faulty',{k:g for k,g in defs.items() if fault(k,g)},'long',[k for k,g in defs.items() if len(g)>64])
