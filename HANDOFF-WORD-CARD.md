@@ -54,6 +54,26 @@ on Apple's and Google's handbooks. What they say: `docs/word-card/HANDBOOKS.md`.
 - The new definitions reach the site only with a data build; until then the sheet shows the old ones.
 - **To check on his iPhone once there is a preview:** the sheet above Safari's own bar, and the safe area (the site's viewport tag has no `viewport-fit=cover`).
 
+### The Codex review (1 January 2027)
+
+Read f512aac0. Twelve of its findings held and are fixed; the thirteenth can only be settled on a phone.
+
+| Finding | What was done |
+|---|---|
+| The passage scrolled twice when the word's data came late | The word waits for the sheet's height (`toReveal`), then one movement. The reader scrolling meanwhile calls it off |
+| "LSJ entry" and "Hide entry" differ in width, so the footer shifted 8-12px; the arrows left the screen on a narrow phone | Both labels hold their place; the footer wraps |
+| A swipe's delayed close took the next word with it; a second finger left the sheet displaced | `reset()` in sheet-swipe.ts, on a new word, a new entry, or a second finger |
+| A tremble upward lost a swipe on the entry (suspected, iPhone) | Direction is decided at 5px. **Try it on his phone** |
+| The next word was not announced (suspected) | A status line says it; closing the entry from inside gives the focus back. Not tried with VoiceOver |
+| `check/phone.cjs` passed with failures, and several of its cases proved nothing | Rewritten: exit 1, exact words and rows, every control watched, a count of what ran. **22 of its 79 checks fail on the code before the fixes, none after** |
+| Word links were never really tested | On the site they are off, so on a phone they are tested in reader-word-links.test.ts: first tap lights, second opens, the arrow stands on the sheet's edge |
+| τῇ φιλήσει opened on the verb | `reading_order.json` takes a work ("EN filh/sei"). The same fault was in νοήσει, διαλύσει, κτήσει, σκέψει and others, in three readers: 25 forms set right |
+| γρύζω, ἀργός: true of the word, wrong for its one line | Fixed. **2 of 100 drawn at random**, so the whole class is being read again: every table word used 5 times or fewer (3 in the other readers), against each of its lines |
+| `word_card check` passed on an empty file and on a missing word | It fails on both. A form that has lost the word in one work only is counted (Homer 5, plays 20: the capitals gap below) |
+
+Two traps met on the way: the site's service worker answers data requests before Playwright can delay them (`serviceWorkers: 'block'`), and `astro dev` runs on after `pkill`
+(use `npx astro dev stop`), so a "before" run can test the new code.
+
 ## The desktop (30 December 2026)
 
 Relayed by the managing session as John's words: **"the side drawer thing on desktop is good because it doesn't cover greek, but it does take up too much
