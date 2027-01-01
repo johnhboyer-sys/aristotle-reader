@@ -575,10 +575,48 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
      Recheck in the browser after any font change. */
   .dir-b .b-ln { --b-number-text-size: calc(18px * var(--fs)); --b-number-size: 11px; --b-number-correction: calc(.9px - .8 * (var(--b-number-size) - 11px)); left: -40px; width: 32px; }
   .dir-b .b-ec .bk-num, .dir-b .b-row[style*="--n:1"] .b-ec .bk-num { --b-number-text-size: calc(18px * var(--fs)); --b-number-size: 11px; --b-number-correction: calc(.9px - .8 * (var(--b-number-size) - 11px)); left: -40px; width: 32px; }
-  .dir-b .b-side { top: auto; left: 0; width: auto; height: 60%; border-left: 0; border-top: 1px solid var(--ink); box-shadow: 0 -14px 40px rgba(0,0,0,.18); }
-  .dir-b .b-side-h { padding: 16px 56px 10px 18px; touch-action: pinch-zoom; }
-  .dir-b .b-w { font-size: 32px; }
-  .dir-b .b-side-b { padding: 0 18px 22px; }
+  /* The word card on a phone (John, 1 January 2027): a small sheet, as tall as what it holds, its type quieter than the
+     passage's 18px and sized with it (Aa). The dictionary entry is a panel over its top edge, so neither the sheet nor
+     the passage moves. Every part of it takes a swipe (sheet-swipe.ts); only the entry, or too many rows, scrolls. */
+  .dir-b .b-side { top: auto; left: 0; width: auto; border-left: 0; border-top: 1px solid var(--line); background: var(--paper); box-shadow: 0 -2px 14px rgba(0,0,0,.09); max-height: 50vh; max-height: 50dvh; padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 6px); box-sizing: border-box; transition: transform .17s ease-out; -webkit-user-select: none; user-select: none; }
+  .dir-b .b-sheet, .dir-b .b-sheet * { touch-action: none; }
+  .dir-b .b-sheet::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 40px; background: var(--paper); }
+  .dir-b .b-sh-top { position: relative; flex: none; height: 20px; }
+  .dir-b .b-sh-grab { position: absolute; left: 50%; top: 0; width: 88px; height: 44px; margin-left: -44px; border: 0; background: none; z-index: 2; clip-path: inset(0 0 14px 0); }
+  .dir-b .b-sh-grab::before { content: ""; position: absolute; left: 24px; right: 24px; top: 8px; height: 4px; background: var(--faint); opacity: .8; }
+  .dir-b .b-sheet .b-x { right: 4px; top: 4px; z-index: 3; width: 44px; height: 44px; }
+  .dir-b .b-sheet .b-side-b { flex: 0 1 auto; min-height: 0; padding: 0 18px; overscroll-behavior: none; }
+  .dir-b .b-sh-row { display: block; width: 100%; min-height: 44px; box-sizing: border-box; text-align: left; border: 0; border-top: 1px solid var(--line); background: none; padding: 5px 0 6px; color: inherit; }
+  .dir-b .b-sh-row:first-child { border-top: 0; width: calc(100% - 40px); padding-top: 0; }
+  .dir-b button.b-sh-row[aria-expanded="true"] { box-shadow: inset 0 -2px 0 var(--red); }
+  .dir-b .b-sh-l { display: block; margin: 0; font: 400 calc(15.5px * var(--fs, 1))/1.35 var(--read); text-wrap: pretty; }
+  .dir-b .b-sh-l b { font: 400 calc(18px * var(--fs, 1))/1.25 var(--read); color: var(--red-ink); margin-right: 3px; }
+  .dir-b .b-sh-l small { font: 500 12.5px/1 var(--sans); color: var(--mid); margin-right: 4px; }
+  .dir-b .b-sh-form .b-sh-l b { color: inherit; }
+  .dir-b .b-sh-p { display: block; margin: 1px 0 0; font: 400 max(12px, calc(13px * var(--fs, 1)))/1.4 var(--sans); color: var(--mid); }
+  .dir-b .b-sh-p span { display: inline-block; }
+  .dir-b .b-sheet .b-err { margin: 2px 0 0; font-size: 14px; }
+  .dir-b .b-sh-f { flex: none; display: flex; align-items: center; gap: 0 18px; min-height: 44px; padding: 0 10px 0 18px; font: 600 max(12px, calc(13px * var(--fs, 1)))/1 var(--sans); }
+  .dir-b .b-sh-many { border-top: 1px solid var(--line); }
+  .dir-b .b-sh-f > button, .dir-b .b-sh-f a, .dir-b .b-sh-uses a { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; }
+  .dir-b .b-sh-f > button { border: 0; background: none; padding: 0; color: var(--ink); font: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--red); }
+  .dir-b .b-sh-f a, .dir-b .b-sh-uses a { color: var(--red-ink); }
+  .dir-b .b-sh-n { margin-left: auto; display: flex; }
+  .dir-b .b-sh-n button { width: 44px; height: 44px; border: 0; background: none; padding: 0; color: var(--mid); display: grid; place-items: center; }
+  .dir-b .b-sh-clip { position: absolute; left: 0; right: 0; bottom: 100%; padding-top: 14px; overflow: hidden; pointer-events: none; }
+  .dir-b .b-sh-entry { pointer-events: auto; box-sizing: border-box; overflow-y: auto; overscroll-behavior: none; padding: 10px 18px 16px; background: var(--paper); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); box-shadow: 0 -4px 18px rgba(0,0,0,.12); font-size: calc(15.5px * var(--fs, 1)); transition: transform .17s ease-out; animation: b-sh-in .16s ease-out; -webkit-user-select: text; user-select: text; }
+  .dir-b .b-sh-entry, .dir-b .b-sh-entry *, .dir-b .b-sheet .b-side-b, .dir-b .b-sheet .b-side-b * { touch-action: pan-y; }
+  .dir-b .b-sh-entry:focus-visible { outline: 2px solid var(--red-ink); outline-offset: -3px; }
+  .dir-b .b-sh-place { margin: 0 0 6px; font: 500 13px/1.3 var(--sans); color: var(--mid); }
+  .dir-b .b-sh-uses { margin: 0; font: 600 13px/1.3 var(--sans); }
+  .dir-b .b-sh-e + .b-sh-e { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 10px; }
+  /* A word that takes a moment shows its form, not a blank. */
+  .dir-b .b-sh-wait { animation: b-sh-in .01s .35s both; }
+  @keyframes b-sh-in { from { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .dir-b .b-side, .dir-b .b-sh-entry { transition: none; animation: none; } }
+  :root[data-theme="dark"] .dir-b .b-side, :root[data-theme="dark"] .dir-b .b-sh-entry { box-shadow: none; }
+  /* The entry lies over the passage, and over the arrow of a word link. */
+  body:has(.b-sheet-entry) .wl-edge { visibility: hidden; }
   .dir-b .b-toc { width: 86%; padding: 18px; }
   .dir-b .b-menu.b-aa { width: auto; }
   .dir-b .b-pk { width: 300px; }

@@ -10,8 +10,9 @@ on Apple's and Google's handbooks. What they say: `docs/word-card/HANDBOOKS.md`.
   of the issues is the size of the fonts here." One line is out.
 - **John picked the phone design (1 Jan 2027): "Small sheet for mobile. But swiping to close (at least in artifact) isn't working well."** With a recording from
   his iPhone. Small type was recommended and is what he was using; he has not said so in words. **Desktop not picked yet.**
-- **Waiting for John:** does the new swipe work on his phone? Same page as round two, now the sheet alone: https://claude.ai/artifact/DJFjm7Z81NYHHgDVeBNcWQ
+- **The swipe: "That worked" (John, 1 Jan 2027, on his iPhone, on the trial page).** The page: https://claude.ai/artifact/DJFjm7Z81NYHHgDVeBNcWQ
   (slug 639663e1-c31c-40c7-af19-30f3f7a2569d). The round-two Beside card is in git (`fb3611ac`).
+- **Built on this branch, phone only (700px and under). Not merged, not deployed, not tried on a phone as built.** See "The phone build" below.
   - What the recording showed: a swipe on the entry only bounced it; a swipe on the bottom row scrolled the passage; twice the iPhone's own pull-down gesture
     (Reachability) took the swipe, and the page then dropped it.
   - What changed: **touch events with a cancelled `touchmove`**, not pointer events, from anywhere on the sheet. Down on the card closes all of it, down on the entry
@@ -34,6 +35,24 @@ on Apple's and Google's handbooks. What they say: `docs/word-card/HANDBOOKS.md`.
     and off. Write it to fail on the first trial (`git show 5f9cd334:docs/word-card/trial/proto.js`).
 - **Next, once John picks both:** the sideways-phone version, then the build with tests, then a review prompt for Codex or Grok.
 - **Not tried on a real iPhone or in Safari.** Checked in Chromium at 393x659 with touch, light and dark.
+
+## The phone build (1 January 2027)
+
+- `shared/components/WordPopup.svelte`, the `sheet` branch: the reader passes `sheet={vw <= 700}`, the Aa text size, the foot of the head, and `onSettled`.
+  It keeps the class `b-side` (the reader, the print rules and a script look for it) and adds `b-sheet`. Search's `word-sidebar`, the desktop panel and the
+  sideways panel (701-960px) are untouched.
+- `shared/lib/word-rows.ts`: a row per headword, with LSJ's homographs together and dialect-only readings last (new: today they stand in Morpheus's order); and the entry's height.
+- `shared/lib/sheet-swipe.ts`: the swipe, by touch events. `shared/styles/b.css`: the phone block; type is 18 / 15.5 / 13px times the Aa text size.
+- `Reader.svelte`: `linksBottom()` uses the sheet's height, not its box, because a finger may be dragging it. `onSheetSettled()` brings the word clear once the
+  sheet has its height, which is not known at the tap. A touch on the sheet no longer counts as the reader scrolling the page.
+- **A tap on the passage closes by `pointerup`**, since an iPhone may send no click for plain text.
+- Tests: `shared/__tests__/word-sheet.test.ts` (26; five deliberate breaks each fail it). In a browser: `docs/word-card/check/phone.cjs`, 75 checks in the real reader
+  (Level columns on and off, word links, entry late, real touch events, Aa at 75% and 140%, 320px wide): 0px of movement on opening and closing the entry.
+  It needs `astro dev` and the Ethics' data in `build/dist/EN` (book-06, chapters, manifest, analyses, footnotes, `level/book-06`) with `lemmata.json` and
+  `lsj-heads.json`, from aristotle-data.johnhboyer.com. Move that folder away before the unit tests: some of them run only when a corpus is there.
+- All unit tests pass: shared 2,405, app 273.
+- The new definitions reach the site only with a data build; until then the sheet shows the old ones.
+- **To check on his iPhone once there is a preview:** the sheet above Safari's own bar, and the safe area (the site's viewport tag has no `viewport-fit=cover`).
 
 ## The desktop (30 December 2026)
 

@@ -475,6 +475,7 @@
   // The reader taking over the scroll (wheel, touch, keys, or a press such as on the scrollbar) drops a cited jump
   // still in flight, and a scroll ends the word panel's pin, whose steps would otherwise scroll back against it.
   const SCROLL_KEYS = new Set([' ', 'PageUp', 'PageDown', 'Home', 'End', 'ArrowUp', 'ArrowDown']);
+  const onSheet = () => !!popup && sheetScreen();      // the phone's sheet keeps every touch to itself (sheet-swipe.ts)
   const onPanel = (e: Event) => e.target instanceof Element && !!e.target.closest('.b-side');
   const panelScrolls = () => { const body = document.querySelector('.b-side-b'); return !!body && body.scrollHeight > body.clientHeight; };
   const dropCitedJump = (e: Event) => {
@@ -482,7 +483,7 @@
     const scrolls = e.type === 'wheel'
       // A finger on the word panel scrolls the panel (b.css keeps that from the page), or the page if it moves on a
       // panel with nothing to scroll.
-      || (e.type === 'touchstart' && !onPanel(e)) || (e.type === 'touchmove' && onPanel(e) && !panelScrolls())
+      || (e.type === 'touchstart' && !onPanel(e)) || (e.type === 'touchmove' && onPanel(e) && !onSheet() && !panelScrolls())
       // A key the page handled itself (Space opening the word panel), or one typed or pressed on a control, is no scroll.
       || (e instanceof KeyboardEvent && SCROLL_KEYS.has(e.key) && !e.defaultPrevented
         && !(e.target instanceof Element && e.target.closest('input, textarea, select, button, a, [contenteditable], [role="button"], .tok')));
@@ -998,8 +999,9 @@
   // The word panel is a sheet over the foot of the page on a phone (b.css), and beside the text on anything wider.
   const sheetScreen = () => b && window.innerWidth <= 700;
   function linksBottom() {
-    const sheet = popup && sheetScreen() ? document.querySelector('.b-side')?.getBoundingClientRect().top : undefined;
-    return Math.min(window.innerHeight, sheet ?? Infinity);
+    // Its height, not its box: a finger may be dragging it.
+    const sheet = popup && sheetScreen() ? document.querySelector<HTMLElement>('.b-side')?.offsetHeight : undefined;
+    return window.innerHeight - (sheet ?? 0);
   }
   // What the way out depends on: where the column's chapter begins and ends, and when the tapped word leaves.
   function slidePlan(boxes: HTMLElement[], offset: number, source: DOMRect) {
@@ -1108,6 +1110,14 @@
       if (!glideFrame) placeEdge();
     };
     glideFrame = requestAnimationFrame(step);
+    placeEdge();
+  }
+  // The phone's sheet has just taken a word's height, which was not known at the tap: the word is brought clear of it
+  // if it must be, and the arrow stands at its edge.
+  function onSheetSettled() {
+    const word = document.querySelector<HTMLElement>('.reader-body .tok.active');
+    if (!popup || !word) return;
+    showTapped(word);
     placeEdge();
   }
   function releaseLight(atOnce = false) {
@@ -3242,6 +3252,10 @@
     token={popup.token}
     anchor={popup.anchor}
     onClose={closePopup}
+    sheet={vw <= 700}
+    fs={fsScale}
+    head={readingTop}
+    onSettled={onSheetSettled}
   />
 {/if}
 

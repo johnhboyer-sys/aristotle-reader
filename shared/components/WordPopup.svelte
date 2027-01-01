@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onDestroy, onMount } from 'svelte';
+  import { onDestroy, onMount, tick } from 'svelte';
   import { fly } from 'svelte/transition';
   import { lookupWord, fetchLemmata, fetchLsjHeads,
     type Analysis, type LsjEntry, type LemmaRef, type LsjHead } from '../lib/data';
@@ -7,6 +7,8 @@
   import { betaToGreek } from '../lib/betacode';
   import { renderLsjEntry } from '../lib/html';
   import { parseInWords } from '../lib/proximity-sentence';
+  import { sheetSwipe } from '../lib/sheet-swipe';
+  import { entryHeight, wordRows, type WordRow } from '../lib/word-rows';
 
   export let work: string = 'EN';
   export let token: { t: string; k: string };
@@ -16,6 +18,13 @@
   export let b = false;
   export let place = '';
   export let onStep: ((d: number) => void) | null = null;
+  // The B reader on a phone: a small sheet at the foot, as tall as what it
+  // holds (John, 1 January 2027). `fs` is the Aa text size, `head` the foot of
+  // the page's head, and `onSettled` runs when the sheet has a word's height.
+  export let sheet = false;
+  export let fs = 1;
+  export let head: () => number = () => 60;
+  export let onSettled: () => void = () => {};
   // Compare mode uses a bottom sheet on tablets to keep the text full width.
   export let asSheet: boolean = false;
   // The search page on a desktop: the card in the rail's column, in the
@@ -243,8 +252,9 @@
     if (openId && !useLocalLexicon && el) renderLexicon(el, card.head, card.lsjKey);
   }
 
-  async function renderLexicon(el: HTMLElement, word: string, key: string) {
-    const my = ++lexId;
+  const renderLexicon = (el: HTMLElement, word: string, key: string) => lookUp(el, word, key, ++lexId);
+  // `my` is the request these entries belong to; a newer one takes over.
+  async function lookUp(el: HTMLElement, word: string, key: string, my: number) {
     try {
       const lookup = await loadLookup();
       if (my !== lexId) return;
@@ -264,9 +274,66 @@
     }
   }
 
+  // ── The phone's sheet ───────────────────────────────────────────────────
+  $: small = b && sheet;
+  $: rows = small ? wordRows(shown.cards) : [];
+  // The entry is a panel over the sheet's top edge: the sheet and the passage
+  // stay where they are. Its height is settled before anything is fetched, so
+  // a late entry moves nothing either.
+  let openRow = -1;
+  let entryH = 0;
+  let entryEl: HTMLElement | null = null;
+  let rowsEl: HTMLElement | null = null;
+  $: if (token || !small) openRow = -1;
+  // While a word loads the sheet keeps the height it had, rather than blink.
+  let keep = 0;
+  $: if (small && loading) keep = dialogEl?.offsetHeight ?? 0;
+  $: if (small && !loading) settle(token);
+  async function settle(t: typeof token) {
+    await tick();
+    if (t === token && !loading && dialogEl) onSettled();
+  }
+  const hasEntry = (r: WordRow<EntryCard>) => !useLocalLexicon || r.cards.some(c => c.lsjKey);
+
+  async function toggleRow(i: number) {
+    if (i === openRow || !rows[i]) { openRow = -1; lexId++; return; }
+    const wordFoot = document.querySelector('.reader-body .tok.active')?.getClientRects()[0]?.bottom ?? 0;
+    entryH = entryHeight(window.innerHeight - dialogEl.offsetHeight, head(), wordFoot);
+    openRow = i;
+    const my = ++lexId, cards = rows[i].cards;
+    await tick();
+    if (useLocalLexicon || my !== lexId || !entryEl) return;
+    const mounts = entryEl.querySelectorAll<HTMLElement>('.grammata-mount');
+    await Promise.all(cards.map((c, n) => mounts[n] && lookUp(mounts[n], c.head, c.lsjKey, my)));
+  }
+
+  function swipe(el: HTMLElement, on: boolean) {
+    if (!on) return;
+    return sheetSwipe(el, {
+      entry: () => entryEl, rows: () => rowsEl, close: onClose,
+      closeEntry: () => { openRow = -1; lexId++; },
+      openEntry: () => { if (rows[0] && hasEntry(rows[0])) toggleRow(0); },
+    });
+  }
+
+  // A tap on the passage closes the sheet. An iPhone may send no click for
+  // plain text, so the pointer is read; a scroll, a drag or a long press is no tap.
+  let press: { x: number; y: number; at: number; scroll: number } | null = null;
+  function onPress(e: PointerEvent) {
+    press = small && e.isPrimary && outside(e.target) ? { x: e.clientX, y: e.clientY, at: performance.now(), scroll: window.scrollY } : null;
+  }
+  function onRelease(e: PointerEvent) {
+    const p = press;
+    press = null;
+    if (!p || !outside(e.target) || Math.hypot(e.clientX - p.x, e.clientY - p.y) > 10) return;
+    if (Math.abs(window.scrollY - p.scroll) > 2 || performance.now() - p.at > 500 || window.getSelection()?.toString()) return;
+    onClose();
+  }
+
   function onKey(e: KeyboardEvent) {
     if (b && (e.defaultPrevented || document.querySelector('.b-aa, .b-pk, .b-toc:not([hidden]), .b-bkm[open]'))) return;
-    if (e.key === 'Escape') onClose();
+    if (e.key !== 'Escape') return;
+    if (openRow >= 0) { openRow = -1; lexId++; } else onClose();
   }
 
   // Close on a completed click outside the panel — EXCEPT on a Greek token,
@@ -287,10 +354,12 @@
     '.word-sidebar, .b-side, .tok, .cp-backdrop, .footnote-popup, '
     + '.settings-sidebar, .settings-backdrop, '
     + '.help-modal, .help-backdrop, .copy-cite-btn, .wl-edge';
+  const outside = (target: EventTarget | null) =>
+    target instanceof Element && !target.closest(KEEP_OPEN) && !(b && target.closest('.b-rh, .b-menu'));
   function onOutsideClick(e: MouseEvent) {
     if (rail) return;
     const t = e.target as HTMLElement | null;
-    if (!t || t.closest(KEEP_OPEN) || (b && t.closest('.b-rh, .b-menu'))) return;
+    if (!t || !outside(t)) return;
     // Another word of the hits: the page moves the card to it.
     if (searchSheet && t.closest('button.gw')) return;
     // A text-selection drag ends in a click on the ancestor; selecting Greek
@@ -314,10 +383,94 @@
   });
 </script>
 
-<svelte:window on:keydown={onKey} on:click|capture={onOutsideClick} />
+<svelte:window on:keydown={onKey} on:click|capture={onOutsideClick} on:pointerdown|capture={onPress} on:pointerup|capture={onRelease} />
 
 <!-- Desktop: slide-in sidebar. Mobile / tablet-compare: bottom sheet. Both via CSS. -->
-{#if b}
+{#if small}
+<aside
+  class="b-side b-sheet"
+  class:b-sheet-entry={openRow >= 0}
+  bind:this={dialogEl}
+  use:swipe={true}
+  style="--fs:{fs}{loading && keep ? `;min-height:${keep}px` : ''}"
+  role="dialog"
+  aria-label="Word: {token.t}"
+  aria-busy={loading}
+  tabindex="-1"
+>
+  {#if openRow >= 0 && rows[openRow]}
+    {@const row = rows[openRow]}
+    <div class="b-sh-clip">
+      <!-- svelte-ignore a11y-no-noninteractive-tabindex -- it scrolls, and a keyboard has to reach it -->
+      <section class="b-sh-entry" bind:this={entryEl} style="height:{entryH}px" aria-label="LSJ entry: {row.head}" tabindex="0">
+        <p class="b-sh-place"><span lang="grc">{token.t}</span>{#if place}{' '}· {place}{/if}</p>
+        {#each row.cards as card (card.id)}
+          <div class="b-sh-e">
+            {#if rows.length > 1 && card.ref}<p class="b-sh-uses"><a href={`${base}/lemma/${card.ref.slug}/`}>{card.ref.count.toLocaleString()} times in Aristotle</a></p>{/if}
+            {#if card.ref?.distinctiveness_label}<p class="b-dist">{card.ref.distinctiveness_label}</p>{/if}
+            {#if useLocalLexicon}
+              {#if card.lsjKey && lsj.find(e => e.key === card.lsjKey)}
+                <!-- eslint-disable-next-line svelte/no-at-html-tags -- sanitized by renderLsjEntry -->
+                {@html renderLsjEntry(lsj.find(e => e.key === card.lsjKey)!.html, { base })}
+              {/if}
+            {:else}
+              <div class="grammata-mount"></div>
+            {/if}
+          </div>
+        {/each}
+      </section>
+    </div>
+  {/if}
+  <div class="b-sh-top">
+    {#if rows.length && hasEntry(rows[0])}
+      <button type="button" class="b-sh-grab" aria-expanded={openRow >= 0} aria-label={openRow >= 0 ? 'Hide the LSJ entry' : 'Show the LSJ entry'} on:click={() => toggleRow(openRow >= 0 ? openRow : 0)}></button>
+    {/if}
+  </div>
+  <button type="button" class="b-x" on:click={onClose} aria-label="Close"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+  <div class="b-side-b" bind:this={rowsEl}>
+    {#if loading || error || !rows.length}
+      <!-- An unanalysed form shows the word and its place only (R-E1). So does one still loading, after a moment. -->
+      <div class="b-sh-row b-sh-form" class:b-sh-wait={loading}>
+        <p class="b-sh-l"><b lang="grc">{token.t}</b></p>
+        {#if error}<p class="b-err">Lookup failed</p>{:else if place}<p class="b-sh-p">{place}</p>{/if}
+      </div>
+    {:else if rows.length === 1}
+      <div class="b-sh-row">
+        <p class="b-sh-l"><b lang="grc">{rows[0].head}</b>{#if rows[0].hom}<small>{rows[0].hom}</small>{/if}{' '}<i>{rows[0].gloss}</i></p>
+        <p class="b-sh-p">{#each rows[0].rows as r, n}<span>{r.text}{#if r.dialect}{' '}({r.dialect}){/if}{#if n < rows[0].rows.length - 1}{' '}·{/if}</span>{' '}{/each}</p>
+      </div>
+    {:else}
+      {#each rows as row, i (row.head)}
+        <svelte:element
+          this={hasEntry(row) ? 'button' : 'div'}
+          type={hasEntry(row) ? 'button' : undefined}
+          class="b-sh-row"
+          aria-expanded={hasEntry(row) ? openRow === i : undefined}
+          on:click={() => { if (hasEntry(row)) toggleRow(i); }}
+          role={hasEntry(row) ? undefined : 'group'}
+        >
+          <span class="b-sh-l"><b lang="grc">{row.head}</b>{#if row.hom}<small>{row.hom}</small>{/if}{' '}<i>{row.gloss}</i></span>
+          <span class="b-sh-p">{#each row.rows as r, n}<span>{r.text}{#if r.dialect}{' '}({r.dialect}){/if}{#if n < row.rows.length - 1}{' '}·{/if}</span>{' '}{/each}</span>
+        </svelte:element>
+      {/each}
+    {/if}
+  </div>
+  <div class="b-sh-f" class:b-sh-many={rows.length > 1}>
+    {#if !loading && rows.some(hasEntry)}
+      <button type="button" class="b-sh-lsj" aria-expanded={openRow >= 0} on:click={() => toggleRow(openRow >= 0 ? openRow : rows.findIndex(hasEntry))}>{openRow >= 0 ? 'Hide entry' : 'LSJ entry'}</button>
+    {/if}
+    {#if !loading && rows.length === 1 && rows[0].cards[0].ref}
+      <a href={`${base}/lemma/${rows[0].cards[0].ref.slug}/`}>{rows[0].cards[0].ref.count.toLocaleString()} times in Aristotle</a>
+    {/if}
+    {#if onStep}
+      <span class="b-sh-n">
+        <button type="button" aria-label="Previous word" on:click={() => onStep?.(-1)}><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M11.5 3.5L6 9l5.5 5.5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button>
+        <button type="button" aria-label="Next word" on:click={() => onStep?.(1)}><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M6.5 3.5L12 9l-5.5 5.5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button>
+      </span>
+    {/if}
+  </div>
+</aside>
+{:else if b}
 <aside
   class="b-side"
   bind:this={dialogEl}
