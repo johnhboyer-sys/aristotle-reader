@@ -52,6 +52,9 @@ on Apple's and Google's handbooks. What they say: `docs/word-card/HANDBOOKS.md`.
   `lsj-heads.json`, from aristotle-data.johnhboyer.com. Move that folder away before the unit tests: some of them run only when a corpus is there.
 - All unit tests pass: shared 2,405, app 273.
 - The new definitions reach the site only with a data build; until then the sheet shows the old ones.
+- **A test page of the real build, private to him:** https://claude.ai/artifact/WEDrnnNbhFeZPby6bZwitL (slug ecb19d4c-2449-4062-a2df-26f0406abd55), Ethics VI with Peters and
+  Ross. Made by `docs/word-card/check/prev.py` (one page, no in-copyright English), `ent.js` (its LSJ entries) and `pack.py` (relative paths). All 79 checks pass on it
+  (`PAGE=... TRANS=peters`). What it cannot show is Safari's own bar; the viewer's frame is not a browser tab.
 - **To check on his iPhone once there is a preview:** the sheet above Safari's own bar, and the safe area (the site's viewport tag has no `viewport-fit=cover`).
 
 ### The Codex review (1 January 2027)

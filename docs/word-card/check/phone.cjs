@@ -12,7 +12,7 @@ const open=async(ls={},vp={width:402,height:700},late)=>{
   const p=await c.newPage();p.on('pageerror',e=>say('page',false,'error',e.message));
   let go;const gate=new Promise(r=>{go=r});p.go=go;                      // `hold`: kept back until p.go()
   if(late)await p.route(late.hold||late,async r=>{await(late.hold?gate:new Promise(x=>setTimeout(x,900)));r.continue()});
-  await p.goto(BASE+'/EN/book/6/',{waitUntil:'domcontentloaded'});
+  await p.goto(process.env.PAGE||BASE+'/EN/book/6/',{waitUntil:'domcontentloaded'});
   await p.waitForFunction(()=>document.querySelectorAll('.tok').length>4000&&!document.querySelector('astro-island[ssr]'),{timeout:45000});
   await p.waitForTimeout(2000);p.cdp=await c.newCDPSession(p);return p};
 const swipe=async(p,sel,d,end='touchEnd',wait=450)=>{const g=await p.evaluate(s=>{const r=document.querySelector(s).getBoundingClientRect();return[r.left+Math.min(60,r.width/2),r.top+Math.min(12,r.height/2)]},sel);
