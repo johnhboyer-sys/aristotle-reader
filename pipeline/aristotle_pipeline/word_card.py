@@ -11,7 +11,9 @@ Two reviewed tables, applied last in stage 7, after every other step:
       readings in alphabetical order, so ψυχῆς opened on ψυχάζω "refresh oneself
       in the shade" and was counted under it. Begun by the script docs/word-card/glosses/
       order.py, then corrected by hand from a review of every form. Forms that
-      morphology_overrides.json decides are not in it.
+      morphology_overrides.json decides are not in it. A key that begins with a
+      work ("EN filh/sei") speaks for that work alone: τῇ φιλήσει is a noun in
+      the Ethics, where the Magna Moralia has the verb.
 
 A definition that belongs to one form and not to the word stays: a gloss the
 override table gives that form (ὥς "so, thus"), or one that carries a note on
@@ -25,7 +27,10 @@ one a form is counted under, so the order moves lexicon counts as well.
 
 `apply` does to data already built what stage 7 does in a build, and does
 nothing the second time. `check` fails on a definition no reader can use for a
-word the table covers, and when it finds no data to examine.
+word the table covers, on a form that does not open on the word the table asks
+for or has that word in no work, and when it finds no readings to examine. A
+form can lose a reading in one work and keep it in another (a capital there
+leaves the name alone); those are counted, not failed.
 """
 
 from __future__ import annotations
@@ -91,13 +96,18 @@ def of_this_form(form: str, gloss: str) -> bool:
 READING_ORDER = load_table("reading_order.json")
 
 
+def wanted(form: str, work: str, order: dict[str, str]) -> str | None:
+    """The word a form should open on in a work, or None to leave it."""
+    return order.get(f"{work} {form}") or order.get(form)
+
+
 def dress(form: str, parses: list[dict],
           definitions: dict[str, str] | None = None,
-          order: dict[str, str] | None = None) -> list[dict]:
+          order: dict[str, str] | None = None, work: str = "") -> list[dict]:
     """A form's readings with the likeliest word first and sound definitions.
     The other readings keep their order. Never mutates its input."""
     definitions = DEFINITIONS if definitions is None else definitions
-    first = (READING_ORDER if order is None else order).get(form)
+    first = wanted(form, work, READING_ORDER if order is None else order)
     out = [{**p, "gloss": definitions[p["lemma"]]}
            if p["lemma"] in definitions and not of_this_form(form, p["gloss"]) else p for p in parses]
     return sorted(out, key=lambda p: p["lemma"] != first) if any(p["lemma"] == first for p in out) else out
@@ -114,7 +124,7 @@ def apply(dist: Path) -> int:
     changed = 0
     for path in _files(dist):
         data = json.loads(path.read_text(encoding="utf-8"))
-        new = {form: dress(form, parses) for form, parses in data.items()}
+        new = {form: dress(form, parses, work=path.parent.name) for form, parses in data.items()}
         n = sum(new[f] != data[f] for f in data)
         if n:
             path.write_text(json.dumps(new, ensure_ascii=False), encoding="utf-8")
@@ -124,20 +134,39 @@ def apply(dist: Path) -> int:
 
 
 def check(dist: Path) -> int:
-    """Faults: a covered word served without its definition, or a form not in
-    its order. Words the table does not cover are counted, not failed."""
-    files, forms, wrong, uncovered = _files(dist), 0, [], {}
+    """Faults: a covered word served without its definition, or a form that does
+    not open on the word the table asks for. That is read from the table, and not
+    from what `dress` makes of the form, which leaves it alone when the word is
+    missing. Words the table does not cover are counted, not failed."""
+    files, forms, readings, wrong, uncovered = _files(dist), 0, 0, [], {}
+    met: set[str] = set()                     # table keys whose word some work has
+    missing: dict[str, list[str]] = {}        # and those a work has the form of, without the word
     for path in files:
+        work = path.parent.name
         for form, parses in json.loads(path.read_text(encoding="utf-8")).items():
             forms += 1
-            if dress(form, parses) != parses:
-                wrong.append(f"{path.parent.name} {form}")
+            readings += len(parses)
+            first = wanted(form, work, READING_ORDER)
+            key = f"{work} {form}" if f"{work} {form}" in READING_ORDER else form
+            has = first in [p["lemma"] for p in parses]
+            if has:
+                met.add(key)
+            elif first and parses:
+                missing.setdefault(key, []).append(work)
+            if has and parses[0]["lemma"] != first:
+                wrong.append(f"{work} {form}: opens on {parses[0]['lemma']}, not {first}")
+            elif dress(form, parses, work=work) != parses:
+                wrong.append(f"{work} {form}: a definition is not the table's")
             for p in parses:
                 if p["lemma"] not in DEFINITIONS and not p["lemma"].startswith("*"):
                     if why := fault(p["lemma"], p["gloss"]):
                         uncovered[p["lemma"]] = why
-    print(f"word_card: {len(files)} works, {forms} forms; {len(wrong)} not as the tables say; "
-          f"{len(uncovered)} words outside the table still without a sound definition")
+    wrong += [f"{' '.join(works)} {key}: has no reading {READING_ORDER[key]}" for key, works in missing.items() if key not in met]
+    if not readings:
+        raise SystemExit(f"word_card: {len(files)} files under {dist} hold no readings: nothing examined")
+    print(f"word_card: {len(files)} works, {forms} forms, {readings} readings; {len(wrong)} not as the tables say; "
+          f"{len(uncovered)} words outside the table still without a sound definition; "
+          f"{sum(len(w) for k, w in missing.items() if k in met)} forms without, in one work, the word they open on elsewhere")
     for line in wrong[:20]:
         print("  ", line)
     return 1 if wrong else 0

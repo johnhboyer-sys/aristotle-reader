@@ -570,7 +570,7 @@ def emit_analyses(out_dir: Path) -> dict:
         ]
         kept = resolve_parses(parses, short_defs, stored_key)
         dropped += len(parses) - len(kept)
-        merged[token_key] = dress(token_key, kept)
+        merged[token_key] = dress(token_key, kept, work=out_dir.name)
     (out_dir / "analyses.json").write_text(
         json.dumps(merged, ensure_ascii=False), encoding="utf-8"
     )
