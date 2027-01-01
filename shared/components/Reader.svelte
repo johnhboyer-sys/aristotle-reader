@@ -487,7 +487,7 @@
       // A key the page handled itself (Space opening the word panel), or one typed or pressed on a control, is no scroll.
       || (e instanceof KeyboardEvent && SCROLL_KEYS.has(e.key) && !e.defaultPrevented
         && !(e.target instanceof Element && e.target.closest('input, textarea, select, button, a, [contenteditable], [role="button"], .tok')));
-    if (scrolls) stopGlide();
+    if (scrolls) { stopGlide(); toReveal = null; }
     if (scrolls && reflowPoint) {
       // The page has not reported this scroll yet: stamp it, so the rebuild waits for the gesture to end.
       lastScrollAt = performance.now();
@@ -853,7 +853,7 @@
     if (!next) return;
     next.click();
     rove(next);
-    if (!sheetScreen()) next.scrollIntoView({ block: 'nearest' });     // over the sheet, handleTokenClick has seen to it
+    if (!sheetScreen()) next.scrollIntoView({ block: 'nearest' });     // over the sheet, onSheetSettled sees to it
   }
   // Where the open word stands: "Book I, chapter 1 · 1094a1".
   function wordPlace(el: HTMLElement): string {
@@ -1112,12 +1112,14 @@
     glideFrame = requestAnimationFrame(step);
     placeEdge();
   }
-  // The phone's sheet has just taken a word's height, which was not known at the tap: the word is brought clear of it
-  // if it must be, and the arrow stands at its edge.
+  // The phone's sheet is as tall as what it holds, which is not known at the tap. So the tapped word waits here until the
+  // sheet has its height, and is then brought clear in one movement. The reader scrolling meanwhile calls it off.
+  let toReveal: HTMLElement | null = null;
   function onSheetSettled() {
-    const word = document.querySelector<HTMLElement>('.reader-body .tok.active');
-    if (!popup || !word) return;
-    showTapped(word);
+    const word = toReveal;
+    toReveal = null;
+    if (!popup) return;
+    if (word) showTapped(word);
     placeEdge();
   }
   function releaseLight(atOnce = false) {
@@ -2417,11 +2419,12 @@
     // B at the top of the page keeps the page top still, as the kit does: the
     // book head stays where it was and the word moves with the reflow.
     const opening = !popup;
-    if (opening) { pinnedTok = el; if (leveledRows.length || !b || window.scrollY > 0 || sheetScreen()) pinAcrossReflow(el, sheetScreen()); }
+    if (sheetScreen()) toReveal = el;
+    if (opening) { pinnedTok = el; if (leveledRows.length || !b || window.scrollY > 0 || sheetScreen()) pinAcrossReflow(el); }
     if (b) { popupPlace = wordPlace(el); rove(el); }
     popup = { token, anchor: { x: rect.left, y: rect.bottom } };
     if (links?.lit) tick().then(placeEdge);
-    if (!opening && (sheetScreen() || links?.lit)) tick().then(() => { if (popup) showTapped(el); });
+    if (!opening && !sheetScreen() && links?.lit) tick().then(() => { if (popup) showTapped(el); });
   }
 
   function closePopup() {

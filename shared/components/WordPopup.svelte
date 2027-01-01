@@ -289,14 +289,28 @@
   let keep = 0;
   $: if (small && loading) keep = dialogEl?.offsetHeight ?? 0;
   $: if (small && !loading) settle(token);
+  // The word in a sentence, for a screen reader: said when the sheet turns to
+  // another word, since the focus stays on the button that turned it.
+  let spoken = '';
+  let settledOnce = false;
   async function settle(t: typeof token) {
     await tick();
-    if (t === token && !loading && dialogEl) onSettled();
+    if (t !== token || loading || !dialogEl) return;
+    if (settledOnce) spoken = `${t.t}: ${rows.map(r => `${r.head}, ${r.gloss}, ${r.rows.map(x => x.text).join(', ')}`).join('; ') || error || place}`;
+    settledOnce = true;
+    onSettled();
+  }
+  // Closing the entry from inside it gives the focus back to its button.
+  function shutEntry() {
+    const inside = !!entryEl?.contains(document.activeElement);
+    openRow = -1;
+    lexId++;
+    if (inside) dialogEl?.querySelector<HTMLElement>('.b-sh-lsj')?.focus({ preventScroll: true });
   }
   const hasEntry = (r: WordRow<EntryCard>) => !useLocalLexicon || r.cards.some(c => c.lsjKey);
 
   async function toggleRow(i: number) {
-    if (i === openRow || !rows[i]) { openRow = -1; lexId++; return; }
+    if (i === openRow || !rows[i]) { shutEntry(); return; }
     const wordFoot = document.querySelector('.reader-body .tok.active')?.getClientRects()[0]?.bottom ?? 0;
     entryH = entryHeight(window.innerHeight - dialogEl.offsetHeight, head(), wordFoot);
     openRow = i;
@@ -307,14 +321,16 @@
     await Promise.all(cards.map((c, n) => mounts[n] && lookUp(mounts[n], c.head, c.lsjKey, my)));
   }
 
-  function swipe(el: HTMLElement, on: boolean) {
-    if (!on) return;
-    return sheetSwipe(el, {
-      entry: () => entryEl, rows: () => rowsEl, close: onClose,
-      closeEntry: () => { openRow = -1; lexId++; },
+  // `_at` is the word and entry the sheet shows: a swipe meant for one is
+  // called off when another takes its place.
+  function swipe(el: HTMLElement, _at: unknown[]) {
+    const s = sheetSwipe(el, {
+      entry: () => entryEl, rows: () => rowsEl, close: onClose, closeEntry: shutEntry,
       openEntry: () => { if (rows[0] && hasEntry(rows[0])) toggleRow(0); },
     });
+    return { update: s.reset, destroy: s.destroy };
   }
+  $: showing = [token, openRow];
 
   // A tap on the passage closes the sheet. An iPhone may send no click for
   // plain text, so the pointer is read; a scroll, a drag or a long press is no tap.
@@ -333,7 +349,7 @@
   function onKey(e: KeyboardEvent) {
     if (b && (e.defaultPrevented || document.querySelector('.b-aa, .b-pk, .b-toc:not([hidden]), .b-bkm[open]'))) return;
     if (e.key !== 'Escape') return;
-    if (openRow >= 0) { openRow = -1; lexId++; } else onClose();
+    if (openRow >= 0) shutEntry(); else onClose();
   }
 
   // Close on a completed click outside the panel — EXCEPT on a Greek token,
@@ -391,7 +407,7 @@
   class="b-side b-sheet"
   class:b-sheet-entry={openRow >= 0}
   bind:this={dialogEl}
-  use:swipe={true}
+  use:swipe={showing}
   style="--fs:{fs}{loading && keep ? `;min-height:${keep}px` : ''}"
   role="dialog"
   aria-label="Word: {token.t}"
@@ -421,6 +437,7 @@
       </section>
     </div>
   {/if}
+  <p class="sr-only" role="status">{spoken}</p>
   <div class="b-sh-top">
     {#if rows.length && hasEntry(rows[0])}
       <button type="button" class="b-sh-grab" aria-expanded={openRow >= 0} aria-label={openRow >= 0 ? 'Hide the LSJ entry' : 'Show the LSJ entry'} on:click={() => toggleRow(openRow >= 0 ? openRow : 0)}></button>
@@ -457,7 +474,7 @@
   </div>
   <div class="b-sh-f" class:b-sh-many={rows.length > 1}>
     {#if !loading && rows.some(hasEntry)}
-      <button type="button" class="b-sh-lsj" aria-expanded={openRow >= 0} on:click={() => toggleRow(openRow >= 0 ? openRow : rows.findIndex(hasEntry))}>{openRow >= 0 ? 'Hide entry' : 'LSJ entry'}</button>
+      <button type="button" class="b-sh-lsj" aria-expanded={openRow >= 0} on:click={() => toggleRow(openRow >= 0 ? openRow : rows.findIndex(hasEntry))}><!-- Both labels hold their place, so that the row beside them never shifts. --><span class:b-sh-off={openRow >= 0}>LSJ entry</span><span class:b-sh-off={openRow < 0}>Hide entry</span></button>
     {/if}
     {#if !loading && rows.length === 1 && rows[0].cards[0].ref}
       <a href={`${base}/lemma/${rows[0].cards[0].ref.slug}/`}>{rows[0].cards[0].ref.count.toLocaleString()} times in Aristotle</a>

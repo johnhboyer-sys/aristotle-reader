@@ -30,7 +30,7 @@ async function open(k: string, props = {}) {
   await settled();
   return { ...r, onClose, onStep, onSettled, $: (s: string) => r.container.querySelector<HTMLElement>(s)!, all: (s: string) => [...r.container.querySelectorAll<HTMLElement>(s)] };
 }
-const text = (e: Element) => e.textContent!.replace(/\s+/g, ' ').trim();
+const text = (e: Element) => { const c = e.cloneNode(true) as Element; c.querySelectorAll('.b-sh-off').forEach((x) => x.remove()); return c.textContent!.replace(/\s+/g, ' ').trim(); };
 /** A swipe on `el` of `dy` px. Says whether the page was kept from scrolling. */
 function swipe(el: HTMLElement, dy: number, last = 'touchend') {
   const ev = (type: string, y: number) => {
@@ -88,6 +88,13 @@ describe('what the sheet says', () => {
     await settled();
     expect(s.onSettled).toHaveBeenCalledTimes(2);
   });
+  it('says the next word to a screen reader, and not the first, which has the focus', async () => {
+    const s = await open('one');
+    expect(s.$('[role="status"]').textContent).toBe('');
+    await s.rerender({ token: { t: 'νοῦν', k: 'many' } });
+    await settled();
+    expect(s.$('[role="status"]').textContent).toBe('νοῦν: νόος, intellect, mind, masc acc sg; νέω, swim / spin, imperf ind act 1st sg, pres part act masc voc sg');
+  });
   it('the desktop panel is not the sheet', async () => {
     const r = render(WordPopup, { props: { work: 'EN', b: true, token: { t: 'νοῦν', k: 'one' }, onClose: vi.fn() } });
     await vi.waitFor(() => expect(r.container.querySelector('.b-card')).toBeTruthy());
@@ -111,7 +118,7 @@ describe('the entry opens without moving anything', () => {
     expect(s.$('.b-side-b')).toBe(rows);                     // the same element, with the same words
     expect(rows.outerHTML).toBe(before);
     expect(clip.parentElement).toBe(s.$('.b-sheet'));
-    expect(s.$('.b-sh-lsj').textContent).toBe('Hide entry');
+    expect(text(s.$('.b-sh-lsj'))).toBe('Hide entry');
     await fireEvent.click(s.$('.b-sh-lsj'));
     expect(s.$('.b-sh-entry')).toBeNull();
     expect(scrollTo).not.toHaveBeenCalled();
@@ -124,12 +131,39 @@ describe('the entry opens without moving anything', () => {
     expect(s.all('.grammata-mount').map(text)).toEqual(['entry ne/w1', 'entry ne/w2']);
     expect(s.all('.b-sh-row').map((r) => r.getAttribute('aria-expanded'))).toEqual(['false', 'true']);
   });
-  it('closes on the next word, and a late entry for the old one is dropped', async () => {
+  it('closes on the next word, and a late failure of the old one does not touch the new one', async () => {
     const s = await open('one');
+    let fail = () => {};
+    const quiet = vi.spyOn(console, 'error').mockImplementation(() => {});
+    look.mockImplementationOnce(() => new Promise<void>((_, no) => { fail = () => no(new Error('late')); }));
     await fireEvent.click(s.$('.b-sh-lsj'));
+    await vi.waitFor(() => expect(look).toHaveBeenCalledTimes(1));
+    const old = s.$('.grammata-mount');
     await s.rerender({ token: { t: 'νοῦν', k: 'many' } });
     await settled();
     expect(s.$('.b-sh-entry')).toBeNull();
+    await fireEvent.click(s.$('.b-sh-row'));
+    await vi.waitFor(() => expect(text(s.$('.grammata-mount'))).toBe('entry no/os'));
+    fail();
+    await new Promise((r) => setTimeout(r, 10));
+    expect(text(s.$('.grammata-mount'))).toBe('entry no/os');
+    expect(old.textContent).toBe('');
+    quiet.mockRestore();
+  });
+  it('the button keeps the room of both its labels, so that what stands beside it stays', async () => {
+    const s = await open('one');
+    const labels = () => [...s.$('.b-sh-lsj').children].map((e) => [e.textContent, e.className]);
+    expect(labels()).toEqual([['LSJ entry', ''], ['Hide entry', 'b-sh-off']]);
+    await fireEvent.click(s.$('.b-sh-lsj'));
+    expect(labels()).toEqual([['LSJ entry', 'b-sh-off'], ['Hide entry', '']]);
+  });
+  it('gives the focus back to its button when it is closed from inside', async () => {
+    const s = await open('one');
+    await fireEvent.click(s.$('.b-sh-lsj'));
+    s.$('.b-sh-entry').focus();
+    await fireEvent.keyDown(window, { key: 'Escape' });
+    await tick();
+    expect(document.activeElement).toBe(s.$('.b-sh-lsj'));
   });
   it('Escape closes the entry, then the card', async () => {
     const s = await open('one');
@@ -180,6 +214,37 @@ describe('the swipe', () => {
     expect(swipe(s.$('.b-sh-entry'), 60)).toBe(false);
     await slid();
     expect(s.$('.b-sh-entry')).toBeTruthy();
+  });
+  it('a swipe sends away the word it was meant for, and not the next one', async () => {
+    const s = await open('one');
+    swipe(s.$('.b-sh-l'), 60);
+    await s.rerender({ token: { t: 'νοῦν', k: 'many' } });
+    await settled();
+    await slid();
+    expect(s.onClose).not.toHaveBeenCalled();
+    expect(s.$('.b-sheet').style.transform).toBe('');
+  });
+  it('a second finger puts the sheet back', async () => {
+    const s = await open('one'), el = s.$('.b-sh-l');
+    const ev = (type: string, touches: [number, number][]) => el.dispatchEvent(Object.assign(new Event(type, { bubbles: true, cancelable: true }), { touches: touches.map(([clientX, clientY]) => ({ clientX, clientY })) }));
+    ev('touchstart', [[100, 400]]); ev('touchmove', [[100, 415]]);
+    expect(s.$('.b-sheet').style.transform).toBe('translateY(15px)');
+    ev('touchstart', [[100, 415], [200, 400]]);
+    expect([s.$('.b-sheet').style.transform, s.$('.b-sheet').style.transition]).toEqual(['', '']);
+    ev('touchend', []);
+    expect(s.onClose).not.toHaveBeenCalled();
+  });
+  it('a tremble upward before a swipe down on the entry does not lose the swipe', async () => {
+    const s = await open('one');
+    await fireEvent.click(s.$('.b-sh-lsj'));
+    const el = s.$('.b-sh-entry');
+    const ev = (type: string, y?: number) => { const e = Object.assign(new Event(type, { bubbles: true, cancelable: true }), { touches: y === undefined ? [] : [{ clientX: 100, clientY: y }] }); el.dispatchEvent(e); return e.defaultPrevented; };
+    ev('touchstart', 300);
+    expect(ev('touchmove', 298)).toBe(false);
+    expect(ev('touchmove', 340)).toBe(true);
+    ev('touchend');
+    await slid();
+    expect(s.$('.b-sh-entry')).toBeNull();
   });
   it('a small, slow drag goes back', () => {
     expect(swipeMeant(16, 400)).toBeNull();

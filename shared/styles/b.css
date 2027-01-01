@@ -596,10 +596,13 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
   .dir-b .b-sh-p { display: block; margin: 1px 0 0; font: 400 max(12px, calc(13px * var(--fs, 1)))/1.4 var(--sans); color: var(--mid); }
   .dir-b .b-sh-p span { display: inline-block; }
   .dir-b .b-sheet .b-err { margin: 2px 0 0; font-size: 14px; }
-  .dir-b .b-sh-f { flex: none; display: flex; align-items: center; gap: 0 18px; min-height: 44px; padding: 0 10px 0 18px; font: 600 max(12px, calc(13px * var(--fs, 1)))/1 var(--sans); }
+  .dir-b .b-sh-f { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 0 18px; min-height: 44px; padding: 0 10px 0 18px; font: 600 max(12px, calc(13px * var(--fs, 1)))/1 var(--sans); }
   .dir-b .b-sh-many { border-top: 1px solid var(--line); }
   .dir-b .b-sh-f > button, .dir-b .b-sh-f a, .dir-b .b-sh-uses a { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; }
   .dir-b .b-sh-f > button { border: 0; background: none; padding: 0; color: var(--ink); font: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--red); }
+  .dir-b .b-sh-f > .b-sh-lsj { display: inline-grid; justify-items: start; }
+  .dir-b .b-sh-lsj span { grid-area: 1 / 1; }
+  .dir-b .b-sh-lsj .b-sh-off { visibility: hidden; }
   .dir-b .b-sh-f a, .dir-b .b-sh-uses a { color: var(--red-ink); }
   .dir-b .b-sh-n { margin-left: auto; display: flex; }
   .dir-b .b-sh-n button { width: 44px; height: 44px; border: 0; background: none; padding: 0; color: var(--mid); display: grid; place-items: center; }

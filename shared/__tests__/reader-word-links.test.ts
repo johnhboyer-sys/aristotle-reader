@@ -75,6 +75,35 @@ describe('Reader word links', () => {
     await vi.waitFor(() => expect(c.querySelector('.b-side')).toBeTruthy());
   });
 
+  describe('on a phone', () => {
+    const wide = window.innerWidth;
+    beforeEach(() => { Object.defineProperty(window, 'innerWidth', { value: 400, configurable: true, writable: true }); });
+    afterEach(() => { Object.defineProperty(window, 'innerWidth', { value: wide, configurable: true, writable: true }); vi.restoreAllMocks(); });
+
+    it('the first tap lights the English and opens nothing; the second opens the sheet, and the arrow stands on its edge', async () => {
+      const c = await mount(ON);
+      await vi.waitFor(() => expect(c.querySelector('.wl-w')).toBeTruthy());
+      await new Promise((r) => setTimeout(r, 20));
+      await fireEvent.click(greek(c, 1));
+      expect(lit(c)).toEqual(expect.arrayContaining(['τέχνη', 'art']));
+      expect(c.querySelector('.b-side')).toBeNull();
+      // The English is far below; the sheet takes 211px of the foot.
+      vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
+        const top = this.closest('.english-col, .overlay-col') ? 5000 : 200;
+        return { top, bottom: top + 20, left: 0, right: 100, width: 100, height: 20, x: 0, y: top, toJSON: () => '' } as DOMRect;
+      });
+      let tall = 211;
+      vi.spyOn(HTMLElement.prototype, 'offsetHeight', 'get').mockImplementation(function (this: HTMLElement) { return this.classList.contains('b-sheet') ? tall : 60; });
+      await fireEvent.click(greek(c, 1));
+      await vi.waitFor(() => expect(c.querySelector('.b-sheet')).toBeTruthy());
+      const arrowAt = () => document.querySelector<HTMLElement>('.wl-edge')?.getAttribute('style') ?? '';
+      await vi.waitFor(() => expect(arrowAt()).toContain(`${211 + 16}px`), 2500);
+      tall = 120;                                                // another word, a shorter sheet
+      window.dispatchEvent(new Event('scroll'));
+      await vi.waitFor(() => expect(arrowAt()).toContain(`${120 + 16}px`), 2500);
+    });
+  });
+
   it('listens for clicks on the text only while links are on', async () => {
     const add = vi.spyOn(HTMLElement.prototype, 'addEventListener');
     const onText = () => add.mock.calls.filter((call, i) => (add.mock.contexts[i] as HTMLElement).classList?.contains('reader-body')

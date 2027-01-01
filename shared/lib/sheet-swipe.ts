@@ -27,9 +27,16 @@ const lessMotion = () => !!window.matchMedia?.('(prefers-reduced-motion: reduce)
 export function sheetSwipe(sheet: HTMLElement, to: SheetSwipe) {
   let g: { x: number; y: number; at: number; dy: number; on: boolean; entry: HTMLElement | null; scroller: HTMLElement | null } | null = null;
   let timer: ReturnType<typeof setTimeout> | undefined;
+  let moved: HTMLElement | null = null;       // what a finger has dragged, or a swipe is sending away
+  /** Calls off a swipe, or the closing it asked for, and puts everything back: a second finger, or another word. */
+  const reset = () => {
+    clearTimeout(timer);
+    g = null;
+    if (moved) { moved.style.transition = ''; moved.style.transform = ''; moved = null; }
+  };
 
   const start = (e: TouchEvent) => {
-    g = null;
+    reset();
     if (e.touches.length !== 1) return;
     const target = e.target as Element, t = e.touches[0];
     const entry = to.entry(), rows = to.rows();
@@ -40,12 +47,17 @@ export function sheetSwipe(sheet: HTMLElement, to: SheetSwipe) {
   const move = (e: TouchEvent) => {
     if (!g) return;
     const t = e.touches[0], dy = t.clientY - g.y;
-    if (!g.on && g.scroller && !(dy > 0 && g.scroller.scrollTop <= 0)) { g = null; return; }   // it scrolls, as usual
+    if (!g.on && g.scroller) {
+      // It scrolls as usual, unless it is at its top and the finger goes down. A tremble the other way decides nothing
+      // yet; once the phone is scrolling it, the move cannot be cancelled and is no longer ours.
+      if (g.scroller.scrollTop > 0 || dy <= -5 || !e.cancelable) { g = null; return; }
+      if (dy <= 0) return;
+    }
     if (e.cancelable) e.preventDefault();
     if (!g.on && Math.abs(dy) < 5 && Math.abs(t.clientX - g.x) < 5) return;
     g.on = true;
     g.dy = dy;
-    const el = g.entry ?? sheet;
+    const el = moved = g.entry ?? sheet;
     el.style.transition = 'none';
     el.style.transform = dy > 0 ? `translateY(${dy}px)` : g.entry ? '' : `translateY(${Math.max(-14, dy / 5)}px)`;
   };
@@ -57,13 +69,14 @@ export function sheetSwipe(sheet: HTMLElement, to: SheetSwipe) {
     el.style.transition = '';
     if (meant !== 'down') {
       el.style.transform = '';
+      moved = null;
       if (meant === 'up' && !d.entry && !to.entry()) to.openEntry();
       return;
     }
     const done = d.entry ? to.closeEntry : to.close;
     if (lessMotion()) { done(); return; }
     el.style.transform = 'translateY(110%)';
-    timer = setTimeout(done, AWAY);
+    timer = setTimeout(() => { moved = null; done(); }, AWAY);
   };
 
   sheet.addEventListener('touchstart', start, { passive: true });
@@ -71,6 +84,7 @@ export function sheetSwipe(sheet: HTMLElement, to: SheetSwipe) {
   sheet.addEventListener('touchend', end);
   sheet.addEventListener('touchcancel', end);
   return {
+    reset,
     destroy() {
       clearTimeout(timer);
       sheet.removeEventListener('touchstart', start);
